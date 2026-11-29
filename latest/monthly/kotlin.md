@@ -1,10 +1,10 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-28T07:40:26Z
-**Total Repositories:** 19
-**New Entries:** 0
-**Quality Score:** 95.79/100
+**Snapshot Time:** 2026-11-29T07:17:23Z
+**Total Repositories:** 20
+**New Entries:** 1
+**Quality Score:** 96.00/100
 
 ---
 
@@ -13,9 +13,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 10,789 |
-| Forks | 708 |
-| Stars this month | 937 |
+| Stars | 10,798 |
+| Forks | 709 |
+| Stars this month | 862 |
 
 ---
 
@@ -26,9 +26,9 @@ BitChord - A modern YouTube music client with clean aesthetics inspired from App
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,536 |
-| Forks | 877 |
-| Stars this month | 2,925 |
+| Stars | 7,593 |
+| Forks | 887 |
+| Stars this month | 2,892 |
 
 ---
 
@@ -39,9 +39,9 @@ A feature-rich Shizuku fork with improved setup, reliability, UI, and additional
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,467 |
-| Forks | 83 |
-| Stars this month | 1,336 |
+| Stars | 2,505 |
+| Forks | 84 |
+| Stars this month | 1,354 |
 
 ---
 
@@ -52,9 +52,9 @@ A Kernel based root solution for Android
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 21,134 |
-| Forks | 5,309 |
-| Stars this month | 1,490 |
+| Stars | 21,183 |
+| Forks | 5,322 |
+| Stars this month | 1,493 |
 
 ---
 
@@ -65,9 +65,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,526 |
-| Forks | 1,468 |
-| Stars this month | 880 |
+| Stars | 7,552 |
+| Forks | 1,464 |
+| Stars this month | 888 |
 
 ---
 
@@ -78,9 +78,9 @@ YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,400 |
-| Forks | 480 |
-| Stars this month | 3,732 |
+| Stars | 9,542 |
+| Forks | 484 |
+| Stars this month | 3,770 |
 
 ---
 
@@ -91,9 +91,9 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,001 |
-| Forks | 824 |
-| Stars this month | 1,634 |
+| Stars | 14,035 |
+| Forks | 828 |
+| Stars this month | 1,643 |
 
 ---
 
@@ -104,9 +104,9 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,885 |
-| Forks | 298 |
-| Stars this month | 1,109 |
+| Stars | 1,940 |
+| Forks | 305 |
+| Stars this month | 1,159 |
 
 ---
 
@@ -117,9 +117,9 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 45,543 |
-| Forks | 2,165 |
-| Stars this month | 2,171 |
+| Stars | 45,589 |
+| Forks | 2,167 |
+| Stars this month | 2,150 |
 
 ---
 
@@ -130,9 +130,9 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 34,914 |
-| Forks | 3,815 |
-| Stars this month | 2,784 |
+| Stars | 35,018 |
+| Forks | 3,823 |
+| Stars this month | 2,826 |
 
 ---
 
@@ -143,9 +143,9 @@ An OSS Android TV client for Jellyfin
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,419 |
+| Stars | 3,426 |
 | Forks | 266 |
-| Stars this month | 257 |
+| Stars this month | 250 |
 
 ---
 
@@ -156,9 +156,9 @@ Block ads system-wide on Android using local VPN-based DNS filtering. No root ne
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,872 |
-| Forks | 180 |
-| Stars this month | 561 |
+| Stars | 2,880 |
+| Forks | 181 |
+| Stars this month | 559 |
 
 ---
 
@@ -169,9 +169,9 @@ StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jet
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,098 |
+| Stars | 1,102 |
 | Forks | 179 |
-| Stars this month | 233 |
+| Stars this month | 236 |
 
 ---
 
@@ -182,9 +182,9 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,045 |
-| Forks | 627 |
-| Stars this month | 6,368 |
+| Stars | 8,214 |
+| Forks | 643 |
+| Stars this month | 6,291 |
 
 ---
 
@@ -195,9 +195,9 @@ Andee lives on your phone or Mac and uses any app like you do—no integrations,
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,619 |
+| Stars | 5,628 |
 | Forks | 297 |
-| Stars this month | 3,527 |
+| Stars this month | 3,204 |
 
 ---
 
@@ -206,9 +206,9 @@ Andee lives on your phone or Mac and uses any app like you do—no integrations,
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,293 |
-| Forks | 765 |
-| Stars this month | 993 |
+| Stars | 3,317 |
+| Forks | 771 |
+| Stars this month | 976 |
 
 ---
 
@@ -219,9 +219,9 @@ Headunit App for displaying Android Auto
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,530 |
-| Forks | 359 |
-| Stars this month | 481 |
+| Stars | 3,553 |
+| Forks | 361 |
+| Stars this month | 483 |
 
 ---
 
@@ -232,21 +232,34 @@ Headunit App for displaying Android Auto
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,342 |
-| Forks | 855 |
-| Stars this month | 685 |
+| Stars | 7,361 |
+| Forks | 857 |
+| Stars this month | 702 |
 
 ---
 
-## 19. [aistra0528/Hail](https://github.com/aistra0528/Hail)
+## 19. [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) 🆕
+
+🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 15,827 |
+| Forks | 697 |
+| Stars this month | 673 |
+
+---
+
+## 20. [aistra0528/Hail](https://github.com/aistra0528/Hail)
 
 Disable / Hide / Suspend / Uninstall Android apps without root.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,517 |
-| Forks | 298 |
-| Stars this month | 520 |
+| Stars | 7,539 |
+| Forks | 299 |
+| Stars this month | 527 |
 
 ---

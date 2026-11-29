@@ -1,7 +1,7 @@
 # GitHub Trending - Swift
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-28T07:40:29Z
+**Snapshot Time:** 2026-11-29T07:17:25Z
 **Total Repositories:** 17
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,170 |
+| Stars | 2,192 |
 | Forks | 120 |
-| Stars this month | 1,358 |
+| Stars this month | 1,366 |
 
 ---
 
@@ -28,9 +28,9 @@ An open source browser for Mac, iPhone, and iPad.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,476 |
+| Stars | 1,483 |
 | Forks | 145 |
-| Stars this month | 594 |
+| Stars this month | 551 |
 
 ---
 
@@ -41,9 +41,9 @@ iOS 27 MobileGestalt editor
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,335 |
-| Forks | 100 |
-| Stars this month | 517 |
+| Stars | 1,343 |
+| Forks | 101 |
+| Stars this month | 522 |
 
 ---
 
@@ -54,9 +54,9 @@ iOS 27 MobileGestalt editor
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,185 |
-| Forks | 348 |
-| Stars this month | 1,120 |
+| Stars | 3,200 |
+| Forks | 349 |
+| Stars this month | 1,072 |
 
 ---
 
@@ -67,9 +67,9 @@ A toolkit for SQLite databases, with a focus on application development
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,760 |
-| Forks | 1,120 |
-| Stars this month | 65 |
+| Stars | 8,761 |
+| Forks | 1,121 |
+| Stars this month | 62 |
 
 ---
 
@@ -80,9 +80,9 @@ Free on-device iOS/iPadOS application manager/installer, using certificates part
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 5,239 |
-| Forks | 501 |
-| Stars this month | 319 |
+| Stars | 5,249 |
+| Forks | 503 |
+| Stars this month | 321 |
 
 ---
 
@@ -93,9 +93,9 @@ Conduit — native SwiftUI iOS client for Hermes Agent
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 707 |
-| Forks | 99 |
-| Stars this month | 249 |
+| Stars | 714 |
+| Forks | 103 |
+| Stars this month | 242 |
 
 ---
 
@@ -106,9 +106,9 @@ iOS 27+ 本机虚拟定位与步行路线测试工具
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,379 |
+| Stars | 1,385 |
 | Forks | 180 |
-| Stars this month | 780 |
+| Stars this month | 783 |
 
 ---
 
@@ -119,9 +119,9 @@ An an app that installs Sidestore on iOS 27, fully on-device
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,307 |
-| Forks | 187 |
-| Stars this month | 1,070 |
+| Stars | 2,370 |
+| Forks | 194 |
+| Stars this month | 1,161 |
 
 ---
 
@@ -132,9 +132,9 @@ Model export recipes, Python primitives, and Swift runtime utilities for on-devi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,385 |
-| Forks | 271 |
-| Stars this month | 162 |
+| Stars | 2,389 |
+| Forks | 272 |
+| Stars this month | 163 |
 
 ---
 
@@ -145,9 +145,9 @@ Free up your Mac. Safely. A free, open-source native Mac app that clears the cac
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,039 |
+| Stars | 2,044 |
 | Forks | 112 |
-| Stars this month | 616 |
+| Stars this month | 600 |
 
 ---
 
@@ -158,9 +158,9 @@ bluetooth mesh chat, IRC vibes
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,217 |
-| Forks | 5,900 |
-| Stars this month | 366 |
+| Stars | 37,219 |
+| Forks | 5,895 |
+| Stars this month | 325 |
 
 ---
 
@@ -171,9 +171,9 @@ A tool for creating and running Linux containers using lightweight virtual machi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 52,100 |
-| Forks | 1,849 |
-| Stars this month | 1,287 |
+| Stars | 52,125 |
+| Forks | 1,847 |
+| Stars this month | 1,286 |
 
 ---
 
@@ -184,9 +184,9 @@ AI coding assistant for Xcode
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,407 |
-| Forks | 2,114 |
-| Stars this month | 71 |
+| Stars | 6,409 |
+| Forks | 2,120 |
+| Stars this month | 74 |
 
 ---
 
@@ -198,8 +198,8 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 |--------|-------|
 | Language | Swift |
 | Stars | 29,000 |
-| Forks | 2,718 |
-| Stars this month | 741 |
+| Forks | 2,719 |
+| Stars this month | 722 |
 
 ---
 
@@ -210,9 +210,9 @@ Run iOS apps without actually installing them!
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 14,776 |
-| Forks | 1,386 |
-| Stars this month | 1,360 |
+| Stars | 14,846 |
+| Forks | 1,391 |
+| Stars this month | 1,397 |
 
 ---
 
@@ -223,8 +223,8 @@ The open-source project HeyClicky grew out of. The official HeyClicky app, an AI
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,082 |
+| Stars | 8,087 |
 | Forks | 1,616 |
-| Stars this month | 307 |
+| Stars this month | 302 |
 
 ---

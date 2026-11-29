@@ -1,7 +1,7 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-28T07:39:42Z
+**Snapshot Time:** 2026-11-29T07:16:39Z
 **Total Repositories:** 14
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Jan is an open source alternative to ChatGPT that runs 100% offline on your comp
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 46,252 |
-| Forks | 3,286 |
-| Stars today | 48 |
+| Stars | 46,274 |
+| Forks | 3,289 |
+| Stars today | 28 |
 
 ---
 
@@ -28,9 +28,9 @@ Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,114 |
-| Forks | 249 |
-| Stars today | 17 |
+| Stars | 6,263 |
+| Forks | 254 |
+| Stars today | 98 |
 
 ---
 
@@ -41,9 +41,9 @@ Extremely fast Query Engine for DataFrames, written in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 40,554 |
-| Forks | 3,275 |
-| Stars today | 17 |
+| Stars | 40,573 |
+| Forks | 3,277 |
+| Stars today | 24 |
 
 ---
 
@@ -54,9 +54,9 @@ Extremely fast Query Engine for DataFrames, written in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 31,747 |
-| Forks | 2,890 |
-| Stars today | 163 |
+| Stars | 31,791 |
+| Forks | 2,895 |
+| Stars today | 76 |
 
 ---
 
@@ -67,9 +67,9 @@ Open source, composable payments platform | PCI compliant | SaaS and Self-host o
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 45,937 |
-| Forks | 6,706 |
-| Stars today | 11 |
+| Stars | 45,939 |
+| Forks | 6,709 |
+| Stars today | 18 |
 
 ---
 
@@ -80,9 +80,9 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 34,401 |
-| Forks | 3,611 |
-| Stars today | 183 |
+| Stars | 34,492 |
+| Forks | 3,620 |
+| Stars today | 114 |
 
 ---
 
@@ -93,9 +93,9 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,597 |
-| Forks | 384 |
-| Stars today | 9 |
+| Stars | 5,604 |
+| Forks | 427 |
+| Stars today | 8 |
 
 ---
 
@@ -106,9 +106,9 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,295 |
-| Forks | 1,035 |
-| Stars today | 15 |
+| Stars | 9,308 |
+| Forks | 1,037 |
+| Stars today | 16 |
 
 ---
 
@@ -119,9 +119,9 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 88,067 |
-| Forks | 5,669 |
-| Stars today | 133 |
+| Stars | 88,152 |
+| Forks | 5,672 |
+| Stars today | 99 |
 
 ---
 
@@ -132,9 +132,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 131,880 |
-| Forks | 21,357 |
-| Stars today | 224 |
+| Stars | 131,986 |
+| Forks | 21,388 |
+| Stars today | 130 |
 
 ---
 
@@ -145,9 +145,9 @@ A data visualization and analytics component, especially well-suited for large a
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 11,840 |
-| Forks | 1,387 |
-| Stars today | 30 |
+| Stars | 11,866 |
+| Forks | 1,388 |
+| Stars today | 28 |
 
 ---
 
@@ -158,9 +158,9 @@ Generate any location from the real world in Minecraft with a high level of deta
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 18,874 |
-| Forks | 1,597 |
-| Stars today | 15 |
+| Stars | 18,887 |
+| Forks | 1,596 |
+| Stars today | 16 |
 
 ---
 
@@ -171,9 +171,9 @@ A beautiful, private, local-first personal finance tracker. Investments, net wor
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,809 |
+| Stars | 9,825 |
 | Forks | 858 |
-| Stars today | 22 |
+| Stars today | 21 |
 
 ---
 
@@ -184,8 +184,8 @@ A Flash Player emulator written in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 18,974 |
-| Forks | 1,207 |
-| Stars today | 7 |
+| Stars | 18,984 |
+| Forks | 1,208 |
+| Stars today | 16 |
 
 ---

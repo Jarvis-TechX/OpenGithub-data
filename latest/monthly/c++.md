@@ -1,8 +1,8 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-28T07:40:23Z
-**Total Repositories:** 19
+**Snapshot Time:** 2026-11-29T07:17:19Z
+**Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Lin
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 48,799 |
-| Forks | 5,518 |
-| Stars this month | 14,611 |
+| Stars | 49,040 |
+| Forks | 5,558 |
+| Stars this month | 14,071 |
 
 ---
 
@@ -28,9 +28,9 @@ Godot Engine – Multi-platform 2D and 3D game engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 120,988 |
-| Forks | 27,686 |
-| Stars this month | 2,095 |
+| Stars | 121,117 |
+| Forks | 27,704 |
+| Stars this month | 2,154 |
 
 ---
 
@@ -41,9 +41,9 @@ Hyprland is an independent, highly customizable, dynamic tiling Wayland composit
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 40,820 |
-| Forks | 2,209 |
-| Stars this month | 1,974 |
+| Stars | 40,826 |
+| Forks | 2,212 |
+| Stars this month | 1,967 |
 
 ---
 
@@ -54,9 +54,9 @@ An MCP-based chatbot | 一个基于MCP的聊天机器人
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 33,936 |
-| Forks | 8,172 |
-| Stars this month | 1,922 |
+| Stars | 33,967 |
+| Forks | 8,185 |
+| Stars this month | 1,882 |
 
 ---
 
@@ -67,9 +67,9 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 6,339 |
-| Forks | 472 |
-| Stars this month | 5,446 |
+| Stars | 6,430 |
+| Forks | 479 |
+| Stars this month | 5,540 |
 
 ---
 
@@ -80,9 +80,9 @@ The Goose Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,930 |
-| Forks | 199 |
-| Stars this month | 1,602 |
+| Stars | 3,948 |
+| Forks | 203 |
+| Stars this month | 1,539 |
 
 ---
 
@@ -93,9 +93,9 @@ Build cross-platform desktop apps with JavaScript, HTML, and CSS
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 124,156 |
-| Forks | 17,911 |
-| Stars this month | 789 |
+| Stars | 124,190 |
+| Forks | 17,921 |
+| Stars this month | 804 |
 
 ---
 
@@ -106,9 +106,9 @@ Multi-Joint dynamics with Contact. A general purpose physics simulator.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,548 |
-| Forks | 2,243 |
-| Stars this month | 2,665 |
+| Stars | 18,570 |
+| Forks | 2,244 |
+| Stars this month | 2,677 |
 
 ---
 
@@ -119,9 +119,9 @@ The ultimate Geometry Dash modding framework
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,402 |
+| Stars | 3,409 |
 | Forks | 665 |
-| Stars this month | 275 |
+| Stars this month | 271 |
 
 ---
 
@@ -132,9 +132,9 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,521 |
-| Forks | 1,068 |
-| Stars this month | 756 |
+| Stars | 12,537 |
+| Forks | 1,067 |
+| Stars this month | 772 |
 
 ---
 
@@ -145,9 +145,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 136,476 |
-| Forks | 26,197 |
-| Stars this month | 5,135 |
+| Stars | 136,538 |
+| Forks | 26,230 |
+| Stars this month | 5,178 |
 
 ---
 
@@ -158,9 +158,9 @@ A library for efficient similarity search and clustering of dense vectors.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 41,952 |
-| Forks | 4,675 |
-| Stars this month | 779 |
+| Stars | 41,962 |
+| Forks | 4,679 |
+| Stars this month | 785 |
 
 ---
 
@@ -171,86 +171,73 @@ OpenToonz - An open-source full-featured 2D animation creation software
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,398 |
-| Forks | 977 |
-| Stars this month | 537 |
+| Stars | 8,399 |
+| Forks | 975 |
+| Stars this month | 541 |
 
 ---
 
-## 14. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
-
-Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 7,713 |
-| Forks | 526 |
-| Stars this month | 1,338 |
-
----
-
-## 15. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker)
+## 14. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker)
 
 DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,964 |
-| Forks | 96 |
-| Stars this month | 1,202 |
+| Stars | 3,029 |
+| Forks | 98 |
+| Stars this month | 1,262 |
 
 ---
 
-## 16. [esphome/esphome](https://github.com/esphome/esphome)
+## 15. [esphome/esphome](https://github.com/esphome/esphome)
 
 ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,192 |
-| Forks | 5,851 |
-| Stars this month | 229 |
+| Stars | 12,202 |
+| Forks | 5,859 |
+| Stars this month | 230 |
 
 ---
 
-## 17. [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
+## 16. [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
 
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 35,846 |
-| Forks | 6,484 |
-| Stars this month | 1,069 |
+| Stars | 35,865 |
+| Forks | 6,489 |
+| Stars this month | 1,043 |
 
 ---
 
-## 18. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
+## 17. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
 
 G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,674 |
-| Forks | 3,581 |
-| Stars this month | 533 |
+| Stars | 16,697 |
+| Forks | 3,589 |
+| Stars this month | 527 |
 
 ---
 
-## 19. [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc)
+## 18. [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc)
 
 KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 30,240 |
-| Forks | 2,082 |
-| Stars this month | 772 |
+| Stars | 30,259 |
+| Forks | 2,086 |
+| Stars this month | 767 |
 
 ---

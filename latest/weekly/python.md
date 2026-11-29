@@ -1,7 +1,7 @@
 # GitHub Trending - Python
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-11-28T07:39:52Z
+**Snapshot Time:** 2026-11-29T07:16:50Z
 **Total Repositories:** 15
 **New Entries:** 0
 **Quality Score:** 97.33/100
@@ -15,9 +15,9 @@ AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,487 |
-| Forks | 6,804 |
-| Stars this week | 5,072 |
+| Stars | 76,992 |
+| Forks | 6,889 |
+| Stars this week | 5,043 |
 
 ---
 
@@ -28,9 +28,9 @@ Claude Code skills for equity investors and traders — market analysis, technic
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,759 |
-| Forks | 1,576 |
-| Stars this week | 1,332 |
+| Stars | 8,875 |
+| Forks | 1,580 |
+| Stars this week | 1,279 |
 
 ---
 
@@ -41,9 +41,9 @@ Local video editor for coding agents: 42 FFmpeg tools with a machine-readable co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,049 |
-| Forks | 995 |
-| Stars this week | 3,169 |
+| Stars | 12,392 |
+| Forks | 1,023 |
+| Stars this week | 3,065 |
 
 ---
 
@@ -54,9 +54,9 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 75,072 |
-| Forks | 58,905 |
-| Stars this week | 1,520 |
+| Stars | 75,235 |
+| Forks | 58,986 |
+| Stars this week | 1,608 |
 
 ---
 
@@ -65,9 +65,9 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 19,649 |
-| Forks | 2,817 |
-| Stars this week | 162 |
+| Stars | 19,656 |
+| Forks | 2,818 |
+| Stars this week | 148 |
 
 ---
 
@@ -78,9 +78,9 @@ Public repository for Agent Skills
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 201,635 |
-| Forks | 23,597 |
-| Stars this week | 3,556 |
+| Stars | 202,035 |
+| Forks | 23,642 |
+| Stars this week | 3,625 |
 
 ---
 
@@ -91,9 +91,9 @@ Public repository for Agent Skills
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 72,331 |
-| Forks | 9,460 |
-| Stars this week | 4,688 |
+| Stars | 72,655 |
+| Forks | 9,549 |
+| Stars this week | 4,565 |
 
 ---
 
@@ -104,9 +104,9 @@ An open-source OpusClip alternative
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 4,289 |
-| Forks | 1,014 |
-| Stars this week | 524 |
+| Stars | 4,306 |
+| Forks | 1,017 |
+| Stars this week | 343 |
 
 ---
 
@@ -117,9 +117,9 @@ Open-source registry and CLI for Claude Code components: agents, commands, skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 34,247 |
-| Forks | 4,144 |
-| Stars this week | 230 |
+| Stars | 34,265 |
+| Forks | 4,154 |
+| Stars this week | 212 |
 
 ---
 
@@ -130,9 +130,9 @@ Open-source AI red teaming toolkit from Microsoft. Test generative AI systems wi
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 5,158 |
-| Forks | 1,141 |
-| Stars this week | 166 |
+| Stars | 5,173 |
+| Forks | 1,149 |
+| Stars this week | 162 |
 
 ---
 
@@ -143,9 +143,9 @@ Open-source AI red teaming toolkit from Microsoft. Test generative AI systems wi
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,357 |
-| Forks | 3,363 |
-| Stars this week | 274 |
+| Stars | 41,410 |
+| Forks | 3,369 |
+| Stars this week | 293 |
 
 ---
 
@@ -156,9 +156,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 26,460 |
-| Forks | 2,704 |
-| Stars this week | 12,164 |
+| Stars | 27,623 |
+| Forks | 2,860 |
+| Stars this week | 11,632 |
 
 ---
 
@@ -169,9 +169,9 @@ A curated list of awesome Claude Skills, resources, and tools for customizing Cl
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 80,478 |
-| Forks | 9,935 |
-| Stars this week | 558 |
+| Stars | 80,544 |
+| Forks | 9,956 |
+| Stars this week | 567 |
 
 ---
 
@@ -182,9 +182,9 @@ A curated list of awesome Claude Skills, resources, and tools for customizing Cl
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,211 |
-| Forks | 3,744 |
-| Stars this week | 231 |
+| Stars | 41,232 |
+| Forks | 3,752 |
+| Stars this week | 242 |
 
 ---
 
@@ -195,8 +195,8 @@ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MC
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,740 |
-| Forks | 2,502 |
-| Stars this week | 5,531 |
+| Stars | 18,284 |
+| Forks | 2,602 |
+| Stars this week | 5,360 |
 
 ---

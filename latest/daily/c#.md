@@ -1,7 +1,7 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-28T07:39:49Z
+**Snapshot Time:** 2026-11-29T07:16:45Z
 **Total Repositories:** 14
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ WinUI app for building smaller, customized Windows 11 images.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 22,625 |
+| Stars | 22,656 |
 | Forks | 1,712 |
-| Stars today | 22 |
+| Stars today | 34 |
 
 ---
 
@@ -28,9 +28,9 @@ Advanced UX and interoperability extension for Wand (WeMod) app
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 33,641 |
-| Forks | 1,382 |
-| Stars today | 18 |
+| Stars | 33,653 |
+| Forks | 1,483 |
+| Stars today | 22 |
 
 ---
 
@@ -41,9 +41,9 @@ FluentCleaner is the transparent, community-powered CCleaner alternative for Win
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,779 |
+| Stars | 7,786 |
 | Forks | 260 |
-| Stars today | 20 |
+| Stars today | 23 |
 
 ---
 
@@ -54,9 +54,9 @@ A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 121,630 |
-| Forks | 16,423 |
-| Stars today | 87 |
+| Stars | 121,697 |
+| Forks | 16,429 |
+| Stars today | 90 |
 
 ---
 
@@ -67,9 +67,9 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,248 |
-| Forks | 1,661 |
-| Stars today | 29 |
+| Stars | 16,267 |
+| Forks | 1,663 |
+| Stars today | 22 |
 
 ---
 
@@ -80,9 +80,9 @@ the subtitle editor :)
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,150 |
+| Stars | 15,156 |
 | Forks | 1,403 |
-| Stars today | 12 |
+| Stars today | 9 |
 
 ---
 
@@ -93,9 +93,9 @@ Provides an efficient allocation free async/await integration for Unity.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,322 |
+| Stars | 11,324 |
 | Forks | 1,017 |
-| Stars today | 1 |
+| Stars today | 2 |
 
 ---
 
@@ -106,9 +106,9 @@ Twitch VOD/Clip Downloader - Chat Download/Render/Replay
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,155 |
-| Forks | 372 |
-| Stars today | 8 |
+| Stars | 4,160 |
+| Forks | 374 |
+| Stars today | 4 |
 
 ---
 
@@ -119,7 +119,7 @@ Twitch VOD/Clip Downloader - Chat Download/Render/Replay
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 10,594 |
+| Stars | 10,601 |
 | Forks | 721 |
 | Stars today | 5 |
 
@@ -132,9 +132,9 @@ OfficeCLI is the first and best Office suite purpose-built for AI agents to read
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 33,640 |
-| Forks | 2,303 |
-| Stars today | 31 |
+| Stars | 33,653 |
+| Forks | 2,307 |
+| Stars today | 18 |
 
 ---
 
@@ -145,9 +145,9 @@ Bitwarden infrastructure/backend (API, database, Docker, etc).
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 20,744 |
-| Forks | 1,843 |
-| Stars today | 13 |
+| Stars | 20,753 |
+| Forks | 1,845 |
+| Stars today | 12 |
 
 ---
 
@@ -158,9 +158,8 @@ Greenshot for Windows - for more information look here:
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,294 |
+| Stars | 5,296 |
 | Forks | 724 |
-| Stars today | 4 |
 
 ---
 
@@ -171,9 +170,9 @@ Download web video and audio
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,834 |
+| Stars | 7,841 |
 | Forks | 389 |
-| Stars today | 12 |
+| Stars today | 11 |
 
 ---
 
@@ -184,8 +183,8 @@ A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,753 |
-| Forks | 473 |
-| Stars today | 12 |
+| Stars | 8,765 |
+| Forks | 474 |
+| Stars today | 11 |
 
 ---

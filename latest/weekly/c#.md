@@ -1,7 +1,7 @@
 # GitHub Trending - C#
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-11-28T07:40:07Z
+**Snapshot Time:** 2026-11-29T07:17:03Z
 **Total Repositories:** 14
 **New Entries:** 0
 **Quality Score:** 97.14/100
@@ -15,9 +15,9 @@ Repository for skills to assist AI coding agents with .NET and C#
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,388 |
+| Stars | 6,396 |
 | Forks | 510 |
-| Stars this week | 79 |
+| Stars this week | 74 |
 
 ---
 
@@ -28,9 +28,9 @@ Open-source Windows game resource manager. Suppresses background processes, give
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,722 |
-| Forks | 114 |
-| Stars this week | 272 |
+| Stars | 2,743 |
+| Forks | 115 |
+| Stars this week | 265 |
 
 ---
 
@@ -41,9 +41,9 @@ rhythm is just a *click* away!
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,567 |
-| Forks | 2,921 |
-| Stars this week | 73 |
+| Stars | 19,584 |
+| Forks | 2,926 |
+| Stars this week | 85 |
 
 ---
 
@@ -54,9 +54,9 @@ FluentCleaner is the transparent, community-powered CCleaner alternative for Win
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,779 |
+| Stars | 7,786 |
 | Forks | 260 |
-| Stars this week | 333 |
+| Stars this week | 286 |
 
 ---
 
@@ -67,9 +67,9 @@ A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 121,630 |
-| Forks | 16,423 |
-| Stars this week | 622 |
+| Stars | 121,697 |
+| Forks | 16,429 |
+| Stars this week | 635 |
 
 ---
 
@@ -80,9 +80,9 @@ UniGetUI: The Graphical Interface for your package managers. Could be terribly d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,299 |
-| Forks | 997 |
-| Stars this week | 168 |
+| Stars | 27,319 |
+| Forks | 999 |
+| Stars this week | 148 |
 
 ---
 
@@ -93,9 +93,9 @@ Movie organizer/manager for usenet and torrent users.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,899 |
-| Forks | 1,273 |
-| Stars this week | 63 |
+| Stars | 14,907 |
+| Forks | 1,276 |
+| Stars this week | 62 |
 
 ---
 
@@ -106,9 +106,9 @@ the subtitle editor :)
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,150 |
+| Stars | 15,156 |
 | Forks | 1,403 |
-| Stars this week | 82 |
+| Stars this week | 77 |
 
 ---
 
@@ -119,9 +119,9 @@ A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, musi
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,014 |
-| Forks | 100 |
-| Stars this week | 149 |
+| Stars | 1,031 |
+| Forks | 103 |
+| Stars this week | 172 |
 
 ---
 
@@ -132,9 +132,9 @@ A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,442 |
-| Forks | 4,121 |
-| Stars this week | 111 |
+| Stars | 39,452 |
+| Forks | 4,123 |
+| Stars this week | 110 |
 
 ---
 
@@ -143,9 +143,9 @@ A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 13,923 |
-| Forks | 1,213 |
-| Stars this week | 54 |
+| Stars | 13,925 |
+| Forks | 1,215 |
+| Stars this week | 47 |
 
 ---
 
@@ -156,9 +156,9 @@ The media player for language learning, with dual subtitles, AI-generated subtit
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,814 |
+| Stars | 4,823 |
 | Forks | 312 |
-| Stars this week | 46 |
+| Stars this week | 42 |
 
 ---
 
@@ -169,9 +169,9 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,545 |
-| Forks | 11,441 |
-| Stars this week | 22 |
+| Stars | 38,551 |
+| Forks | 11,433 |
+| Stars this week | 29 |
 
 ---
 
@@ -182,8 +182,8 @@ PowerShell for every system!
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 56,349 |
-| Forks | 8,564 |
-| Stars this week | 114 |
+| Stars | 56,365 |
+| Forks | 8,566 |
+| Stars this week | 115 |
 
 ---

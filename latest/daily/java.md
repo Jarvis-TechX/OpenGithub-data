@@ -1,7 +1,7 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-28T07:39:46Z
+**Snapshot Time:** 2026-11-29T07:16:42Z
 **Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ JDK main-line developmenthttps://openjdk.org/projects/jdk
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 23,589 |
-| Forks | 6,558 |
-| Stars today | 5 |
+| Stars | 23,591 |
+| Forks | 6,557 |
+| Stars today | 6 |
 
 ---
 
@@ -28,9 +28,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,098 |
-| Forks | 9,259 |
-| Stars today | 27 |
+| Stars | 38,112 |
+| Forks | 9,264 |
+| Stars today | 22 |
 
 ---
 
@@ -42,8 +42,8 @@ Open Source Identity and Access Management For Modern Applications and Services
 |--------|-------|
 | Language | Java |
 | Stars | 14,085 |
-| Forks | 3,029 |
-| Stars today | 6 |
+| Forks | 3,028 |
+| Stars today | 4 |
 
 ---
 
@@ -54,9 +54,9 @@ Free universal database tool and SQL client
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 52,560 |
-| Forks | 4,477 |
-| Stars today | 18 |
+| Stars | 52,566 |
+| Forks | 4,476 |
+| Stars today | 12 |
 
 ---
 
@@ -67,9 +67,9 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,721 |
-| Forks | 1,542 |
-| Stars today | 6 |
+| Stars | 10,722 |
+| Forks | 1,543 |
+| Stars today | 2 |
 
 ---
 
@@ -80,9 +80,9 @@ Dependency-Track is an intelligent Component Analysis platform that allows organ
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,538 |
+| Stars | 4,544 |
 | Forks | 885 |
-| Stars today | 9 |
+| Stars today | 6 |
 
 ---
 
@@ -93,9 +93,9 @@ Disable Player Chat Reporting and make user messages untrackable.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,281 |
-| Forks | 309 |
-| Stars today | 5 |
+| Stars | 1,287 |
+| Forks | 312 |
+| Stars today | 6 |
 
 ---
 
@@ -106,9 +106,9 @@ Dual pane Android file manager with focus on APKs
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 718 |
+| Stars | 722 |
 | Forks | 95 |
-| Stars today | 9 |
+| Stars today | 6 |
 
 ---
 
@@ -119,9 +119,9 @@ Apache Polaris, the interoperable, open source catalog for Apache Iceberg
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,127 |
-| Forks | 582 |
-| Stars today | 1 |
+| Stars | 2,129 |
+| Forks | 581 |
+| Stars today | 3 |
 
 ---
 
@@ -134,7 +134,7 @@ APM, Application Performance Monitoring System
 | Language | Java |
 | Stars | 25,033 |
 | Forks | 6,630 |
-| Stars today | 2 |
+| Stars today | 3 |
 
 ---
 
@@ -145,9 +145,9 @@ Apache Kafka® running on Kubernetes
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,988 |
-| Forks | 1,577 |
-| Stars today | 3 |
+| Stars | 5,989 |
+| Forks | 1,578 |
+| Stars today | 4 |
 
 ---
 
@@ -158,9 +158,9 @@ LangChain4j is an idiomatic, open-source Java library for building LLM-powered a
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 13,454 |
+| Stars | 13,455 |
 | Forks | 2,716 |
-| Stars today | 6 |
+| Stars today | 3 |
 
 ---
 
@@ -173,7 +173,6 @@ SeaTunnel is a multimodal, high-performance, distributed, massive data integrati
 | Language | Java |
 | Stars | 9,840 |
 | Forks | 2,482 |
-| Stars today | 4 |
 
 ---
 
@@ -186,7 +185,7 @@ The world's fastest open query engine for sub-second analytics both on and off t
 | Language | Java |
 | Stars | 12,296 |
 | Forks | 2,696 |
-| Stars today | 3 |
+| Stars today | 2 |
 
 ---
 
@@ -197,8 +196,8 @@ Apache NiFi
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,342 |
-| Forks | 3,010 |
+| Stars | 6,344 |
+| Forks | 3,009 |
 | Stars today | 2 |
 
 ---
@@ -210,9 +209,9 @@ Orchestrate everything, everywhere. The open-source control plane for workflows 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,391 |
-| Forks | 3,557 |
-| Stars today | 19 |
+| Stars | 30,386 |
+| Forks | 3,556 |
+| Stars today | 7 |
 
 ---
 
@@ -223,9 +222,9 @@ Apache Fineract
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,678 |
-| Forks | 3,026 |
-| Stars today | 6 |
+| Stars | 2,679 |
+| Forks | 3,030 |
+| Stars today | 4 |
 
 ---
 
@@ -236,7 +235,7 @@ Apache Solr open-source search software
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,709 |
+| Stars | 1,710 |
 | Forks | 874 |
 | Stars today | 1 |
 

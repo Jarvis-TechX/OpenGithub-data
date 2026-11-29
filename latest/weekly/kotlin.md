@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-11-28T07:40:05Z
+**Snapshot Time:** 2026-11-29T07:17:02Z
 **Total Repositories:** 17
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 58,303 |
-| Forks | 8,865 |
-| Stars this week | 347 |
+| Stars | 58,320 |
+| Forks | 8,866 |
+| Stars this week | 311 |
 
 ---
 
@@ -28,9 +28,9 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,045 |
-| Forks | 627 |
-| Stars this week | 1,012 |
+| Stars | 8,214 |
+| Forks | 643 |
+| Stars this week | 1,010 |
 
 ---
 
@@ -41,9 +41,9 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,885 |
-| Forks | 298 |
-| Stars this week | 465 |
+| Stars | 1,940 |
+| Forks | 305 |
+| Stars this week | 446 |
 
 ---
 
@@ -54,9 +54,9 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,001 |
-| Forks | 824 |
-| Stars this week | 336 |
+| Stars | 14,035 |
+| Forks | 828 |
+| Stars this week | 338 |
 
 ---
 
@@ -67,9 +67,9 @@ Uninstall any Android app without root (with power of Shizuku). Debloat your dev
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,876 |
+| Stars | 7,908 |
 | Forks | 192 |
-| Stars this week | 270 |
+| Stars this week | 271 |
 
 ---
 
@@ -80,9 +80,9 @@ Uninstall any Android app without root (with power of Shizuku). Debloat your dev
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,342 |
-| Forks | 855 |
-| Stars this week | 203 |
+| Stars | 7,361 |
+| Forks | 857 |
+| Stars this week | 207 |
 
 ---
 
@@ -93,9 +93,9 @@ Disable / Hide / Suspend / Uninstall Android apps without root.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,517 |
-| Forks | 298 |
-| Stars this week | 125 |
+| Stars | 7,539 |
+| Forks | 299 |
+| Stars this week | 126 |
 
 ---
 
@@ -106,9 +106,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,526 |
-| Forks | 1,468 |
-| Stars this week | 238 |
+| Stars | 7,552 |
+| Forks | 1,464 |
+| Stars this week | 205 |
 
 ---
 
@@ -119,9 +119,9 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,768 |
-| Forks | 132 |
-| Stars this week | 611 |
+| Stars | 2,886 |
+| Forks | 136 |
+| Stars this week | 673 |
 
 ---
 
@@ -132,9 +132,9 @@ Bitwarden mobile apps (Password Manager and Authenticator) for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,707 |
-| Forks | 1,209 |
-| Stars this week | 48 |
+| Stars | 9,708 |
+| Forks | 1,210 |
+| Stars this week | 53 |
 
 ---
 
@@ -145,9 +145,9 @@ A V2Ray client for Android, support Xray core and v2fly core
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 66,701 |
-| Forks | 8,775 |
-| Stars this week | 503 |
+| Stars | 66,740 |
+| Forks | 8,782 |
+| Stars this week | 498 |
 
 ---
 
@@ -158,9 +158,9 @@ Bringing Astrid Tasks back from the dead
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,813 |
+| Stars | 5,822 |
 | Forks | 693 |
-| Stars this week | 31 |
+| Stars this week | 32 |
 
 ---
 
@@ -171,9 +171,9 @@ YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,400 |
-| Forks | 480 |
-| Stars this week | 838 |
+| Stars | 9,542 |
+| Forks | 484 |
+| Stars this week | 847 |
 
 ---
 
@@ -184,9 +184,9 @@ YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,396 |
-| Forks | 61 |
-| Stars this week | 97 |
+| Stars | 1,400 |
+| Forks | 62 |
+| Stars this week | 89 |
 
 ---
 
@@ -197,9 +197,9 @@ RikkaHub is an Android APP that supports for multiple LLM providers.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,260 |
-| Forks | 948 |
-| Stars this week | 203 |
+| Stars | 9,285 |
+| Forks | 952 |
+| Stars this week | 199 |
 
 ---
 
@@ -210,21 +210,21 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 25,497 |
-| Forks | 2,855 |
-| Stars this week | 114 |
+| Stars | 25,505 |
+| Forks | 2,856 |
+| Stars this week | 110 |
 
 ---
 
-## 17. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) 🆕
+## 17. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
 
 Android GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 989 |
+| Stars | 1,007 |
 | Forks | 56 |
-| Stars this week | 123 |
+| Stars this week | 138 |
 
 ---

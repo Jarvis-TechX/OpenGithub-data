@@ -1,7 +1,7 @@
 # GitHub Trending - Python
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-28T07:40:11Z
+**Snapshot Time:** 2026-11-29T07:17:07Z
 **Total Repositories:** 17
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Public repository for Agent Skills
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 201,635 |
-| Forks | 23,597 |
-| Stars this month | 17,791 |
+| Stars | 202,035 |
+| Forks | 23,642 |
+| Stars this month | 17,984 |
 
 ---
 
@@ -28,9 +28,9 @@ Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook f
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,949 |
-| Forks | 1,662 |
-| Stars this month | 6,548 |
+| Stars | 10,200 |
+| Forks | 1,684 |
+| Stars this month | 6,628 |
 
 ---
 
@@ -41,9 +41,9 @@ DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 63,890 |
-| Forks | 7,700 |
-| Stars this month | 19,184 |
+| Stars | 64,094 |
+| Forks | 7,735 |
+| Stars this month | 17,009 |
 
 ---
 
@@ -54,9 +54,9 @@ Hunt down social media accounts by username across social networks
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 118,664 |
-| Forks | 13,534 |
-| Stars this month | 23,807 |
+| Stars | 119,030 |
+| Forks | 13,575 |
+| Stars this month | 24,113 |
 
 ---
 
@@ -67,9 +67,9 @@ Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering tech
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 32,933 |
-| Forks | 3,988 |
-| Stars this month | 10,462 |
+| Stars | 33,144 |
+| Forks | 3,998 |
+| Stars this month | 10,084 |
 
 ---
 
@@ -80,9 +80,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 26,460 |
-| Forks | 2,704 |
-| Stars this month | 20,246 |
+| Stars | 27,623 |
+| Forks | 2,860 |
+| Stars this month | 21,662 |
 
 ---
 
@@ -93,9 +93,9 @@ Local video editor for coding agents: 42 FFmpeg tools with a machine-readable co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,049 |
-| Forks | 995 |
-| Stars this month | 8,708 |
+| Stars | 12,392 |
+| Forks | 1,023 |
+| Stars this month | 9,025 |
 
 ---
 
@@ -106,9 +106,9 @@ Open source repository of plugins primarily intended for knowledge workers to us
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 37,203 |
-| Forks | 4,137 |
-| Stars this month | 3,899 |
+| Stars | 37,281 |
+| Forks | 4,147 |
+| Stars this month | 3,768 |
 
 ---
 
@@ -119,9 +119,9 @@ TradingAgents: Towards Agentic Finance Research
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 123,968 |
-| Forks | 23,725 |
-| Stars this month | 7,212 |
+| Stars | 124,070 |
+| Forks | 23,740 |
+| Stars this month | 6,704 |
 
 ---
 
@@ -132,9 +132,9 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 27,980 |
-| Forks | 2,517 |
-| Stars this month | 5,300 |
+| Stars | 28,103 |
+| Forks | 2,525 |
+| Stars this month | 5,138 |
 
 ---
 
@@ -145,9 +145,9 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 106,540 |
-| Forks | 11,184 |
-| Stars this month | 16,706 |
+| Stars | 106,912 |
+| Forks | 11,238 |
+| Stars this month | 17,022 |
 
 ---
 
@@ -158,9 +158,9 @@ AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,488 |
-| Forks | 6,804 |
-| Stars this month | 10,883 |
+| Stars | 76,992 |
+| Forks | 6,889 |
+| Stars this month | 11,241 |
 
 ---
 
@@ -171,9 +171,9 @@ AI Agent Assistant & development framework that integrates lots of IM platforms,
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 47,669 |
-| Forks | 3,694 |
-| Stars this month | 3,759 |
+| Stars | 47,700 |
+| Forks | 3,699 |
+| Stars this month | 3,508 |
 
 ---
 
@@ -184,9 +184,9 @@ AI Agent Assistant & development framework that integrates lots of IM platforms,
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,736 |
-| Forks | 2,262 |
-| Stars this month | 3,148 |
+| Stars | 16,752 |
+| Forks | 2,265 |
+| Stars this month | 3,150 |
 
 ---
 
@@ -197,9 +197,9 @@ AI Agent Assistant & development framework that integrates lots of IM platforms,
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 146,052 |
-| Forks | 23,544 |
-| Stars this month | 10,857 |
+| Stars | 146,318 |
+| Forks | 23,598 |
+| Stars this month | 10,707 |
 
 ---
 
@@ -210,9 +210,9 @@ Agent skill that removes signs of AI-generated writing from text
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 74,416 |
-| Forks | 5,855 |
-| Stars this month | 13,136 |
+| Stars | 74,753 |
+| Forks | 5,877 |
+| Stars this month | 13,011 |
 
 ---
 
@@ -223,8 +223,8 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 104,983 |
-| Forks | 10,402 |
-| Stars this month | 2,472 |
+| Stars | 105,055 |
+| Forks | 10,425 |
+| Stars this month | 2,435 |
 
 ---

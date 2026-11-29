@@ -1,9 +1,9 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-28T07:39:44Z
-**Total Repositories:** 17
-**New Entries:** 0
+**Snapshot Time:** 2026-11-29T07:16:40Z
+**Total Repositories:** 18
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 33,700 |
-| Forks | 8,486 |
-| Stars today | 146 |
+| Stars | 33,790 |
+| Forks | 8,542 |
+| Stars today | 135 |
 
 ---
 
@@ -28,9 +28,9 @@ Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scala
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,205 |
-| Forks | 10,598 |
-| Stars today | 12 |
+| Stars | 17,207 |
+| Forks | 10,603 |
+| Stars today | 8 |
 
 ---
 
@@ -41,9 +41,9 @@ The PHP Interpreter
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 41,871 |
-| Forks | 8,538 |
-| Stars today | 7 |
+| Stars | 41,876 |
+| Forks | 8,544 |
+| Stars today | 6 |
 
 ---
 
@@ -54,22 +54,22 @@ A free Windows-compatible Operating System
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,322 |
-| Forks | 107 |
-| Stars today | 35 |
+| Stars | 2,353 |
+| Forks | 115 |
+| Stars today | 27 |
 
 ---
 
 ## 5. [CroqueMr/libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1)
 
-LibreELEC with High Quality Dolby Vision & HDR10+ support for Intel, AMD, Nvidia, and more
+LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR/HDR rendering and Blu-ray menus for Intel, AMD and NVIDIA.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 447 |
+| Stars | 452 |
 | Forks | 36 |
-| Stars today | 7 |
+| Stars today | 13 |
 
 ---
 
@@ -80,9 +80,9 @@ Zstandard - Fast real-time compression algorithm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,363 |
-| Forks | 2,716 |
-| Stars today | 18 |
+| Stars | 28,375 |
+| Forks | 2,715 |
+| Stars today | 14 |
 
 ---
 
@@ -93,9 +93,9 @@ Lightweight static analysis for many languages. Find bug variants with patterns 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 18,025 |
-| Forks | 1,224 |
-| Stars today | 32 |
+| Stars | 18,055 |
+| Forks | 1,228 |
+| Stars today | 26 |
 
 ---
 
@@ -106,9 +106,9 @@ A massively spiffy yet delicately unobtrusive compression library.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,268 |
-| Forks | 2,918 |
-| Stars today | 5 |
+| Stars | 7,275 |
+| Forks | 2,922 |
+| Stars today | 6 |
 
 ---
 
@@ -119,112 +119,125 @@ Espressif IoT Development Framework. Official development framework for Espressi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 19,625 |
-| Forks | 8,620 |
-| Stars today | 13 |
+| Stars | 19,632 |
+| Forks | 8,622 |
+| Stars today | 8 |
 
 ---
 
-## 10. [Crementif/BotW-BetterVR](https://github.com/Crementif/BotW-BetterVR)
+## 10. [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr) 🆕
+
+ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,388 |
+| Forks | 202 |
+| Stars today | 3 |
+
+---
+
+## 11. [Crementif/BotW-BetterVR](https://github.com/Crementif/BotW-BetterVR)
 
 A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,708 |
-| Forks | 219 |
-| Stars today | 3 |
+| Stars | 1,709 |
+| Forks | 220 |
+| Stars today | 1 |
 
 ---
 
-## 11. [pgvector/pgvector](https://github.com/pgvector/pgvector)
+## 12. [pgvector/pgvector](https://github.com/pgvector/pgvector)
 
 Open-source vector similarity search for Postgres
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 23,848 |
-| Forks | 1,415 |
-| Stars today | 14 |
+| Stars | 23,858 |
+| Forks | 1,417 |
+| Stars today | 10 |
 
 ---
 
-## 12. [openssl/openssl](https://github.com/openssl/openssl)
+## 13. [openssl/openssl](https://github.com/openssl/openssl)
 
 General purpose TLS and crypto library
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 31,561 |
-| Forks | 11,657 |
-| Stars today | 12 |
+| Stars | 31,572 |
+| Forks | 11,656 |
+| Stars today | 11 |
 
 ---
 
-## 13. [hathach/tinyusb](https://github.com/hathach/tinyusb)
+## 14. [hathach/tinyusb](https://github.com/hathach/tinyusb)
 
 An open source cross-platform USB stack for embedded system
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,305 |
+| Stars | 7,306 |
 | Forks | 1,592 |
-| Stars today | 1 |
+| Stars today | 2 |
 
 ---
 
-## 14. [libretro/RetroArch](https://github.com/libretro/RetroArch)
+## 15. [libretro/RetroArch](https://github.com/libretro/RetroArch)
 
 Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,734 |
-| Forks | 2,401 |
-| Stars today | 15 |
+| Stars | 14,738 |
+| Forks | 2,402 |
+| Stars today | 12 |
 
 ---
 
-## 15. [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick)
+## 16. [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick)
 
 ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,960 |
+| Stars | 17,963 |
 | Forks | 1,718 |
-| Stars today | 12 |
+| Stars today | 6 |
 
 ---
 
-## 16. [libsdl-org/SDL](https://github.com/libsdl-org/SDL)
+## 17. [libsdl-org/SDL](https://github.com/libsdl-org/SDL)
 
 Simple DirectMedia Layer
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,088 |
-| Forks | 3,192 |
-| Stars today | 9 |
+| Stars | 17,089 |
+| Forks | 3,193 |
+| Stars today | 10 |
 
 ---
 
-## 17. [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware)
+## 18. [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware)
 
 Flipper Zero firmware source code
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,020 |
+| Stars | 17,023 |
 | Forks | 3,556 |
-| Stars today | 10 |
+| Stars today | 11 |
 
 ---

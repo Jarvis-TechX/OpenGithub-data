@@ -1,7 +1,7 @@
 # GitHub Trending - Ruby
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-28T07:40:15Z
+**Snapshot Time:** 2026-11-29T07:17:12Z
 **Total Repositories:** 23
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The personal finance app for everyone (by everyone)
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,247 |
-| Forks | 1,591 |
-| Stars this month | 7,571 |
+| Stars | 18,371 |
+| Forks | 1,613 |
+| Stars this month | 7,707 |
 
 ---
 
@@ -28,9 +28,9 @@ Ruby on Rails
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 59,078 |
-| Forks | 22,974 |
-| Stars this month | 1,120 |
+| Stars | 59,086 |
+| Forks | 22,953 |
+| Stars this month | 1,150 |
 
 ---
 
@@ -41,9 +41,9 @@ Your self-hosted, globally interconnected microblogging community
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,598 |
-| Forks | 7,557 |
-| Stars this month | 800 |
+| Stars | 50,582 |
+| Forks | 7,548 |
+| Stars this month | 814 |
 
 ---
 
@@ -54,9 +54,9 @@ Metasploit Framework
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,694 |
-| Forks | 15,063 |
-| Stars this month | 481 |
+| Stars | 39,704 |
+| Forks | 15,062 |
+| Stars this month | 478 |
 
 ---
 
@@ -67,9 +67,9 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 40,705 |
-| Forks | 9,916 |
-| Stars this month | 2,350 |
+| Stars | 40,753 |
+| Forks | 9,931 |
+| Stars this month | 2,327 |
 
 ---
 
@@ -80,9 +80,9 @@ OpenProject is the leading open source project management software for product, 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 17,806 |
-| Forks | 3,852 |
-| Stars this month | 1,110 |
+| Stars | 17,836 |
+| Forks | 3,855 |
+| Stars this month | 1,085 |
 
 ---
 
@@ -94,8 +94,8 @@ Community-curated topic and collection pages on GitHub
 |--------|-------|
 | Language | Ruby |
 | Stars | 4,972 |
-| Forks | 14,754 |
-| Stars this month | 56 |
+| Forks | 14,756 |
+| Stars this month | 53 |
 
 ---
 
@@ -106,9 +106,9 @@ Create agents that monitor and act on your behalf. Your agents are standing by!
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,657 |
-| Forks | 4,366 |
-| Stars this month | 569 |
+| Stars | 50,662 |
+| Forks | 4,367 |
+| Stars this month | 568 |
 
 ---
 
@@ -119,9 +119,9 @@ Create agents that monitor and act on your behalf. Your agents are standing by!
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,463 |
-| Forks | 11,456 |
-| Stars this month | 635 |
+| Stars | 50,472 |
+| Forks | 11,459 |
+| Stars this month | 639 |
 
 ---
 
@@ -133,8 +133,8 @@ Create agents that monitor and act on your behalf. Your agents are standing by!
 |--------|-------|
 | Language | Ruby |
 | Stars | 51,799 |
-| Forks | 10,302 |
-| Stars this month | 117 |
+| Forks | 10,301 |
+| Stars this month | 114 |
 
 ---
 
@@ -145,7 +145,7 @@ Vagrant is a tool for building and distributing development environments.
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 27,245 |
+| Stars | 27,244 |
 | Forks | 4,421 |
 | Stars this month | 46 |
 
@@ -158,9 +158,9 @@ For empowering community 🌱
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,839 |
-| Forks | 4,274 |
-| Stars this month | 53 |
+| Stars | 22,837 |
+| Forks | 4,272 |
+| Stars this month | 52 |
 
 ---
 
@@ -171,9 +171,9 @@ For empowering community 🌱
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,699 |
-| Forks | 13,988 |
-| Stars this month | 71 |
+| Stars | 15,697 |
+| Forks | 13,990 |
+| Stars this month | 69 |
 
 ---
 
@@ -184,9 +184,9 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,185 |
+| Stars | 19,192 |
 | Forks | 1,982 |
-| Stars this month | 397 |
+| Stars this month | 307 |
 
 ---
 
@@ -197,9 +197,9 @@ Zammad is a web based open source helpdesk/customer support system.
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 6,156 |
-| Forks | 1,114 |
-| Stars this month | 122 |
+| Stars | 6,157 |
+| Forks | 1,117 |
+| Stars this month | 114 |
 
 ---
 
@@ -210,9 +210,9 @@ A Ruby/Rack web server built for parallelism
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 7,931 |
+| Stars | 7,933 |
 | Forks | 1,529 |
-| Stars this month | 17 |
+| Stars this month | 18 |
 
 ---
 
@@ -223,9 +223,9 @@ A curated list of engineering blogs
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,052 |
-| Forks | 2,075 |
-| Stars this month | 275 |
+| Stars | 39,059 |
+| Forks | 2,078 |
+| Stars this month | 273 |
 
 ---
 
@@ -236,7 +236,7 @@ The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Proje
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,459 |
+| Stars | 2,463 |
 | Forks | 912 |
 | Stars this month | 180 |
 
@@ -249,9 +249,9 @@ The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Proje
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,324 |
-| Forks | 12,164 |
-| Stars this month | 70 |
+| Stars | 22,326 |
+| Forks | 12,167 |
+| Stars this month | 71 |
 
 ---
 
@@ -263,8 +263,8 @@ Your favorite self-hostable alternative to Google Timeline (Google Location Hist
 |--------|-------|
 | Language | Ruby |
 | Stars | 11,046 |
-| Forks | 426 |
-| Stars this month | 306 |
+| Forks | 425 |
+| Stars this month | 298 |
 
 ---
 
@@ -276,8 +276,8 @@ Library packaging and distribution for Ruby.
 |--------|-------|
 | Language | Ruby |
 | Stars | 3,996 |
-| Forks | 1,981 |
-| Stars this month | 20 |
+| Forks | 1,982 |
+| Stars this month | 19 |
 
 ---
 
@@ -288,9 +288,9 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,866 |
-| Forks | 5,701 |
-| Stars this month | 126 |
+| Stars | 23,875 |
+| Forks | 5,704 |
+| Stars this month | 137 |
 
 ---
 
@@ -301,7 +301,7 @@ A taggable image board written in Rails.
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,946 |
+| Stars | 2,948 |
 | Forks | 467 |
 | Stars this month | 116 |
 

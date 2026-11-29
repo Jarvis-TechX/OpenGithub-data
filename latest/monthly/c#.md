@@ -1,7 +1,7 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-28T07:40:27Z
+**Snapshot Time:** 2026-11-29T07:17:24Z
 **Total Repositories:** 19
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,375 |
-| Forks | 1,375 |
-| Stars this month | 1,278 |
+| Stars | 18,407 |
+| Forks | 1,378 |
+| Stars this month | 1,183 |
 
 ---
 
@@ -28,9 +28,9 @@ Repository for skills to assist AI coding agents with .NET and C#
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,388 |
+| Stars | 6,396 |
 | Forks | 510 |
-| Stars this month | 652 |
+| Stars this month | 648 |
 
 ---
 
@@ -41,9 +41,9 @@ WinUI app for building smaller, customized Windows 11 images.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 22,625 |
+| Stars | 22,656 |
 | Forks | 1,712 |
-| Stars this month | 1,434 |
+| Stars this month | 1,408 |
 
 ---
 
@@ -54,9 +54,9 @@ ShareX is a free and open-source application that enables users to capture or re
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 41,437 |
-| Forks | 4,115 |
-| Stars this month | 1,093 |
+| Stars | 41,484 |
+| Forks | 4,119 |
+| Stars this month | 1,124 |
 
 ---
 
@@ -67,9 +67,9 @@ A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,442 |
-| Forks | 4,121 |
-| Stars this month | 501 |
+| Stars | 39,452 |
+| Forks | 4,123 |
+| Stars this month | 507 |
 
 ---
 
@@ -80,9 +80,9 @@ PCL 社区版 由社区开发者维护与管理
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,224 |
-| Forks | 501 |
-| Stars this month | 304 |
+| Stars | 5,228 |
+| Forks | 504 |
+| Stars this month | 285 |
 
 ---
 
@@ -93,9 +93,9 @@ Windows Llama App Companion
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 542 |
-| Forks | 75 |
-| Stars this month | 238 |
+| Stars | 548 |
+| Forks | 79 |
+| Stars this month | 236 |
 
 ---
 
@@ -106,9 +106,9 @@ Windows Llama App Companion
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,676 |
+| Stars | 1,733 |
 | Forks | 150 |
-| Stars this month | 1,051 |
+| Stars this month | 1,096 |
 
 ---
 
@@ -119,9 +119,9 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,545 |
-| Forks | 11,441 |
-| Stars this month | 129 |
+| Stars | 38,551 |
+| Forks | 11,433 |
+| Stars this month | 136 |
 
 ---
 
@@ -132,9 +132,9 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,470 |
-| Forks | 5,775 |
-| Stars this month | 118 |
+| Stars | 18,474 |
+| Forks | 5,778 |
+| Stars this month | 120 |
 
 ---
 
@@ -145,9 +145,9 @@ The Windows debloater.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,932 |
+| Stars | 5,937 |
 | Forks | 192 |
-| Stars this month | 198 |
+| Stars this month | 197 |
 
 ---
 
@@ -158,9 +158,9 @@ PowerShell for every system!
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 56,349 |
-| Forks | 8,564 |
-| Stars this month | 528 |
+| Stars | 56,365 |
+| Forks | 8,566 |
+| Stars this month | 527 |
 
 ---
 
@@ -171,9 +171,9 @@ PowerShell for every system!
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,824 |
+| Stars | 27,854 |
 | Forks | 1,774 |
-| Stars this month | 627 |
+| Stars this month | 650 |
 
 ---
 
@@ -184,9 +184,9 @@ This project aims to create an easy to use, extendable and customizable server f
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,308 |
-| Forks | 706 |
-| Stars this month | 63 |
+| Stars | 1,310 |
+| Forks | 709 |
+| Stars this month | 59 |
 
 ---
 
@@ -197,9 +197,9 @@ Movie organizer/manager for usenet and torrent users.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,899 |
-| Forks | 1,273 |
-| Stars this month | 264 |
+| Stars | 14,907 |
+| Forks | 1,276 |
+| Stars this month | 265 |
 
 ---
 
@@ -210,9 +210,9 @@ A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 121,630 |
-| Forks | 16,423 |
-| Stars this month | 2,739 |
+| Stars | 121,697 |
+| Forks | 16,429 |
+| Stars this month | 2,700 |
 
 ---
 
@@ -223,9 +223,9 @@ The media player for language learning, with dual subtitles, AI-generated subtit
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,814 |
+| Stars | 4,823 |
 | Forks | 312 |
-| Stars this month | 419 |
+| Stars this month | 417 |
 
 ---
 
@@ -236,9 +236,9 @@ Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment proces
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,936 |
+| Stars | 7,939 |
 | Forks | 2,073 |
-| Stars this month | 91 |
+| Stars this month | 92 |
 
 ---
 
@@ -249,8 +249,8 @@ File Converter is a very simple tool which allows you to convert and compress fi
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,814 |
+| Stars | 15,818 |
 | Forks | 969 |
-| Stars this month | 342 |
+| Stars this month | 336 |
 
 ---
