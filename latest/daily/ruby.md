@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-29T07:16:35Z
+**Snapshot Time:** 2026-11-30T08:05:58Z
 **Total Repositories:** 19
-**New Entries:** 0
+**New Entries:** 1
 **Quality Score:** 97.89/100
 
 ---
@@ -15,124 +15,126 @@
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,697 |
+| Stars | 15,699 |
 | Forks | 13,990 |
-| Stars today | 2 |
+| Stars today | 3 |
 
 ---
 
-## 2. [ruby/ruby](https://github.com/ruby/ruby)
+## 2. [antiwork/gumroad](https://github.com/antiwork/gumroad) 🆕
+
+See what sticks
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 10,235 |
+| Forks | 2,142 |
+| Stars today | 6 |
+
+---
+
+## 3. [ruby/ruby](https://github.com/ruby/ruby)
 
 The Ruby Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,875 |
-| Forks | 5,704 |
+| Stars | 23,879 |
+| Forks | 5,711 |
 | Stars today | 8 |
 
 ---
 
-## 3. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
+## 4. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
 
 Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 40,753 |
-| Forks | 9,931 |
-| Stars today | 52 |
+| Stars | 40,815 |
+| Forks | 9,946 |
+| Stars today | 55 |
 
 ---
 
-## 4. [opf/openproject](https://github.com/opf/openproject)
+## 5. [opf/openproject](https://github.com/opf/openproject)
 
 OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 17,836 |
-| Forks | 3,855 |
-| Stars today | 28 |
+| Stars | 17,868 |
+| Forks | 3,860 |
+| Stars today | 35 |
 
 ---
 
-## 5. [docusealco/docuseal](https://github.com/docusealco/docuseal)
+## 6. [docusealco/docuseal](https://github.com/docusealco/docuseal)
 
 Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,192 |
-| Forks | 1,982 |
+| Stars | 19,199 |
+| Forks | 1,988 |
 | Stars today | 11 |
 
 ---
 
-## 6. [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date)
+## 7. [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date)
 
 Informative site with EoL dates of everything
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 3,460 |
-| Forks | 1,365 |
+| Stars | 3,462 |
+| Forks | 1,366 |
+| Stars today | 2 |
 
 ---
 
-## 7. [zammad/zammad](https://github.com/zammad/zammad)
+## 8. [zammad/zammad](https://github.com/zammad/zammad)
 
 Zammad is a web based open source helpdesk/customer support system.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 6,157 |
-| Forks | 1,117 |
-| Stars today | 1 |
+| Stars | 6,159 |
+| Forks | 1,119 |
+| Stars today | 2 |
 
 ---
 
-## 8. [forem/forem](https://github.com/forem/forem)
+## 9. [forem/forem](https://github.com/forem/forem)
 
 For empowering community 🌱
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,837 |
-| Forks | 4,272 |
+| Stars | 22,838 |
+| Forks | 4,257 |
 | Stars today | 2 |
 
 ---
 
-## 9. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
+## 10. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
 
 🍻 Default casks (upstream binary packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,326 |
-| Forks | 12,167 |
-| Stars today | 4 |
-
----
-
-## 10. [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db)
-
-A database of vulnerable Ruby Gems
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 1,083 |
-| Forks | 260 |
+| Stars | 22,328 |
+| Forks | 12,166 |
+| Stars today | 2 |
 
 ---
 
@@ -156,7 +158,7 @@ Community-curated topic and collection pages on GitHub
 |--------|-------|
 | Language | Ruby |
 | Stars | 4,972 |
-| Forks | 14,756 |
+| Forks | 14,761 |
 | Stars today | 1 |
 
 ---
@@ -168,9 +170,9 @@ Create agents that monitor and act on your behalf. Your agents are standing by!
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,662 |
+| Stars | 50,671 |
 | Forks | 4,367 |
-| Stars today | 8 |
+| Stars today | 11 |
 
 ---
 
@@ -181,9 +183,9 @@ The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Proje
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,463 |
+| Stars | 2,465 |
 | Forks | 912 |
-| Stars today | 2 |
+| Stars today | 3 |
 
 ---
 
@@ -194,9 +196,8 @@ Official repository for Citation Style Language (CSL) citation styles.
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 3,942 |
+| Stars | 3,943 |
 | Forks | 4,200 |
-| Stars today | 1 |
 
 ---
 
@@ -207,6 +208,7 @@ Official repository for Citation Style Language (CSL) citation styles.
 | Language | Ruby |
 | Stars | 602 |
 | Forks | 113 |
+| Stars today | 1 |
 
 ---
 
@@ -218,8 +220,7 @@ A Ruby/Rack web server built for parallelism
 |--------|-------|
 | Language | Ruby |
 | Stars | 7,933 |
-| Forks | 1,529 |
-| Stars today | 2 |
+| Forks | 1,531 |
 
 ---
 
@@ -230,9 +231,9 @@ A Ruby/Rack web server built for parallelism
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 5,881 |
+| Stars | 5,882 |
 | Forks | 1,610 |
-| Stars today | 2 |
+| Stars today | 3 |
 
 ---
 
@@ -243,7 +244,8 @@ The Rails application that powers OpenStreetMap
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,907 |
-| Forks | 1,113 |
+| Stars | 2,910 |
+| Forks | 1,114 |
+| Stars today | 3 |
 
 ---

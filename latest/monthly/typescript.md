@@ -1,7 +1,7 @@
 # GitHub Trending - Typescript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-29T07:17:10Z
+**Snapshot Time:** 2026-11-30T08:06:48Z
 **Total Repositories:** 21
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 28,888 |
-| Forks | 4,102 |
-| Stars this month | 23,013 |
+| Stars | 29,180 |
+| Forks | 4,148 |
+| Stars this month | 22,104 |
 
 ---
 
@@ -28,9 +28,9 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 83,186 |
-| Forks | 14,645 |
-| Stars this month | 52,086 |
+| Stars | 84,333 |
+| Forks | 14,774 |
+| Stars this month | 52,556 |
 
 ---
 
@@ -41,9 +41,9 @@ Persistent Context Across Sessions for Every Agent – Captures everything your 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 120,501 |
-| Forks | 10,479 |
-| Stars this month | 17,127 |
+| Stars | 120,722 |
+| Forks | 10,503 |
+| Stars this month | 16,982 |
 
 ---
 
@@ -54,9 +54,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,597 |
-| Forks | 1,487 |
-| Stars this month | 5,859 |
+| Stars | 15,756 |
+| Forks | 1,437 |
+| Stars this month | 5,980 |
 
 ---
 
@@ -67,9 +67,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,987 |
-| Forks | 1,715 |
-| Stars this month | 5,210 |
+| Stars | 14,533 |
+| Forks | 1,761 |
+| Stars this month | 5,529 |
 
 ---
 
@@ -80,9 +80,9 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 92,233 |
-| Forks | 8,608 |
-| Stars this month | 17,828 |
+| Stars | 92,928 |
+| Forks | 8,690 |
+| Stars this month | 17,617 |
 
 ---
 
@@ -93,9 +93,9 @@ ThinkRail is the agentic IDE that gets better every time you use it
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,488 |
-| Forks | 543 |
-| Stars this month | 3,807 |
+| Stars | 8,502 |
+| Forks | 544 |
+| Stars this month | 2,839 |
 
 ---
 
@@ -106,9 +106,9 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,942 |
-| Forks | 1,745 |
-| Stars this month | 6,395 |
+| Stars | 14,043 |
+| Forks | 1,762 |
+| Stars this month | 6,221 |
 
 ---
 
@@ -119,9 +119,9 @@ The open agent skills tool - npx skills
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 41,316 |
-| Forks | 3,674 |
-| Stars this month | 4,396 |
+| Stars | 41,426 |
+| Forks | 3,689 |
+| Stars this month | 4,394 |
 
 ---
 
@@ -132,9 +132,9 @@ The open agent skills tool - npx skills
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 76,429 |
-| Forks | 6,567 |
-| Stars this month | 8,003 |
+| Stars | 76,672 |
+| Forks | 6,602 |
+| Stars this month | 7,904 |
 
 ---
 
@@ -145,9 +145,9 @@ The open agent skills tool - npx skills
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 59,881 |
-| Forks | 8,677 |
-| Stars this month | 16,890 |
+| Stars | 60,353 |
+| Forks | 8,767 |
+| Stars this month | 16,696 |
 
 ---
 
@@ -158,9 +158,9 @@ The open agent skills tool - npx skills
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 42,619 |
-| Forks | 8,175 |
-| Stars this month | 2,824 |
+| Stars | 42,699 |
+| Forks | 8,192 |
+| Stars this month | 2,712 |
 
 ---
 
@@ -171,9 +171,9 @@ An open-source AI coding agent that lives in your terminal.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 31,022 |
-| Forks | 3,597 |
-| Stars this month | 2,386 |
+| Stars | 31,045 |
+| Forks | 3,590 |
+| Stars this month | 2,377 |
 
 ---
 
@@ -184,9 +184,9 @@ An open-source AI coding agent that lives in your terminal.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,092 |
-| Forks | 31,828 |
-| Stars this month | 3,733 |
+| Stars | 26,270 |
+| Forks | 31,862 |
+| Stars this month | 3,711 |
 
 ---
 
@@ -197,9 +197,9 @@ A context-compression plugin for month-long single sessions (billions of tokens)
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,684 |
-| Forks | 706 |
-| Stars this month | 5,513 |
+| Stars | 8,758 |
+| Forks | 718 |
+| Stars this month | 5,471 |
 
 ---
 
@@ -210,9 +210,9 @@ A context-compression plugin for month-long single sessions (billions of tokens)
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 86,239 |
-| Forks | 16,371 |
-| Stars this month | 2,929 |
+| Stars | 86,281 |
+| Forks | 16,374 |
+| Stars this month | 2,932 |
 
 ---
 
@@ -223,9 +223,9 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,098 |
-| Forks | 2,199 |
-| Stars this month | 5,240 |
+| Stars | 22,202 |
+| Forks | 2,137 |
+| Stars this month | 5,304 |
 
 ---
 
@@ -236,9 +236,9 @@ The open-source repo for docs.github.com
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,571 |
-| Forks | 69,783 |
-| Stars this month | 787 |
+| Stars | 21,585 |
+| Forks | 69,807 |
+| Stars this month | 789 |
 
 ---
 
@@ -249,9 +249,9 @@ A lightweight sandboxing tool for enforcing filesystem and network restrictions 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,324 |
-| Forks | 670 |
-| Stars this month | 523 |
+| Stars | 7,336 |
+| Forks | 673 |
+| Stars this month | 496 |
 
 ---
 
@@ -262,9 +262,9 @@ An open-source AI agent that brings the power of Gemini directly into your termi
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 109,338 |
-| Forks | 15,038 |
-| Stars this month | 1,214 |
+| Stars | 109,405 |
+| Forks | 15,039 |
+| Stars this month | 1,260 |
 
 ---
 
@@ -275,8 +275,8 @@ Open-source Grok Bot alternative. Choose your own model and sandbox.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 10,148 |
-| Forks | 1,813 |
-| Stars this month | 4,054 |
+| Stars | 10,280 |
+| Forks | 1,847 |
+| Stars this month | 4,047 |
 
 ---

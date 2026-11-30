@@ -1,7 +1,7 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-29T07:16:34Z
+**Snapshot Time:** 2026-11-30T08:05:57Z
 **Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Cursor plugin specification and official plugins
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 20,237 |
-| Forks | 2,323 |
-| Stars today | 215 |
+| Stars | 20,470 |
+| Forks | 2,395 |
+| Stars today | 175 |
 
 ---
 
@@ -28,9 +28,9 @@ Knowledge infrastructure to make your agents smarter. Search, scrape and access 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 212,479 |
-| Forks | 11,243 |
-| Stars today | 717 |
+| Stars | 213,222 |
+| Forks | 11,331 |
+| Stars today | 655 |
 
 ---
 
@@ -41,9 +41,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,987 |
-| Forks | 1,715 |
-| Stars today | 293 |
+| Stars | 14,533 |
+| Forks | 1,761 |
+| Stars today | 332 |
 
 ---
 
@@ -54,9 +54,9 @@ There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 80,016 |
-| Forks | 5,933 |
-| Stars today | 498 |
+| Stars | 80,522 |
+| Forks | 6,012 |
+| Stars today | 458 |
 
 ---
 
@@ -67,9 +67,9 @@ Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSLht
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,021 |
-| Forks | 829 |
-| Stars today | 34 |
+| Stars | 26,057 |
+| Forks | 831 |
+| Stars today | 27 |
 
 ---
 
@@ -80,9 +80,9 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 58,627 |
-| Forks | 5,913 |
-| Stars today | 38 |
+| Stars | 58,654 |
+| Forks | 5,917 |
+| Stars today | 37 |
 
 ---
 
@@ -93,9 +93,9 @@ Mastra is the modern TypeScript framework for AI-powered applications and agents
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 29,884 |
-| Forks | 3,156 |
-| Stars today | 17 |
+| Stars | 29,912 |
+| Forks | 3,163 |
+| Stars today | 28 |
 
 ---
 
@@ -106,9 +106,9 @@ AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,764 |
-| Forks | 1,926 |
-| Stars today | 89 |
+| Stars | 3,824 |
+| Forks | 1,953 |
+| Stars today | 68 |
 
 ---
 
@@ -119,9 +119,9 @@ The open alternative to Salesforce, designed for AI.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 61,629 |
-| Forks | 10,226 |
-| Stars today | 61 |
+| Stars | 61,681 |
+| Forks | 10,236 |
+| Stars today | 51 |
 
 ---
 
@@ -132,9 +132,9 @@ Email for professionals and teams
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,925 |
-| Forks | 1,429 |
-| Stars today | 76 |
+| Stars | 8,069 |
+| Forks | 1,453 |
+| Stars today | 149 |
 
 ---
 
@@ -145,9 +145,9 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 79,103 |
-| Forks | 5,280 |
-| Stars today | 170 |
+| Stars | 79,206 |
+| Forks | 5,287 |
+| Stars today | 104 |
 
 ---
 
@@ -158,9 +158,9 @@ WebGL2 powered visualization framework
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,840 |
-| Forks | 2,312 |
-| Stars today | 3 |
+| Stars | 14,847 |
+| Forks | 2,313 |
+| Stars today | 10 |
 
 ---
 
@@ -171,9 +171,9 @@ Spec-driven development (SDD) for AI coding assistants.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 75,955 |
-| Forks | 5,209 |
-| Stars today | 72 |
+| Stars | 76,018 |
+| Forks | 5,217 |
+| Stars today | 46 |
 
 ---
 
@@ -184,9 +184,9 @@ A declarative, efficient, and flexible JavaScript library for building user inte
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 37,009 |
-| Forks | 1,221 |
-| Stars today | 21 |
+| Stars | 37,027 |
+| Forks | 1,223 |
+| Stars today | 26 |
 
 ---
 
@@ -197,9 +197,9 @@ Open-source document signature platform. Not affiliated with DocuSign.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,729 |
-| Forks | 799 |
-| Stars today | 315 |
+| Stars | 3,823 |
+| Forks | 819 |
+| Stars today | 98 |
 
 ---
 
@@ -210,9 +210,9 @@ Open-source document signature platform. Not affiliated with DocuSign.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 2,748 |
-| Forks | 369 |
-| Stars today | 28 |
+| Stars | 2,769 |
+| Forks | 372 |
+| Stars today | 19 |
 
 ---
 
@@ -223,9 +223,9 @@ The open source coding agent.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 229,866 |
-| Forks | 31,321 |
-| Stars today | 250 |
+| Stars | 230,081 |
+| Forks | 31,373 |
+| Stars today | 230 |
 
 ---
 
@@ -236,8 +236,8 @@ AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 124,584 |
-| Forks | 16,110 |
-| Stars today | 233 |
+| Stars | 124,793 |
+| Forks | 16,146 |
+| Stars today | 192 |
 
 ---

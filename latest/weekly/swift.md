@@ -1,7 +1,7 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-11-29T07:17:04Z
+**Snapshot Time:** 2026-11-30T08:06:38Z
 **Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ A tool for creating and running Linux containers using lightweight virtual machi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 52,125 |
+| Stars | 52,162 |
 | Forks | 1,847 |
-| Stars this week | 109 |
+| Stars this week | 147 |
 
 ---
 
@@ -28,9 +28,9 @@ A tool for creating and running Linux containers using lightweight virtual machi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 119,799 |
-| Forks | 10,749 |
-| Stars this week | 766 |
+| Stars | 119,875 |
+| Forks | 10,785 |
+| Stars this week | 762 |
 
 ---
 
@@ -41,9 +41,9 @@ An an app that installs Sidestore on iOS 27, fully on-device
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,369 |
-| Forks | 194 |
-| Stars this week | 818 |
+| Stars | 2,425 |
+| Forks | 197 |
+| Stars this week | 855 |
 
 ---
 
@@ -54,9 +54,9 @@ Process Explorer for MacOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,076 |
+| Stars | 1,080 |
 | Forks | 34 |
-| Stars this week | 40 |
+| Stars this week | 34 |
 
 ---
 
@@ -67,7 +67,7 @@ iOS 27 MobileGestalt editor
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,343 |
+| Stars | 1,348 |
 | Forks | 101 |
 | Stars this week | 53 |
 
@@ -80,9 +80,9 @@ Model export recipes, Python primitives, and Swift runtime utilities for on-devi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,389 |
+| Stars | 2,393 |
 | Forks | 272 |
-| Stars this week | 18 |
+| Stars this week | 24 |
 
 ---
 
@@ -93,9 +93,9 @@ A small, fast WebKit browser for macOS, by Office Commun.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,369 |
-| Forks | 488 |
-| Stars this week | 696 |
+| Stars | 4,432 |
+| Forks | 507 |
+| Stars this week | 628 |
 
 ---
 
@@ -106,9 +106,9 @@ iOS 27+ 本机虚拟定位与步行路线测试工具
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,385 |
-| Forks | 180 |
-| Stars this week | 252 |
+| Stars | 1,401 |
+| Forks | 181 |
+| Stars this week | 245 |
 
 ---
 
@@ -119,9 +119,9 @@ macOS system monitor in your menu bar
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 43,730 |
-| Forks | 1,658 |
-| Stars this week | 192 |
+| Stars | 43,754 |
+| Forks | 1,657 |
+| Stars this week | 198 |
 
 ---
 
@@ -132,9 +132,9 @@ An ultra-light MacOS utility that helps hide menu bar icons
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,648 |
-| Forks | 553 |
-| Stars this week | 128 |
+| Stars | 15,663 |
+| Forks | 554 |
+| Stars this week | 115 |
 
 ---
 
@@ -145,9 +145,9 @@ An ultra-light MacOS utility that helps hide menu bar icons
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 34,888 |
+| Stars | 34,900 |
 | Forks | 1,055 |
-| Stars this week | 89 |
+| Stars this week | 102 |
 
 ---
 
@@ -158,9 +158,9 @@ Own your AI. The open-source agent harness for macOS. Run local or cloud models 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,222 |
-| Forks | 498 |
-| Stars this week | 40 |
+| Stars | 8,227 |
+| Forks | 499 |
+| Stars this week | 30 |
 
 ---
 
@@ -171,9 +171,9 @@ Nuvio tvOS client
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 493 |
-| Forks | 57 |
-| Stars this week | 43 |
+| Stars | 498 |
+| Forks | 56 |
+| Stars this week | 38 |
 
 ---
 
@@ -184,9 +184,9 @@ Protect your SSH keys with your Mac's Secure Enclave
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,569 |
-| Forks | 247 |
-| Stars this week | 59 |
+| Stars | 9,573 |
+| Forks | 250 |
+| Stars this week | 57 |
 
 ---
 
@@ -197,7 +197,7 @@ Manga reading app for iOS, iPadOS, and macOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,824 |
+| Stars | 4,828 |
 | Forks | 344 |
 | Stars this week | 50 |
 
@@ -210,9 +210,9 @@ Feature-packed native macOS screenshot & recording tool: annotate, auto-redact P
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,390 |
-| Forks | 305 |
-| Stars this week | 113 |
+| Stars | 4,408 |
+| Forks | 306 |
+| Stars this week | 119 |
 
 ---
 
@@ -223,9 +223,9 @@ The mouse and trackpad utility for Mac.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 7,265 |
-| Forks | 205 |
-| Stars this week | 35 |
+| Stars | 7,269 |
+| Forks | 207 |
+| Stars this week | 37 |
 
 ---
 
@@ -236,8 +236,8 @@ Telegram-iOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,499 |
-| Forks | 3,399 |
-| Stars this week | 32 |
+| Stars | 9,504 |
+| Forks | 3,409 |
+| Stars this week | 34 |
 
 ---

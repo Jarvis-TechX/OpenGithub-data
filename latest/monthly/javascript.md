@@ -1,7 +1,7 @@
 # GitHub Trending - Javascript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-29T07:17:09Z
+**Snapshot Time:** 2026-11-30T08:06:46Z
 **Total Repositories:** 14
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 79,741 |
-| Forks | 5,418 |
-| Stars this month | 28,876 |
+| Stars | 80,250 |
+| Forks | 5,461 |
+| Stars this month | 27,928 |
 
 ---
 
@@ -28,9 +28,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 90,079 |
-| Forks | 2,554 |
-| Stars this month | 44,500 |
+| Stars | 90,987 |
+| Forks | 2,584 |
+| Stars this month | 43,076 |
 
 ---
 
@@ -41,9 +41,9 @@ Agent skills that give coding agents taste: art direction, reference images and 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 122,748 |
-| Forks | 8,282 |
-| Stars this month | 18,861 |
+| Stars | 123,251 |
+| Forks | 8,320 |
+| Stars this month | 18,256 |
 
 ---
 
@@ -54,9 +54,9 @@ For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 2,427 |
-| Forks | 161 |
-| Stars this month | 1,023 |
+| Stars | 2,444 |
+| Forks | 160 |
+| Stars this month | 1,002 |
 
 ---
 
@@ -67,9 +67,9 @@ Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watc
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 24,607 |
-| Forks | 3,318 |
-| Stars this month | 7,705 |
+| Stars | 24,743 |
+| Forks | 3,342 |
+| Stars this month | 7,561 |
 
 ---
 
@@ -80,9 +80,9 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 24,888 |
-| Forks | 1,416 |
-| Stars this month | 4,615 |
+| Stars | 25,002 |
+| Forks | 1,423 |
+| Stars this month | 4,416 |
 
 ---
 
@@ -93,9 +93,9 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 63,216 |
-| Forks | 9,237 |
-| Stars this month | 6,240 |
+| Stars | 63,498 |
+| Forks | 9,266 |
+| Stars this month | 6,247 |
 
 ---
 
@@ -106,9 +106,9 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 15,983 |
-| Forks | 1,797 |
-| Stars this month | 2,672 |
+| Stars | 16,038 |
+| Forks | 1,804 |
+| Stars this month | 2,692 |
 
 ---
 
@@ -119,9 +119,9 @@ JavaScript 3D Library.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 119,687 |
-| Forks | 37,071 |
-| Stars this month | 2,654 |
+| Stars | 119,825 |
+| Forks | 37,098 |
+| Stars this month | 2,696 |
 
 ---
 
@@ -132,9 +132,9 @@ JavaScript 3D Library.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,714 |
-| Forks | 2,992 |
-| Stars this month | 7,699 |
+| Stars | 41,818 |
+| Forks | 2,998 |
+| Stars this month | 5,950 |
 
 ---
 
@@ -145,9 +145,9 @@ jQuery JavaScript Library
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 60,058 |
+| Stars | 60,092 |
 | Forks | 20,635 |
-| Stars this month | 963 |
+| Stars this month | 983 |
 
 ---
 
@@ -158,9 +158,9 @@ Community-contributed instructions, agents, skills, and configurations to help y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,656 |
-| Forks | 5,456 |
-| Stars this month | 1,304 |
+| Stars | 41,680 |
+| Forks | 5,465 |
+| Stars this month | 1,270 |
 
 ---
 
@@ -171,9 +171,9 @@ Vercel's official collection of agent skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,110 |
-| Forks | 3,065 |
-| Stars this month | 2,039 |
+| Stars | 35,198 |
+| Forks | 3,071 |
+| Stars this month | 2,048 |
 
 ---
 
@@ -184,8 +184,8 @@ Production-grade engineering skills for AI coding agents.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 121,087 |
-| Forks | 12,589 |
-| Stars this month | 9,997 |
+| Stars | 121,452 |
+| Forks | 12,635 |
+| Stars this month | 10,033 |
 
 ---

@@ -1,7 +1,7 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-29T07:16:38Z
+**Snapshot Time:** 2026-11-30T08:06:02Z
 **Total Repositories:** 13
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,393 |
+| Stars | 2,430 |
 | Forks | 359 |
-| Stars today | 14 |
+| Stars today | 7 |
 
 ---
 
@@ -28,9 +28,9 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 35,234 |
-| Forks | 5,683 |
-| Stars today | 48 |
+| Stars | 35,296 |
+| Forks | 5,699 |
+| Stars today | 56 |
 
 ---
 
@@ -41,9 +41,9 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,147 |
-| Forks | 889 |
-| Stars today | 49 |
+| Stars | 6,221 |
+| Forks | 876 |
+| Stars today | 47 |
 
 ---
 
@@ -54,9 +54,9 @@ Agent Substrate: the core system
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,565 |
-| Forks | 957 |
-| Stars today | 48 |
+| Stars | 8,607 |
+| Forks | 960 |
+| Stars today | 30 |
 
 ---
 
@@ -67,9 +67,9 @@ Modern Docker Management, Designed for Everyone
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,686 |
-| Forks | 602 |
-| Stars today | 40 |
+| Stars | 10,727 |
+| Forks | 586 |
+| Stars today | 42 |
 
 ---
 
@@ -80,9 +80,9 @@ Shared task board where people and AI coding agents work as teammates. Source-av
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 58,308 |
-| Forks | 7,676 |
-| Stars today | 86 |
+| Stars | 58,433 |
+| Forks | 7,690 |
+| Stars today | 98 |
 
 ---
 
@@ -93,9 +93,9 @@ Secure, Fast, and Extensible Sandbox runtime for AI agents.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,003 |
-| Forks | 1,746 |
-| Stars today | 20 |
+| Stars | 18,020 |
+| Forks | 1,748 |
+| Stars today | 17 |
 
 ---
 
@@ -106,9 +106,9 @@ High-Performance server for NATS.io, the cloud and edge native messaging system.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 21,214 |
-| Forks | 2,071 |
-| Stars today | 21 |
+| Stars | 21,240 |
+| Forks | 2,072 |
+| Stars today | 19 |
 
 ---
 
@@ -119,9 +119,9 @@ Beads - A memory upgrade for your coding agent
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,213 |
-| Forks | 1,965 |
-| Stars today | 40 |
+| Stars | 29,246 |
+| Forks | 1,966 |
+| Stars today | 37 |
 
 ---
 
@@ -132,9 +132,9 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,483 |
-| Forks | 1,251 |
-| Stars today | 2 |
+| Stars | 13,496 |
+| Forks | 1,253 |
+| Stars today | 9 |
 
 ---
 
@@ -145,9 +145,9 @@ ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,736 |
-| Forks | 741 |
-| Stars today | 9 |
+| Stars | 2,748 |
+| Forks | 749 |
+| Stars today | 7 |
 
 ---
 
@@ -158,9 +158,9 @@ Develop desktop apps with native UI or web frontend in Go
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 7,127 |
-| Forks | 461 |
-| Stars today | 60 |
+| Stars | 7,217 |
+| Forks | 463 |
+| Stars today | 61 |
 
 ---
 
@@ -171,8 +171,8 @@ Develop desktop apps with native UI or web frontend in Go
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 21,632 |
+| Stars | 21,651 |
 | Forks | 2,649 |
-| Stars today | 16 |
+| Stars today | 30 |
 
 ---

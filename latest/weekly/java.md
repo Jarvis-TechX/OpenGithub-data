@@ -1,7 +1,7 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-11-29T07:17:01Z
+**Snapshot Time:** 2026-11-30T08:06:33Z
 **Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ JDK main-line developmenthttps://openjdk.org/projects/jdk
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 23,591 |
-| Forks | 6,557 |
-| Stars this week | 38 |
+| Stars | 23,600 |
+| Forks | 6,559 |
+| Stars this week | 37 |
 
 ---
 
@@ -28,9 +28,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,243 |
-| Forks | 440 |
-| Stars this week | 200 |
+| Stars | 5,263 |
+| Forks | 444 |
+| Stars this week | 191 |
 
 ---
 
@@ -41,9 +41,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 48,663 |
-| Forks | 16,214 |
-| Stars this week | 107 |
+| Stars | 48,672 |
+| Forks | 16,219 |
+| Stars this week | 106 |
 
 ---
 
@@ -54,7 +54,7 @@ A browser automation framework and ecosystem.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,617 |
+| Stars | 34,622 |
 | Forks | 8,734 |
 | Stars this week | 26 |
 
@@ -67,9 +67,9 @@ Instagram without Reels, feed or ads: an open-source, updatable Instagram app fo
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,454 |
-| Forks | 90 |
-| Stars this week | 34 |
+| Stars | 1,464 |
+| Forks | 93 |
+| Stars this week | 30 |
 
 ---
 
@@ -80,9 +80,9 @@ The main repository of Telegram X — official alternative Telegram client for A
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,267 |
+| Stars | 6,279 |
 | Forks | 1,228 |
-| Stars this week | 40 |
+| Stars this week | 45 |
 
 ---
 
@@ -93,9 +93,9 @@ The world's fastest open query engine for sub-second analytics both on and off t
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,296 |
-| Forks | 2,696 |
-| Stars this week | 21 |
+| Stars | 12,298 |
+| Forks | 2,697 |
+| Stars this week | 23 |
 
 ---
 
@@ -106,9 +106,9 @@ A libre lightweight streaming front-end for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,020 |
-| Forks | 4,042 |
-| Stars this week | 162 |
+| Stars | 41,036 |
+| Forks | 4,044 |
+| Stars this week | 166 |
 
 ---
 
@@ -119,9 +119,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,112 |
-| Forks | 9,264 |
-| Stars this week | 130 |
+| Stars | 38,130 |
+| Forks | 9,267 |
+| Stars this week | 135 |
 
 ---
 
@@ -132,9 +132,9 @@ Apache NiFi
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,344 |
-| Forks | 3,009 |
-| Stars this week | 13 |
+| Stars | 6,347 |
+| Forks | 3,010 |
+| Stars this week | 15 |
 
 ---
 
@@ -145,9 +145,9 @@ Apache NiFi
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,805 |
+| Stars | 3,823 |
 | Forks | 511 |
-| Stars this week | 154 |
+| Stars this week | 150 |
 
 ---
 
@@ -158,9 +158,9 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 78,810 |
-| Forks | 26,133 |
-| Stars this week | 353 |
+| Stars | 78,843 |
+| Forks | 26,132 |
+| Stars this week | 316 |
 
 ---
 
@@ -171,9 +171,9 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 65,951 |
-| Forks | 8,505 |
-| Stars this week | 580 |
+| Stars | 66,028 |
+| Forks | 8,521 |
+| Stars this week | 566 |
 
 ---
 
@@ -197,9 +197,9 @@ LeviLauncher for Android
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 751 |
-| Forks | 227 |
-| Stars this week | 24 |
+| Stars | 753 |
+| Forks | 228 |
+| Stars this week | 22 |
 
 ---
 
@@ -210,9 +210,9 @@ LSPosed Framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 25,702 |
-| Forks | 3,593 |
-| Stars this week | 122 |
+| Stars | 25,731 |
+| Forks | 3,594 |
+| Stars this week | 128 |
 
 ---
 
@@ -223,9 +223,9 @@ Apache Iceberg
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,460 |
+| Stars | 9,461 |
 | Forks | 3,720 |
-| Stars this week | 14 |
+| Stars this week | 12 |
 
 ---
 
@@ -236,8 +236,8 @@ Model-rocketry aerodynamics and trajectory simulation software
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 3,291 |
-| Forks | 726 |
-| Stars this week | 23 |
+| Stars | 3,293 |
+| Forks | 728 |
+| Stars this week | 21 |
 
 ---

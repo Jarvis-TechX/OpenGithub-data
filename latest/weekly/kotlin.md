@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-11-29T07:17:02Z
-**Total Repositories:** 17
-**New Entries:** 0
+**Snapshot Time:** 2026-11-30T08:06:34Z
+**Total Repositories:** 18
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 58,320 |
-| Forks | 8,866 |
-| Stars this week | 311 |
+| Stars | 58,347 |
+| Forks | 8,870 |
+| Stars this week | 226 |
 
 ---
 
@@ -28,9 +28,9 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,214 |
-| Forks | 643 |
-| Stars this week | 1,010 |
+| Stars | 8,429 |
+| Forks | 659 |
+| Stars this week | 1,086 |
 
 ---
 
@@ -41,117 +41,130 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,940 |
-| Forks | 305 |
-| Stars this week | 446 |
+| Stars | 1,979 |
+| Forks | 310 |
+| Stars this week | 411 |
 
 ---
 
-## 4. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
+## 4. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) 🆕
+
+Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,145 |
+| Forks | 63 |
+| Stars this week | 1,058 |
+
+---
+
+## 5. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 
 A cross-platform music app using YouTube Music for backend
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,035 |
-| Forks | 828 |
-| Stars this week | 338 |
+| Stars | 14,067 |
+| Forks | 830 |
+| Stars this week | 335 |
 
 ---
 
-## 5. [samolego/Canta](https://github.com/samolego/Canta)
+## 6. [samolego/Canta](https://github.com/samolego/Canta)
 
 Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,908 |
-| Forks | 192 |
-| Stars this week | 271 |
+| Stars | 7,943 |
+| Forks | 195 |
+| Stars this week | 270 |
 
 ---
 
-## 6. [HapeLee/legado-with-MD3](https://github.com/HapeLee/legado-with-MD3)
+## 7. [HapeLee/legado-with-MD3](https://github.com/HapeLee/legado-with-MD3)
 
 使用 Material Design 3 全新设计的阅读 3.0
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,361 |
-| Forks | 857 |
-| Stars this week | 207 |
+| Stars | 7,389 |
+| Forks | 860 |
+| Stars this week | 199 |
 
 ---
 
-## 7. [aistra0528/Hail](https://github.com/aistra0528/Hail)
+## 8. [aistra0528/Hail](https://github.com/aistra0528/Hail)
 
 Disable / Hide / Suspend / Uninstall Android apps without root.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,539 |
-| Forks | 299 |
-| Stars this week | 126 |
+| Stars | 7,555 |
+| Forks | 300 |
+| Stars this week | 129 |
 
 ---
 
-## 8. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
+## 9. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
 
 Kernel-based Android Root Solution & KPM
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,552 |
-| Forks | 1,464 |
-| Stars this week | 205 |
+| Stars | 7,578 |
+| Forks | 1,469 |
+| Stars this week | 194 |
 
 ---
 
-## 9. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
+## 10. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
 
 A modern, cool, sleek music player. made with <3
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,886 |
-| Forks | 136 |
-| Stars this week | 673 |
+| Stars | 3,066 |
+| Forks | 143 |
+| Stars this week | 767 |
 
 ---
 
-## 10. [bitwarden/android](https://github.com/bitwarden/android)
+## 11. [bitwarden/android](https://github.com/bitwarden/android)
 
 Bitwarden mobile apps (Password Manager and Authenticator) for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,708 |
-| Forks | 1,210 |
-| Stars this week | 53 |
+| Stars | 9,718 |
+| Forks | 1,197 |
+| Stars this week | 48 |
 
 ---
 
-## 11. [2dust/v2rayNG](https://github.com/2dust/v2rayNG)
+## 12. [2dust/v2rayNG](https://github.com/2dust/v2rayNG)
 
 A V2Ray client for Android, support Xray core and v2fly core
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 66,740 |
-| Forks | 8,782 |
-| Stars this week | 498 |
+| Stars | 66,831 |
+| Forks | 8,799 |
+| Stars this week | 502 |
 
 ---
 
-## 12. [tasks/tasks](https://github.com/tasks/tasks)
+## 13. [tasks/tasks](https://github.com/tasks/tasks)
 
 Bringing Astrid Tasks back from the dead
 
@@ -160,71 +173,71 @@ Bringing Astrid Tasks back from the dead
 | Language | Kotlin |
 | Stars | 5,822 |
 | Forks | 693 |
-| Stars this week | 32 |
+| Stars this week | 33 |
 
 ---
 
-## 13. [CYQawa/YunX](https://github.com/CYQawa/YunX)
+## 14. [CYQawa/YunX](https://github.com/CYQawa/YunX)
 
 YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,542 |
-| Forks | 484 |
-| Stars this week | 847 |
+| Stars | 9,654 |
+| Forks | 487 |
+| Stars this week | 817 |
 
 ---
 
-## 14. [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer)
+## 15. [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer)
 
 🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,400 |
+| Stars | 1,413 |
 | Forks | 62 |
-| Stars this week | 89 |
+| Stars this week | 78 |
 
 ---
 
-## 15. [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub)
+## 16. [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub)
 
 RikkaHub is an Android APP that supports for multiple LLM providers.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,285 |
-| Forks | 952 |
-| Stars this week | 199 |
+| Stars | 9,302 |
+| Forks | 953 |
+| Stars this week | 193 |
 
 ---
 
-## 16. [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)
+## 17. [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)
 
 A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 25,505 |
-| Forks | 2,856 |
-| Stars this week | 110 |
+| Stars | 25,525 |
+| Forks | 2,861 |
+| Stars this week | 118 |
 
 ---
 
-## 17. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
+## 18. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
 
 Android GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,007 |
-| Forks | 56 |
-| Stars this week | 138 |
+| Stars | 1,031 |
+| Forks | 58 |
+| Stars this week | 146 |
 
 ---

@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-29T07:17:18Z
-**Total Repositories:** 20
+**Snapshot Time:** 2026-11-30T08:06:58Z
+**Total Repositories:** 19
 **New Entries:** 0
-**Quality Score:** 96.00/100
+**Quality Score:** 95.79/100
 
 ---
 
@@ -15,9 +15,9 @@ The PHP Interpreter
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 41,876 |
+| Stars | 41,884 |
 | Forks | 8,544 |
-| Stars this month | 254 |
+| Stars this month | 242 |
 
 ---
 
@@ -28,9 +28,9 @@ A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 12,801 |
-| Forks | 1,983 |
-| Stars this month | 3,643 |
+| Stars | 12,832 |
+| Forks | 1,982 |
+| Stars this month | 3,653 |
 
 ---
 
@@ -39,9 +39,9 @@ A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,179 |
-| Forks | 524 |
-| Stars this month | 571 |
+| Stars | 1,189 |
+| Forks | 532 |
+| Stars this month | 570 |
 
 ---
 
@@ -52,9 +52,9 @@ General purpose TLS and crypto library
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 31,572 |
-| Forks | 11,656 |
-| Stars this month | 566 |
+| Stars | 31,581 |
+| Forks | 11,658 |
+| Stars this month | 563 |
 
 ---
 
@@ -65,9 +65,9 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 53,916 |
-| Forks | 6,524 |
-| Stars this month | 9,482 |
+| Stars | 54,054 |
+| Forks | 6,530 |
+| Stars this month | 9,290 |
 
 ---
 
@@ -78,9 +78,9 @@ Extremely Fast Compression algorithm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 12,898 |
+| Stars | 12,912 |
 | Forks | 1,676 |
-| Stars this month | 762 |
+| Stars this month | 776 |
 
 ---
 
@@ -91,9 +91,9 @@ OBS Studio - Free and open source software for live streaming and screen recordi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 80,191 |
-| Forks | 11,400 |
-| Stars this month | 2,523 |
+| Stars | 80,268 |
+| Forks | 11,409 |
+| Stars this month | 2,492 |
 
 ---
 
@@ -104,162 +104,149 @@ OBS Studio - Free and open source software for live streaming and screen recordi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 38,347 |
-| Forks | 3,704 |
-| Stars this month | 832 |
+| Stars | 38,366 |
+| Forks | 3,706 |
+| Stars this month | 823 |
 
 ---
 
-## 9. [iqui27/nuvio-native-legacy](https://github.com/iqui27/nuvio-native-legacy)
-
-Unofficial native Nuvio client for LG webOS 3+, Samsung Tizen 4+, GoogleTV 7+. C/SDL2/GLES2 on LG and on Samsung (native .tpk, Tizen 4.0-9), plus a WebAssembly .wgt for Tizen 5.5+. Install from the Homebrew Channel or the releases.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 667 |
-| Forks | 87 |
-| Stars this month | 335 |
-
----
-
-## 10. [redis/redis](https://github.com/redis/redis)
+## 9. [redis/redis](https://github.com/redis/redis)
 
 For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 77,751 |
-| Forks | 24,974 |
-| Stars this month | 1,476 |
+| Stars | 77,796 |
+| Forks | 24,978 |
+| Stars this month | 1,560 |
 
 ---
 
-## 11. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+## 10. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
 Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 141,524 |
-| Forks | 8,741 |
-| Stars this month | 1,743 |
+| Stars | 141,564 |
+| Forks | 8,748 |
+| Stars this month | 1,701 |
 
 ---
 
-## 12. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)
+## 11. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)
 
 An advanced Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 5,016 |
-| Forks | 1,317 |
-| Stars this month | 412 |
+| Stars | 5,029 |
+| Forks | 1,320 |
+| Stars this month | 413 |
 
 ---
 
-## 13. [HarbourMasters/Shipwright](https://github.com/HarbourMasters/Shipwright)
+## 12. [HarbourMasters/Shipwright](https://github.com/HarbourMasters/Shipwright)
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,184 |
-| Forks | 1,038 |
-| Stars this month | 434 |
+| Stars | 6,189 |
+| Forks | 1,041 |
+| Stars this month | 428 |
 
 ---
 
-## 14. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
+## 13. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
 
 Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,207 |
-| Forks | 10,603 |
-| Stars this month | 309 |
+| Stars | 17,215 |
+| Forks | 10,609 |
+| Stars this month | 300 |
 
 ---
 
-## 15. [nginx/nginx](https://github.com/nginx/nginx)
+## 14. [nginx/nginx](https://github.com/nginx/nginx)
 
 The official NGINX Open Source repository.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 33,790 |
-| Forks | 8,542 |
-| Stars this month | 1,820 |
+| Stars | 33,919 |
+| Forks | 8,601 |
+| Stars this month | 1,912 |
 
 ---
 
-## 16. [systemd/systemd](https://github.com/systemd/systemd)
+## 15. [systemd/systemd](https://github.com/systemd/systemd)
 
 The systemd System and Service Manager
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,075 |
-| Forks | 4,872 |
-| Stars this month | 160 |
+| Stars | 17,077 |
+| Forks | 4,874 |
+| Stars this month | 157 |
 
 ---
 
-## 17. [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav)
+## 16. [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav)
 
 ClamAV - Documentation is here:https://docs.clamav.net
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,763 |
-| Forks | 994 |
-| Stars this month | 312 |
+| Stars | 7,769 |
+| Forks | 997 |
+| Stars this month | 311 |
 
 ---
 
-## 18. [curl/curl](https://github.com/curl/curl)
+## 17. [curl/curl](https://github.com/curl/curl)
 
 A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,734 |
+| Stars | 43,743 |
 | Forks | 7,529 |
-| Stars this month | 641 |
+| Stars this month | 643 |
 
 ---
 
-## 19. [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ)
+## 18. [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ)
 
 ehviewer，用爱发电，快乐前行
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,695 |
-| Forks | 793 |
-| Stars this month | 1,419 |
+| Stars | 29,725 |
+| Forks | 795 |
+| Stars this month | 1,412 |
 
 ---
 
-## 20. [espressif/esp-idf](https://github.com/espressif/esp-idf)
+## 19. [espressif/esp-idf](https://github.com/espressif/esp-idf)
 
 Espressif IoT Development Framework. Official development framework for Espressif SoCs.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 19,632 |
-| Forks | 8,622 |
+| Stars | 19,641 |
+| Forks | 8,624 |
 | Stars this month | 284 |
 
 ---
