@@ -1,7 +1,7 @@
 # GitHub Trending - Php
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-30T08:06:52Z
+**Snapshot Time:** 2026-12-01T15:59:20Z
 **Total Repositories:** 20
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 67,311 |
-| Forks | 6,136 |
-| Stars this month | 2,193 |
+| Stars | 67,432 |
+| Forks | 6,166 |
+| Stars this month | 2,172 |
 
 ---
 
@@ -28,9 +28,9 @@ The Symfony PHP framework
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,489 |
-| Forks | 9,965 |
-| Stars this month | 556 |
+| Stars | 31,499 |
+| Forks | 9,967 |
+| Stars this month | 559 |
 
 ---
 
@@ -41,9 +41,9 @@ The Symfony PHP framework
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 37,689 |
-| Forks | 5,401 |
-| Stars this month | 430 |
+| Stars | 37,694 |
+| Forks | 5,404 |
+| Stars this month | 407 |
 
 ---
 
@@ -54,8 +54,8 @@ mailcow: dockerized - 🐮 + 🐋 = 💕
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 13,896 |
-| Forks | 1,883 |
+| Stars | 13,899 |
+| Forks | 1,884 |
 | Stars this month | 198 |
 
 ---
@@ -67,9 +67,9 @@ The Roundcube Webmail suite
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,307 |
+| Stars | 7,312 |
 | Forks | 1,828 |
-| Stars this month | 65 |
+| Stars this month | 64 |
 
 ---
 
@@ -80,8 +80,8 @@ A customizable, open-source ecommerce platform built on WordPress. Build any com
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,614 |
-| Forks | 10,666 |
+| Stars | 10,616 |
+| Forks | 10,670 |
 | Stars this month | 62 |
 
 ---
@@ -93,9 +93,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,257 |
-| Forks | 12,234 |
-| Stars this month | 308 |
+| Stars | 35,297 |
+| Forks | 12,284 |
+| Stars this month | 333 |
 
 ---
 
@@ -106,9 +106,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,919 |
-| Forks | 1,133 |
-| Stars this month | 205 |
+| Stars | 10,926 |
+| Forks | 1,134 |
+| Stars this month | 190 |
 
 ---
 
@@ -121,7 +121,7 @@ Dependency Manager for PHP
 | Language | PHP |
 | Stars | 29,601 |
 | Forks | 4,875 |
-| Stars this month | 58 |
+| Stars this month | 52 |
 
 ---
 
@@ -132,9 +132,9 @@ openmediavault is the next generation network attached storage (NAS) solution ba
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,128 |
+| Stars | 7,131 |
 | Forks | 623 |
-| Stars this month | 97 |
+| Stars this month | 91 |
 
 ---
 
@@ -145,9 +145,9 @@ Kimai is the #1 open-source time-tracking application. From freelancers to compa
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,189 |
+| Stars | 5,193 |
 | Forks | 897 |
-| Stars this month | 86 |
+| Stars this month | 80 |
 
 ---
 
@@ -158,9 +158,9 @@ The classic email sending library for PHP
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 22,353 |
-| Forks | 9,760 |
-| Stars this month | 58 |
+| Stars | 22,357 |
+| Forks | 9,759 |
+| Stars this month | 56 |
 
 ---
 
@@ -171,9 +171,9 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,293 |
-| Forks | 4,088 |
-| Stars this month | 182 |
+| Stars | 15,303 |
+| Forks | 4,092 |
+| Stars this month | 186 |
 
 ---
 
@@ -185,8 +185,8 @@ Guzzle, an extensible PHP HTTP client
 |--------|-------|
 | Language | PHP |
 | Stars | 23,446 |
-| Forks | 2,397 |
-| Stars this month | 22 |
+| Forks | 2,400 |
+| Stars this month | 21 |
 
 ---
 
@@ -197,9 +197,9 @@ A full-stack framework for Laravel that takes the pain out of building dynamic U
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 23,600 |
+| Stars | 23,601 |
 | Forks | 1,767 |
-| Stars this month | 36 |
+| Stars this month | 34 |
 
 ---
 
@@ -210,9 +210,9 @@ Own the flow: one open-source AI platform for your knowledge, models and channel
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,339 |
-| Forks | 143 |
-| Stars this month | 1,317 |
+| Stars | 1,389 |
+| Forks | 147 |
+| Stars this month | 1,298 |
 
 ---
 
@@ -223,9 +223,9 @@ A source-available invoice, quote, project and time-tracking app built with Lara
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,630 |
-| Forks | 2,818 |
-| Stars this month | 276 |
+| Stars | 10,635 |
+| Forks | 2,821 |
+| Stars this month | 224 |
 
 ---
 
@@ -236,9 +236,9 @@ SuiteCRM - Open source CRM for the world
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,891 |
+| Stars | 5,893 |
 | Forks | 2,448 |
-| Stars this month | 81 |
+| Stars this month | 73 |
 
 ---
 
@@ -249,9 +249,9 @@ The PHP Unit Testing framework.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 20,077 |
+| Stars | 20,078 |
 | Forks | 2,211 |
-| Stars this month | 29 |
+| Stars this month | 27 |
 
 ---
 
@@ -262,8 +262,8 @@ A web interface for MySQL and MariaDB
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,982 |
-| Forks | 3,627 |
-| Stars this month | 32 |
+| Stars | 7,983 |
+| Forks | 3,629 |
+| Stars this month | 31 |
 
 ---

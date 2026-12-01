@@ -1,7 +1,7 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-30T08:06:00Z
+**Snapshot Time:** 2026-12-01T15:58:29Z
 **Total Repositories:** 21
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,293 |
-| Forks | 4,088 |
-| Stars today | 5 |
+| Stars | 15,303 |
+| Forks | 4,092 |
+| Stars today | 6 |
 
 ---
 
@@ -28,9 +28,9 @@ Mautic: Open Source Marketing Automation Software.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 11,144 |
-| Forks | 3,579 |
-| Stars today | 9 |
+| Stars | 11,150 |
+| Forks | 3,580 |
+| Stars today | 2 |
 
 ---
 
@@ -41,9 +41,9 @@ Community-based GPL-licensed network monitoring system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,045 |
-| Forks | 2,891 |
-| Stars today | 3 |
+| Stars | 5,048 |
+| Forks | 2,895 |
+| Stars today | 7 |
 
 ---
 
@@ -54,7 +54,7 @@ Prior to making any Submission(s), you must sign an Adobe Contributor License Ag
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 12,248 |
+| Stars | 12,251 |
 | Forks | 9,355 |
 | Stars today | 2 |
 
@@ -68,8 +68,8 @@ MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 |--------|-------|
 | Language | PHP |
 | Stars | 6,718 |
-| Forks | 1,681 |
-| Stars today | 1 |
+| Forks | 1,685 |
+| Stars today | 3 |
 
 ---
 
@@ -80,9 +80,9 @@ Personal CRM and backend for your agents. Remember everything about your friends
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 25,872 |
-| Forks | 2,641 |
-| Stars today | 9 |
+| Stars | 25,879 |
+| Forks | 2,642 |
+| Stars today | 13 |
 
 ---
 
@@ -93,7 +93,7 @@ Security, performance, marketing, and design tools — Jetpack is made by WordPr
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,861 |
+| Stars | 1,860 |
 | Forks | 913 |
 
 ---
@@ -105,8 +105,9 @@ Shopware 6 is an open commerce platform based on Symfony Framework and Vue and s
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,480 |
+| Stars | 3,482 |
 | Forks | 1,225 |
+| Stars today | 1 |
 
 ---
 
@@ -117,9 +118,8 @@ PrestaShop is the universal open-source software platform to build your e-commer
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,273 |
-| Forks | 5,065 |
-| Stars today | 3 |
+| Stars | 9,274 |
+| Forks | 5,064 |
 
 ---
 
@@ -130,9 +130,9 @@ Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 24,229 |
-| Forks | 1,707 |
-| Stars today | 3 |
+| Stars | 24,242 |
+| Forks | 1,709 |
+| Stars today | 4 |
 
 ---
 
@@ -143,9 +143,9 @@ Open-source event management and ticket selling platform — perfect for concert
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,207 |
-| Forks | 763 |
-| Stars today | 2 |
+| Stars | 4,209 |
+| Forks | 765 |
+| Stars today | 1 |
 
 ---
 
@@ -156,9 +156,9 @@ Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 22,076 |
-| Forks | 2,945 |
-| Stars today | 3 |
+| Stars | 22,079 |
+| Forks | 2,949 |
+| Stars today | 2 |
 
 ---
 
@@ -169,8 +169,9 @@ WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, incl
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,518 |
-| Forks | 3,794 |
+| Stars | 3,520 |
+| Forks | 3,800 |
+| Stars today | 2 |
 
 ---
 
@@ -181,9 +182,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,257 |
-| Forks | 12,234 |
-| Stars today | 20 |
+| Stars | 35,297 |
+| Forks | 12,284 |
+| Stars today | 29 |
 
 ---
 
@@ -194,9 +195,9 @@ Open-source CRM your AI agents can read and update: companies, people, opportuni
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,946 |
+| Stars | 1,952 |
 | Forks | 243 |
-| Stars today | 1 |
+| Stars today | 5 |
 
 ---
 
@@ -207,9 +208,9 @@ Damn Vulnerable Web Application (DVWA)
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 14,108 |
-| Forks | 5,297 |
-| Stars today | 3 |
+| Stars | 14,115 |
+| Forks | 5,299 |
+| Stars today | 4 |
 
 ---
 
@@ -220,9 +221,9 @@ mailcow: dockerized - 🐮 + 🐋 = 💕
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 13,896 |
-| Forks | 1,883 |
-| Stars today | 4 |
+| Stars | 13,899 |
+| Forks | 1,884 |
+| Stars today | 8 |
 
 ---
 
@@ -233,8 +234,8 @@ A customizable, open-source ecommerce platform built on WordPress. Build any com
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,614 |
-| Forks | 10,666 |
+| Stars | 10,616 |
+| Forks | 10,670 |
 | Stars today | 2 |
 
 ---
@@ -246,9 +247,9 @@ Leantime is a goals focused project management system for non-project managers. 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 12,163 |
-| Forks | 1,188 |
-| Stars today | 3 |
+| Stars | 12,177 |
+| Forks | 1,193 |
+| Stars today | 8 |
 
 ---
 
@@ -259,9 +260,9 @@ The most popular open source electronic health records and medical practice mana
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,644 |
-| Forks | 3,157 |
-| Stars today | 4 |
+| Stars | 5,645 |
+| Forks | 3,162 |
+| Stars today | 3 |
 
 ---
 
@@ -272,8 +273,8 @@ High-performance panel based on V2board secondary development supporting new pro
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,908 |
-| Forks | 1,399 |
-| Stars today | 3 |
+| Stars | 4,926 |
+| Forks | 1,400 |
+| Stars today | 10 |
 
 ---

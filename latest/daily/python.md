@@ -1,9 +1,9 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-30T08:05:53Z
-**Total Repositories:** 23
-**New Entries:** 0
+**Snapshot Time:** 2026-12-01T15:58:21Z
+**Total Repositories:** 24
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 29,092 |
-| Forks | 2,971 |
-| Stars today | 1,221 |
+| Stars | 31,188 |
+| Forks | 3,170 |
+| Stars today | 1,590 |
 
 ---
 
@@ -28,9 +28,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 68,432 |
-| Forks | 6,363 |
-| Stars today | 622 |
+| Stars | 69,252 |
+| Forks | 6,491 |
+| Stars today | 617 |
 
 ---
 
@@ -41,9 +41,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 73,251 |
-| Forks | 9,679 |
-| Stars today | 353 |
+| Stars | 74,170 |
+| Forks | 9,836 |
+| Stars today | 696 |
 
 ---
 
@@ -54,9 +54,9 @@ AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 77,747 |
-| Forks | 6,982 |
-| Stars today | 552 |
+| Stars | 78,712 |
+| Forks | 7,118 |
+| Stars today | 754 |
 
 ---
 
@@ -67,9 +67,9 @@ The open-source agent for CI/CD reliability.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,814 |
-| Forks | 2,282 |
-| Stars today | 309 |
+| Stars | 17,221 |
+| Forks | 2,364 |
+| Stars today | 316 |
 
 ---
 
@@ -80,9 +80,9 @@ The only downloader you need. 下载器的集大成者。
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 21,440 |
-| Forks | 1,458 |
-| Stars today | 614 |
+| Stars | 22,528 |
+| Forks | 1,578 |
+| Stars today | 826 |
 
 ---
 
@@ -93,9 +93,9 @@ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MC
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 18,969 |
-| Forks | 2,710 |
-| Stars today | 557 |
+| Stars | 20,034 |
+| Forks | 2,857 |
+| Stars today | 796 |
 
 ---
 
@@ -106,9 +106,9 @@ Academic Research Skills for Claude Code: research → write → review → revi
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 59,072 |
-| Forks | 4,494 |
-| Stars today | 84 |
+| Stars | 59,257 |
+| Forks | 4,509 |
+| Stars today | 127 |
 
 ---
 
@@ -119,9 +119,9 @@ Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCo
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 43,079 |
-| Forks | 4,572 |
-| Stars today | 49 |
+| Stars | 43,109 |
+| Forks | 4,574 |
+| Stars today | 37 |
 
 ---
 
@@ -132,9 +132,9 @@ Apache Airflow - A platform to programmatically author, schedule, and monitor wo
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 47,756 |
-| Forks | 18,434 |
-| Stars today | 17 |
+| Stars | 47,774 |
+| Forks | 18,456 |
+| Stars today | 15 |
 
 ---
 
@@ -145,9 +145,9 @@ Python tool for converting files and office documents to Markdown.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 199,050 |
-| Forks | 15,127 |
-| Stars today | 132 |
+| Stars | 199,271 |
+| Forks | 15,150 |
+| Stars today | 149 |
 
 ---
 
@@ -158,9 +158,9 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,195 |
-| Forks | 1,381 |
-| Stars today | 15 |
+| Stars | 10,228 |
+| Forks | 1,387 |
+| Stars today | 33 |
 
 ---
 
@@ -171,9 +171,9 @@ A PyTorch native platform for training generative AI models
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 6,010 |
-| Forks | 1,111 |
-| Stars today | 3 |
+| Stars | 6,027 |
+| Forks | 1,116 |
+| Stars today | 11 |
 
 ---
 
@@ -184,9 +184,9 @@ Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and m
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,766 |
-| Forks | 358 |
-| Stars today | 11 |
+| Stars | 1,801 |
+| Forks | 359 |
+| Stars today | 34 |
 
 ---
 
@@ -197,9 +197,9 @@ Community maintained hardware plugin for vLLM on Huawei Ascend
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,170 |
-| Forks | 2,881 |
-| Stars today | 4 |
+| Stars | 3,178 |
+| Forks | 2,903 |
+| Stars today | 10 |
 
 ---
 
@@ -210,9 +210,9 @@ Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as lit
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 5,447 |
-| Forks | 765 |
-| Stars today | 94 |
+| Stars | 5,612 |
+| Forks | 786 |
+| Stars today | 207 |
 
 ---
 
@@ -223,9 +223,9 @@ OpenRouter for agent tools. Join community here:https://discord.gg/6mQYYfFMAn
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,928 |
-| Forks | 1,045 |
-| Stars today | 56 |
+| Stars | 10,023 |
+| Forks | 1,058 |
+| Stars today | 39 |
 
 ---
 
@@ -236,73 +236,86 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 43,978 |
-| Forks | 6,290 |
-| Stars today | 265 |
+| Stars | 44,537 |
+| Forks | 7,274 |
+| Stars today | 158 |
 
 ---
 
-## 19. [github/spec-kit](https://github.com/github/spec-kit)
+## 19. [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) 🆕
+
+MCP server integration for DaVinci Resolve Studio
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 4,529 |
+| Forks | 517 |
+| Stars today | 19 |
+
+---
+
+## 20. [github/spec-kit](https://github.com/github/spec-kit)
 
 💫 Toolkit to help you get started with SDD or any other process!
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 153,003 |
-| Forks | 13,742 |
-| Stars today | 284 |
+| Stars | 153,286 |
+| Forks | 13,768 |
+| Stars today | 249 |
 
 ---
 
-## 20. [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness)
+## 21. [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness)
 
 let your agent control your phone
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 6,486 |
-| Forks | 684 |
-| Stars today | 140 |
+| Stars | 6,559 |
+| Forks | 690 |
+| Stars today | 93 |
 
 ---
 
-## 21. [odoo/odoo](https://github.com/odoo/odoo)
+## 22. [odoo/odoo](https://github.com/odoo/odoo)
 
 Odoo. Open Source Apps To Grow Your Business.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 56,204 |
-| Forks | 34,449 |
-| Stars today | 19 |
+| Stars | 56,245 |
+| Forks | 34,470 |
+| Stars today | 28 |
 
 ---
 
-## 22. [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)
+## 23. [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)
 
 Build and run agents you can see, understand and trust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 36,920 |
-| Forks | 3,955 |
-| Stars today | 42 |
+| Stars | 36,997 |
+| Forks | 3,964 |
+| Stars today | 45 |
 
 ---
 
-## 23. [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)
+## 24. [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)
 
 PaperOrchestra is a multi-agent framework for automated AI research paper writing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 6,931 |
-| Forks | 864 |
-| Stars today | 107 |
+| Stars | 7,067 |
+| Forks | 868 |
+| Stars today | 123 |
 
 ---

@@ -1,7 +1,7 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-30T08:05:55Z
+**Snapshot Time:** 2026-12-01T15:58:23Z
 **Total Repositories:** 10
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 313,188 |
-| Forks | 45,983 |
-| Stars today | 547 |
+| Stars | 314,253 |
+| Forks | 46,108 |
+| Stars today | 657 |
 
 ---
 
@@ -28,9 +28,9 @@ web development for the rest of us
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 90,001 |
-| Forks | 5,990 |
-| Stars today | 120 |
+| Stars | 90,086 |
+| Forks | 5,993 |
+| Stars today | 70 |
 
 ---
 
@@ -41,9 +41,9 @@ This is MCP server for Claude that gives it terminal control, file system search
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,473 |
+| Stars | 10,491 |
 | Forks | 1,319 |
-| Stars today | 17 |
+| Stars today | 16 |
 
 ---
 
@@ -54,9 +54,9 @@ Vercel's official collection of agent skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,198 |
-| Forks | 3,071 |
-| Stars today | 70 |
+| Stars | 35,292 |
+| Forks | 3,082 |
+| Stars today | 81 |
 
 ---
 
@@ -67,9 +67,9 @@ Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 5,028 |
-| Forks | 476 |
-| Stars today | 23 |
+| Stars | 5,087 |
+| Forks | 483 |
+| Stars today | 44 |
 
 ---
 
@@ -80,8 +80,9 @@ Blazing fast and accurate glob matcher written JavaScript, with no dependencies 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,346 |
-| Forks | 208 |
+| Stars | 1,348 |
+| Forks | 207 |
+| Stars today | 2 |
 
 ---
 
@@ -92,9 +93,9 @@ WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查�
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 3,587 |
-| Forks | 392 |
-| Stars today | 17 |
+| Stars | 3,627 |
+| Forks | 398 |
+| Stars today | 33 |
 
 ---
 
@@ -105,9 +106,9 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 201,709 |
-| Forks | 11,504 |
-| Stars today | 638 |
+| Stars | 202,722 |
+| Forks | 11,592 |
+| Stars today | 857 |
 
 ---
 
@@ -118,9 +119,9 @@ Use Codex from Claude Code to review code or delegate tasks.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,546 |
-| Forks | 2,482 |
-| Stars today | 21 |
+| Stars | 35,590 |
+| Forks | 2,491 |
+| Stars today | 45 |
 
 ---
 
@@ -131,8 +132,8 @@ jQuery JavaScript Library
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 60,092 |
-| Forks | 20,635 |
-| Stars today | 23 |
+| Stars | 60,121 |
+| Forks | 20,632 |
+| Stars today | 35 |
 
 ---

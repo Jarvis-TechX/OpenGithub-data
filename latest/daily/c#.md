@@ -1,23 +1,23 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-30T08:06:13Z
+**Snapshot Time:** 2026-12-01T15:58:40Z
 **Total Repositories:** 15
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) 🆕
+## 1. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
 
 Free, open-source Windows optimization tool for performance, privacy, and simplicity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 13,544 |
-| Forks | 602 |
-| Stars today | 119 |
+| Stars | 13,732 |
+| Forks | 609 |
+| Stars today | 266 |
 
 ---
 
@@ -28,9 +28,9 @@ WinUI app for building smaller, customized Windows 11 images.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 22,692 |
-| Forks | 1,715 |
-| Stars today | 41 |
+| Stars | 22,726 |
+| Forks | 1,717 |
+| Stars today | 37 |
 
 ---
 
@@ -42,8 +42,8 @@ Advanced UX and interoperability extension for Wand (WeMod) app
 |--------|-------|
 | Language | C# |
 | Stars | 33,662 |
-| Forks | 1,586 |
-| Stars today | 22 |
+| Forks | 1,676 |
+| Stars today | 18 |
 
 ---
 
@@ -54,9 +54,9 @@ FluentCleaner is the transparent, community-powered CCleaner alternative for Win
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,816 |
-| Forks | 261 |
-| Stars today | 15 |
+| Stars | 7,849 |
+| Forks | 263 |
+| Stars today | 33 |
 
 ---
 
@@ -67,9 +67,9 @@ A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 121,781 |
-| Forks | 16,435 |
-| Stars today | 85 |
+| Stars | 121,885 |
+| Forks | 16,451 |
+| Stars today | 96 |
 
 ---
 
@@ -80,9 +80,9 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,295 |
-| Forks | 1,661 |
-| Stars today | 25 |
+| Stars | 16,333 |
+| Forks | 1,660 |
+| Stars today | 36 |
 
 ---
 
@@ -93,9 +93,9 @@ the subtitle editor :)
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,166 |
+| Stars | 15,183 |
 | Forks | 1,408 |
-| Stars today | 12 |
+| Stars today | 13 |
 
 ---
 
@@ -106,9 +106,9 @@ Provides an efficient allocation free async/await integration for Unity.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,326 |
-| Forks | 1,017 |
-| Stars today | 1 |
+| Stars | 11,332 |
+| Forks | 1,018 |
+| Stars today | 2 |
 
 ---
 
@@ -119,9 +119,9 @@ Twitch VOD/Clip Downloader - Chat Download/Render/Replay
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,163 |
-| Forks | 374 |
-| Stars today | 3 |
+| Stars | 4,164 |
+| Forks | 375 |
+| Stars today | 1 |
 
 ---
 
@@ -132,9 +132,9 @@ Twitch VOD/Clip Downloader - Chat Download/Render/Replay
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 10,603 |
+| Stars | 10,606 |
 | Forks | 721 |
-| Stars today | 5 |
+| Stars today | 3 |
 
 ---
 
@@ -145,9 +145,9 @@ OfficeCLI is the first and best Office suite purpose-built for AI agents to read
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 33,684 |
-| Forks | 2,309 |
-| Stars today | 23 |
+| Stars | 33,714 |
+| Forks | 2,313 |
+| Stars today | 35 |
 
 ---
 
@@ -158,9 +158,9 @@ Bitwarden infrastructure/backend (API, database, Docker, etc).
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 20,763 |
-| Forks | 1,846 |
-| Stars today | 15 |
+| Stars | 20,769 |
+| Forks | 1,849 |
+| Stars today | 5 |
 
 ---
 
@@ -171,9 +171,9 @@ Greenshot for Windows - for more information look here:
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,298 |
+| Stars | 5,305 |
 | Forks | 725 |
-| Stars today | 3 |
+| Stars today | 8 |
 
 ---
 
@@ -184,9 +184,9 @@ Download web video and audio
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,845 |
-| Forks | 390 |
-| Stars today | 7 |
+| Stars | 7,855 |
+| Forks | 391 |
+| Stars today | 11 |
 
 ---
 
@@ -197,8 +197,8 @@ A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,776 |
-| Forks | 475 |
-| Stars today | 10 |
+| Stars | 8,785 |
+| Forks | 479 |
+| Stars today | 14 |
 
 ---

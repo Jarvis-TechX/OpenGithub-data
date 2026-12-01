@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-30T08:07:03Z
+**Snapshot Time:** 2026-12-01T15:59:32Z
 **Total Repositories:** 20
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 96.00/100
 
 ---
@@ -13,9 +13,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 10,811 |
-| Forks | 711 |
-| Stars this month | 834 |
+| Stars | 10,827 |
+| Forks | 713 |
+| Stars this month | 714 |
 
 ---
 
@@ -26,9 +26,9 @@ BitChord - A modern YouTube music client with clean aesthetics inspired from App
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,650 |
-| Forks | 894 |
-| Stars this month | 2,875 |
+| Stars | 7,729 |
+| Forks | 911 |
+| Stars this month | 2,752 |
 
 ---
 
@@ -39,9 +39,9 @@ A feature-rich Shizuku fork with improved setup, reliability, UI, and additional
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,626 |
+| Stars | 2,712 |
 | Forks | 87 |
-| Stars this month | 1,412 |
+| Stars this month | 1,389 |
 
 ---
 
@@ -52,9 +52,9 @@ A Kernel based root solution for Android
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 21,224 |
-| Forks | 5,340 |
-| Stars this month | 1,497 |
+| Stars | 21,273 |
+| Forks | 5,357 |
+| Stars this month | 1,436 |
 
 ---
 
@@ -65,9 +65,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,578 |
-| Forks | 1,469 |
-| Stars this month | 898 |
+| Stars | 7,601 |
+| Forks | 1,470 |
+| Stars this month | 882 |
 
 ---
 
@@ -78,9 +78,9 @@ YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,655 |
-| Forks | 487 |
-| Stars this month | 3,801 |
+| Stars | 9,792 |
+| Forks | 492 |
+| Stars this month | 3,717 |
 
 ---
 
@@ -91,9 +91,9 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,067 |
-| Forks | 830 |
-| Stars this month | 1,632 |
+| Stars | 14,106 |
+| Forks | 834 |
+| Stars this month | 1,583 |
 
 ---
 
@@ -104,9 +104,9 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,979 |
-| Forks | 310 |
-| Stars this month | 1,187 |
+| Stars | 2,028 |
+| Forks | 322 |
+| Stars this month | 1,200 |
 
 ---
 
@@ -117,22 +117,22 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 45,640 |
-| Forks | 2,169 |
-| Stars this month | 2,127 |
+| Stars | 45,718 |
+| Forks | 2,168 |
+| Stars this month | 2,029 |
 
 ---
 
-## 10. [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure) 🆕
+## 10. [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure)
 
 Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,096 |
-| Forks | 141 |
-| Stars this month | 535 |
+| Stars | 1,104 |
+| Forks | 140 |
+| Stars this month | 465 |
 
 ---
 
@@ -143,9 +143,9 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 35,140 |
-| Forks | 3,837 |
-| Stars this month | 2,880 |
+| Stars | 35,277 |
+| Forks | 3,842 |
+| Stars this month | 2,835 |
 
 ---
 
@@ -156,9 +156,9 @@ An OSS Android TV client for Jellyfin
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,431 |
-| Forks | 268 |
-| Stars this month | 252 |
+| Stars | 3,434 |
+| Forks | 270 |
+| Stars this month | 242 |
 
 ---
 
@@ -169,9 +169,9 @@ Block ads system-wide on Android using local VPN-based DNS filtering. No root ne
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,890 |
-| Forks | 182 |
-| Stars this month | 566 |
+| Stars | 2,901 |
+| Forks | 183 |
+| Stars this month | 472 |
 
 ---
 
@@ -182,9 +182,9 @@ StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jet
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,106 |
-| Forks | 178 |
-| Stars this month | 237 |
+| Stars | 1,114 |
+| Forks | 177 |
+| Stars this month | 234 |
 
 ---
 
@@ -195,9 +195,9 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,429 |
-| Forks | 659 |
-| Stars this month | 6,316 |
+| Stars | 8,602 |
+| Forks | 668 |
+| Stars this month | 6,225 |
 
 ---
 
@@ -208,9 +208,9 @@ Andee lives on your phone or Mac and uses any app like you do—no integrations,
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,631 |
-| Forks | 297 |
-| Stars this month | 3,164 |
+| Stars | 5,371 |
+| Forks | 296 |
+| Stars this month | 3,091 |
 
 ---
 
@@ -219,9 +219,9 @@ Andee lives on your phone or Mac and uses any app like you do—no integrations,
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,392 |
-| Forks | 782 |
-| Stars this month | 1,006 |
+| Stars | 3,402 |
+| Forks | 787 |
+| Stars this month | 985 |
 
 ---
 
@@ -232,9 +232,9 @@ Headunit App for displaying Android Auto
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,574 |
-| Forks | 365 |
-| Stars this month | 490 |
+| Stars | 3,590 |
+| Forks | 367 |
+| Stars this month | 470 |
 
 ---
 
@@ -245,9 +245,9 @@ Headunit App for displaying Android Auto
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,389 |
-| Forks | 860 |
-| Stars this month | 709 |
+| Stars | 7,440 |
+| Forks | 865 |
+| Stars this month | 698 |
 
 ---
 
@@ -258,8 +258,8 @@ Disable / Hide / Suspend / Uninstall Android apps without root.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,555 |
-| Forks | 300 |
-| Stars this month | 540 |
+| Stars | 7,574 |
+| Forks | 301 |
+| Stars this month | 533 |
 
 ---

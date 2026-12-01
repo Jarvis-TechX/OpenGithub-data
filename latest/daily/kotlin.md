@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-30T08:06:11Z
-**Total Repositories:** 16
-**New Entries:** 1
+**Snapshot Time:** 2026-12-01T15:58:38Z
+**Total Repositories:** 15
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 477 |
-| Forks | 36 |
-| Stars today | 2 |
+| Stars | 483 |
+| Forks | 37 |
+| Stars today | 7 |
 
 ---
 
@@ -28,9 +28,9 @@ Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,979 |
-| Forks | 310 |
-| Stars today | 40 |
+| Stars | 2,028 |
+| Forks | 322 |
+| Stars today | 36 |
 
 ---
 
@@ -41,9 +41,9 @@ Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 58,347 |
-| Forks | 8,870 |
-| Stars today | 27 |
+| Stars | 58,410 |
+| Forks | 8,873 |
+| Stars today | 39 |
 
 ---
 
@@ -54,9 +54,9 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 25,525 |
-| Forks | 2,861 |
-| Stars today | 17 |
+| Stars | 25,536 |
+| Forks | 2,866 |
+| Stars today | 14 |
 
 ---
 
@@ -67,8 +67,8 @@ Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools o
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,867 |
-| Forks | 99 |
+| Stars | 1,906 |
+| Forks | 103 |
 | Stars today | 31 |
 
 ---
@@ -80,9 +80,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,578 |
-| Forks | 1,469 |
-| Stars today | 27 |
+| Stars | 7,601 |
+| Forks | 1,470 |
+| Stars today | 24 |
 
 ---
 
@@ -93,9 +93,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,997 |
-| Forks | 386 |
-| Stars today | 48 |
+| Stars | 9,045 |
+| Forks | 387 |
+| Stars today | 38 |
 
 ---
 
@@ -106,8 +106,8 @@ FOSS call recorder for Android, no root or PC — records both sides of a call o
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 319 |
-| Forks | 41 |
+| Stars | 323 |
+| Forks | 42 |
 | Stars today | 2 |
 
 ---
@@ -119,9 +119,9 @@ A free, open-source Android music app with no ads, synced lyrics, background pla
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 541 |
-| Forks | 49 |
-| Stars today | 27 |
+| Stars | 588 |
+| Forks | 54 |
+| Stars today | 37 |
 
 ---
 
@@ -132,9 +132,9 @@ Block ads system-wide on Android using local VPN-based DNS filtering. No root ne
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,890 |
-| Forks | 182 |
-| Stars today | 13 |
+| Stars | 2,901 |
+| Forks | 183 |
+| Stars today | 7 |
 
 ---
 
@@ -145,73 +145,60 @@ An YouTube Music Client
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,877 |
+| Stars | 2,904 |
 | Forks | 294 |
-| Stars today | 28 |
+| Stars today | 19 |
 
 ---
 
-## 12. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) 🆕
-
-Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,144 |
-| Forks | 63 |
-| Stars today | 141 |
-
----
-
-## 13. [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer)
+## 12. [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer)
 
 A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,634 |
-| Forks | 190 |
-| Stars today | 33 |
+| Stars | 4,668 |
+| Forks | 192 |
+| Stars today | 34 |
 
 ---
 
-## 14. [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub)
+## 13. [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub)
 
 RikkaHub is an Android APP that supports for multiple LLM providers.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,302 |
-| Forks | 953 |
-| Stars today | 24 |
+| Stars | 9,323 |
+| Forks | 954 |
+| Stars today | 21 |
 
 ---
 
-## 15. [JunkFood02/Seal](https://github.com/JunkFood02/Seal)
+## 14. [JunkFood02/Seal](https://github.com/JunkFood02/Seal)
 
 🦭 Video/Audio Downloader for Android, based on yt-dlp
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 31,174 |
-| Forks | 1,607 |
-| Stars today | 41 |
+| Stars | 31,215 |
+| Forks | 1,611 |
+| Stars today | 30 |
 
 ---
 
-## 16. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder)
+## 15. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder)
 
 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 29,112 |
-| Forks | 3,544 |
-| Stars today | 16 |
+| Stars | 29,170 |
+| Forks | 3,553 |
+| Stars today | 53 |
 
 ---

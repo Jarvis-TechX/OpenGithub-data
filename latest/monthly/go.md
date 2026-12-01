@@ -1,7 +1,7 @@
 # GitHub Trending - Go
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-30T08:06:54Z
+**Snapshot Time:** 2026-12-01T15:59:22Z
 **Total Repositories:** 22
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 43,452 |
-| Forks | 3,990 |
-| Stars this month | 18,389 |
+| Stars | 44,241 |
+| Forks | 4,071 |
+| Stars this month | 17,361 |
 
 ---
 
@@ -28,9 +28,9 @@ Develop desktop apps with native UI or web frontend in Go
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 7,217 |
-| Forks | 463 |
-| Stars this month | 3,543 |
+| Stars | 7,317 |
+| Forks | 473 |
+| Stars this month | 3,462 |
 
 ---
 
@@ -41,9 +41,9 @@ Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 188,566 |
-| Forks | 19,293 |
-| Stars this month | 4,226 |
+| Stars | 188,732 |
+| Forks | 19,314 |
+| Stars this month | 4,110 |
 
 ---
 
@@ -54,9 +54,9 @@ The Prometheus monitoring system and time series database.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 68,040 |
-| Forks | 11,071 |
-| Stars this month | 1,645 |
+| Stars | 68,075 |
+| Forks | 11,077 |
+| Stars this month | 1,635 |
 
 ---
 
@@ -67,9 +67,9 @@ Define and run multi-container applications with Docker
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,097 |
-| Forks | 6,076 |
-| Stars this month | 1,681 |
+| Stars | 39,160 |
+| Forks | 6,088 |
+| Stars this month | 1,683 |
 
 ---
 
@@ -80,9 +80,9 @@ Modern Docker Management, Designed for Everyone
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,727 |
-| Forks | 586 |
-| Stars this month | 2,646 |
+| Stars | 10,760 |
+| Forks | 578 |
+| Stars this month | 2,655 |
 
 ---
 
@@ -93,9 +93,9 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,897 |
-| Forks | 971 |
-| Stars this month | 1,101 |
+| Stars | 39,933 |
+| Forks | 982 |
+| Stars this month | 1,091 |
 
 ---
 
@@ -106,9 +106,9 @@ freehire — the open-source search engine for job seekers
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,798 |
-| Forks | 409 |
-| Stars this month | 712 |
+| Stars | 3,815 |
+| Forks | 410 |
+| Stars this month | 635 |
 
 ---
 
@@ -119,8 +119,8 @@ The Moby Project - a collaborative project for the container ecosystem to assemb
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 72,338 |
-| Forks | 19,395 |
+| Stars | 72,339 |
+| Forks | 19,394 |
 | Stars this month | 455 |
 
 ---
@@ -132,9 +132,9 @@ NetBird securely connects people, machines and AI agents across any network with
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 31,397 |
-| Forks | 1,896 |
-| Stars this month | 1,132 |
+| Stars | 31,438 |
+| Forks | 1,901 |
+| Stars this month | 1,091 |
 
 ---
 
@@ -145,9 +145,9 @@ Declarative Continuous Deployment for Kubernetes
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 24,723 |
-| Forks | 8,128 |
-| Stars this month | 264 |
+| Stars | 24,730 |
+| Forks | 8,134 |
+| Stars this month | 268 |
 
 ---
 
@@ -158,9 +158,9 @@ GitHub’s official command line tool
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,340 |
-| Forks | 9,521 |
-| Stars this month | 658 |
+| Stars | 47,382 |
+| Forks | 9,517 |
+| Stars this month | 661 |
 
 ---
 
@@ -171,9 +171,9 @@ RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 94,926 |
-| Forks | 11,443 |
-| Stars this month | 2,023 |
+| Stars | 95,011 |
+| Forks | 11,460 |
+| Stars this month | 1,910 |
 
 ---
 
@@ -184,9 +184,9 @@ Secure, Fast, and Extensible Sandbox runtime for AI agents.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,020 |
-| Forks | 1,748 |
-| Stars this month | 1,791 |
+| Stars | 18,075 |
+| Forks | 1,758 |
+| Stars this month | 1,742 |
 
 ---
 
@@ -197,9 +197,9 @@ Open-source Google Maps scraper for business listings. Export phone numbers, web
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,507 |
-| Forks | 1,354 |
-| Stars this month | 1,521 |
+| Stars | 8,549 |
+| Forks | 1,358 |
+| Stars this month | 1,443 |
 
 ---
 
@@ -210,9 +210,9 @@ Git with a cup of tea! Painless self-hosted all-in-one software development serv
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 59,371 |
-| Forks | 7,454 |
-| Stars this month | 737 |
+| Stars | 59,399 |
+| Forks | 7,461 |
+| Stars this month | 729 |
 
 ---
 
@@ -223,9 +223,9 @@ Shared task board where people and AI coding agents work as teammates. Source-av
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 58,434 |
-| Forks | 7,690 |
-| Stars this month | 4,329 |
+| Stars | 58,659 |
+| Forks | 7,724 |
+| Stars this month | 4,275 |
 
 ---
 
@@ -236,9 +236,9 @@ Shared task board where people and AI coding agents work as teammates. Source-av
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 61,385 |
-| Forks | 5,778 |
-| Stars this month | 882 |
+| Stars | 61,432 |
+| Forks | 5,785 |
+| Stars this month | 861 |
 
 ---
 
@@ -249,9 +249,9 @@ Vulnerability scanner written in Go which uses the data provided byhttps://osv.d
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,660 |
-| Forks | 881 |
-| Stars this month | 350 |
+| Stars | 11,675 |
+| Forks | 882 |
+| Stars this month | 349 |
 
 ---
 
@@ -262,9 +262,9 @@ Distributed reliable key-value store for the most critical data of a distributed
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 52,684 |
-| Forks | 10,644 |
-| Stars this month | 517 |
+| Stars | 52,688 |
+| Forks | 10,642 |
+| Stars this month | 523 |
 
 ---
 
@@ -275,9 +275,9 @@ The easiest, most secure way to use WireGuard and 2FA.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,896 |
-| Forks | 3,588 |
-| Stars this month | 1,660 |
+| Stars | 40,000 |
+| Forks | 3,604 |
+| Stars this month | 1,611 |
 
 ---
 
@@ -288,8 +288,8 @@ VictoriaMetrics: fast, cost-effective monitoring solution and time series databa
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,247 |
-| Forks | 1,821 |
-| Stars this month | 334 |
+| Stars | 18,270 |
+| Forks | 1,823 |
+| Stars this month | 311 |
 
 ---

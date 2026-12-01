@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-11-30T08:05:57Z
-**Total Repositories:** 18
-**New Entries:** 0
+**Snapshot Time:** 2026-12-01T15:58:25Z
+**Total Repositories:** 19
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@ Cursor plugin specification and official plugins
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 20,470 |
-| Forks | 2,395 |
-| Stars today | 175 |
+| Stars | 20,775 |
+| Forks | 2,459 |
+| Stars today | 231 |
 
 ---
 
 ## 2. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
-Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 213,222 |
-| Forks | 11,331 |
-| Stars today | 655 |
+| Stars | 214,256 |
+| Forks | 11,407 |
+| Stars today | 814 |
 
 ---
 
@@ -41,9 +41,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,533 |
-| Forks | 1,761 |
-| Stars today | 332 |
+| Stars | 15,148 |
+| Forks | 1,816 |
+| Stars today | 468 |
 
 ---
 
@@ -54,9 +54,9 @@ There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 80,522 |
-| Forks | 6,012 |
-| Stars today | 458 |
+| Stars | 81,157 |
+| Forks | 6,095 |
+| Stars today | 489 |
 
 ---
 
@@ -67,9 +67,9 @@ Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSLht
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,057 |
-| Forks | 831 |
-| Stars today | 27 |
+| Stars | 26,091 |
+| Forks | 836 |
+| Stars today | 40 |
 
 ---
 
@@ -80,9 +80,9 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 58,654 |
-| Forks | 5,917 |
-| Stars today | 37 |
+| Stars | 58,712 |
+| Forks | 5,918 |
+| Stars today | 38 |
 
 ---
 
@@ -93,9 +93,9 @@ Mastra is the modern TypeScript framework for AI-powered applications and agents
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 29,912 |
-| Forks | 3,163 |
-| Stars today | 28 |
+| Stars | 29,942 |
+| Forks | 3,166 |
+| Stars today | 29 |
 
 ---
 
@@ -106,9 +106,9 @@ AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,824 |
-| Forks | 1,953 |
-| Stars today | 68 |
+| Stars | 3,856 |
+| Forks | 1,976 |
+| Stars today | 42 |
 
 ---
 
@@ -119,9 +119,9 @@ The open alternative to Salesforce, designed for AI.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 61,681 |
-| Forks | 10,236 |
-| Stars today | 51 |
+| Stars | 61,758 |
+| Forks | 10,264 |
+| Stars today | 60 |
 
 ---
 
@@ -132,9 +132,9 @@ Email for professionals and teams
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,069 |
-| Forks | 1,453 |
-| Stars today | 149 |
+| Stars | 8,217 |
+| Forks | 1,478 |
+| Stars today | 132 |
 
 ---
 
@@ -145,9 +145,9 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 79,206 |
-| Forks | 5,287 |
-| Stars today | 104 |
+| Stars | 79,338 |
+| Forks | 5,306 |
+| Stars today | 123 |
 
 ---
 
@@ -158,9 +158,9 @@ WebGL2 powered visualization framework
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,847 |
-| Forks | 2,313 |
-| Stars today | 10 |
+| Stars | 14,848 |
+| Forks | 2,314 |
+| Stars today | 5 |
 
 ---
 
@@ -171,9 +171,9 @@ Spec-driven development (SDD) for AI coding assistants.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 76,018 |
-| Forks | 5,217 |
-| Stars today | 46 |
+| Stars | 76,173 |
+| Forks | 5,227 |
+| Stars today | 97 |
 
 ---
 
@@ -184,9 +184,9 @@ A declarative, efficient, and flexible JavaScript library for building user inte
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 37,027 |
-| Forks | 1,223 |
-| Stars today | 26 |
+| Stars | 37,046 |
+| Forks | 1,227 |
+| Stars today | 16 |
 
 ---
 
@@ -197,9 +197,9 @@ Open-source document signature platform. Not affiliated with DocuSign.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,823 |
-| Forks | 819 |
-| Stars today | 98 |
+| Stars | 3,899 |
+| Forks | 850 |
+| Stars today | 80 |
 
 ---
 
@@ -210,34 +210,47 @@ Open-source document signature platform. Not affiliated with DocuSign.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 2,769 |
-| Forks | 372 |
-| Stars today | 19 |
+| Stars | 2,810 |
+| Forks | 376 |
+| Stars today | 30 |
 
 ---
 
-## 17. [anomalyco/opencode](https://github.com/anomalyco/opencode)
+## 17. [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) 🆕
+
+📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,195 |
+| Forks | 555 |
+| Stars today | 15 |
+
+---
+
+## 18. [anomalyco/opencode](https://github.com/anomalyco/opencode)
 
 The open source coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 230,081 |
-| Forks | 31,373 |
-| Stars today | 230 |
+| Stars | 230,421 |
+| Forks | 31,440 |
+| Stars today | 271 |
 
 ---
 
-## 18. [earendil-works/pi](https://github.com/earendil-works/pi)
+## 19. [earendil-works/pi](https://github.com/earendil-works/pi)
 
 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 124,793 |
-| Forks | 16,146 |
-| Stars today | 192 |
+| Stars | 125,059 |
+| Forks | 16,179 |
+| Stars today | 216 |
 
 ---

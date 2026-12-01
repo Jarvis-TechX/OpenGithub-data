@@ -1,7 +1,7 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-30T08:06:56Z
+**Snapshot Time:** 2026-12-01T15:59:24Z
 **Total Repositories:** 21
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The design vocabulary for your coding agent. Steer with polish and bolder, revie
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 119,158 |
-| Forks | 7,141 |
-| Stars this month | 24,980 |
+| Stars | 120,108 |
+| Forks | 7,220 |
+| Stars this month | 22,149 |
 
 ---
 
@@ -28,9 +28,9 @@ Browser automation CLI for AI agents
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 54,701 |
-| Forks | 3,813 |
-| Stars this month | 9,951 |
+| Stars | 54,936 |
+| Forks | 3,828 |
+| Stars this month | 9,950 |
 
 ---
 
@@ -41,9 +41,9 @@ Worktrunk is a CLI for Git worktree management, designed for parallel AI agent w
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 12,840 |
-| Forks | 517 |
-| Stars this month | 3,314 |
+| Stars | 12,873 |
+| Forks | 519 |
+| Stars this month | 3,272 |
 
 ---
 
@@ -54,9 +54,9 @@ Code at the speed of thought â€“ Zed is a high-performance, multiplayer code edi
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 96,017 |
-| Forks | 11,920 |
-| Stars this month | 4,120 |
+| Stars | 96,126 |
+| Forks | 11,944 |
+| Stars this month | 4,145 |
 
 ---
 
@@ -67,9 +67,9 @@ A free, open source, and extensible speech-to-text application that works comple
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 40,787 |
-| Forks | 3,853 |
-| Stars this month | 5,792 |
+| Stars | 41,031 |
+| Forks | 3,866 |
+| Stars this month | 5,234 |
 
 ---
 
@@ -80,9 +80,9 @@ Next Generation Agentic Proxy for AI Agents and MCP servers
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,533 |
-| Forks | 1,144 |
-| Stars this month | 750 |
+| Stars | 6,568 |
+| Forks | 1,150 |
+| Stars this month | 728 |
 
 ---
 
@@ -93,9 +93,9 @@ Computer use CLI for AI agents
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 27,451 |
-| Forks | 2,055 |
-| Stars this month | 25,694 |
+| Stars | 27,641 |
+| Forks | 2,069 |
+| Stars this month | 24,253 |
 
 ---
 
@@ -106,9 +106,9 @@ An extremely fast Python linter and code formatter, written in Rust.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 51,597 |
-| Forks | 2,832 |
-| Stars this month | 2,329 |
+| Stars | 51,640 |
+| Forks | 2,840 |
+| Stars this month | 2,350 |
 
 ---
 
@@ -119,9 +119,9 @@ An extremely fast Python linter and code formatter, written in Rust.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 105,573 |
-| Forks | 13,732 |
-| Stars this month | 4,316 |
+| Stars | 105,760 |
+| Forks | 13,816 |
+| Stars this month | 4,089 |
 
 ---
 
@@ -132,9 +132,9 @@ AI search engine and MCP server for bots and agents. One Rust binary indexes cod
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 22,814 |
-| Forks | 1,376 |
-| Stars this month | 8,301 |
+| Stars | 23,150 |
+| Forks | 1,379 |
+| Stars this month | 8,134 |
 
 ---
 
@@ -145,9 +145,9 @@ Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls,
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,627 |
-| Forks | 625 |
-| Stars this month | 1,018 |
+| Stars | 6,670 |
+| Forks | 636 |
+| Stars this month | 657 |
 
 ---
 
@@ -158,22 +158,22 @@ Object-storage native graph database with branching and typed ontology
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,361 |
-| Forks | 349 |
-| Stars this month | 1,562 |
+| Stars | 3,377 |
+| Forks | 352 |
+| Stars this month | 1,547 |
 
 ---
 
 ## 13. [jub0t/Concat](https://github.com/jub0t/Concat)
 
-The open-source CapCut alternative.
+The open-source CapCut & Edits alternative.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 23,422 |
-| Forks | 2,885 |
-| Stars this month | 10,761 |
+| Stars | 23,843 |
+| Forks | 2,937 |
+| Stars this month | 10,686 |
 
 ---
 
@@ -184,9 +184,9 @@ ZapFast: a fast, native WhatsApp client in Rust and egui
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,353 |
-| Forks | 569 |
-| Stars this month | 3,063 |
+| Stars | 5,430 |
+| Forks | 578 |
+| Stars this month | 3,087 |
 
 ---
 
@@ -197,9 +197,9 @@ Distributed AI/LLM for the people. Share compute privately or publicly to power 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,256 |
-| Forks | 541 |
-| Stars this month | 638 |
+| Stars | 4,268 |
+| Forks | 543 |
+| Stars this month | 582 |
 
 ---
 
@@ -210,9 +210,9 @@ Build smaller, faster, and more secure desktop and mobile applications with a we
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 113,303 |
-| Forks | 4,247 |
-| Stars this month | 1,832 |
+| Stars | 113,378 |
+| Forks | 4,253 |
+| Stars this month | 1,829 |
 
 ---
 
@@ -223,9 +223,9 @@ A modern runtime for JavaScript and TypeScript.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 109,046 |
-| Forks | 6,664 |
-| Stars this month | 1,250 |
+| Stars | 109,080 |
+| Forks | 6,667 |
+| Stars this month | 1,238 |
 
 ---
 
@@ -236,9 +236,9 @@ Incredibly fast JavaScript runtime, bundler, test runner, and package manager â€
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 97,080 |
+| Stars | 97,135 |
 | Forks | 5,230 |
-| Stars this month | 1,112 |
+| Stars this month | 1,104 |
 
 ---
 
@@ -249,9 +249,9 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 16,612 |
-| Forks | 1,279 |
-| Stars this month | 2,273 |
+| Stars | 16,666 |
+| Forks | 1,285 |
+| Stars this month | 2,027 |
 
 ---
 
@@ -262,9 +262,9 @@ Open source Loom alternative. Beautiful, shareable screen recordings.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 25,798 |
-| Forks | 2,470 |
-| Stars this month | 1,774 |
+| Stars | 25,844 |
+| Forks | 2,478 |
+| Stars this month | 1,681 |
 
 ---
 
@@ -275,8 +275,8 @@ The Rust package manager
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,826 |
+| Stars | 15,837 |
 | Forks | 3,300 |
-| Stars this month | 226 |
+| Stars this month | 225 |
 
 ---

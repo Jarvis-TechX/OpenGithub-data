@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-11-30T08:06:48Z
-**Total Repositories:** 21
-**New Entries:** 0
+**Snapshot Time:** 2026-12-01T15:59:15Z
+**Total Repositories:** 22
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 29,180 |
-| Forks | 4,148 |
-| Stars this month | 22,104 |
+| Stars | 29,666 |
+| Forks | 4,224 |
+| Stars this month | 20,304 |
 
 ---
 
@@ -28,9 +28,9 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 84,333 |
-| Forks | 14,774 |
-| Stars this month | 52,556 |
+| Stars | 85,888 |
+| Forks | 15,004 |
+| Stars this month | 51,651 |
 
 ---
 
@@ -41,9 +41,9 @@ Persistent Context Across Sessions for Every Agent – Captures everything your 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 120,722 |
-| Forks | 10,503 |
-| Stars this month | 16,982 |
+| Stars | 121,088 |
+| Forks | 10,544 |
+| Stars this month | 14,470 |
 
 ---
 
@@ -54,9 +54,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,756 |
-| Forks | 1,437 |
-| Stars this month | 5,980 |
+| Stars | 16,017 |
+| Forks | 1,413 |
+| Stars this month | 6,094 |
 
 ---
 
@@ -67,9 +67,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,533 |
-| Forks | 1,761 |
-| Stars this month | 5,529 |
+| Stars | 15,148 |
+| Forks | 1,816 |
+| Stars this month | 6,043 |
 
 ---
 
@@ -80,203 +80,216 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 92,928 |
-| Forks | 8,690 |
-| Stars this month | 17,617 |
+| Stars | 93,913 |
+| Forks | 8,794 |
+| Stars this month | 17,156 |
 
 ---
 
-## 7. [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)
+## 7. [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) 🆕
+
+AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 24,011 |
+| Forks | 2,165 |
+| Stars this month | 8,471 |
+
+---
+
+## 8. [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)
 
 ThinkRail is the agentic IDE that gets better every time you use it
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,502 |
-| Forks | 544 |
-| Stars this month | 2,839 |
+| Stars | 8,516 |
+| Forks | 545 |
+| Stars this month | 1,818 |
 
 ---
 
-## 8. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+## 9. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
 
 The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,043 |
-| Forks | 1,762 |
-| Stars this month | 6,221 |
+| Stars | 14,310 |
+| Forks | 1,813 |
+| Stars this month | 5,093 |
 
 ---
 
-## 9. [vercel-labs/skills](https://github.com/vercel-labs/skills)
+## 10. [vercel-labs/skills](https://github.com/vercel-labs/skills)
 
 The open agent skills tool - npx skills
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 41,426 |
-| Forks | 3,689 |
-| Stars this month | 4,394 |
+| Stars | 41,579 |
+| Forks | 3,704 |
+| Stars this month | 4,204 |
 
 ---
 
-## 10. [remotion-dev/remotion](https://github.com/remotion-dev/remotion)
+## 11. [remotion-dev/remotion](https://github.com/remotion-dev/remotion)
 
 🎥 Make videos programmatically with React
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 76,672 |
-| Forks | 6,602 |
-| Stars this month | 7,904 |
+| Stars | 77,009 |
+| Forks | 6,647 |
+| Stars this month | 7,645 |
 
 ---
 
-## 11. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)
+## 12. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)
 
 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 60,353 |
-| Forks | 8,767 |
-| Stars this month | 16,696 |
+| Stars | 60,973 |
+| Forks | 8,876 |
+| Stars this month | 15,916 |
 
 ---
 
-## 12. [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)
+## 13. [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)
 
 📨 The ultimate agentic social media scheduling tool 🤖
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 42,699 |
-| Forks | 8,192 |
-| Stars this month | 2,712 |
+| Stars | 42,792 |
+| Forks | 8,210 |
+| Stars this month | 2,567 |
 
 ---
 
-## 13. [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
+## 14. [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
 
 An open-source AI coding agent that lives in your terminal.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 31,045 |
-| Forks | 3,590 |
-| Stars this month | 2,377 |
+| Stars | 31,065 |
+| Forks | 3,597 |
+| Stars this month | 2,348 |
 
 ---
 
-## 14. [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)
+## 15. [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)
 
 一分钟搭建影视站，支持Docker等部署方式
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,270 |
-| Forks | 31,862 |
-| Stars this month | 3,711 |
+| Stars | 26,531 |
+| Forks | 31,962 |
+| Stars this month | 3,552 |
 
 ---
 
-## 15. [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context)
+## 16. [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context)
 
 A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), billion-context is all you need .
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,758 |
-| Forks | 718 |
-| Stars this month | 5,471 |
+| Stars | 8,838 |
+| Forks | 721 |
+| Stars this month | 5,381 |
 
 ---
 
-## 16. [lobehub/lobehub](https://github.com/lobehub/lobehub)
+## 17. [lobehub/lobehub](https://github.com/lobehub/lobehub)
 
 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 86,281 |
-| Forks | 16,374 |
-| Stars this month | 2,932 |
+| Stars | 86,331 |
+| Forks | 16,382 |
+| Stars this month | 2,910 |
 
 ---
 
-## 17. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+## 18. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 
 AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,202 |
-| Forks | 2,137 |
-| Stars this month | 5,304 |
+| Stars | 22,357 |
+| Forks | 2,112 |
+| Stars this month | 5,372 |
 
 ---
 
-## 18. [github/docs](https://github.com/github/docs)
+## 19. [github/docs](https://github.com/github/docs)
 
 The open-source repo for docs.github.com
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,585 |
-| Forks | 69,807 |
-| Stars this month | 789 |
+| Stars | 21,595 |
+| Forks | 69,827 |
+| Stars this month | 778 |
 
 ---
 
-## 19. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
+## 20. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
 
 A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,336 |
-| Forks | 673 |
-| Stars this month | 496 |
+| Stars | 7,357 |
+| Forks | 676 |
+| Stars this month | 466 |
 
 ---
 
-## 20. [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
+## 21. [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
 
 An open-source AI agent that brings the power of Gemini directly into your terminal.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 109,405 |
-| Forks | 15,039 |
-| Stars this month | 1,260 |
+| Stars | 109,493 |
+| Forks | 15,057 |
+| Stars this month | 1,286 |
 
 ---
 
-## 21. [elie222/rakazo](https://github.com/elie222/rakazo)
+## 22. [elie222/rakazo](https://github.com/elie222/rakazo)
 
 Open-source Grok Bot alternative. Choose your own model and sandbox.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 10,280 |
-| Forks | 1,847 |
-| Stars this month | 4,047 |
+| Stars | 10,615 |
+| Forks | 1,885 |
+| Stars this month | 3,998 |
 
 ---
