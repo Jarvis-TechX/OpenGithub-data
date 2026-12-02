@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-01T15:58:58Z
-**Total Repositories:** 12
-**New Entries:** 1
-**Quality Score:** 96.67/100
+**Snapshot Time:** 2026-12-02T21:36:45Z
+**Total Repositories:** 11
+**New Entries:** 0
+**Quality Score:** 96.36/100
 
 ---
 
@@ -15,9 +15,9 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,600 |
-| Forks | 143 |
-| Stars this week | 122 |
+| Stars | 1,628 |
+| Forks | 146 |
+| Stars this week | 106 |
 
 ---
 
@@ -28,9 +28,9 @@ Lightweight static analysis for many languages. Find bug variants with patterns 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 18,115 |
-| Forks | 1,235 |
-| Stars this week | 182 |
+| Stars | 18,150 |
+| Forks | 1,232 |
+| Stars this week | 200 |
 
 ---
 
@@ -41,9 +41,9 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 54,194 |
-| Forks | 6,546 |
-| Stars this week | 1,041 |
+| Stars | 54,340 |
+| Forks | 6,560 |
+| Stars this week | 965 |
 
 ---
 
@@ -54,9 +54,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 156,267 |
-| Forks | 14,317 |
-| Stars this week | 769 |
+| Stars | 156,392 |
+| Forks | 14,334 |
+| Stars this week | 770 |
 
 ---
 
@@ -67,9 +67,9 @@ ClamAV - Documentation is here:https://docs.clamav.net
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,775 |
+| Stars | 7,792 |
 | Forks | 999 |
-| Stars this week | 65 |
+| Stars this week | 62 |
 
 ---
 
@@ -80,9 +80,9 @@ A new bootable USB solution.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 81,323 |
-| Forks | 5,096 |
-| Stars this week | 353 |
+| Stars | 81,396 |
+| Forks | 5,098 |
+| Stars this week | 379 |
 
 ---
 
@@ -93,7 +93,7 @@ stb single-file public domain libraries for C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 35,132 |
+| Stars | 35,145 |
 | Forks | 8,131 |
 | Stars this week | 49 |
 
@@ -106,9 +106,9 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,109 |
-| Forks | 8,673 |
-| Stars this week | 995 |
+| Stars | 34,252 |
+| Forks | 8,691 |
+| Stars this week | 975 |
 
 ---
 
@@ -119,9 +119,9 @@ Eclipse Mosquitto - An open source MQTT broker
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 11,517 |
+| Stars | 11,525 |
 | Forks | 2,678 |
-| Stars this week | 28 |
+| Stars this week | 24 |
 
 ---
 
@@ -130,34 +130,21 @@ Eclipse Mosquitto - An open source MQTT broker
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,204 |
-| Forks | 536 |
-| Stars this week | 114 |
+| Stars | 1,216 |
+| Forks | 542 |
+| Stars this week | 103 |
 
 ---
 
-## 11. [jaredgei/wow-forever-android](https://github.com/jaredgei/wow-forever-android) 🆕
-
-Play the World of Warcraft: Forever beta natively on Snapdragon 8 Series / 8 Elite Android devices (AYN Thor, RP6, Odin Portal, Galaxy). Standalone launcher forked from GameNative.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 330 |
-| Forks | 82 |
-| Stars this week | 20 |
-
----
-
-## 12. [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore)
+## 11. [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore)
 
 A new lightweight, hybrid routing mesh protocol for packet radios
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,189 |
-| Forks | 1,685 |
-| Stars this week | 55 |
+| Stars | 4,197 |
+| Forks | 1,692 |
+| Stars this week | 53 |
 
 ---

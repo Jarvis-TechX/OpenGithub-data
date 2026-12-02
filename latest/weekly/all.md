@@ -1,7 +1,7 @@
 # GitHub Trending - All
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-01T15:58:43Z
+**Snapshot Time:** 2026-12-02T21:36:29Z
 **Total Repositories:** 15
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,017 |
-| Forks | 1,413 |
-| Stars this week | 1,258 |
+| Stars | 16,198 |
+| Forks | 1,425 |
+| Stars this week | 1,222 |
 
 ---
 
@@ -28,9 +28,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,148 |
-| Forks | 1,816 |
-| Stars this week | 2,555 |
+| Stars | 15,658 |
+| Forks | 1,855 |
+| Stars this week | 2,622 |
 
 ---
 
@@ -41,9 +41,9 @@ Keep your coding agent up to date with the latest web best practices
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 12,183 |
-| Forks | 798 |
-| Stars this week | 1,547 |
+| Stars | 12,393 |
+| Forks | 806 |
+| Stars this week | 1,487 |
 
 ---
 
@@ -54,9 +54,9 @@ Open source personal agent with its own computer. It chases invoices, preps your
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,875 |
-| Forks | 849 |
-| Stars this week | 2,264 |
+| Stars | 6,225 |
+| Forks | 903 |
+| Stars this week | 2,504 |
 
 ---
 
@@ -67,9 +67,9 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 57,663 |
-| Forks | 4,653 |
-| Stars this week | 1,889 |
+| Stars | 57,892 |
+| Forks | 4,673 |
+| Stars this week | 1,761 |
 
 ---
 
@@ -80,9 +80,9 @@ AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 78,712 |
-| Forks | 7,118 |
-| Stars this week | 4,887 |
+| Stars | 79,504 |
+| Forks | 7,250 |
+| Stars this week | 4,939 |
 
 ---
 
@@ -93,9 +93,9 @@ Chrome DevTools for coding agents
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 60,063 |
-| Forks | 4,846 |
-| Stars this week | 1,006 |
+| Stars | 60,203 |
+| Forks | 4,855 |
+| Stars this week | 969 |
 
 ---
 
@@ -106,9 +106,9 @@ Claude Code skills for equity investors and traders — market analysis, technic
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,324 |
-| Forks | 1,545 |
-| Stars this week | 1,300 |
+| Stars | 9,499 |
+| Forks | 1,554 |
+| Stars this week | 1,116 |
 
 ---
 
@@ -119,9 +119,9 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,357 |
-| Forks | 2,112 |
-| Stars this week | 947 |
+| Stars | 22,490 |
+| Forks | 2,111 |
+| Stars this week | 883 |
 
 ---
 
@@ -132,9 +132,9 @@ An open source design system that's fully customizable and agent ready
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 34,270 |
-| Forks | 2,667 |
-| Stars this week | 1,655 |
+| Stars | 34,467 |
+| Forks | 2,682 |
+| Stars this week | 1,529 |
 
 ---
 
@@ -145,9 +145,9 @@ Enable Hermès Watch Faces on any Apple Watch devices
 | Metric | Value |
 |--------|-------|
 | Language | Objective-C |
-| Stars | 2,717 |
-| Forks | 216 |
-| Stars this week | 259 |
+| Stars | 2,758 |
+| Forks | 218 |
+| Stars this week | 253 |
 
 ---
 
@@ -158,9 +158,9 @@ The personal finance app for everyone (by everyone)
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,679 |
-| Forks | 1,597 |
-| Stars this week | 1,105 |
+| Stars | 18,822 |
+| Forks | 1,620 |
+| Stars this week | 1,015 |
 
 ---
 
@@ -171,9 +171,9 @@ Teach your agent to use Obsidian and open formats including Markdown, Bases, JSO
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 55,528 |
-| Forks | 3,939 |
-| Stars this week | 1,722 |
+| Stars | 55,837 |
+| Forks | 3,951 |
+| Stars this week | 1,935 |
 
 ---
 
@@ -184,21 +184,21 @@ Build your own AI office with Univer Office SDK. Bring editing, calculation, col
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 32,304 |
-| Forks | 2,852 |
-| Stars this week | 975 |
+| Stars | 32,408 |
+| Forks | 2,858 |
+| Stars this week | 826 |
 
 ---
 
 ## 15. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
-Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,291 |
-| Forks | 1,058 |
-| Stars this week | 2,904 |
+| Stars | 13,688 |
+| Forks | 1,086 |
+| Stars this week | 2,804 |
 
 ---

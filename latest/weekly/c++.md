@@ -1,7 +1,7 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-01T15:58:59Z
+**Snapshot Time:** 2026-12-02T21:36:47Z
 **Total Repositories:** 21
 **New Entries:** 0
 **Quality Score:** 98.10/100
@@ -15,9 +15,9 @@ A library for efficient similarity search and clustering of dense vectors.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 41,995 |
-| Forks | 4,690 |
-| Stars this week | 110 |
+| Stars | 42,009 |
+| Forks | 4,694 |
+| Stars this week | 104 |
 
 ---
 
@@ -28,9 +28,9 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 6,610 |
-| Forks | 479 |
-| Stars this week | 977 |
+| Stars | 6,691 |
+| Forks | 492 |
+| Stars this week | 813 |
 
 ---
 
@@ -41,9 +41,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 136,900 |
-| Forks | 26,348 |
-| Stars this week | 975 |
+| Stars | 137,045 |
+| Forks | 26,411 |
+| Stars this week | 1,059 |
 
 ---
 
@@ -54,9 +54,9 @@ GoogleTest - Google Testing and Mocking Framework
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 39,813 |
+| Stars | 39,816 |
 | Forks | 11,013 |
-| Stars this week | 43 |
+| Stars this week | 41 |
 
 ---
 
@@ -67,9 +67,9 @@ Tensor library for machine learning
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,278 |
-| Forks | 2,069 |
-| Stars this week | 93 |
+| Stars | 16,302 |
+| Forks | 2,071 |
+| Stars this week | 97 |
 
 ---
 
@@ -80,9 +80,9 @@ Official inference framework for 1-bit LLMs
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,575 |
-| Forks | 4,024 |
-| Stars this week | 134 |
+| Stars | 42,592 |
+| Forks | 4,027 |
+| Stars this week | 132 |
 
 ---
 
@@ -93,9 +93,9 @@ MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powe
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,670 |
-| Forks | 2,562 |
-| Stars this week | 64 |
+| Stars | 16,690 |
+| Forks | 2,563 |
+| Stars this week | 63 |
 
 ---
 
@@ -104,9 +104,9 @@ MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powe
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 841 |
-| Forks | 93 |
-| Stars this week | 107 |
+| Stars | 851 |
+| Forks | 95 |
+| Stars this week | 95 |
 
 ---
 
@@ -117,9 +117,9 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,417 |
-| Forks | 4,009 |
-| Stars this week | 1,044 |
+| Stars | 13,597 |
+| Forks | 4,040 |
+| Stars this week | 1,038 |
 
 ---
 
@@ -130,9 +130,9 @@ Predatory ESP32 Firmware
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,486 |
-| Forks | 2,563 |
-| Stars this week | 112 |
+| Stars | 7,504 |
+| Forks | 2,573 |
+| Stars this week | 106 |
 
 ---
 
@@ -143,9 +143,9 @@ Share a single keyboard and mouse between multiple computers.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 31,962 |
-| Forks | 5,236 |
-| Stars this week | 315 |
+| Stars | 32,067 |
+| Forks | 5,244 |
+| Stars this week | 328 |
 
 ---
 
@@ -156,8 +156,8 @@ Multi-Joint dynamics with Contact. A general purpose physics simulator.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,643 |
-| Forks | 2,251 |
+| Stars | 18,670 |
+| Forks | 2,253 |
 | Stars this week | 198 |
 
 ---
@@ -169,9 +169,9 @@ Port of OpenAI's Whisper model in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 55,746 |
-| Forks | 6,378 |
-| Stars this week | 283 |
+| Stars | 55,799 |
+| Forks | 6,382 |
+| Stars this week | 308 |
 
 ---
 
@@ -182,9 +182,9 @@ Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, B
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,692 |
-| Forks | 512 |
-| Stars this week | 276 |
+| Stars | 1,749 |
+| Forks | 526 |
+| Stars this week | 331 |
 
 ---
 
@@ -195,9 +195,9 @@ qBittorrent BitTorrent client
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,127 |
-| Forks | 5,029 |
-| Stars this week | 283 |
+| Stars | 42,168 |
+| Forks | 5,034 |
+| Stars this week | 275 |
 
 ---
 
@@ -208,9 +208,9 @@ Open-source simulator for autonomous driving research.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 14,746 |
-| Forks | 4,759 |
-| Stars this week | 49 |
+| Stars | 14,751 |
+| Forks | 4,761 |
+| Stars this week | 53 |
 
 ---
 
@@ -221,9 +221,9 @@ ClickHouse® is a real-time analytics database management system
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,276 |
-| Forks | 9,353 |
-| Stars this week | 199 |
+| Stars | 51,313 |
+| Forks | 9,361 |
+| Stars this week | 191 |
 
 ---
 
@@ -234,9 +234,9 @@ An open-source 3DS emulator project based on Citra.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,864 |
-| Forks | 887 |
-| Stars this week | 95 |
+| Stars | 8,879 |
+| Forks | 893 |
+| Stars this week | 97 |
 
 ---
 
@@ -247,9 +247,9 @@ An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) creat
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,019 |
-| Forks | 242 |
-| Stars this week | 34 |
+| Stars | 1,026 |
+| Forks | 244 |
+| Stars this week | 28 |
 
 ---
 
@@ -260,9 +260,9 @@ An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) creat
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,223 |
-| Forks | 1,760 |
-| Stars this week | 124 |
+| Stars | 16,237 |
+| Forks | 1,761 |
+| Stars this week | 113 |
 
 ---
 
@@ -273,8 +273,8 @@ Fast and minimalist 3D viewer.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,124 |
-| Forks | 490 |
-| Stars this week | 31 |
+| Stars | 5,126 |
+| Forks | 491 |
+| Stars this week | 29 |
 
 ---

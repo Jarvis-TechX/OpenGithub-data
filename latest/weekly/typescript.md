@@ -1,7 +1,7 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-01T15:58:49Z
+**Snapshot Time:** 2026-12-02T21:36:36Z
 **Total Repositories:** 19
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,017 |
-| Forks | 1,413 |
-| Stars this week | 1,258 |
+| Stars | 16,198 |
+| Forks | 1,425 |
+| Stars this week | 1,222 |
 
 ---
 
@@ -28,9 +28,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,148 |
-| Forks | 1,816 |
-| Stars this week | 2,555 |
+| Stars | 15,658 |
+| Forks | 1,855 |
+| Stars this week | 2,622 |
 
 ---
 
@@ -41,9 +41,9 @@ Keep your coding agent up to date with the latest web best practices
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 12,183 |
-| Forks | 798 |
-| Stars this week | 1,547 |
+| Stars | 12,393 |
+| Forks | 806 |
+| Stars this week | 1,487 |
 
 ---
 
@@ -54,9 +54,9 @@ Open source personal agent with its own computer. It chases invoices, preps your
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,875 |
-| Forks | 849 |
-| Stars this week | 2,264 |
+| Stars | 6,225 |
+| Forks | 903 |
+| Stars this week | 2,504 |
 
 ---
 
@@ -67,9 +67,9 @@ Chrome DevTools for coding agents
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 60,063 |
-| Forks | 4,846 |
-| Stars this week | 1,006 |
+| Stars | 60,203 |
+| Forks | 4,855 |
+| Stars this week | 969 |
 
 ---
 
@@ -80,9 +80,9 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,357 |
-| Forks | 2,112 |
-| Stars this week | 947 |
+| Stars | 22,490 |
+| Forks | 2,111 |
+| Stars this week | 883 |
 
 ---
 
@@ -93,9 +93,9 @@ An open source design system that's fully customizable and agent ready
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 34,270 |
-| Forks | 2,667 |
-| Stars this week | 1,655 |
+| Stars | 34,467 |
+| Forks | 2,682 |
+| Stars this week | 1,529 |
 
 ---
 
@@ -106,9 +106,9 @@ Build your own AI office with Univer Office SDK. Bring editing, calculation, col
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 32,304 |
-| Forks | 2,852 |
-| Stars this week | 975 |
+| Stars | 32,408 |
+| Forks | 2,858 |
+| Stars this week | 826 |
 
 ---
 
@@ -119,9 +119,9 @@ Open-source generative UI framework: agents stream layout data, and apps render 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 19,148 |
-| Forks | 1,522 |
-| Stars this week | 787 |
+| Stars | 19,213 |
+| Forks | 1,531 |
+| Stars this week | 661 |
 
 ---
 
@@ -132,9 +132,9 @@ An open-source AI coding agent that lives in your terminal.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 31,065 |
-| Forks | 3,597 |
-| Stars this week | 178 |
+| Stars | 31,098 |
+| Forks | 3,601 |
+| Stars this week | 176 |
 
 ---
 
@@ -145,9 +145,9 @@ Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Orig
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,484 |
-| Forks | 449 |
-| Stars this week | 522 |
+| Stars | 3,547 |
+| Forks | 458 |
+| Stars this week | 572 |
 
 ---
 
@@ -158,9 +158,9 @@ OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,513 |
-| Forks | 1,164 |
-| Stars this week | 203 |
+| Stars | 14,541 |
+| Forks | 1,168 |
+| Stars this week | 198 |
 
 ---
 
@@ -171,9 +171,9 @@ Email for professionals and teams
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,217 |
-| Forks | 1,478 |
-| Stars this week | 646 |
+| Stars | 8,436 |
+| Forks | 1,516 |
+| Stars this week | 668 |
 
 ---
 
@@ -184,9 +184,9 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 29,666 |
-| Forks | 4,224 |
-| Stars this week | 2,283 |
+| Stars | 30,038 |
+| Forks | 4,284 |
+| Stars this week | 2,348 |
 
 ---
 
@@ -197,9 +197,9 @@ AIOStreams brings your Stremio addons, debrid services and Usenet together into 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,389 |
-| Forks | 986 |
-| Stars this week | 65 |
+| Stars | 3,406 |
+| Forks | 987 |
+| Stars this week | 66 |
 
 ---
 
@@ -210,9 +210,9 @@ AIOStreams brings your Stremio addons, debrid services and Usenet together into 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 86,331 |
-| Forks | 16,382 |
-| Stars this week | 299 |
+| Stars | 86,371 |
+| Forks | 16,389 |
+| Stars this week | 289 |
 
 ---
 
@@ -223,9 +223,9 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,310 |
-| Forks | 1,813 |
-| Stars this week | 824 |
+| Stars | 14,525 |
+| Forks | 1,840 |
+| Stars this week | 963 |
 
 ---
 
@@ -236,9 +236,9 @@ A format specification for describing a visual identity to coding agents. DESIGN
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 29,253 |
-| Forks | 2,365 |
-| Stars this week | 185 |
+| Stars | 29,300 |
+| Forks | 2,371 |
+| Stars this week | 182 |
 
 ---
 
@@ -249,8 +249,8 @@ mini cli search engine for your docs, knowledge bases, meeting notes, whatever. 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 31,765 |
-| Forks | 1,998 |
-| Stars this week | 325 |
+| Stars | 31,802 |
+| Forks | 2,002 |
+| Stars this week | 217 |
 
 ---

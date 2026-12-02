@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-01T15:58:32Z
+**Snapshot Time:** 2026-12-02T21:36:17Z
 **Total Repositories:** 15
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@ Jan is an open source alternative to ChatGPT that runs 100% offline on your comp
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 46,320 |
-| Forks | 3,302 |
-| Stars today | 20 |
+| Stars | 46,350 |
+| Forks | 3,310 |
+| Stars today | 32 |
 
 ---
 
-## 2. [oxc-project/tsrs](https://github.com/oxc-project/tsrs) 🆕
+## 2. [oxc-project/tsrs](https://github.com/oxc-project/tsrs)
 
 Rust port of the TypeScript 7 type checker
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,505 |
-| Forks | 86 |
-| Stars today | 16 |
+| Stars | 3,546 |
+| Forks | 87 |
+| Stars today | 39 |
 
 ---
 
@@ -41,9 +41,9 @@ Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,345 |
-| Forks | 261 |
-| Stars today | 21 |
+| Stars | 6,370 |
+| Forks | 262 |
+| Stars today | 18 |
 
 ---
 
@@ -54,9 +54,9 @@ Extremely fast Query Engine for DataFrames, written in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 40,624 |
-| Forks | 3,284 |
-| Stars today | 29 |
+| Stars | 40,667 |
+| Forks | 3,287 |
+| Stars today | 30 |
 
 ---
 
@@ -67,9 +67,9 @@ lightweight cross-platform database client for 100+ databases, including MySQL, 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 32,078 |
-| Forks | 2,929 |
-| Stars today | 144 |
+| Stars | 32,211 |
+| Forks | 2,951 |
+| Stars today | 130 |
 
 ---
 
@@ -80,9 +80,9 @@ Open source, composable payments platform | PCI compliant | SaaS and Self-host o
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 45,957 |
-| Forks | 6,709 |
-| Stars today | 15 |
+| Stars | 45,963 |
+| Forks | 6,706 |
+| Stars today | 11 |
 
 ---
 
@@ -93,9 +93,9 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 34,687 |
-| Forks | 3,631 |
-| Stars today | 89 |
+| Stars | 34,776 |
+| Forks | 3,643 |
+| Stars today | 101 |
 
 ---
 
@@ -106,9 +106,9 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,636 |
-| Forks | 516 |
-| Stars today | 17 |
+| Stars | 5,657 |
+| Forks | 536 |
+| Stars today | 24 |
 
 ---
 
@@ -119,9 +119,9 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,338 |
-| Forks | 1,036 |
-| Stars today | 15 |
+| Stars | 9,362 |
+| Forks | 1,041 |
+| Stars today | 19 |
 
 ---
 
@@ -132,9 +132,9 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 88,403 |
-| Forks | 5,701 |
-| Stars today | 132 |
+| Stars | 88,581 |
+| Forks | 5,711 |
+| Stars today | 145 |
 
 ---
 
@@ -145,9 +145,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 132,482 |
-| Forks | 21,511 |
-| Stars today | 267 |
+| Stars | 132,782 |
+| Forks | 21,601 |
+| Stars today | 291 |
 
 ---
 
@@ -158,7 +158,7 @@ A data visualization and analytics component, especially well-suited for large a
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 11,927 |
+| Stars | 11,966 |
 | Forks | 1,391 |
 | Stars today | 30 |
 
@@ -171,9 +171,9 @@ Generate any location from the real world in Minecraft with a high level of deta
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 18,952 |
-| Forks | 1,601 |
-| Stars today | 39 |
+| Stars | 18,978 |
+| Forks | 1,602 |
+| Stars today | 25 |
 
 ---
 
@@ -184,9 +184,9 @@ A beautiful, private, local-first personal finance tracker. Investments, net wor
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,849 |
-| Forks | 864 |
-| Stars today | 14 |
+| Stars | 9,870 |
+| Forks | 865 |
+| Stars today | 15 |
 
 ---
 
@@ -197,8 +197,8 @@ A Flash Player emulator written in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 19,013 |
-| Forks | 1,215 |
-| Stars today | 11 |
+| Stars | 19,027 |
+| Forks | 1,217 |
+| Stars today | 9 |
 
 ---

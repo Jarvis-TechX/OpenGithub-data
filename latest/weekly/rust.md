@@ -1,7 +1,7 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-01T15:58:56Z
+**Snapshot Time:** 2026-12-02T21:36:43Z
 **Total Repositories:** 7
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Browser automation CLI for AI agents
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 54,936 |
-| Forks | 3,828 |
-| Stars this week | 1,238 |
+| Stars | 55,155 |
+| Forks | 3,844 |
+| Stars this week | 1,236 |
 
 ---
 
@@ -28,9 +28,9 @@ A hive mind communication platform
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 37,863 |
-| Forks | 4,970 |
-| Stars this week | 180 |
+| Stars | 37,885 |
+| Forks | 4,967 |
+| Stars this week | 161 |
 
 ---
 
@@ -41,9 +41,9 @@ Object-storage native graph database with branching and typed ontology
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,377 |
-| Forks | 352 |
-| Stars this week | 139 |
+| Stars | 3,401 |
+| Forks | 353 |
+| Stars this week | 136 |
 
 ---
 
@@ -54,9 +54,9 @@ A WiFi security auditing software
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,287 |
-| Forks | 1,131 |
-| Stars this week | 320 |
+| Stars | 7,334 |
+| Forks | 1,137 |
+| Stars this week | 297 |
 
 ---
 
@@ -67,9 +67,9 @@ ZapFast: a fast, native WhatsApp client in Rust and egui
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,430 |
-| Forks | 578 |
-| Stars this week | 419 |
+| Stars | 5,497 |
+| Forks | 587 |
+| Stars this week | 422 |
 
 ---
 
@@ -80,9 +80,9 @@ RustFS is an open-source, S3-compatible high-performance object storage system s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 36,748 |
-| Forks | 1,716 |
-| Stars this week | 279 |
+| Stars | 36,845 |
+| Forks | 1,724 |
+| Stars this week | 302 |
 
 ---
 
@@ -93,8 +93,8 @@ Tiny, Performant & 100% Native client for Discord made in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,992 |
-| Forks | 228 |
-| Stars this week | 240 |
+| Stars | 2,025 |
+| Forks | 233 |
+| Stars this week | 253 |
 
 ---

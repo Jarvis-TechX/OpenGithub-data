@@ -1,8 +1,8 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-01T15:58:54Z
-**Total Repositories:** 15
+**Snapshot Time:** 2026-12-02T21:36:41Z
+**Total Repositories:** 14
 **New Entries:** 0
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 57,663 |
-| Forks | 4,653 |
-| Stars this week | 1,889 |
+| Stars | 57,892 |
+| Forks | 4,673 |
+| Stars this week | 1,761 |
 
 ---
 
@@ -28,9 +28,9 @@ Modern Docker Management, Designed for Everyone
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,760 |
-| Forks | 578 |
-| Stars this week | 412 |
+| Stars | 10,786 |
+| Forks | 576 |
+| Stars this week | 393 |
 
 ---
 
@@ -41,9 +41,9 @@ Agent Substrate: the core system
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,678 |
-| Forks | 967 |
-| Stars this week | 434 |
+| Stars | 8,723 |
+| Forks | 978 |
+| Stars this week | 407 |
 
 ---
 
@@ -54,9 +54,9 @@ Agent Substrate: the core system
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,511 |
-| Forks | 337 |
-| Stars this week | 185 |
+| Stars | 3,547 |
+| Forks | 333 |
+| Stars this week | 189 |
 
 ---
 
@@ -67,9 +67,9 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,005 |
-| Forks | 858 |
-| Stars this week | 647 |
+| Stars | 6,160 |
+| Forks | 882 |
+| Stars this week | 653 |
 
 ---
 
@@ -80,9 +80,9 @@ Secure, Fast, and Extensible Sandbox runtime for AI agents.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,075 |
-| Forks | 1,758 |
-| Stars this week | 210 |
+| Stars | 18,112 |
+| Forks | 1,766 |
+| Stars this week | 209 |
 
 ---
 
@@ -93,9 +93,9 @@ why use many token when few token do trick. Skill + local proxy for coding agent
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 124,168 |
-| Forks | 7,277 |
-| Stars this week | 1,704 |
+| Stars | 124,451 |
+| Forks | 7,293 |
+| Stars this week | 1,732 |
 
 ---
 
@@ -106,9 +106,9 @@ Cloud Native Agentic AI | Discord:https://bit.ly/kagentdiscord
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,600 |
-| Forks | 956 |
-| Stars this week | 92 |
+| Stars | 4,614 |
+| Forks | 960 |
+| Stars this week | 86 |
 
 ---
 
@@ -119,9 +119,9 @@ The painless way to host your own Git service
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 48,020 |
-| Forks | 5,076 |
-| Stars this week | 37 |
+| Stars | 48,024 |
+| Forks | 5,075 |
+| Stars this week | 32 |
 
 ---
 
@@ -132,9 +132,9 @@ GitHub’s official command line tool
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,382 |
-| Forks | 9,517 |
-| Stars this week | 208 |
+| Stars | 47,440 |
+| Forks | 9,520 |
+| Stars this week | 228 |
 
 ---
 
@@ -145,7 +145,7 @@ BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fu
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 16,518 |
+| Stars | 16,521 |
 | Forks | 1,843 |
 | Stars this week | 52 |
 
@@ -158,9 +158,9 @@ Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pip
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,017 |
-| Forks | 1,144 |
-| Stars this week | 38 |
+| Stars | 12,032 |
+| Forks | 1,150 |
+| Stars this week | 44 |
 
 ---
 
@@ -171,9 +171,9 @@ Define and run multi-container applications with Docker
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,160 |
-| Forks | 6,088 |
-| Stars this week | 451 |
+| Stars | 39,221 |
+| Forks | 6,094 |
+| Stars this week | 475 |
 
 ---
 
@@ -184,21 +184,8 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,933 |
-| Forks | 982 |
-| Stars this week | 266 |
-
----
-
-## 15. [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)
-
-把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,625 |
-| Forks | 403 |
-| Stars this week | 192 |
+| Stars | 39,973 |
+| Forks | 987 |
+| Stars this week | 259 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-01T15:59:13Z
-**Total Repositories:** 14
-**New Entries:** 0
+**Snapshot Time:** 2026-12-02T21:37:01Z
+**Total Repositories:** 15
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 81,016 |
-| Forks | 5,517 |
-| Stars this month | 26,065 |
+| Stars | 81,620 |
+| Forks | 5,562 |
+| Stars this month | 25,473 |
 
 ---
 
@@ -28,9 +28,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 92,084 |
-| Forks | 2,615 |
-| Stars this month | 40,507 |
+| Stars | 92,917 |
+| Forks | 2,646 |
+| Stars this month | 39,629 |
 
 ---
 
@@ -41,9 +41,9 @@ Agent skills that give coding agents taste: art direction, reference images and 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 124,008 |
-| Forks | 8,389 |
-| Stars this month | 17,193 |
+| Stars | 124,657 |
+| Forks | 8,441 |
+| Stars this month | 16,988 |
 
 ---
 
@@ -54,9 +54,9 @@ For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 2,458 |
-| Forks | 167 |
-| Stars this month | 927 |
+| Stars | 2,470 |
+| Forks | 170 |
+| Stars this month | 893 |
 
 ---
 
@@ -67,9 +67,9 @@ Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watc
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 25,073 |
-| Forks | 3,381 |
-| Stars this month | 6,742 |
+| Stars | 25,270 |
+| Forks | 3,405 |
+| Stars this month | 6,711 |
 
 ---
 
@@ -80,9 +80,9 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 25,553 |
-| Forks | 1,447 |
-| Stars this month | 4,293 |
+| Stars | 25,873 |
+| Forks | 1,458 |
+| Stars this month | 4,577 |
 
 ---
 
@@ -93,9 +93,9 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 63,742 |
-| Forks | 9,301 |
-| Stars this month | 6,104 |
+| Stars | 64,011 |
+| Forks | 9,377 |
+| Stars this month | 6,129 |
 
 ---
 
@@ -106,9 +106,9 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 16,090 |
-| Forks | 1,809 |
-| Stars this month | 2,704 |
+| Stars | 16,151 |
+| Forks | 1,813 |
+| Stars this month | 2,715 |
 
 ---
 
@@ -119,9 +119,9 @@ JavaScript 3D Library.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 119,978 |
-| Forks | 37,119 |
-| Stars this month | 2,718 |
+| Stars | 120,085 |
+| Forks | 37,127 |
+| Stars this month | 2,766 |
 
 ---
 
@@ -132,9 +132,9 @@ JavaScript 3D Library.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 42,000 |
-| Forks | 3,006 |
-| Stars this month | 5,277 |
+| Stars | 42,147 |
+| Forks | 3,015 |
+| Stars this month | 5,149 |
 
 ---
 
@@ -145,9 +145,9 @@ jQuery JavaScript Library
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 60,121 |
+| Stars | 60,149 |
 | Forks | 20,632 |
-| Stars this month | 1,018 |
+| Stars this month | 1,043 |
 
 ---
 
@@ -158,9 +158,9 @@ Community-contributed instructions, agents, skills, and configurations to help y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,734 |
-| Forks | 5,476 |
-| Stars this month | 1,227 |
+| Stars | 41,793 |
+| Forks | 5,487 |
+| Stars this month | 1,237 |
 
 ---
 
@@ -171,9 +171,9 @@ Vercel's official collection of agent skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,292 |
-| Forks | 3,082 |
-| Stars this month | 2,033 |
+| Stars | 35,362 |
+| Forks | 3,089 |
+| Stars this month | 2,055 |
 
 ---
 
@@ -184,8 +184,21 @@ Production-grade engineering skills for AI coding agents.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 121,792 |
-| Forks | 12,671 |
-| Stars this month | 9,852 |
+| Stars | 122,092 |
+| Forks | 12,706 |
+| Stars this month | 9,763 |
+
+---
+
+## 15. [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) 🆕
+
+Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 6,783 |
+| Forks | 467 |
+| Stars this month | 1,751 |
 
 ---

@@ -1,7 +1,7 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-01T15:58:42Z
+**Snapshot Time:** 2026-12-02T21:36:27Z
 **Total Repositories:** 12
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,8 +15,8 @@ An ultra-light MacOS utility that helps hide menu bar icons
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,682 |
-| Forks | 554 |
+| Stars | 15,700 |
+| Forks | 555 |
 | Stars today | 15 |
 
 ---
@@ -28,9 +28,9 @@ A small, fast WebKit browser for macOS, by Office Commun.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,491 |
-| Forks | 518 |
-| Stars today | 58 |
+| Stars | 4,517 |
+| Forks | 526 |
+| Stars today | 22 |
 
 ---
 
@@ -41,9 +41,9 @@ iOS 27+ 本机虚拟定位与步行路线测试工具
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,418 |
+| Stars | 1,427 |
 | Forks | 180 |
-| Stars today | 17 |
+| Stars today | 10 |
 
 ---
 
@@ -54,9 +54,9 @@ Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth d
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 14,306 |
+| Stars | 14,313 |
 | Forks | 720 |
-| Stars today | 1 |
+| Stars today | 7 |
 
 ---
 
@@ -67,9 +67,9 @@ Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trac
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 5,231 |
-| Forks | 331 |
-| Stars today | 17 |
+| Stars | 5,256 |
+| Forks | 336 |
+| Stars today | 19 |
 
 ---
 
@@ -80,9 +80,9 @@ Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trac
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 119,988 |
-| Forks | 10,837 |
-| Stars today | 82 |
+| Stars | 120,085 |
+| Forks | 10,880 |
+| Stars today | 92 |
 
 ---
 
@@ -93,9 +93,9 @@ A Gecko-based web browser for iOS 13+.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,052 |
-| Forks | 184 |
-| Stars today | 6 |
+| Stars | 2,058 |
+| Forks | 185 |
+| Stars today | 7 |
 
 ---
 
@@ -106,9 +106,9 @@ Virtual machines for iOS and macOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,146 |
-| Forks | 1,933 |
-| Stars today | 10 |
+| Stars | 37,161 |
+| Forks | 1,936 |
+| Stars today | 15 |
 
 ---
 
@@ -119,9 +119,9 @@ An an app that installs Sidestore on iOS 27, fully on-device
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,480 |
-| Forks | 203 |
-| Stars today | 65 |
+| Stars | 2,515 |
+| Forks | 206 |
+| Stars today | 31 |
 
 ---
 
@@ -132,9 +132,9 @@ Feature-packed native macOS screenshot & recording tool: annotate, auto-redact P
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,422 |
-| Forks | 307 |
-| Stars today | 15 |
+| Stars | 4,442 |
+| Forks | 310 |
+| Stars today | 18 |
 
 ---
 
@@ -145,9 +145,9 @@ Free up your Mac. Safely. A free, open-source native Mac app that clears the cac
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,062 |
-| Forks | 113 |
-| Stars today | 8 |
+| Stars | 2,074 |
+| Forks | 115 |
+| Stars today | 13 |
 
 ---
 
@@ -158,8 +158,8 @@ Run Windows games on Apple Silicon — free, open source, with an open compatibi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,405 |
-| Forks | 109 |
-| Stars today | 13 |
+| Stars | 2,414 |
+| Forks | 110 |
+| Stars today | 7 |
 
 ---
