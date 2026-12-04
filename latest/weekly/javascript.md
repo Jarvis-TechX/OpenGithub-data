@@ -1,7 +1,7 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-02T21:36:34Z
+**Snapshot Time:** 2026-12-04T01:01:24Z
 **Total Repositories:** 11
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Uncensored AI Image & Video Generator — Free AI image & video generation studi
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 37,435 |
-| Forks | 7,175 |
-| Stars this week | 1,163 |
+| Stars | 37,570 |
+| Forks | 7,202 |
+| Stars this week | 1,153 |
 
 ---
 
@@ -28,9 +28,9 @@ Uncensored AI Image & Video Generator — Free AI image & video generation studi
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 9,859 |
-| Forks | 1,219 |
-| Stars this week | 710 |
+| Stars | 9,939 |
+| Forks | 1,222 |
+| Stars this week | 600 |
 
 ---
 
@@ -41,9 +41,9 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 64,011 |
-| Forks | 9,377 |
-| Stars this week | 1,384 |
+| Stars | 64,212 |
+| Forks | 9,478 |
+| Stars this week | 1,420 |
 
 ---
 
@@ -54,9 +54,9 @@ jQuery JavaScript Library
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 60,149 |
-| Forks | 20,632 |
-| Stars this week | 187 |
+| Stars | 60,159 |
+| Forks | 20,637 |
+| Stars this week | 169 |
 
 ---
 
@@ -67,9 +67,9 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 315,251 |
-| Forks | 46,207 |
-| Stars this week | 4,580 |
+| Stars | 315,954 |
+| Forks | 46,296 |
+| Stars this week | 4,900 |
 
 ---
 
@@ -80,9 +80,9 @@ web development for the rest of us
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 90,158 |
-| Forks | 5,996 |
-| Stars this week | 576 |
+| Stars | 90,201 |
+| Forks | 5,992 |
+| Stars this week | 513 |
 
 ---
 
@@ -93,9 +93,9 @@ A fancy self-hosted monitoring tool
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 95,131 |
+| Stars | 95,174 |
 | Forks | 8,904 |
-| Stars this week | 306 |
+| Stars this week | 292 |
 
 ---
 
@@ -106,9 +106,9 @@ Production-grade engineering skills for AI coding agents.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 122,092 |
-| Forks | 12,706 |
-| Stars this week | 1,756 |
+| Stars | 122,452 |
+| Forks | 12,741 |
+| Stars this week | 1,920 |
 
 ---
 
@@ -119,9 +119,9 @@ Vercel's official collection of agent skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,362 |
-| Forks | 3,089 |
-| Stars this week | 461 |
+| Stars | 35,422 |
+| Forks | 3,094 |
+| Stars this week | 463 |
 
 ---
 
@@ -132,9 +132,9 @@ Vercel's official collection of agent skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 43,079 |
+| Stars | 43,104 |
 | Forks | 1,737 |
-| Stars this week | 116 |
+| Stars this week | 109 |
 
 ---
 
@@ -145,8 +145,8 @@ Automated auditing, performance metrics, and best practices for the web.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 31,276 |
-| Forks | 9,806 |
-| Stars this week | 64 |
+| Stars | 31,298 |
+| Forks | 9,805 |
+| Stars this week | 86 |
 
 ---

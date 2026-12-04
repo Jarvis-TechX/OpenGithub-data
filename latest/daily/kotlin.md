@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-02T21:36:24Z
+**Snapshot Time:** 2026-12-04T01:01:18Z
 **Total Repositories:** 16
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 485 |
-| Forks | 37 |
-| Stars today | 2 |
+| Stars | 490 |
+| Forks | 38 |
+| Stars today | 5 |
 
 ---
 
@@ -28,9 +28,9 @@ Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,102 |
-| Forks | 331 |
-| Stars today | 70 |
+| Stars | 2,177 |
+| Forks | 336 |
+| Stars today | 79 |
 
 ---
 
@@ -41,9 +41,9 @@ Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 58,426 |
-| Forks | 8,872 |
-| Stars today | 21 |
+| Stars | 58,486 |
+| Forks | 8,874 |
+| Stars today | 60 |
 
 ---
 
@@ -54,9 +54,9 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 25,554 |
-| Forks | 2,870 |
-| Stars today | 16 |
+| Stars | 25,573 |
+| Forks | 2,878 |
+| Stars today | 18 |
 
 ---
 
@@ -67,9 +67,9 @@ Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools o
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,934 |
-| Forks | 104 |
-| Stars today | 22 |
+| Stars | 1,964 |
+| Forks | 107 |
+| Stars today | 21 |
 
 ---
 
@@ -80,9 +80,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,612 |
-| Forks | 1,474 |
-| Stars today | 9 |
+| Stars | 7,638 |
+| Forks | 1,478 |
+| Stars today | 26 |
 
 ---
 
@@ -93,9 +93,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,092 |
-| Forks | 386 |
-| Stars today | 41 |
+| Stars | 9,152 |
+| Forks | 385 |
+| Stars today | 56 |
 
 ---
 
@@ -106,9 +106,9 @@ FOSS call recorder for Android, no root or PC — records both sides of a call o
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 327 |
+| Stars | 330 |
 | Forks | 43 |
-| Stars today | 3 |
+| Stars today | 1 |
 
 ---
 
@@ -119,9 +119,9 @@ A free, open-source Android music app with no ads, synced lyrics, background pla
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 629 |
-| Forks | 55 |
-| Stars today | 29 |
+| Stars | 759 |
+| Forks | 66 |
+| Stars today | 97 |
 
 ---
 
@@ -132,9 +132,9 @@ Block ads system-wide on Android using local VPN-based DNS filtering. No root ne
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,915 |
-| Forks | 186 |
-| Stars today | 12 |
+| Stars | 2,927 |
+| Forks | 188 |
+| Stars today | 15 |
 
 ---
 
@@ -145,22 +145,22 @@ An YouTube Music Client
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,934 |
-| Forks | 298 |
-| Stars today | 25 |
+| Stars | 2,964 |
+| Forks | 307 |
+| Stars today | 29 |
 
 ---
 
-## 12. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) 🆕
+## 12. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
 
 Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,621 |
+| Stars | 2,807 |
 | Forks | 87 |
-| Stars today | 185 |
+| Stars today | 184 |
 
 ---
 
@@ -171,9 +171,9 @@ A native Android audio player that combines multi-source streaming, local contro
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,693 |
+| Stars | 4,713 |
 | Forks | 192 |
-| Stars today | 21 |
+| Stars today | 22 |
 
 ---
 
@@ -184,9 +184,9 @@ RikkaHub is an Android APP that supports for multiple LLM providers.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,357 |
-| Forks | 958 |
-| Stars today | 34 |
+| Stars | 9,376 |
+| Forks | 960 |
+| Stars today | 18 |
 
 ---
 
@@ -197,9 +197,9 @@ RikkaHub is an Android APP that supports for multiple LLM providers.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 31,249 |
-| Forks | 1,614 |
-| Stars today | 32 |
+| Stars | 31,284 |
+| Forks | 1,616 |
+| Stars today | 37 |
 
 ---
 
@@ -210,8 +210,8 @@ RikkaHub is an Android APP that supports for multiple LLM providers.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 29,200 |
-| Forks | 3,555 |
-| Stars today | 26 |
+| Stars | 29,218 |
+| Forks | 3,558 |
+| Stars today | 22 |
 
 ---

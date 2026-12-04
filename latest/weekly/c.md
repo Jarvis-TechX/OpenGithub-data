@@ -1,7 +1,7 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-02T21:36:45Z
+**Snapshot Time:** 2026-12-04T01:01:32Z
 **Total Repositories:** 11
 **New Entries:** 0
 **Quality Score:** 96.36/100
@@ -15,9 +15,9 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,628 |
-| Forks | 146 |
-| Stars this week | 106 |
+| Stars | 1,666 |
+| Forks | 152 |
+| Stars this week | 116 |
 
 ---
 
@@ -28,9 +28,9 @@ Lightweight static analysis for many languages. Find bug variants with patterns 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 18,150 |
-| Forks | 1,232 |
-| Stars this week | 200 |
+| Stars | 18,176 |
+| Forks | 1,238 |
+| Stars this week | 190 |
 
 ---
 
@@ -41,9 +41,9 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 54,340 |
-| Forks | 6,560 |
-| Stars this week | 965 |
+| Stars | 54,548 |
+| Forks | 6,571 |
+| Stars this week | 993 |
 
 ---
 
@@ -54,9 +54,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 156,392 |
-| Forks | 14,334 |
-| Stars this week | 770 |
+| Stars | 156,495 |
+| Forks | 14,343 |
+| Stars this week | 735 |
 
 ---
 
@@ -67,9 +67,9 @@ ClamAV - Documentation is here:https://docs.clamav.net
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,792 |
+| Stars | 7,804 |
 | Forks | 999 |
-| Stars this week | 62 |
+| Stars this week | 55 |
 
 ---
 
@@ -80,9 +80,9 @@ A new bootable USB solution.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 81,396 |
-| Forks | 5,098 |
-| Stars this week | 379 |
+| Stars | 81,444 |
+| Forks | 5,101 |
+| Stars this week | 380 |
 
 ---
 
@@ -93,9 +93,9 @@ stb single-file public domain libraries for C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 35,145 |
-| Forks | 8,131 |
-| Stars this week | 49 |
+| Stars | 35,153 |
+| Forks | 8,130 |
+| Stars this week | 53 |
 
 ---
 
@@ -106,9 +106,9 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,252 |
-| Forks | 8,691 |
-| Stars this week | 975 |
+| Stars | 34,356 |
+| Forks | 8,695 |
+| Stars this week | 897 |
 
 ---
 
@@ -119,9 +119,9 @@ Eclipse Mosquitto - An open source MQTT broker
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 11,525 |
+| Stars | 11,528 |
 | Forks | 2,678 |
-| Stars this week | 24 |
+| Stars this week | 23 |
 
 ---
 
@@ -130,9 +130,9 @@ Eclipse Mosquitto - An open source MQTT broker
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,216 |
-| Forks | 542 |
-| Stars this week | 103 |
+| Stars | 1,230 |
+| Forks | 546 |
+| Stars this week | 88 |
 
 ---
 
@@ -143,8 +143,8 @@ A new lightweight, hybrid routing mesh protocol for packet radios
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,197 |
-| Forks | 1,692 |
-| Stars this week | 53 |
+| Stars | 4,202 |
+| Forks | 1,697 |
+| Stars this week | 44 |
 
 ---

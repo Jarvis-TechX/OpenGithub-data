@@ -1,7 +1,7 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-02T21:36:49Z
+**Snapshot Time:** 2026-12-04T01:01:35Z
 **Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ JDK main-line developmenthttps://openjdk.org/projects/jdk
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 23,602 |
-| Forks | 6,562 |
-| Stars this week | 40 |
+| Stars | 23,605 |
+| Forks | 6,561 |
+| Stars this week | 37 |
 
 ---
 
@@ -28,9 +28,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,331 |
-| Forks | 461 |
-| Stars this week | 188 |
+| Stars | 5,363 |
+| Forks | 466 |
+| Stars this week | 176 |
 
 ---
 
@@ -41,9 +41,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 48,705 |
-| Forks | 16,222 |
-| Stars this week | 100 |
+| Stars | 48,720 |
+| Forks | 16,224 |
+| Stars this week | 104 |
 
 ---
 
@@ -54,9 +54,9 @@ A browser automation framework and ecosystem.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,620 |
-| Forks | 8,737 |
-| Stars this week | 24 |
+| Stars | 34,618 |
+| Forks | 8,738 |
+| Stars this week | 21 |
 
 ---
 
@@ -67,9 +67,9 @@ Instagram without Reels, feed or ads: an open-source, updatable Instagram app fo
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,477 |
-| Forks | 96 |
-| Stars this week | 35 |
+| Stars | 1,482 |
+| Forks | 98 |
+| Stars this week | 38 |
 
 ---
 
@@ -80,9 +80,9 @@ The main repository of Telegram X — official alternative Telegram client for A
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,291 |
-| Forks | 1,232 |
-| Stars this week | 40 |
+| Stars | 6,294 |
+| Forks | 1,234 |
+| Stars this week | 39 |
 
 ---
 
@@ -93,9 +93,9 @@ The world's fastest open query engine for sub-second analytics both on and off t
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,307 |
-| Forks | 2,698 |
-| Stars this week | 28 |
+| Stars | 12,313 |
+| Forks | 2,700 |
+| Stars this week | 26 |
 
 ---
 
@@ -106,9 +106,9 @@ A libre lightweight streaming front-end for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,081 |
-| Forks | 4,056 |
-| Stars this week | 166 |
+| Stars | 41,113 |
+| Forks | 4,060 |
+| Stars this week | 165 |
 
 ---
 
@@ -119,9 +119,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,188 |
-| Forks | 9,281 |
-| Stars this week | 141 |
+| Stars | 38,211 |
+| Forks | 9,288 |
+| Stars this week | 152 |
 
 ---
 
@@ -132,9 +132,9 @@ Apache NiFi
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,352 |
-| Forks | 3,011 |
-| Stars this week | 16 |
+| Stars | 6,357 |
+| Forks | 3,012 |
+| Stars this week | 19 |
 
 ---
 
@@ -145,9 +145,9 @@ Apache NiFi
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,884 |
-| Forks | 517 |
-| Stars this week | 154 |
+| Stars | 3,899 |
+| Forks | 518 |
+| Stars this week | 162 |
 
 ---
 
@@ -158,9 +158,9 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 78,933 |
-| Forks | 26,134 |
-| Stars this week | 310 |
+| Stars | 78,941 |
+| Forks | 26,132 |
+| Stars this week | 276 |
 
 ---
 
@@ -171,9 +171,9 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 66,203 |
-| Forks | 8,566 |
-| Stars this week | 558 |
+| Stars | 66,265 |
+| Forks | 8,580 |
+| Stars this week | 550 |
 
 ---
 
@@ -184,22 +184,22 @@ Apache ZooKeeper
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,838 |
-| Forks | 7,329 |
-| Stars this week | 5 |
+| Stars | 12,839 |
+| Forks | 7,331 |
+| Stars this week | 6 |
 
 ---
 
 ## 15. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
 
-LeviLauncher for Android
+The launcher for Minecraft: Bedrock Edition on Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
 | Stars | 760 |
-| Forks | 226 |
-| Stars this week | 20 |
+| Forks | 228 |
+| Stars this week | 19 |
 
 ---
 
@@ -210,9 +210,9 @@ LSPosed Framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 25,763 |
-| Forks | 3,591 |
-| Stars this week | 145 |
+| Stars | 25,778 |
+| Forks | 3,590 |
+| Stars this week | 138 |
 
 ---
 
@@ -223,9 +223,9 @@ Apache Iceberg
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,463 |
-| Forks | 3,724 |
-| Stars this week | 10 |
+| Stars | 9,465 |
+| Forks | 3,726 |
+| Stars this week | 11 |
 
 ---
 
@@ -237,7 +237,7 @@ Model-rocketry aerodynamics and trajectory simulation software
 |--------|-------|
 | Language | Java |
 | Stars | 3,297 |
-| Forks | 728 |
-| Stars this week | 17 |
+| Forks | 729 |
+| Stars this week | 13 |
 
 ---

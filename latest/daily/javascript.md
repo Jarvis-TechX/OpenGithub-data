@@ -1,8 +1,8 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-02T21:36:07Z
-**Total Repositories:** 10
+**Snapshot Time:** 2026-12-04T01:01:06Z
+**Total Repositories:** 9
 **New Entries:** 0
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 315,250 |
-| Forks | 46,207 |
-| Stars today | 839 |
+| Stars | 315,954 |
+| Forks | 46,296 |
+| Stars today | 659 |
 
 ---
 
@@ -28,9 +28,9 @@ web development for the rest of us
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 90,158 |
-| Forks | 5,996 |
-| Stars today | 57 |
+| Stars | 90,201 |
+| Forks | 5,992 |
+| Stars today | 55 |
 
 ---
 
@@ -41,9 +41,9 @@ This is MCP server for Claude that gives it terminal control, file system search
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,509 |
+| Stars | 10,517 |
 | Forks | 1,317 |
-| Stars today | 17 |
+| Stars today | 11 |
 
 ---
 
@@ -54,9 +54,9 @@ Vercel's official collection of agent skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,362 |
-| Forks | 3,089 |
-| Stars today | 61 |
+| Stars | 35,422 |
+| Forks | 3,094 |
+| Stars today | 62 |
 
 ---
 
@@ -67,9 +67,9 @@ Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 5,146 |
-| Forks | 489 |
-| Stars today | 50 |
+| Stars | 5,197 |
+| Forks | 500 |
+| Stars today | 54 |
 
 ---
 
@@ -80,60 +80,47 @@ Blazing fast and accurate glob matcher written JavaScript, with no dependencies 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,352 |
-| Forks | 209 |
-| Stars today | 4 |
+| Stars | 1,353 |
+| Forks | 208 |
+| Stars today | 2 |
 
 ---
 
-## 7. [babygoton/WorkDaddy](https://github.com/babygoton/WorkDaddy)
-
-WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 3,660 |
-| Forks | 402 |
-| Stars today | 33 |
-
----
-
-## 8. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+## 7. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 203,609 |
-| Forks | 11,668 |
-| Stars today | 762 |
+| Stars | 204,309 |
+| Forks | 11,730 |
+| Stars today | 686 |
 
 ---
 
-## 9. [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)
+## 8. [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)
 
 Use Codex from Claude Code to review code or delegate tasks.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,624 |
-| Forks | 2,496 |
-| Stars today | 34 |
+| Stars | 35,675 |
+| Forks | 2,502 |
+| Stars today | 46 |
 
 ---
 
-## 10. [jquery/jquery](https://github.com/jquery/jquery)
+## 9. [jquery/jquery](https://github.com/jquery/jquery)
 
 jQuery JavaScript Library
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 60,149 |
-| Forks | 20,632 |
-| Stars today | 21 |
+| Stars | 60,159 |
+| Forks | 20,637 |
+| Stars today | 12 |
 
 ---

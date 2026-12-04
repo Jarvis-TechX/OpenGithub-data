@@ -1,7 +1,7 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-02T21:37:15Z
+**Snapshot Time:** 2026-12-04T01:01:54Z
 **Total Repositories:** 19
 **New Entries:** 0
 **Quality Score:** 95.79/100
@@ -15,9 +15,9 @@ The PHP Interpreter
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 41,889 |
+| Stars | 41,890 |
 | Forks | 8,548 |
-| Stars this month | 215 |
+| Stars this month | 209 |
 
 ---
 
@@ -28,9 +28,9 @@ A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 12,906 |
-| Forks | 1,997 |
-| Stars this month | 3,679 |
+| Stars | 12,928 |
+| Forks | 2,001 |
+| Stars this month | 3,261 |
 
 ---
 
@@ -39,9 +39,9 @@ A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,216 |
-| Forks | 542 |
-| Stars this month | 548 |
+| Stars | 1,230 |
+| Forks | 546 |
+| Stars this month | 538 |
 
 ---
 
@@ -52,9 +52,9 @@ General purpose TLS and crypto library
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 31,605 |
-| Forks | 11,670 |
-| Stars this month | 535 |
+| Stars | 31,618 |
+| Forks | 11,677 |
+| Stars this month | 531 |
 
 ---
 
@@ -65,9 +65,9 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 54,340 |
-| Forks | 6,560 |
-| Stars this month | 8,832 |
+| Stars | 54,548 |
+| Forks | 6,571 |
+| Stars this month | 7,629 |
 
 ---
 
@@ -78,9 +78,9 @@ Extremely Fast Compression algorithm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 12,933 |
-| Forks | 1,683 |
-| Stars this month | 785 |
+| Stars | 12,953 |
+| Forks | 1,684 |
+| Stars this month | 803 |
 
 ---
 
@@ -91,9 +91,9 @@ OBS Studio - Free and open source software for live streaming and screen recordi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 80,436 |
-| Forks | 11,442 |
-| Stars this month | 2,460 |
+| Stars | 80,469 |
+| Forks | 11,453 |
+| Stars this month | 2,428 |
 
 ---
 
@@ -104,9 +104,9 @@ OBS Studio - Free and open source software for live streaming and screen recordi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 38,411 |
-| Forks | 3,706 |
-| Stars this month | 838 |
+| Stars | 38,423 |
+| Forks | 3,707 |
+| Stars this month | 836 |
 
 ---
 
@@ -117,9 +117,9 @@ For developers, who are building real-time data-driven applications, Redis is th
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 77,938 |
-| Forks | 24,986 |
-| Stars this month | 1,626 |
+| Stars | 77,940 |
+| Forks | 24,987 |
+| Stars this month | 1,669 |
 
 ---
 
@@ -130,9 +130,9 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 141,707 |
-| Forks | 8,756 |
-| Stars this month | 1,608 |
+| Stars | 141,759 |
+| Forks | 8,763 |
+| Stars this month | 1,610 |
 
 ---
 
@@ -143,9 +143,9 @@ An advanced Kernel based root solution for Android
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 5,050 |
-| Forks | 1,328 |
-| Stars this month | 403 |
+| Stars | 5,068 |
+| Forks | 1,332 |
+| Stars this month | 392 |
 
 ---
 
@@ -154,9 +154,9 @@ An advanced Kernel based root solution for Android
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,201 |
-| Forks | 1,044 |
-| Stars this month | 410 |
+| Stars | 6,209 |
+| Forks | 1,043 |
+| Stars this month | 400 |
 
 ---
 
@@ -167,9 +167,9 @@ Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scala
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,243 |
-| Forks | 10,634 |
-| Stars this month | 291 |
+| Stars | 17,253 |
+| Forks | 10,642 |
+| Stars this month | 300 |
 
 ---
 
@@ -180,9 +180,9 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,252 |
-| Forks | 8,691 |
-| Stars this month | 2,183 |
+| Stars | 34,356 |
+| Forks | 8,695 |
+| Stars this month | 2,405 |
 
 ---
 
@@ -193,9 +193,9 @@ The systemd System and Service Manager
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,082 |
-| Forks | 4,881 |
-| Stars this month | 129 |
+| Stars | 17,083 |
+| Forks | 4,889 |
+| Stars this month | 116 |
 
 ---
 
@@ -206,9 +206,9 @@ ClamAV - Documentation is here:https://docs.clamav.net
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,792 |
+| Stars | 7,804 |
 | Forks | 999 |
-| Stars this month | 311 |
+| Stars this month | 318 |
 
 ---
 
@@ -219,9 +219,9 @@ A command line tool and library for transferring data with URL syntax, supportin
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,800 |
-| Forks | 7,543 |
-| Stars this month | 640 |
+| Stars | 43,797 |
+| Forks | 7,549 |
+| Stars this month | 647 |
 
 ---
 
@@ -232,9 +232,9 @@ ehviewer，用爱发电，快乐前行
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,845 |
-| Forks | 799 |
-| Stars this month | 1,352 |
+| Stars | 29,884 |
+| Forks | 804 |
+| Stars this month | 1,335 |
 
 ---
 
@@ -245,8 +245,8 @@ Espressif IoT Development Framework. Official development framework for Espressi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 19,659 |
-| Forks | 8,635 |
-| Stars this month | 272 |
+| Stars | 19,669 |
+| Forks | 8,639 |
+| Stars this month | 273 |
 
 ---

@@ -1,7 +1,7 @@
 # GitHub Trending - Ruby
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-02T21:36:37Z
+**Snapshot Time:** 2026-12-04T01:01:27Z
 **Total Repositories:** 14
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The personal finance app for everyone (by everyone)
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,822 |
-| Forks | 1,620 |
-| Stars this week | 1,015 |
+| Stars | 19,012 |
+| Forks | 1,606 |
+| Stars this week | 929 |
 
 ---
 
@@ -28,9 +28,9 @@ A Ruby/Rack web server built for parallelism
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 7,936 |
+| Stars | 7,935 |
 | Forks | 1,533 |
-| Stars this week | 6 |
+| Stars this week | 8 |
 
 ---
 
@@ -41,9 +41,9 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 40,928 |
-| Forks | 9,970 |
-| Stars this week | 411 |
+| Stars | 40,973 |
+| Forks | 9,983 |
+| Stars this week | 368 |
 
 ---
 
@@ -54,7 +54,7 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,888 |
+| Stars | 23,892 |
 | Forks | 5,717 |
 | Stars this week | 39 |
 
@@ -67,9 +67,9 @@ OpenProject is the leading open source project management software for product, 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 17,935 |
-| Forks | 3,872 |
-| Stars this week | 214 |
+| Stars | 17,962 |
+| Forks | 3,879 |
+| Stars this week | 194 |
 
 ---
 
@@ -80,9 +80,9 @@ The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Proje
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,472 |
+| Stars | 2,474 |
 | Forks | 914 |
-| Stars this week | 21 |
+| Stars this week | 16 |
 
 ---
 
@@ -93,9 +93,9 @@ Your self-hosted, globally interconnected microblogging community
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,653 |
-| Forks | 7,551 |
-| Stars this week | 156 |
+| Stars | 50,660 |
+| Forks | 7,556 |
+| Stars this week | 142 |
 
 ---
 
@@ -106,9 +106,9 @@ API Documentation Browser
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,688 |
-| Forks | 2,658 |
-| Stars this week | 34 |
+| Stars | 39,693 |
+| Forks | 2,662 |
+| Stars this week | 37 |
 
 ---
 
@@ -119,9 +119,9 @@ For empowering community 🌱
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,838 |
-| Forks | 4,242 |
-| Stars this week | 6 |
+| Stars | 22,837 |
+| Forks | 4,219 |
+| Stars this week | 8 |
 
 ---
 
@@ -132,9 +132,9 @@ For empowering community 🌱
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 51,811 |
-| Forks | 10,305 |
-| Stars this week | 26 |
+| Stars | 51,814 |
+| Forks | 10,306 |
+| Stars this week | 27 |
 
 ---
 
@@ -145,8 +145,8 @@ For empowering community 🌱
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,337 |
-| Forks | 12,168 |
+| Stars | 22,336 |
+| Forks | 12,179 |
 | Stars this week | 19 |
 
 ---
@@ -158,9 +158,9 @@ Metasploit Framework
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,731 |
-| Forks | 15,074 |
-| Stars this week | 74 |
+| Stars | 39,739 |
+| Forks | 15,078 |
+| Stars this week | 69 |
 
 ---
 
@@ -171,9 +171,9 @@ Metasploit Framework
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,707 |
+| Stars | 15,710 |
 | Forks | 14,000 |
-| Stars this week | 23 |
+| Stars this week | 25 |
 
 ---
 
@@ -184,8 +184,8 @@ Language Savant. If your repository's language is being reported incorrectly, se
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 13,818 |
-| Forks | 5,554 |
+| Stars | 13,822 |
+| Forks | 5,556 |
 | Stars this week | 20 |
 
 ---

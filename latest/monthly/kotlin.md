@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-02T21:37:21Z
+**Snapshot Time:** 2026-12-04T01:01:59Z
 **Total Repositories:** 21
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 96.19/100
 
 ---
@@ -13,9 +13,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 10,842 |
-| Forks | 715 |
-| Stars this month | 655 |
+| Stars | 10,852 |
+| Forks | 719 |
+| Stars this month | 599 |
 
 ---
 
@@ -26,9 +26,9 @@ BitChord - A modern YouTube music client with clean aesthetics inspired from App
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,815 |
-| Forks | 927 |
-| Stars this month | 2,671 |
+| Stars | 7,889 |
+| Forks | 939 |
+| Stars this month | 2,509 |
 
 ---
 
@@ -39,9 +39,9 @@ A feature-rich Shizuku fork with improved setup, reliability, UI, and additional
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,758 |
+| Stars | 2,792 |
 | Forks | 89 |
-| Stars this month | 1,406 |
+| Stars this month | 1,419 |
 
 ---
 
@@ -52,9 +52,9 @@ A Kernel based root solution for Android
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 21,320 |
-| Forks | 5,371 |
-| Stars this month | 1,424 |
+| Stars | 21,355 |
+| Forks | 5,387 |
+| Stars this month | 1,410 |
 
 ---
 
@@ -65,9 +65,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,612 |
-| Forks | 1,474 |
-| Stars this month | 875 |
+| Stars | 7,638 |
+| Forks | 1,478 |
+| Stars this month | 847 |
 
 ---
 
@@ -78,9 +78,9 @@ YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,888 |
-| Forks | 495 |
-| Stars this month | 3,707 |
+| Stars | 9,985 |
+| Forks | 500 |
+| Stars this month | 3,704 |
 
 ---
 
@@ -91,22 +91,22 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,163 |
-| Forks | 836 |
-| Stars this month | 1,583 |
+| Stars | 14,218 |
+| Forks | 840 |
+| Stars this month | 1,609 |
 
 ---
 
-## 8. [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 🆕
+## 8. [Mangi-11/Eta](https://github.com/Mangi-11/Eta)
 
 System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,321 |
-| Forks | 392 |
-| Stars this month | 817 |
+| Stars | 3,345 |
+| Forks | 401 |
+| Stars this month | 792 |
 
 ---
 
@@ -117,9 +117,9 @@ System-level Android AI Agent with direct OS access. | Android 系统级 AI Agen
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,102 |
-| Forks | 331 |
-| Stars this month | 1,224 |
+| Stars | 2,177 |
+| Forks | 336 |
+| Stars this month | 1,353 |
 
 ---
 
@@ -130,9 +130,9 @@ System-level Android AI Agent with direct OS access. | Android 系统级 AI Agen
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 45,758 |
-| Forks | 2,170 |
-| Stars this month | 2,042 |
+| Stars | 45,814 |
+| Forks | 2,174 |
+| Stars this month | 2,016 |
 
 ---
 
@@ -143,9 +143,9 @@ Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,110 |
+| Stars | 1,118 |
 | Forks | 140 |
-| Stars this month | 439 |
+| Stars this month | 400 |
 
 ---
 
@@ -156,9 +156,9 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 35,376 |
-| Forks | 3,858 |
-| Stars this month | 2,874 |
+| Stars | 35,464 |
+| Forks | 3,865 |
+| Stars this month | 2,902 |
 
 ---
 
@@ -169,9 +169,9 @@ An OSS Android TV client for Jellyfin
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,437 |
-| Forks | 271 |
-| Stars this month | 231 |
+| Stars | 3,441 |
+| Forks | 273 |
+| Stars this month | 229 |
 
 ---
 
@@ -182,9 +182,9 @@ Block ads system-wide on Android using local VPN-based DNS filtering. No root ne
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,915 |
-| Forks | 186 |
-| Stars this month | 414 |
+| Stars | 2,927 |
+| Forks | 188 |
+| Stars this month | 339 |
 
 ---
 
@@ -195,9 +195,9 @@ StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jet
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,117 |
-| Forks | 176 |
-| Stars this month | 179 |
+| Stars | 1,124 |
+| Forks | 178 |
+| Stars this month | 153 |
 
 ---
 
@@ -208,9 +208,9 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,717 |
-| Forks | 675 |
-| Stars this month | 6,109 |
+| Stars | 8,822 |
+| Forks | 681 |
+| Stars this month | 5,950 |
 
 ---
 
@@ -221,9 +221,9 @@ Andee lives on your phone or Mac and uses any app like you do—no integrations,
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,262 |
-| Forks | 295 |
-| Stars this month | 3,620 |
+| Stars | 5,267 |
+| Forks | 296 |
+| Stars this month | 3,553 |
 
 ---
 
@@ -232,9 +232,9 @@ Andee lives on your phone or Mac and uses any app like you do—no integrations,
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,420 |
-| Forks | 792 |
-| Stars this month | 960 |
+| Stars | 3,431 |
+| Forks | 799 |
+| Stars this month | 934 |
 
 ---
 
@@ -245,9 +245,9 @@ Headunit App for displaying Android Auto and Apple CarPlay
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,601 |
-| Forks | 371 |
-| Stars this month | 462 |
+| Stars | 3,614 |
+| Forks | 372 |
+| Stars this month | 459 |
 
 ---
 
@@ -258,9 +258,9 @@ Headunit App for displaying Android Auto and Apple CarPlay
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,463 |
-| Forks | 868 |
-| Stars this month | 714 |
+| Stars | 7,491 |
+| Forks | 872 |
+| Stars this month | 715 |
 
 ---
 
@@ -271,8 +271,8 @@ Disable / Hide / Suspend / Uninstall Android apps without root.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,591 |
-| Forks | 302 |
-| Stars this month | 544 |
+| Stars | 7,600 |
+| Forks | 304 |
+| Stars this month | 539 |
 
 ---

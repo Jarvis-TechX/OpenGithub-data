@@ -1,7 +1,7 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-02T21:36:19Z
+**Snapshot Time:** 2026-12-04T01:01:14Z
 **Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,252 |
-| Forks | 8,691 |
-| Stars today | 130 |
+| Stars | 34,356 |
+| Forks | 8,695 |
+| Stars today | 119 |
 
 ---
 
@@ -28,9 +28,9 @@ Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scala
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,243 |
-| Forks | 10,634 |
-| Stars today | 10 |
+| Stars | 17,253 |
+| Forks | 10,642 |
+| Stars today | 13 |
 
 ---
 
@@ -41,9 +41,9 @@ The PHP Interpreter
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 41,889 |
+| Stars | 41,890 |
 | Forks | 8,548 |
-| Stars today | 3 |
+| Stars today | 6 |
 
 ---
 
@@ -54,9 +54,9 @@ A free Windows-compatible Operating System
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,546 |
-| Forks | 150 |
-| Stars today | 53 |
+| Stars | 2,574 |
+| Forks | 149 |
+| Stars today | 31 |
 
 ---
 
@@ -67,9 +67,9 @@ LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR/HDR rendering and Blu
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 476 |
-| Forks | 40 |
-| Stars today | 7 |
+| Stars | 482 |
+| Forks | 41 |
+| Stars today | 5 |
 
 ---
 
@@ -80,9 +80,9 @@ Zstandard - Fast real-time compression algorithm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,430 |
-| Forks | 2,730 |
-| Stars today | 20 |
+| Stars | 28,452 |
+| Forks | 2,736 |
+| Stars today | 27 |
 
 ---
 
@@ -93,9 +93,9 @@ Lightweight static analysis for many languages. Find bug variants with patterns 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 18,150 |
-| Forks | 1,232 |
-| Stars today | 27 |
+| Stars | 18,176 |
+| Forks | 1,238 |
+| Stars today | 26 |
 
 ---
 
@@ -106,9 +106,9 @@ A massively spiffy yet delicately unobtrusive compression library.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,313 |
-| Forks | 2,931 |
-| Stars today | 13 |
+| Stars | 7,327 |
+| Forks | 2,933 |
+| Stars today | 11 |
 
 ---
 
@@ -119,9 +119,9 @@ Espressif IoT Development Framework. Official development framework for Espressi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 19,659 |
-| Forks | 8,635 |
-| Stars today | 11 |
+| Stars | 19,669 |
+| Forks | 8,639 |
+| Stars today | 10 |
 
 ---
 
@@ -132,9 +132,9 @@ ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chip
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,412 |
-| Forks | 207 |
-| Stars today | 9 |
+| Stars | 1,417 |
+| Forks | 208 |
+| Stars today | 5 |
 
 ---
 
@@ -147,7 +147,7 @@ A project aimed at providing a better PC VR mode for BotW using the Cemu emulato
 | Language | C |
 | Stars | 1,718 |
 | Forks | 220 |
-| Stars today | 4 |
+| Stars today | 1 |
 
 ---
 
@@ -158,9 +158,9 @@ Open-source vector similarity search for Postgres
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 23,907 |
+| Stars | 23,922 |
 | Forks | 1,420 |
-| Stars today | 16 |
+| Stars today | 10 |
 
 ---
 
@@ -171,9 +171,9 @@ General purpose TLS and crypto library
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 31,605 |
-| Forks | 11,670 |
-| Stars today | 15 |
+| Stars | 31,618 |
+| Forks | 11,677 |
+| Stars today | 14 |
 
 ---
 
@@ -184,9 +184,9 @@ An open source cross-platform USB stack for embedded system
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,317 |
-| Forks | 1,594 |
-| Stars today | 8 |
+| Stars | 7,319 |
+| Forks | 1,595 |
+| Stars today | 4 |
 
 ---
 
@@ -197,9 +197,9 @@ Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,762 |
-| Forks | 2,402 |
-| Stars today | 9 |
+| Stars | 14,776 |
+| Forks | 2,404 |
+| Stars today | 11 |
 
 ---
 
@@ -210,9 +210,9 @@ ImageMagick is a free, open-source software suite for creating, editing, convert
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,991 |
-| Forks | 1,724 |
-| Stars today | 9 |
+| Stars | 17,998 |
+| Forks | 1,729 |
+| Stars today | 4 |
 
 ---
 
@@ -223,9 +223,9 @@ Simple DirectMedia Layer
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,119 |
-| Forks | 3,199 |
-| Stars today | 7 |
+| Stars | 17,128 |
+| Forks | 3,204 |
+| Stars today | 13 |
 
 ---
 
@@ -236,8 +236,8 @@ Flipper Zero firmware source code
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,088 |
-| Forks | 3,574 |
-| Stars today | 15 |
+| Stars | 17,100 |
+| Forks | 3,576 |
+| Stars today | 14 |
 
 ---

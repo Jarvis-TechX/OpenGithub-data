@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-02T21:36:15Z
-**Total Repositories:** 13
-**New Entries:** 0
+**Snapshot Time:** 2026-12-04T01:01:11Z
+**Total Repositories:** 14
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,559 |
-| Forks | 371 |
-| Stars today | 29 |
+| Stars | 2,575 |
+| Forks | 379 |
+| Stars today | 19 |
 
 ---
 
@@ -28,9 +28,9 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 35,546 |
-| Forks | 5,788 |
-| Stars today | 134 |
+| Stars | 35,641 |
+| Forks | 5,811 |
+| Stars today | 88 |
 
 ---
 
@@ -41,9 +41,9 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,160 |
-| Forks | 882 |
-| Stars today | 159 |
+| Stars | 6,255 |
+| Forks | 880 |
+| Stars today | 118 |
 
 ---
 
@@ -54,9 +54,9 @@ Agent Substrate: the core system
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,723 |
-| Forks | 978 |
-| Stars today | 37 |
+| Stars | 8,758 |
+| Forks | 981 |
+| Stars today | 41 |
 
 ---
 
@@ -67,8 +67,8 @@ Modern Docker Management, Designed for Everyone
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,786 |
-| Forks | 576 |
+| Stars | 10,816 |
+| Forks | 565 |
 | Stars today | 27 |
 
 ---
@@ -80,9 +80,9 @@ Shared task board where people and AI coding agents work as teammates. Source-av
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 58,844 |
-| Forks | 7,746 |
-| Stars today | 182 |
+| Stars | 59,025 |
+| Forks | 7,777 |
+| Stars today | 164 |
 
 ---
 
@@ -93,9 +93,9 @@ Secure, Fast, and Extensible Sandbox runtime for AI agents.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,112 |
-| Forks | 1,766 |
-| Stars today | 37 |
+| Stars | 18,141 |
+| Forks | 1,773 |
+| Stars today | 22 |
 
 ---
 
@@ -106,9 +106,9 @@ High-Performance server for NATS.io, the cloud and edge native messaging system.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 21,294 |
-| Forks | 2,081 |
-| Stars today | 18 |
+| Stars | 21,310 |
+| Forks | 2,082 |
+| Stars today | 26 |
 
 ---
 
@@ -119,60 +119,73 @@ Beads - A memory upgrade for your coding agent
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,327 |
-| Forks | 1,974 |
-| Stars today | 34 |
+| Stars | 29,363 |
+| Forks | 1,977 |
+| Stars today | 36 |
 
 ---
 
-## 10. [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)
+## 10. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) 🆕
+
+Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,814 |
+| Forks | 4,322 |
+| Stars today | 135 |
+
+---
+
+## 11. [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)
 
 Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,533 |
+| Stars | 13,546 |
 | Forks | 1,258 |
-| Stars today | 16 |
+| Stars today | 15 |
 
 ---
 
-## 11. [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry)
+## 12. [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry)
 
 ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,779 |
-| Forks | 764 |
-| Stars today | 10 |
+| Stars | 2,792 |
+| Forks | 768 |
+| Stars today | 12 |
 
 ---
 
-## 12. [egoist/mygo](https://github.com/egoist/mygo)
+## 13. [egoist/mygo](https://github.com/egoist/mygo)
 
 Develop desktop apps with native UI or web frontend in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 7,406 |
-| Forks | 482 |
-| Stars today | 86 |
+| Stars | 7,476 |
+| Forks | 492 |
+| Stars today | 65 |
 
 ---
 
-## 13. [putyy/res-downloader](https://github.com/putyy/res-downloader)
+## 14. [putyy/res-downloader](https://github.com/putyy/res-downloader)
 
 视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 21,704 |
+| Stars | 21,721 |
 | Forks | 2,660 |
-| Stars today | 25 |
+| Stars today | 17 |
 
 ---

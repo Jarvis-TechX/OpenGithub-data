@@ -1,9 +1,9 @@
 # GitHub Trending - All
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-02T21:36:29Z
-**Total Repositories:** 15
-**New Entries:** 0
+**Snapshot Time:** 2026-12-04T01:01:21Z
+**Total Repositories:** 16
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,198 |
-| Forks | 1,425 |
-| Stars this week | 1,222 |
+| Stars | 16,355 |
+| Forks | 1,379 |
+| Stars this week | 1,153 |
 
 ---
 
@@ -28,9 +28,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,658 |
-| Forks | 1,855 |
-| Stars this week | 2,622 |
+| Stars | 16,132 |
+| Forks | 1,846 |
+| Stars this week | 2,852 |
 
 ---
 
@@ -41,9 +41,9 @@ Keep your coding agent up to date with the latest web best practices
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 12,393 |
-| Forks | 806 |
-| Stars this week | 1,487 |
+| Stars | 12,512 |
+| Forks | 757 |
+| Stars this week | 1,319 |
 
 ---
 
@@ -54,9 +54,9 @@ Open source personal agent with its own computer. It chases invoices, preps your
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,225 |
-| Forks | 903 |
-| Stars this week | 2,504 |
+| Stars | 6,568 |
+| Forks | 942 |
+| Stars this week | 2,652 |
 
 ---
 
@@ -67,22 +67,22 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 57,892 |
-| Forks | 4,673 |
-| Stars this week | 1,761 |
+| Stars | 58,058 |
+| Forks | 4,616 |
+| Stars this week | 1,511 |
 
 ---
 
 ## 6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 79,504 |
-| Forks | 7,250 |
-| Stars this week | 4,939 |
+| Stars | 80,230 |
+| Forks | 7,391 |
+| Stars this week | 4,623 |
 
 ---
 
@@ -93,9 +93,9 @@ Chrome DevTools for coding agents
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 60,203 |
-| Forks | 4,855 |
-| Stars this week | 969 |
+| Stars | 60,375 |
+| Forks | 4,856 |
+| Stars this week | 933 |
 
 ---
 
@@ -106,9 +106,9 @@ Claude Code skills for equity investors and traders — market analysis, technic
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,499 |
-| Forks | 1,554 |
-| Stars this week | 1,116 |
+| Stars | 9,651 |
+| Forks | 1,514 |
+| Stars this week | 1,089 |
 
 ---
 
@@ -119,9 +119,9 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,490 |
-| Forks | 2,111 |
-| Stars this week | 883 |
+| Stars | 22,575 |
+| Forks | 2,051 |
+| Stars this week | 753 |
 
 ---
 
@@ -132,9 +132,9 @@ An open source design system that's fully customizable and agent ready
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 34,467 |
-| Forks | 2,682 |
-| Stars this week | 1,529 |
+| Stars | 34,741 |
+| Forks | 2,703 |
+| Stars this week | 1,409 |
 
 ---
 
@@ -145,9 +145,9 @@ Enable Hermès Watch Faces on any Apple Watch devices
 | Metric | Value |
 |--------|-------|
 | Language | Objective-C |
-| Stars | 2,758 |
+| Stars | 2,782 |
 | Forks | 218 |
-| Stars this week | 253 |
+| Stars this week | 248 |
 
 ---
 
@@ -158,9 +158,9 @@ The personal finance app for everyone (by everyone)
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,822 |
-| Forks | 1,620 |
-| Stars this week | 1,015 |
+| Stars | 19,012 |
+| Forks | 1,606 |
+| Stars this week | 929 |
 
 ---
 
@@ -171,9 +171,9 @@ Teach your agent to use Obsidian and open formats including Markdown, Bases, JSO
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 55,837 |
-| Forks | 3,951 |
-| Stars this week | 1,935 |
+| Stars | 56,098 |
+| Forks | 3,962 |
+| Stars this week | 2,175 |
 
 ---
 
@@ -184,9 +184,9 @@ Build your own AI office with Univer Office SDK. Bring editing, calculation, col
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 32,408 |
-| Forks | 2,858 |
-| Stars this week | 826 |
+| Stars | 32,499 |
+| Forks | 2,850 |
+| Stars this week | 675 |
 
 ---
 
@@ -197,8 +197,21 @@ Local video editor for coding agents: 41 FFmpeg tools with a machine-readable co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,688 |
-| Forks | 1,086 |
-| Stars this week | 2,804 |
+| Stars | 14,017 |
+| Forks | 1,099 |
+| Stars this week | 2,577 |
+
+---
+
+## 16. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) 🆕
+
+Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,814 |
+| Forks | 4,322 |
+| Stars this week | 658 |
 
 ---

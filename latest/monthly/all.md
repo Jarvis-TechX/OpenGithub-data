@@ -1,9 +1,9 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-02T21:36:57Z
-**Total Repositories:** 19
-**New Entries:** 0
+**Snapshot Time:** 2026-12-04T01:01:41Z
+**Total Repositories:** 20
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 | Metric | Value |
 |--------|-------|
 | Language | CSS |
-| Stars | 65,153 |
-| Forks | 3,626 |
-| Stars this month | 20,003 |
+| Stars | 66,223 |
+| Forks | 3,689 |
+| Stars this month | 19,701 |
 
 ---
 
@@ -28,9 +28,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 81,620 |
-| Forks | 5,562 |
-| Stars this month | 25,473 |
+| Stars | 82,057 |
+| Forks | 5,591 |
+| Stars this month | 24,416 |
 
 ---
 
@@ -41,9 +41,9 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,038 |
-| Forks | 4,284 |
-| Stars this month | 19,783 |
+| Stars | 30,328 |
+| Forks | 4,335 |
+| Stars this month | 18,938 |
 
 ---
 
@@ -54,9 +54,9 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 87,283 |
-| Forks | 15,182 |
-| Stars this month | 49,700 |
+| Stars | 88,528 |
+| Forks | 15,333 |
+| Stars this month | 45,414 |
 
 ---
 
@@ -67,9 +67,9 @@ Public repository for Agent Skills
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 203,615 |
-| Forks | 23,840 |
-| Stars this month | 17,593 |
+| Stars | 204,042 |
+| Forks | 23,885 |
+| Stars this month | 17,590 |
 
 ---
 
@@ -80,9 +80,9 @@ Persistent Context Across Sessions for Every Agent – Captures everything your 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 121,378 |
-| Forks | 10,578 |
-| Stars this month | 13,258 |
+| Stars | 121,611 |
+| Forks | 10,595 |
+| Stars this month | 10,766 |
 
 ---
 
@@ -93,9 +93,9 @@ Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook f
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,299 |
-| Forks | 1,787 |
-| Stars this month | 6,655 |
+| Stars | 11,767 |
+| Forks | 1,829 |
+| Stars this month | 6,997 |
 
 ---
 
@@ -106,9 +106,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,198 |
-| Forks | 1,425 |
-| Stars this month | 6,273 |
+| Stars | 16,355 |
+| Forks | 1,379 |
+| Stars this month | 6,555 |
 
 ---
 
@@ -119,9 +119,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 92,917 |
-| Forks | 2,646 |
-| Stars this month | 39,629 |
+| Stars | 93,644 |
+| Forks | 2,667 |
+| Stars this month | 37,714 |
 
 ---
 
@@ -132,9 +132,9 @@ DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 65,160 |
-| Forks | 7,846 |
-| Stars this month | 11,735 |
+| Stars | 65,424 |
+| Forks | 7,870 |
+| Stars this month | 11,071 |
 
 ---
 
@@ -145,9 +145,9 @@ Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 44,861 |
-| Forks | 4,128 |
-| Stars this month | 17,257 |
+| Stars | 45,345 |
+| Forks | 4,173 |
+| Stars this month | 16,764 |
 
 ---
 
@@ -158,99 +158,112 @@ The design vocabulary for your coding agent. Steer with polish and bolder, revie
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 120,924 |
-| Forks | 7,286 |
-| Stars this month | 21,714 |
+| Stars | 121,575 |
+| Forks | 7,332 |
+| Stars this month | 20,719 |
 
 ---
 
-## 13. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
+## 13. [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) 🆕
+
+Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 11,364 |
+| Forks | 2,087 |
+| Stars this month | 4,073 |
+
+---
+
+## 14. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
 
 Hunt down social media accounts by username across social networks
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 120,395 |
-| Forks | 13,685 |
-| Stars this month | 24,973 |
+| Stars | 120,801 |
+| Forks | 13,718 |
+| Stars this month | 25,668 |
 
 ---
 
-## 14. [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
+## 15. [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
 
 Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 34,226 |
-| Forks | 4,168 |
-| Stars this month | 8,692 |
+| Stars | 34,503 |
+| Forks | 4,316 |
+| Stars this month | 8,402 |
 
 ---
 
-## 15. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+## 16. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
 A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,658 |
-| Forks | 1,855 |
-| Stars this month | 6,505 |
+| Stars | 16,132 |
+| Forks | 1,846 |
+| Stars this month | 7,398 |
 
 ---
 
-## 16. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+## 17. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
 Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 94,727 |
-| Forks | 8,893 |
-| Stars this month | 17,361 |
+| Stars | 95,375 |
+| Forks | 9,004 |
+| Stars this month | 17,495 |
 
 ---
 
-## 17. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+## 18. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 
 A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 33,036 |
-| Forks | 3,303 |
-| Stars this month | 25,825 |
+| Stars | 34,468 |
+| Forks | 3,370 |
+| Stars this month | 28,887 |
 
 ---
 
-## 18. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+## 19. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
 Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,688 |
-| Forks | 1,086 |
-| Stars this month | 9,066 |
+| Stars | 14,017 |
+| Forks | 1,099 |
+| Stars this month | 9,538 |
 
 ---
 
-## 19. [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
+## 20. [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 
 Browser automation CLI for AI agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 55,155 |
-| Forks | 3,844 |
-| Stars this month | 10,009 |
+| Stars | 55,343 |
+| Forks | 3,860 |
+| Stars this month | 10,103 |
 
 ---

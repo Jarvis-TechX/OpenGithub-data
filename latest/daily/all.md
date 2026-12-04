@@ -1,7 +1,7 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-02T21:36:03Z
+**Snapshot Time:** 2026-12-04T01:01:03Z
 **Total Repositories:** 16
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 33,036 |
-| Forks | 3,303 |
-| Stars today | 1,593 |
+| Stars | 34,468 |
+| Forks | 3,370 |
+| Stars today | 1,422 |
 
 ---
 
@@ -28,9 +28,9 @@ An agentic skills framework & software development methodology that works.
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 331,352 |
-| Forks | 29,653 |
-| Stars today | 975 |
+| Stars | 332,260 |
+| Forks | 29,728 |
+| Stars today | 904 |
 
 ---
 
@@ -41,9 +41,9 @@ An agentic skills framework & software development methodology that works.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 69,910 |
-| Forks | 6,558 |
-| Stars today | 578 |
+| Stars | 70,555 |
+| Forks | 6,615 |
+| Stars today | 585 |
 
 ---
 
@@ -54,9 +54,9 @@ An agentic skills framework & software development methodology that works.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 74,767 |
-| Forks | 9,910 |
-| Stars today | 557 |
+| Stars | 75,287 |
+| Forks | 9,973 |
+| Stars today | 513 |
 
 ---
 
@@ -67,9 +67,9 @@ Cursor plugin specification and official plugins
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,050 |
-| Forks | 2,505 |
-| Stars today | 232 |
+| Stars | 21,375 |
+| Forks | 2,531 |
+| Stars today | 290 |
 
 ---
 
@@ -80,9 +80,9 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 215,303 |
-| Forks | 11,480 |
-| Stars today | 842 |
+| Stars | 216,264 |
+| Forks | 11,538 |
+| Stars today | 966 |
 
 ---
 
@@ -93,9 +93,9 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,252 |
-| Forks | 8,691 |
-| Stars today | 130 |
+| Stars | 34,356 |
+| Forks | 8,695 |
+| Stars today | 119 |
 
 ---
 
@@ -106,9 +106,9 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,596 |
-| Forks | 4,040 |
-| Stars today | 157 |
+| Stars | 13,744 |
+| Forks | 4,051 |
+| Stars today | 126 |
 
 ---
 
@@ -119,22 +119,22 @@ Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 77,820 |
-| Forks | 5,423 |
-| Stars today | 807 |
+| Stars | 78,582 |
+| Forks | 5,463 |
+| Stars today | 759 |
 
 ---
 
 ## 10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 79,504 |
-| Forks | 7,250 |
-| Stars today | 691 |
+| Stars | 80,230 |
+| Forks | 7,391 |
+| Stars today | 689 |
 
 ---
 
@@ -145,9 +145,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,657 |
-| Forks | 1,855 |
-| Stars today | 399 |
+| Stars | 16,132 |
+| Forks | 1,846 |
+| Stars today | 490 |
 
 ---
 
@@ -158,9 +158,9 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 10,558 |
-| Forks | 876 |
-| Stars today | 395 |
+| Stars | 10,965 |
+| Forks | 890 |
+| Stars today | 402 |
 
 ---
 
@@ -171,9 +171,9 @@ The open-source agent for CI/CD reliability.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,564 |
-| Forks | 2,392 |
-| Stars today | 303 |
+| Stars | 18,030 |
+| Forks | 2,423 |
+| Stars today | 365 |
 
 ---
 
@@ -184,9 +184,9 @@ There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 81,703 |
-| Forks | 6,129 |
-| Stars today | 466 |
+| Stars | 82,152 |
+| Forks | 6,167 |
+| Stars today | 446 |
 
 ---
 
@@ -197,9 +197,9 @@ The only downloader you need. 下载器的集大成者。
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 23,462 |
-| Forks | 1,650 |
-| Stars today | 771 |
+| Stars | 24,273 |
+| Forks | 1,715 |
+| Stars today | 833 |
 
 ---
 
@@ -210,8 +210,8 @@ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MC
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 20,930 |
-| Forks | 2,930 |
-| Stars today | 793 |
+| Stars | 21,580 |
+| Forks | 2,988 |
+| Stars today | 694 |
 
 ---

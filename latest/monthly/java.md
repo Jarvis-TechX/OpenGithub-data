@@ -1,7 +1,7 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-02T21:37:19Z
+**Snapshot Time:** 2026-12-04T01:01:57Z
 **Total Repositories:** 19
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 78,933 |
-| Forks | 26,134 |
-| Stars this month | 1,219 |
+| Stars | 78,941 |
+| Forks | 26,132 |
+| Stars this month | 1,247 |
 
 ---
 
@@ -28,9 +28,9 @@ Light, fluffy, and always free - The AWS Local Emulator alternative
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 32,294 |
-| Forks | 3,608 |
-| Stars this month | 4,879 |
+| Stars | 32,316 |
+| Forks | 3,613 |
+| Stars this month | 3,915 |
 
 ---
 
@@ -41,9 +41,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,331 |
-| Forks | 461 |
-| Stars this month | 863 |
+| Stars | 5,363 |
+| Forks | 466 |
+| Stars this month | 875 |
 
 ---
 
@@ -54,9 +54,9 @@ All Algorithms implemented in Java
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,394 |
+| Stars | 67,422 |
 | Forks | 21,555 |
-| Stars this month | 753 |
+| Stars this month | 788 |
 
 ---
 
@@ -67,9 +67,9 @@ A tool for reverse engineering Android apk files
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 27,451 |
-| Forks | 4,285 |
-| Stars this month | 597 |
+| Stars | 27,464 |
+| Forks | 4,287 |
+| Stars this month | 541 |
 
 ---
 
@@ -81,8 +81,8 @@ Spring Framework
 |--------|-------|
 | Language | Java |
 | Stars | 60,346 |
-| Forks | 38,999 |
-| Stars this month | 123 |
+| Forks | 39,015 |
+| Stars this month | 124 |
 
 ---
 
@@ -93,9 +93,9 @@ Multi-engine Android VPN — Xray, WARP, Psiphon, Tor, Geph, OpenVPN, MASQUE/Amn
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 780 |
-| Forks | 140 |
-| Stars this month | 180 |
+| Stars | 781 |
+| Forks | 146 |
+| Stars this month | 161 |
 
 ---
 
@@ -106,9 +106,9 @@ Mac.apk: Run Android apps natively on Apple Silicon Macs
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,547 |
-| Forks | 204 |
-| Stars this month | 705 |
+| Stars | 4,560 |
+| Forks | 206 |
+| Stars this month | 654 |
 
 ---
 
@@ -119,9 +119,9 @@ Ghidra is a software reverse engineering (SRE) framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 101,971 |
-| Forks | 11,614 |
-| Stars this month | 5,442 |
+| Stars | 102,063 |
+| Forks | 11,630 |
+| Stars this month | 4,814 |
 
 ---
 
@@ -132,9 +132,9 @@ JDK main-line developmenthttps://openjdk.org/projects/jdk
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 23,602 |
-| Forks | 6,562 |
-| Stars this month | 157 |
+| Stars | 23,605 |
+| Forks | 6,561 |
+| Stars this month | 155 |
 
 ---
 
@@ -145,8 +145,8 @@ Dependency-Track is an intelligent Component Analysis platform that allows organ
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,567 |
-| Forks | 888 |
+| Stars | 4,575 |
+| Forks | 889 |
 | Stars this month | 180 |
 
 ---
@@ -158,9 +158,9 @@ LSPosed Framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 25,763 |
-| Forks | 3,591 |
-| Stars this month | 580 |
+| Stars | 25,778 |
+| Forks | 3,590 |
+| Stars this month | 567 |
 
 ---
 
@@ -171,9 +171,9 @@ Code on the Go is an IDE that lets you build Android apps on Android phones, wit
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 700 |
-| Forks | 155 |
-| Stars this month | 173 |
+| Stars | 704 |
+| Forks | 157 |
+| Stars this month | 164 |
 
 ---
 
@@ -184,9 +184,9 @@ Code on the Go is an IDE that lets you build Android apps on Android phones, wit
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,884 |
-| Forks | 517 |
-| Stars this month | 599 |
+| Stars | 3,899 |
+| Forks | 518 |
+| Stars this month | 562 |
 
 ---
 
@@ -197,9 +197,9 @@ A libre lightweight streaming front-end for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,081 |
-| Forks | 4,056 |
-| Stars this month | 786 |
+| Stars | 41,113 |
+| Forks | 4,060 |
+| Stars this month | 806 |
 
 ---
 
@@ -210,9 +210,9 @@ Open source GPS tracking platform - self-hosted or managed, 200+ device protocol
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,248 |
-| Forks | 3,525 |
-| Stars this month | 222 |
+| Stars | 8,267 |
+| Forks | 3,531 |
+| Stars this month | 229 |
 
 ---
 
@@ -223,9 +223,9 @@ Automated mass refactoring of source code.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,023 |
-| Forks | 615 |
-| Stars this month | 192 |
+| Stars | 4,025 |
+| Forks | 616 |
+| Stars this month | 144 |
 
 ---
 
@@ -236,9 +236,9 @@ Halo 是一款强大易用的开源建站工具，从个人博客、知识库，
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,465 |
-| Forks | 10,309 |
-| Stars this month | 462 |
+| Stars | 40,478 |
+| Forks | 10,308 |
+| Stars this month | 467 |
 
 ---
 
@@ -249,8 +249,8 @@ Dual pane Android file manager with focus on APKs
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 763 |
-| Forks | 103 |
-| Stars this month | 277 |
+| Stars | 772 |
+| Forks | 104 |
+| Stars this month | 281 |
 
 ---

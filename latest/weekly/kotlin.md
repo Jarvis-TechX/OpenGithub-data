@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-02T21:36:51Z
+**Snapshot Time:** 2026-12-04T01:01:36Z
 **Total Repositories:** 17
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 58,426 |
-| Forks | 8,872 |
-| Stars this week | 222 |
+| Stars | 58,486 |
+| Forks | 8,874 |
+| Stars this week | 237 |
 
 ---
 
@@ -28,9 +28,9 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,717 |
-| Forks | 675 |
-| Stars this week | 1,068 |
+| Stars | 8,822 |
+| Forks | 681 |
+| Stars this week | 968 |
 
 ---
 
@@ -41,22 +41,22 @@ YunX（云析）的官方 windows 桌面端
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,102 |
-| Forks | 331 |
-| Stars this week | 338 |
+| Stars | 2,177 |
+| Forks | 336 |
+| Stars this week | 375 |
 
 ---
 
-## 4. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) 🆕
+## 4. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
 
 Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,621 |
+| Stars | 2,807 |
 | Forks | 87 |
-| Stars this week | 1,190 |
+| Stars this week | 1,245 |
 
 ---
 
@@ -67,9 +67,9 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,163 |
-| Forks | 836 |
-| Stars this week | 301 |
+| Stars | 14,218 |
+| Forks | 840 |
+| Stars this week | 318 |
 
 ---
 
@@ -80,9 +80,9 @@ Uninstall any Android app without root (with power of Shizuku). Debloat your dev
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,027 |
-| Forks | 212 |
-| Stars this week | 257 |
+| Stars | 8,058 |
+| Forks | 214 |
+| Stars this week | 248 |
 
 ---
 
@@ -93,9 +93,9 @@ Uninstall any Android app without root (with power of Shizuku). Debloat your dev
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,463 |
-| Forks | 868 |
-| Stars this week | 215 |
+| Stars | 7,491 |
+| Forks | 872 |
+| Stars this week | 193 |
 
 ---
 
@@ -106,9 +106,9 @@ Disable / Hide / Suspend / Uninstall Android apps without root.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,591 |
-| Forks | 302 |
-| Stars this week | 123 |
+| Stars | 7,600 |
+| Forks | 304 |
+| Stars this week | 117 |
 
 ---
 
@@ -119,9 +119,9 @@ Kernel-based Android Root Solution & KPM
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,612 |
-| Forks | 1,474 |
-| Stars this week | 185 |
+| Stars | 7,638 |
+| Forks | 1,478 |
+| Stars this week | 157 |
 
 ---
 
@@ -132,9 +132,9 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,501 |
-| Forks | 166 |
-| Stars this week | 967 |
+| Stars | 3,683 |
+| Forks | 168 |
+| Stars this week | 1,101 |
 
 ---
 
@@ -145,9 +145,9 @@ Bitwarden mobile apps (Password Manager and Authenticator) for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,737 |
-| Forks | 1,193 |
-| Stars this week | 52 |
+| Stars | 9,742 |
+| Forks | 1,180 |
+| Stars this week | 50 |
 
 ---
 
@@ -158,9 +158,9 @@ A V2Ray client for Android, support Xray core and v2fly core
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 67,000 |
-| Forks | 8,821 |
-| Stars this week | 518 |
+| Stars | 67,069 |
+| Forks | 8,828 |
+| Stars this week | 525 |
 
 ---
 
@@ -171,9 +171,9 @@ Bringing Astrid Tasks back from the dead
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,835 |
-| Forks | 691 |
-| Stars this week | 29 |
+| Stars | 5,837 |
+| Forks | 692 |
+| Stars this week | 33 |
 
 ---
 
@@ -184,9 +184,9 @@ YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,888 |
-| Forks | 495 |
-| Stars this week | 813 |
+| Stars | 9,985 |
+| Forks | 500 |
+| Stars this week | 747 |
 
 ---
 
@@ -197,9 +197,9 @@ YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,449 |
-| Forks | 66 |
-| Stars this week | 82 |
+| Stars | 1,463 |
+| Forks | 68 |
+| Stars this week | 84 |
 
 ---
 
@@ -210,9 +210,9 @@ RikkaHub is an Android APP that supports for multiple LLM providers.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,357 |
-| Forks | 958 |
-| Stars this week | 170 |
+| Stars | 9,376 |
+| Forks | 960 |
+| Stars this week | 155 |
 
 ---
 
@@ -223,8 +223,8 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 25,554 |
-| Forks | 2,870 |
+| Stars | 25,573 |
+| Forks | 2,878 |
 | Stars this week | 103 |
 
 ---

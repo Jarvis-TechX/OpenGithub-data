@@ -1,7 +1,7 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-02T21:37:17Z
+**Snapshot Time:** 2026-12-04T01:01:56Z
 **Total Repositories:** 19
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Lin
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 50,083 |
-| Forks | 5,694 |
-| Stars this month | 12,514 |
+| Stars | 50,370 |
+| Forks | 5,733 |
+| Stars this month | 11,513 |
 
 ---
 
@@ -28,9 +28,9 @@ Godot Engine – Multi-platform 2D and 3D game engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 121,343 |
-| Forks | 27,758 |
-| Stars this month | 2,214 |
+| Stars | 121,416 |
+| Forks | 27,779 |
+| Stars this month | 2,205 |
 
 ---
 
@@ -41,9 +41,9 @@ Hyprland is an independent, highly customizable, dynamic tiling Wayland composit
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 40,887 |
-| Forks | 2,212 |
-| Stars this month | 1,777 |
+| Stars | 40,899 |
+| Forks | 2,213 |
+| Stars this month | 844 |
 
 ---
 
@@ -54,9 +54,9 @@ An MCP-based chatbot | 一个基于MCP的聊天机器人
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,126 |
-| Forks | 8,269 |
-| Stars this month | 1,759 |
+| Stars | 34,183 |
+| Forks | 8,282 |
+| Stars this month | 1,697 |
 
 ---
 
@@ -67,9 +67,9 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 6,691 |
-| Forks | 492 |
-| Stars this month | 5,732 |
+| Stars | 6,783 |
+| Forks | 497 |
+| Stars this month | 5,845 |
 
 ---
 
@@ -80,9 +80,9 @@ The Goose Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,009 |
-| Forks | 212 |
-| Stars this month | 1,360 |
+| Stars | 4,026 |
+| Forks | 213 |
+| Stars this month | 1,121 |
 
 ---
 
@@ -93,9 +93,9 @@ Build cross-platform desktop apps with JavaScript, HTML, and CSS
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 124,274 |
-| Forks | 17,933 |
-| Stars this month | 754 |
+| Stars | 124,290 |
+| Forks | 17,940 |
+| Stars this month | 748 |
 
 ---
 
@@ -106,9 +106,9 @@ Multi-Joint dynamics with Contact. A general purpose physics simulator.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,670 |
-| Forks | 2,253 |
-| Stars this month | 2,683 |
+| Stars | 18,701 |
+| Forks | 2,257 |
+| Stars this month | 2,700 |
 
 ---
 
@@ -119,9 +119,9 @@ The ultimate Geometry Dash modding framework
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,423 |
-| Forks | 668 |
-| Stars this month | 240 |
+| Stars | 3,431 |
+| Forks | 672 |
+| Stars this month | 220 |
 
 ---
 
@@ -132,9 +132,9 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,689 |
-| Forks | 1,088 |
-| Stars this month | 565 |
+| Stars | 12,723 |
+| Forks | 1,098 |
+| Stars this month | 571 |
 
 ---
 
@@ -145,9 +145,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 137,045 |
-| Forks | 26,411 |
-| Stars this month | 5,181 |
+| Stars | 137,170 |
+| Forks | 26,475 |
+| Stars this month | 5,192 |
 
 ---
 
@@ -158,9 +158,9 @@ A library for efficient similarity search and clustering of dense vectors.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,009 |
-| Forks | 4,694 |
-| Stars this month | 804 |
+| Stars | 42,027 |
+| Forks | 4,697 |
+| Stars this month | 814 |
 
 ---
 
@@ -171,9 +171,9 @@ OpenToonz - An open-source full-featured 2D animation creation software
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,427 |
-| Forks | 977 |
-| Stars this month | 541 |
+| Stars | 8,430 |
+| Forks | 981 |
+| Stars this month | 531 |
 
 ---
 
@@ -184,9 +184,9 @@ Snow Shot is free, open-source screenshot software and a screen recording tool f
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,031 |
-| Forks | 545 |
-| Stars this month | 1,464 |
+| Stars | 8,134 |
+| Forks | 552 |
+| Stars this month | 1,571 |
 
 ---
 
@@ -197,9 +197,9 @@ DLSS Multi Frame Generation Unlock and controls for any supported MFG title on R
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,164 |
-| Forks | 101 |
-| Stars this month | 1,346 |
+| Stars | 3,192 |
+| Forks | 103 |
+| Stars this month | 1,365 |
 
 ---
 
@@ -210,9 +210,9 @@ ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,231 |
-| Forks | 5,864 |
-| Stars this month | 229 |
+| Stars | 12,236 |
+| Forks | 5,869 |
+| Stars this month | 237 |
 
 ---
 
@@ -223,9 +223,9 @@ Official source code of FreeCAD, a free and opensource multiplatform 3D parametr
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 35,983 |
-| Forks | 6,508 |
-| Stars this month | 997 |
+| Stars | 36,030 |
+| Forks | 6,513 |
+| Stars this month | 992 |
 
 ---
 
@@ -236,9 +236,9 @@ G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,751 |
-| Forks | 3,614 |
-| Stars this month | 495 |
+| Stars | 16,761 |
+| Forks | 3,619 |
+| Stars this month | 481 |
 
 ---
 
@@ -249,8 +249,8 @@ KeePassXC is a cross-platform community-driven port of the Windows application �
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 30,333 |
-| Forks | 2,102 |
-| Stars this month | 710 |
+| Stars | 30,362 |
+| Forks | 2,106 |
+| Stars this month | 684 |
 
 ---

@@ -1,7 +1,7 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-02T21:36:21Z
+**Snapshot Time:** 2026-12-04T01:01:15Z
 **Total Repositories:** 13
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,596 |
-| Forks | 4,040 |
-| Stars today | 157 |
+| Stars | 13,744 |
+| Forks | 4,051 |
+| Stars today | 126 |
 
 ---
 
@@ -28,9 +28,9 @@ Tool for automatic PS5 executables porting to Linux and Windows
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 63,623 |
-| Forks | 6,214 |
-| Stars today | 126 |
+| Stars | 63,699 |
+| Forks | 6,217 |
+| Stars today | 86 |
 
 ---
 
@@ -41,9 +41,9 @@ Official inference framework for 1-bit LLMs
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,592 |
-| Forks | 4,027 |
-| Stars today | 14 |
+| Stars | 42,602 |
+| Forks | 4,028 |
+| Stars today | 12 |
 
 ---
 
@@ -54,9 +54,9 @@ Open-source simulator for autonomous driving research.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 14,751 |
-| Forks | 4,761 |
-| Stars today | 8 |
+| Stars | 14,761 |
+| Forks | 4,764 |
+| Stars today | 7 |
 
 ---
 
@@ -67,9 +67,9 @@ Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, r
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 825 |
+| Stars | 827 |
 | Forks | 103 |
-| Stars today | 5 |
+| Stars today | 1 |
 
 ---
 
@@ -80,9 +80,9 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,396 |
-| Forks | 1,957 |
-| Stars today | 32 |
+| Stars | 16,419 |
+| Forks | 1,967 |
+| Stars today | 22 |
 
 ---
 
@@ -93,9 +93,9 @@ Fast C++ logging library.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 29,889 |
-| Forks | 5,332 |
-| Stars today | 23 |
+| Stars | 29,900 |
+| Forks | 5,335 |
+| Stars today | 10 |
 
 ---
 
@@ -106,9 +106,9 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,150 |
-| Forks | 303 |
-| Stars today | 36 |
+| Stars | 3,176 |
+| Forks | 305 |
+| Stars today | 22 |
 
 ---
 
@@ -119,9 +119,9 @@ Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, B
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,749 |
-| Forks | 526 |
-| Stars today | 52 |
+| Stars | 1,804 |
+| Forks | 538 |
+| Stars today | 57 |
 
 ---
 
@@ -132,9 +132,9 @@ Mooncake is the serving platform for Kimi, a leading LLM service provided by Moo
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,184 |
-| Forks | 1,566 |
-| Stars today | 11 |
+| Stars | 7,190 |
+| Forks | 1,570 |
+| Stars today | 8 |
 
 ---
 
@@ -145,9 +145,9 @@ Production-grade client-side tracing, profiling, and analysis for complex softwa
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 6,884 |
-| Forks | 970 |
-| Stars today | 13 |
+| Stars | 6,890 |
+| Forks | 973 |
+| Stars today | 8 |
 
 ---
 
@@ -158,9 +158,9 @@ Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitiz
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 655 |
-| Forks | 65 |
-| Stars today | 4 |
+| Stars | 657 |
+| Forks | 67 |
+| Stars today | 1 |
 
 ---
 
@@ -171,8 +171,8 @@ JSON for Modern C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,066 |
-| Forks | 7,593 |
-| Stars today | 19 |
+| Stars | 51,089 |
+| Forks | 7,605 |
+| Stars today | 20 |
 
 ---

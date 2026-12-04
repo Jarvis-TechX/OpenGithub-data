@@ -1,7 +1,7 @@
 # GitHub Trending - Php
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-02T21:36:39Z
+**Snapshot Time:** 2026-12-04T01:01:28Z
 **Total Repositories:** 17
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ GLPI is a Free Asset and IT Management Software package, Data center management,
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,702 |
-| Forks | 1,943 |
-| Stars this week | 44 |
+| Stars | 6,708 |
+| Forks | 1,929 |
+| Stars this week | 40 |
 
 ---
 
@@ -28,9 +28,9 @@ Own the flow: one open-source AI platform for your knowledge, models and channel
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,439 |
-| Forks | 151 |
-| Stars this week | 207 |
+| Stars | 1,492 |
+| Forks | 156 |
+| Stars this week | 267 |
 
 ---
 
@@ -41,9 +41,9 @@ EspoCRM – Open Source CRM Application
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,695 |
-| Forks | 1,071 |
-| Stars this week | 27 |
+| Stars | 3,696 |
+| Forks | 1,070 |
+| Stars this week | 24 |
 
 ---
 
@@ -54,8 +54,8 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,316 |
-| Forks | 4,094 |
+| Stars | 15,326 |
+| Forks | 4,103 |
 | Stars this week | 64 |
 
 ---
@@ -67,9 +67,9 @@ mailcow: dockerized - 🐮 + 🐋 = 💕
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 13,908 |
-| Forks | 1,884 |
-| Stars this week | 39 |
+| Stars | 13,914 |
+| Forks | 1,887 |
+| Stars this week | 40 |
 
 ---
 
@@ -80,9 +80,9 @@ A PHP static analysis tool for finding errors and security vulnerabilities in PH
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,940 |
+| Stars | 5,941 |
 | Forks | 754 |
-| Stars this week | 4 |
+| Stars this week | 7 |
 
 ---
 
@@ -93,9 +93,9 @@ Free and Open Source ERP software
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 12,331 |
-| Forks | 643 |
-| Stars this week | 44 |
+| Stars | 12,336 |
+| Forks | 645 |
+| Stars this week | 41 |
 
 ---
 
@@ -106,9 +106,9 @@ Damn Vulnerable Web Application (DVWA)
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 14,118 |
+| Stars | 14,129 |
 | Forks | 5,302 |
-| Stars this week | 41 |
+| Stars this week | 36 |
 
 ---
 
@@ -119,9 +119,9 @@ Kimai is the #1 open-source time-tracking application. From freelancers to compa
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,198 |
-| Forks | 898 |
-| Stars this week | 15 |
+| Stars | 5,200 |
+| Forks | 900 |
+| Stars this week | 19 |
 
 ---
 
@@ -132,7 +132,7 @@ Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 24,248 |
+| Stars | 24,255 |
 | Forks | 1,712 |
 | Stars this week | 42 |
 
@@ -145,9 +145,9 @@ Firefly III: a personal finances manager
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 25,393 |
-| Forks | 2,424 |
-| Stars this week | 60 |
+| Stars | 25,399 |
+| Forks | 2,428 |
+| Stars this week | 62 |
 
 ---
 
@@ -158,9 +158,9 @@ SecLists is the security tester's companion. It's a collection of multiple types
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,103 |
+| Stars | 75,124 |
 | Forks | 25,207 |
-| Stars this week | 152 |
+| Stars this week | 163 |
 
 ---
 
@@ -171,9 +171,9 @@ SecLists is the security tester's companion. It's a collection of multiple types
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 37,708 |
-| Forks | 5,421 |
-| Stars this week | 94 |
+| Stars | 37,719 |
+| Forks | 5,434 |
+| Stars this week | 98 |
 
 ---
 
@@ -185,8 +185,8 @@ wallabag is a self hostable application for saving web pages: Save and classify 
 |--------|-------|
 | Language | PHP |
 | Stars | 13,085 |
-| Forks | 924 |
-| Stars this week | 18 |
+| Forks | 926 |
+| Stars this week | 24 |
 
 ---
 
@@ -197,9 +197,9 @@ An open-source framework for building polished, maintainable business software w
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 32,630 |
-| Forks | 4,265 |
-| Stars this week | 76 |
+| Stars | 32,638 |
+| Forks | 4,266 |
+| Stars this week | 70 |
 
 ---
 
@@ -210,9 +210,9 @@ Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 22,085 |
+| Stars | 22,088 |
 | Forks | 2,949 |
-| Stars this week | 33 |
+| Stars this week | 28 |
 
 ---
 
@@ -223,8 +223,8 @@ The most popular open source electronic health records and medical practice mana
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,647 |
-| Forks | 3,163 |
-| Stars this week | 22 |
+| Stars | 5,652 |
+| Forks | 3,164 |
+| Stars this week | 23 |
 
 ---
