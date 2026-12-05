@@ -1,178 +1,139 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-04T01:01:15Z
-**Total Repositories:** 13
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:17Z
+**Total Repositories:** 10
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+## 1. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) 🆕
 
-OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+Bitcoin Core integration/staging tree
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,744 |
-| Forks | 4,051 |
-| Stars today | 126 |
+| Stars | 91,122 |
+| Forks | 39,568 |
+| Stars today | 49 |
 
 ---
 
-## 2. [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)
+## 2. [google/googletest](https://github.com/google/googletest) 🆕
 
-Tool for automatic PS5 executables porting to Linux and Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 63,699 |
-| Forks | 6,217 |
-| Stars today | 86 |
-
----
-
-## 3. [microsoft/BitNet](https://github.com/microsoft/BitNet)
-
-Official inference framework for 1-bit LLMs
+GoogleTest - Google Testing and Mocking Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,602 |
-| Forks | 4,028 |
-| Stars today | 12 |
-
----
-
-## 4. [carla-simulator/carla](https://github.com/carla-simulator/carla)
-
-Open-source simulator for autonomous driving research.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 14,761 |
-| Forks | 4,764 |
-| Stars today | 7 |
-
----
-
-## 5. [intrinsic-ai/intrinsic-core](https://github.com/intrinsic-ai/intrinsic-core)
-
-Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 827 |
-| Forks | 103 |
-| Stars today | 1 |
-
----
-
-## 6. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
-
-Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,419 |
-| Forks | 1,967 |
-| Stars today | 22 |
-
----
-
-## 7. [gabime/spdlog](https://github.com/gabime/spdlog)
-
-Fast C++ logging library.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 29,900 |
-| Forks | 5,335 |
-| Stars today | 10 |
-
----
-
-## 8. [incoai/splash](https://github.com/incoai/splash)
-
-A local inference engine for Apple silicon, built around the model.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,176 |
-| Forks | 305 |
-| Stars today | 22 |
-
----
-
-## 9. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
-
-Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 1,804 |
-| Forks | 538 |
-| Stars today | 57 |
-
----
-
-## 10. [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)
-
-Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 7,190 |
-| Forks | 1,570 |
+| Stars | 39,825 |
+| Forks | 11,026 |
 | Stars today | 8 |
 
 ---
 
-## 11. [google/perfetto](https://github.com/google/perfetto)
-
-Production-grade client-side tracing, profiling, and analysis for complex software systems.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 6,890 |
-| Forks | 973 |
-| Stars today | 8 |
-
----
-
-## 12. [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5)
-
-Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 657 |
-| Forks | 67 |
-| Stars today | 1 |
-
----
-
-## 13. [nlohmann/json](https://github.com/nlohmann/json)
+## 3. [nlohmann/json](https://github.com/nlohmann/json)
 
 JSON for Modern C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,089 |
-| Forks | 7,605 |
-| Stars today | 20 |
+| Stars | 51,111 |
+| Forks | 7,612 |
+| Stars today | 23 |
+
+---
+
+## 4. [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) 🆕
+
+Protocol Buffers - Google's data interchange format
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 72,213 |
+| Forks | 16,382 |
+| Stars today | 5 |
+
+---
+
+## 5. [cloudflare/workerd](https://github.com/cloudflare/workerd) 🆕
+
+The JavaScript / Wasm runtime that powers Cloudflare Workers
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 9,569 |
+| Forks | 859 |
+| Stars today | 147 |
+
+---
+
+## 6. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) 🆕
+
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 11,731 |
+| Forks | 1,297 |
+| Stars today | 272 |
+
+---
+
+## 7. [carla-simulator/carla](https://github.com/carla-simulator/carla)
+
+Open-source simulator for autonomous driving research.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 14,769 |
+| Forks | 4,765 |
+| Stars today | 9 |
+
+---
+
+## 8. [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio) 🆕
+
+Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 4,085 |
+| Forks | 537 |
+| Stars today | 5 |
+
+---
+
+## 9. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) 🆕
+
+Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 8,233 |
+| Forks | 562 |
+| Stars today | 83 |
+
+---
+
+## 10. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
+
+DuckDB is a high-performance analytical database system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 43,751 |
+| Forks | 4,256 |
+| Stars today | 72 |
 
 ---

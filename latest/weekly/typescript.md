@@ -1,256 +1,269 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-04T01:01:25Z
-**Total Repositories:** 19
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:24Z
+**Total Repositories:** 20
+**New Entries:** 17
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
-
-The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 16,355 |
-| Forks | 1,379 |
-| Stars this week | 1,153 |
-
----
-
-## 2. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+## 1. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
 A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,132 |
-| Forks | 1,846 |
-| Stars this week | 2,852 |
+| Stars | 16,559 |
+| Forks | 1,908 |
+| Stars this week | 2,963 |
 
 ---
 
-## 3. [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+## 2. [stablyai/orca](https://github.com/stablyai/orca) 🆕
 
-Keep your coding agent up to date with the latest web best practices
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 12,512 |
-| Forks | 757 |
-| Stars this week | 1,319 |
+| Stars | 157,008 |
+| Forks | 10,097 |
+| Stars this week | 14,211 |
 
 ---
 
-## 4. [n8n-io/nod](https://github.com/n8n-io/nod)
+## 3. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) 🆕
+
+There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 82,433 |
+| Forks | 6,229 |
+| Stars this week | 3,257 |
+
+---
+
+## 4. [yc-software/qm](https://github.com/yc-software/qm) 🆕
+
+Multiplayer agent harness for teams
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 16,302 |
+| Forks | 2,021 |
+| Stars this week | 440 |
+
+---
+
+## 5. [cursor/plugins](https://github.com/cursor/plugins) 🆕
+
+Cursor plugin specification and official plugins
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 21,736 |
+| Forks | 2,669 |
+| Stars this week | 1,667 |
+
+---
+
+## 6. [n8n-io/nod](https://github.com/n8n-io/nod)
 
 Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,568 |
-| Forks | 942 |
-| Stars this week | 2,652 |
+| Stars | 6,810 |
+| Forks | 981 |
+| Stars this week | 2,552 |
 
 ---
 
-## 5. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+## 7. [thesysdev/openui](https://github.com/thesysdev/openui) 🆕
 
-Chrome DevTools for coding agents
+The Open Standard for Generative UI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 60,375 |
-| Forks | 4,856 |
-| Stars this week | 933 |
+| Stars | 17,465 |
+| Forks | 1,232 |
+| Stars this week | 1,386 |
 
 ---
 
-## 6. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
-
-AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 22,575 |
-| Forks | 2,051 |
-| Stars this week | 753 |
-
----
-
-## 7. [meta/astryx](https://github.com/meta/astryx)
-
-An open source design system that's fully customizable and agent ready
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 34,741 |
-| Forks | 2,703 |
-| Stars this week | 1,409 |
-
----
-
-## 8. [dream-num/univer](https://github.com/dream-num/univer)
-
-Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 32,499 |
-| Forks | 2,850 |
-| Stars this week | 675 |
-
----
-
-## 9. [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
-
-Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 19,284 |
-| Forks | 1,536 |
-| Stars this week | 549 |
-
----
-
-## 10. [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
-
-An open-source AI coding agent that lives in your terminal.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 31,104 |
-| Forks | 3,601 |
-| Stars this week | 180 |
-
----
-
-## 11. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
-
-Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 3,619 |
-| Forks | 467 |
-| Stars this week | 536 |
-
----
-
-## 12. [openai/codex-security](https://github.com/openai/codex-security)
-
-OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm:https://www.npmjs.com/package/@openai/codex-security
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 14,563 |
-| Forks | 1,169 |
-| Stars this week | 173 |
-
----
-
-## 13. [hieunc229/mailflare](https://github.com/hieunc229/mailflare)
+## 8. [hieunc229/mailflare](https://github.com/hieunc229/mailflare)
 
 Email and Workspace, open-source for Professionals and Teams
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,610 |
-| Forks | 1,560 |
-| Stars this week | 841 |
+| Stars | 8,704 |
+| Forks | 1,581 |
+| Stars this week | 911 |
 
 ---
 
-## 14. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+## 9. [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) 🆕
 
-Open-source Grok Bot alternative with a virtual machine that bots can use
+⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,328 |
-| Forks | 4,335 |
-| Stars this week | 2,292 |
+| Stars | 20,759 |
+| Forks | 2,597 |
+| Stars this week | 638 |
 
 ---
 
-## 15. [Viren070/AIOStreams](https://github.com/Viren070/AIOStreams)
+## 10. [trpc/trpc](https://github.com/trpc/trpc) 🆕
 
-AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen.
+🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,416 |
-| Forks | 992 |
-| Stars this week | 75 |
+| Stars | 41,027 |
+| Forks | 1,768 |
+| Stars this week | 172 |
 
 ---
 
-## 16. [lobehub/lobehub](https://github.com/lobehub/lobehub)
+## 11. [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) 🆕
 
-🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 86,410 |
-| Forks | 16,394 |
-| Stars this week | 284 |
+| Stars | 5,369 |
+| Forks | 617 |
+| Stars this week | 1,483 |
 
 ---
 
-## 17. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+## 12. [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) 🆕
 
-The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
+Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,625 |
-| Forks | 1,854 |
-| Stars this week | 1,045 |
+| Stars | 6,492 |
+| Forks | 564 |
+| Stars this week | 477 |
 
 ---
 
-## 18. [google-labs-code/design.md](https://github.com/google-labs-code/design.md)
+## 13. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) 🆕
 
-A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 29,408 |
-| Forks | 2,385 |
-| Stars this week | 245 |
+| Stars | 216,935 |
+| Forks | 11,631 |
+| Stars this week | 5,570 |
 
 ---
 
-## 19. [tobi/qmd](https://github.com/tobi/qmd)
+## 14. [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) 🆕
 
-mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
+A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 31,828 |
-| Forks | 2,012 |
-| Stars this week | 213 |
+| Stars | 11,280 |
+| Forks | 905 |
+| Stars this week | 257 |
+
+---
+
+## 15. [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) 🆕
+
+A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 9,218 |
+| Forks | 1,054 |
+| Stars this week | 323 |
+
+---
+
+## 16. [motiondivision/motion](https://github.com/motiondivision/motion) 🆕
+
+A modern animation library for React and JavaScript
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 36,097 |
+| Forks | 1,678 |
+| Stars this week | 465 |
+
+---
+
+## 17. [lucide-icons/lucide](https://github.com/lucide-icons/lucide) 🆕
+
+Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 26,291 |
+| Forks | 1,764 |
+| Stars this week | 259 |
+
+---
+
+## 18. [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) 🆕
+
+Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 2,718 |
+| Forks | 243 |
+| Stars this week | 598 |
+
+---
+
+## 19. [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) 🆕
+
+Build your personal knowledge base with Trilium Notes
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 39,284 |
+| Forks | 2,664 |
+| Stars this week | 206 |
+
+---
+
+## 20. [cypress-io/cypress](https://github.com/cypress-io/cypress) 🆕
+
+Fast, easy and reliable testing for anything that runs in a browser.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 51,076 |
+| Forks | 3,602 |
+| Stars this week | 51 |
 
 ---

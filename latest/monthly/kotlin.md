@@ -1,278 +1,204 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-04T01:01:59Z
-**Total Repositories:** 21
-**New Entries:** 0
-**Quality Score:** 96.19/100
+**Snapshot Time:** 2026-12-05T07:36:51Z
+**Total Repositories:** 15
+**New Entries:** 7
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [android/skills](https://github.com/android/skills)
+## 1. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) 🆕
+
+A modern, cool, sleek music player. made with <3
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 10,852 |
-| Forks | 719 |
-| Stars this month | 599 |
+| Stars | 3,936 |
+| Forks | 177 |
+| Stars this month | 3,186 |
 
 ---
 
-## 2. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)
-
-BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 7,889 |
-| Forks | 939 |
-| Stars this month | 2,509 |
-
----
-
-## 3. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
-
-A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,792 |
-| Forks | 89 |
-| Stars this month | 1,419 |
-
----
-
-## 4. [tiann/KernelSU](https://github.com/tiann/KernelSU)
-
-A Kernel based root solution for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 21,355 |
-| Forks | 5,387 |
-| Stars this month | 1,410 |
-
----
-
-## 5. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
-
-Kernel-based Android Root Solution & KPM
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 7,638 |
-| Forks | 1,478 |
-| Stars this month | 847 |
-
----
-
-## 6. [CYQawa/YunX](https://github.com/CYQawa/YunX)
-
-YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 9,985 |
-| Forks | 500 |
-| Stars this month | 3,704 |
-
----
-
-## 7. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
-
-A cross-platform music app using YouTube Music for backend
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 14,218 |
-| Forks | 840 |
-| Stars this month | 1,609 |
-
----
-
-## 8. [Mangi-11/Eta](https://github.com/Mangi-11/Eta)
-
-System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,345 |
-| Forks | 401 |
-| Stars this month | 792 |
-
----
-
-## 9. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
-
-安卓 TV 红果短剧客户端
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,177 |
-| Forks | 336 |
-| Stars this month | 1,353 |
-
----
-
-## 10. [gkd-kit/gkd](https://github.com/gkd-kit/gkd)
-
-基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 45,814 |
-| Forks | 2,174 |
-| Stars this month | 2,016 |
-
----
-
-## 11. [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure)
-
-Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,118 |
-| Forks | 140 |
-| Stars this month | 400 |
-
----
-
-## 12. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
-
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 35,464 |
-| Forks | 3,865 |
-| Stars this month | 2,902 |
-
----
-
-## 13. [damontecres/Wholphin](https://github.com/damontecres/Wholphin)
-
-An OSS Android TV client for Jellyfin
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,441 |
-| Forks | 273 |
-| Stars this month | 229 |
-
----
-
-## 14. [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android)
-
-Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,927 |
-| Forks | 188 |
-| Stars this month | 339 |
-
----
-
-## 15. [Davidona/StreamVault-IPTV](https://github.com/Davidona/StreamVault-IPTV)
-
-StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,124 |
-| Forks | 178 |
-| Stars this month | 153 |
-
----
-
-## 16. [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop)
+## 2. [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop)
 
 YunX（云析）的官方 windows 桌面端
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,822 |
-| Forks | 681 |
-| Stars this month | 5,950 |
+| Stars | 8,920 |
+| Forks | 689 |
+| Stars this month | 5,930 |
 
 ---
 
-## 17. [kuafuai/andee](https://github.com/kuafuai/andee)
+## 3. [CYQawa/YunX](https://github.com/CYQawa/YunX)
 
-Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。
+YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,267 |
-| Forks | 296 |
-| Stars this month | 3,553 |
+| Stars | 10,076 |
+| Forks | 503 |
+| Stars this month | 3,720 |
 
 ---
 
-## 18. [LSPosed/LSPrivilege](https://github.com/LSPosed/LSPrivilege)
+## 4. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) 🆕
+
+Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,431 |
-| Forks | 799 |
-| Stars this month | 934 |
+| Stars | 3,004 |
+| Forks | 89 |
+| Stars this month | 3,621 |
 
 ---
 
-## 19. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
+## 5. [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) 🆕
 
-Headunit App for displaying Android Auto and Apple CarPlay
+翻墙-科学上网
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,614 |
-| Forks | 372 |
-| Stars this month | 459 |
+| Stars | 58,528 |
+| Forks | 8,877 |
+| Stars this month | 2,325 |
 
 ---
 
-## 20. [HapeLee/legado-with-MD3](https://github.com/HapeLee/legado-with-MD3)
+## 6. [Yigder/Prism](https://github.com/Yigder/Prism) 🆕
 
-使用 Material Design 3 全新设计的阅读 3.0
+Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,491 |
-| Forks | 872 |
-| Stars this month | 715 |
+| Stars | 806 |
+| Forks | 61 |
+| Stars this month | 472 |
 
 ---
 
-## 21. [aistra0528/Hail](https://github.com/aistra0528/Hail)
+## 7. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) 🆕
+
+Android GUI proxy utility (Empowered by sing-box)
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,192 |
+| Forks | 82 |
+| Stars this month | 499 |
+
+---
+
+## 8. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+
+Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 35,568 |
+| Forks | 3,877 |
+| Stars this month | 2,918 |
+
+---
+
+## 9. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
+
+A cross-platform music app using YouTube Music for backend
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 14,281 |
+| Forks | 843 |
+| Stars this month | 1,616 |
+
+---
+
+## 10. [tiann/KernelSU](https://github.com/tiann/KernelSU)
+
+A Kernel based root solution for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 21,409 |
+| Forks | 5,404 |
+| Stars this month | 1,391 |
+
+---
+
+## 11. [JingMatrix/Vector](https://github.com/JingMatrix/Vector) 🆕
+
+Modern Xposed Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 13,459 |
+| Forks | 931 |
+| Stars this month | 515 |
+
+---
+
+## 12. [Mangi-11/Eta](https://github.com/Mangi-11/Eta)
+
+System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,371 |
+| Forks | 406 |
+| Stars this month | 783 |
+
+---
+
+## 13. [aistra0528/Hail](https://github.com/aistra0528/Hail)
 
 Disable / Hide / Suspend / Uninstall Android apps without root.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,600 |
-| Forks | 304 |
-| Stars this month | 539 |
+| Stars | 7,619 |
+| Forks | 307 |
+| Stars this month | 545 |
+
+---
+
+## 14. [gkd-kit/gkd](https://github.com/gkd-kit/gkd)
+
+基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 45,867 |
+| Forks | 2,176 |
+| Stars this month | 1,995 |
+
+---
+
+## 15. [sorsama/deepseek-harness-mobile](https://github.com/sorsama/deepseek-harness-mobile) 🆕
+
+Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 389 |
+| Forks | 68 |
+| Stars this month | 137 |
 
 ---

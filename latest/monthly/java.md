@@ -1,256 +1,269 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-04T01:01:57Z
-**Total Repositories:** 19
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:50Z
+**Total Repositories:** 20
+**New Entries:** 13
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
+## 1. [keycloak/keycloak](https://github.com/keycloak/keycloak) 🆕
 
-Free and Open Source, Distributed, RESTful Search Engine
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 78,941 |
-| Forks | 26,132 |
-| Stars this month | 1,247 |
-
----
-
-## 2. [floci-io/floci](https://github.com/floci-io/floci)
-
-Light, fluffy, and always free - The AWS Local Emulator alternative
+Open Source Identity and Access Management For Modern Applications and Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 32,316 |
-| Forks | 3,613 |
-| Stars this month | 3,915 |
+| Stars | 38,232 |
+| Forks | 9,293 |
+| Stars this month | 580 |
 
 ---
 
-## 3. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+## 2. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
 
 Morphe Patches
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,363 |
-| Forks | 466 |
-| Stars this month | 875 |
+| Stars | 5,413 |
+| Forks | 473 |
+| Stars this month | 882 |
 
 ---
 
-## 4. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
+## 3. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
 
-All Algorithms implemented in Java
+Free and Open Source, Distributed, RESTful Search Engine
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,422 |
-| Forks | 21,555 |
-| Stars this month | 788 |
+| Stars | 78,951 |
+| Forks | 26,131 |
+| Stars this month | 1,240 |
 
 ---
 
-## 5. [iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool)
+## 4. [apache/kafka](https://github.com/apache/kafka) 🆕
 
-A tool for reverse engineering Android apk files
+Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 27,464 |
-| Forks | 4,287 |
-| Stars this month | 541 |
+| Stars | 34,409 |
+| Forks | 16,694 |
+| Stars this month | 422 |
 
 ---
 
-## 6. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 5. [termux/termux-app](https://github.com/termux/termux-app) 🆕
 
-Spring Framework
+Termux - a terminal emulator application for Android OS extendible by variety of packages.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,346 |
-| Forks | 39,015 |
-| Stars this month | 124 |
+| Stars | 66,341 |
+| Forks | 8,599 |
+| Stars this month | 2,416 |
 
 ---
 
-## 7. [mlmvpn/mlmvpn_android](https://github.com/mlmvpn/mlmvpn_android)
+## 6. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) 🆕
 
-Multi-engine Android VPN — Xray, WARP, Psiphon, Tor, Geph, OpenVPN, MASQUE/AmneziaWG, and the MLM Adaptive Engine that routes each app by its own best path; Cloudflare panels, Config Studio, game booster. Kotlin + Jetpack Compose. | اپلیکیشن VPN چندموتورهٔ اندروید با موتور تطبیقی
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 781 |
-| Forks | 146 |
-| Stars this month | 161 |
-
----
-
-## 8. [kksimp/Mac.apk](https://github.com/kksimp/Mac.apk)
-
-Mac.apk: Run Android apps natively on Apple Silicon Macs
+The main repository of Telegram X — official alternative Telegram client for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,560 |
-| Forks | 206 |
-| Stars this month | 654 |
-
----
-
-## 9. [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
-
-Ghidra is a software reverse engineering (SRE) framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 102,063 |
-| Forks | 11,630 |
-| Stars this month | 4,814 |
-
----
-
-## 10. [openjdk/jdk](https://github.com/openjdk/jdk)
-
-JDK main-line developmenthttps://openjdk.org/projects/jdk
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 23,605 |
-| Forks | 6,561 |
-| Stars this month | 155 |
-
----
-
-## 11. [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track)
-
-Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 4,575 |
-| Forks | 889 |
-| Stars this month | 180 |
-
----
-
-## 12. [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
-
-LSPosed Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,778 |
-| Forks | 3,590 |
-| Stars this month | 567 |
-
----
-
-## 13. [appdevforall/CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo)
-
-Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 704 |
-| Forks | 157 |
+| Stars | 6,298 |
+| Forks | 1,237 |
 | Stars this month | 164 |
 
 ---
 
-## 14. [MewX/light-novel-library_Wenku8_Android](https://github.com/MewX/light-novel-library_Wenku8_Android)
-
-轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,899 |
-| Forks | 518 |
-| Stars this month | 562 |
-
----
-
-## 15. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
+## 7. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
 
 A libre lightweight streaming front-end for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,113 |
+| Stars | 41,139 |
+| Forks | 4,067 |
+| Stars this month | 823 |
+
+---
+
+## 8. [appdevforall/CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo)
+
+Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 709 |
+| Forks | 159 |
+| Stars this month | 161 |
+
+---
+
+## 9. [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
+
+LSPosed Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 25,795 |
+| Forks | 3,594 |
+| Stars this month | 574 |
+
+---
+
+## 10. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
+
+All Algorithms implemented in Java
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 67,436 |
+| Forks | 21,560 |
+| Stars this month | 788 |
+
+---
+
+## 11. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) 🆕
+
+Telegram for Android source
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 30,533 |
+| Forks | 10,906 |
+| Stars this month | 384 |
+
+---
+
+## 12. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+
+Spring Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 60,344 |
+| Forks | 39,018 |
+| Stars this month | 126 |
+
+---
+
+## 13. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) 🆕
+
+No clever tagline needed.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 14,087 |
+| Forks | 1,871 |
+| Stars this month | 297 |
+
+---
+
+## 14. [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro) 🆕
+
+Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,903 |
+| Forks | 776 |
+| Stars this month | 79 |
+
+---
+
+## 15. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube) 🆕
+
+SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,143 |
+| Forks | 75 |
+| Stars this month | 469 |
+
+---
+
+## 16. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram) 🆕
+
+Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,489 |
+| Forks | 99 |
+| Stars this month | 324 |
+
+---
+
+## 17. [termux/termux-api](https://github.com/termux/termux-api) 🆕
+
+Termux add-on app which exposes device functionality as API to command line programs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,777 |
+| Forks | 1,040 |
+| Stars this month | 198 |
+
+---
+
+## 18. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 🆕
+
+HyperOS enhancement module - Make HyperOS Great Again!
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,886 |
+| Forks | 491 |
+| Stars this month | 256 |
+
+---
+
+## 19. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) 🆕
+
+🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 521 |
+| Forks | 31 |
+| Stars this month | 233 |
+
+---
+
+## 20. [apache/cassandra](https://github.com/apache/cassandra) 🆕
+
+Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 10,181 |
 | Forks | 4,060 |
-| Stars this month | 806 |
-
----
-
-## 16. [traccar/traccar](https://github.com/traccar/traccar)
-
-Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 8,267 |
-| Forks | 3,531 |
-| Stars this month | 229 |
-
----
-
-## 17. [openrewrite/rewrite](https://github.com/openrewrite/rewrite)
-
-Automated mass refactoring of source code.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 4,025 |
-| Forks | 616 |
-| Stars this month | 144 |
-
----
-
-## 18. [halo-dev/halo](https://github.com/halo-dev/halo)
-
-Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 40,478 |
-| Forks | 10,308 |
-| Stars this month | 467 |
-
----
-
-## 19. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
-
-Dual pane Android file manager with focus on APKs
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 772 |
-| Forks | 104 |
-| Stars this month | 281 |
+| Stars this month | 73 |
 
 ---

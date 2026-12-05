@@ -1,243 +1,230 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-04T01:01:08Z
-**Total Repositories:** 18
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:09Z
+**Total Repositories:** 17
+**New Entries:** 15
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [cursor/plugins](https://github.com/cursor/plugins)
+## 1. [thesysdev/openui](https://github.com/thesysdev/openui) 🆕
+
+The Open Standard for Generative UI
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 17,465 |
+| Forks | 1,232 |
+| Stars today | 231 |
+
+---
+
+## 2. [Infisical/infisical](https://github.com/Infisical/infisical) 🆕
+
+Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 31,504 |
+| Forks | 2,616 |
+| Stars today | 66 |
+
+---
+
+## 3. [cursor/plugins](https://github.com/cursor/plugins)
 
 Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,375 |
-| Forks | 2,531 |
-| Stars today | 290 |
+| Stars | 21,736 |
+| Forks | 2,669 |
+| Stars today | 279 |
 
 ---
 
-## 2. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+## 4. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) 🆕
 
-Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+Chrome DevTools for coding agents
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 216,264 |
-| Forks | 11,538 |
-| Stars today | 966 |
+| Stars | 60,710 |
+| Forks | 4,947 |
+| Stars today | 158 |
 
 ---
 
-## 3. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+## 5. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) 🆕
 
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+TradingAgents: Towards Agentic Finance Research
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,132 |
-| Forks | 1,846 |
-| Stars today | 490 |
+| Stars | 125,310 |
+| Forks | 23,963 |
+| Stars today | 215 |
 
 ---
 
-## 4. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
+## 6. [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) 🆕
 
-There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 82,152 |
-| Forks | 6,167 |
-| Stars today | 446 |
+| Stars | 39,137 |
+| Forks | 4,883 |
+| Stars today | 19 |
 
 ---
 
-## 5. [bendlang/bend](https://github.com/bendlang/bend)
+## 7. [stablyai/orca](https://github.com/stablyai/orca) 🆕
 
-Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSLhttps://bend-lang.com/install.sh| sh
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,166 |
-| Forks | 845 |
-| Stars today | 25 |
+| Stars | 157,008 |
+| Forks | 10,097 |
+| Stars today | 2,327 |
 
 ---
 
-## 6. [appwrite/appwrite](https://github.com/appwrite/appwrite)
+## 8. [meta/astryx](https://github.com/meta/astryx) 🆕
 
-The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+An open source design system that's fully customizable and agent ready
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 58,816 |
-| Forks | 5,924 |
-| Stars today | 59 |
+| Stars | 34,961 |
+| Forks | 2,730 |
+| Stars today | 243 |
 
 ---
 
-## 7. [mastra-ai/mastra](https://github.com/mastra-ai/mastra)
+## 9. [margelo/nitro-ui](https://github.com/margelo/nitro-ui) 🆕
 
-Mastra is the modern TypeScript framework for AI-powered applications and agents.
+Build native iOS and Android apps with React and TypeScript.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,000 |
-| Forks | 3,173 |
-| Stars today | 27 |
+| Stars | 1,620 |
+| Forks | 57 |
+| Stars today | 88 |
 
 ---
 
-## 8. [tianma-if/edgeever](https://github.com/tianma-if/edgeever)
+## 10. [e2e-inc/e2e](https://github.com/e2e-inc/e2e) 🆕
 
-AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.
+Next generation e2e testing framework for web and mobile apps.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,935 |
-| Forks | 2,024 |
-| Stars today | 27 |
+| Stars | 14,779 |
+| Forks | 833 |
+| Stars today | 73 |
 
 ---
 
-## 9. [twentyhq/twenty](https://github.com/twentyhq/twenty)
+## 11. [likec4/likec4](https://github.com/likec4/likec4) 🆕
 
-The open alternative to Salesforce, designed for AI.
+Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 61,865 |
-| Forks | 10,286 |
-| Stars today | 50 |
+| Stars | 6,446 |
+| Forks | 470 |
+| Stars today | 100 |
 
 ---
 
-## 10. [hieunc229/mailflare](https://github.com/hieunc229/mailflare)
+## 12. [flyhero/antumi](https://github.com/flyhero/antumi) 🆕
+
+多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 912 |
+| Forks | 126 |
+| Stars today | 151 |
+
+---
+
+## 13. [hieunc229/mailflare](https://github.com/hieunc229/mailflare)
 
 Email and Workspace, open-source for Professionals and Teams
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,610 |
-| Forks | 1,560 |
-| Stars today | 176 |
+| Stars | 8,704 |
+| Forks | 1,581 |
+| Stars today | 105 |
 
 ---
 
-## 11. [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
+## 14. [Hao0321/Editkin](https://github.com/Hao0321/Editkin) 🆕
 
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 79,506 |
-| Forks | 5,317 |
-| Stars today | 83 |
+| Stars | 794 |
+| Forks | 100 |
+| Stars today | 133 |
 
 ---
 
-## 12. [visgl/deck.gl](https://github.com/visgl/deck.gl)
+## 15. [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) 🆕
 
-WebGL2 powered visualization framework
+🤺 Rapier physics in React
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,861 |
-| Forks | 2,315 |
-| Stars today | 5 |
+| Stars | 2,022 |
+| Forks | 164 |
+| Stars today | 74 |
 
 ---
 
-## 13. [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
+## 16. [deepcoldy/botmux](https://github.com/deepcoldy/botmux) 🆕
 
-Spec-driven development (SDD) for AI coding assistants.
+Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-streaming CLI session
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 76,363 |
-| Forks | 5,248 |
-| Stars today | 81 |
+| Stars | 2,315 |
+| Forks | 543 |
+| Stars today | 20 |
 
 ---
 
-## 14. [solidjs/solid](https://github.com/solidjs/solid)
+## 17. [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) 🆕
 
-A declarative, efficient, and flexible JavaScript library for building user interfaces.
+The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 37,084 |
-| Forks | 1,234 |
-| Stars today | 18 |
-
----
-
-## 15. [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc)
-
-Open-source document signature platform. Not affiliated with DocuSign.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 4,005 |
-| Forks | 884 |
-| Stars today | 44 |
-
----
-
-## 16. [croffasia/itsaplan](https://github.com/croffasia/itsaplan)
-
-⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 2,861 |
-| Forks | 384 |
-| Stars today | 23 |
-
----
-
-## 17. [anomalyco/opencode](https://github.com/anomalyco/opencode)
-
-The open source coding agent.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 230,886 |
-| Forks | 31,542 |
-| Stars today | 251 |
-
----
-
-## 18. [earendil-works/pi](https://github.com/earendil-works/pi)
-
-AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 125,478 |
-| Forks | 16,249 |
-| Stars today | 215 |
+| Stars | 5,369 |
+| Forks | 617 |
+| Stars today | 266 |
 
 ---

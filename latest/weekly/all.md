@@ -1,217 +1,188 @@
 # GitHub Trending - All
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-04T01:01:21Z
-**Total Repositories:** 16
-**New Entries:** 1
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-05T07:36:21Z
+**Total Repositories:** 14
+**New Entries:** 12
+**Quality Score:** 95.00/100
 
 ---
 
-## 1. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
-
-The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+## 1. [anthropics/formal-math](https://github.com/anthropics/formal-math) 🆕
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 16,355 |
-| Forks | 1,379 |
-| Stars this week | 1,153 |
+| Language | Lean |
+| Stars | 1,960 |
+| Forks | 254 |
+| Stars this week | 761 |
 
 ---
 
-## 2. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+## 2. [p-e-w/heretic](https://github.com/p-e-w/heretic) 🆕
 
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 16,132 |
-| Forks | 1,846 |
-| Stars this week | 2,852 |
+| Language | Python |
+| Stars | 45,564 |
+| Forks | 8,638 |
+| Stars this week | 2,050 |
 
 ---
 
-## 3. [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+## 3. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🆕
 
-Keep your coding agent up to date with the latest web best practices
+A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 12,512 |
-| Forks | 757 |
-| Stars this week | 1,319 |
+| Language | Python |
+| Stars | 35,428 |
+| Forks | 3,503 |
+| Stars this week | 9,864 |
 
 ---
 
-## 4. [n8n-io/nod](https://github.com/n8n-io/nod)
+## 4. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) 🆕
 
-Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 6,568 |
-| Forks | 942 |
-| Stars this week | 2,652 |
+| Language | Python |
+| Stars | 22,177 |
+| Forks | 3,080 |
+| Stars this week | 4,676 |
 
 ---
 
-## 5. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 58,058 |
-| Forks | 4,616 |
-| Stars this week | 1,511 |
-
----
-
-## 6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+## 5. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
 The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 80,230 |
-| Forks | 7,391 |
-| Stars this week | 4,623 |
+| Stars | 80,796 |
+| Forks | 7,505 |
+| Stars this week | 4,550 |
 
 ---
 
-## 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+## 6. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) 🆕
 
-Chrome DevTools for coding agents
+A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 60,375 |
-| Forks | 4,856 |
-| Stars this week | 933 |
+| Stars | 133,775 |
+| Forks | 14,671 |
+| Stars this week | 3,289 |
 
 ---
 
-## 8. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+## 7. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) 🆕
 
-Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+
+| Metric | Value |
+|--------|-------|
+| Language | HTML |
+| Stars | 79,300 |
+| Forks | 5,551 |
+| Stars this week | 4,880 |
+
+---
+
+## 8. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) 🆕
+
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,651 |
-| Forks | 1,514 |
-| Stars this week | 1,089 |
+| Stars | 71,086 |
+| Forks | 6,696 |
+| Stars this week | 4,236 |
 
 ---
 
-## 9. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+## 9. [obra/superpowers](https://github.com/obra/superpowers) 🆕
 
-AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 22,575 |
-| Forks | 2,051 |
-| Stars this week | 753 |
-
----
-
-## 10. [meta/astryx](https://github.com/meta/astryx)
-
-An open source design system that's fully customizable and agent ready
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 34,741 |
-| Forks | 2,703 |
-| Stars this week | 1,409 |
-
----
-
-## 11. [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler)
-
-Enable Hermès Watch Faces on any Apple Watch devices
-
-| Metric | Value |
-|--------|-------|
-| Language | Objective-C |
-| Stars | 2,782 |
-| Forks | 218 |
-| Stars this week | 248 |
-
----
-
-## 12. [we-promise/sure](https://github.com/we-promise/sure)
-
-The personal finance app for everyone (by everyone)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 19,012 |
-| Forks | 1,606 |
-| Stars this week | 929 |
-
----
-
-## 13. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
-
-Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+An agentic skills framework & software development methodology that works.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 56,098 |
-| Forks | 3,962 |
-| Stars this week | 2,175 |
+| Stars | 332,971 |
+| Forks | 29,844 |
+| Stars this week | 6,175 |
 
 ---
 
-## 14. [dream-num/univer](https://github.com/dream-num/univer)
+## 10. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
-Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 32,499 |
-| Forks | 2,850 |
-| Stars this week | 675 |
+| Stars | 16,559 |
+| Forks | 1,908 |
+| Stars this week | 2,963 |
 
 ---
 
-## 15. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+## 11. [stablyai/orca](https://github.com/stablyai/orca) 🆕
 
-Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 14,017 |
-| Forks | 1,099 |
-| Stars this week | 2,577 |
+| Language | TypeScript |
+| Stars | 157,008 |
+| Forks | 10,097 |
+| Stars this week | 14,211 |
 
 ---
 
-## 16. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) 🆕
+## 12. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) 🆕
 
-Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 
 | Metric | Value |
 |--------|-------|
-| Language | Go |
-| Stars | 5,814 |
-| Forks | 4,322 |
-| Stars this week | 658 |
+| Language | TypeScript |
+| Stars | 82,433 |
+| Forks | 6,229 |
+| Stars this week | 3,257 |
+
+---
+
+## 13. [yc-software/qm](https://github.com/yc-software/qm) 🆕
+
+Multiplayer agent harness for teams
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 16,302 |
+| Forks | 2,021 |
+| Stars this week | 440 |
+
+---
+
+## 14. [cursor/plugins](https://github.com/cursor/plugins) 🆕
+
+Cursor plugin specification and official plugins
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 21,736 |
+| Forks | 2,669 |
+| Stars this week | 1,667 |
 
 ---

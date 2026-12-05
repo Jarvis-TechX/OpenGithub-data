@@ -1,282 +1,217 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-04T01:01:53Z
-**Total Repositories:** 21
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:47Z
+**Total Repositories:** 16
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
-
-The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 121,575 |
-| Forks | 7,332 |
-| Stars this month | 20,719 |
-
----
-
-## 2. [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
+## 1. [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 
 Browser automation CLI for AI agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 55,343 |
-| Forks | 3,860 |
-| Stars this month | 10,103 |
+| Stars | 55,566 |
+| Forks | 3,872 |
+| Stars this month | 10,163 |
 
 ---
 
-## 3. [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)
+## 2. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) 🆕
 
-Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
+Truly independent web browser
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 12,917 |
-| Forks | 520 |
-| Stars this month | 2,608 |
+| Stars | 70,481 |
+| Forks | 3,393 |
+| Stars this month | 3,790 |
 
 ---
 
-## 4. [zed-industries/zed](https://github.com/zed-industries/zed)
+## 3. [anomalyco/hex](https://github.com/anomalyco/hex) 🆕
 
-Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
+Local voice dictation for mac, windows and linux
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 96,317 |
-| Forks | 11,985 |
-| Stars this month | 4,247 |
+| Stars | 9,665 |
+| Forks | 689 |
+| Stars this month | 4,737 |
 
 ---
 
-## 5. [cjpais/Handy](https://github.com/cjpais/Handy)
-
-A free, open source, and extensible speech-to-text application that works completely offline.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 41,327 |
-| Forks | 3,890 |
-| Stars this month | 4,130 |
-
----
-
-## 6. [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway)
-
-Next Generation Agentic Proxy for AI Agents and MCP servers
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,631 |
-| Forks | 1,156 |
-| Stars this month | 733 |
-
----
-
-## 7. [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)
+## 4. [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)
 
 Computer use CLI for AI agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 27,957 |
-| Forks | 2,084 |
-| Stars this month | 16,052 |
+| Stars | 28,126 |
+| Forks | 2,096 |
+| Stars this month | 13,791 |
 
 ---
 
-## 8. [astral-sh/ruff](https://github.com/astral-sh/ruff)
+## 5. [zed-industries/zed](https://github.com/zed-industries/zed)
+
+Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 96,415 |
+| Forks | 12,004 |
+| Stars this month | 4,301 |
+
+---
+
+## 6. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) 🆕
+
+An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 133,278 |
+| Forks | 21,724 |
+| Stars this month | 5,363 |
+
+---
+
+## 7. [astral-sh/ruff](https://github.com/astral-sh/ruff)
 
 An extremely fast Python linter and code formatter, written in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 51,771 |
-| Forks | 2,845 |
-| Stars this month | 2,446 |
+| Stars | 51,812 |
+| Forks | 2,857 |
+| Stars this month | 2,462 |
 
 ---
 
-## 9. [ruvnet/RuView](https://github.com/ruvnet/RuView)
+## 8. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 
-π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 105,992 |
-| Forks | 13,854 |
-| Stars this month | 4,093 |
+| Stars | 122,174 |
+| Forks | 7,434 |
+| Stars this month | 20,371 |
 
 ---
 
-## 10. [xerj-org/xerj](https://github.com/xerj-org/xerj)
+## 9. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein) 🆕
 
-AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
+Tiny, Performant & 100% Native client for Discord made in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 23,583 |
-| Forks | 1,394 |
-| Stars this month | 7,740 |
+| Stars | 2,087 |
+| Forks | 243 |
+| Stars this month | 1,148 |
 
 ---
 
-## 11. [macro-inc/macro](https://github.com/macro-inc/macro)
-
-Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,761 |
-| Forks | 651 |
-| Stars this month | 663 |
-
----
-
-## 12. [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph)
-
-Object-storage native graph database with branching and typed ontology
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 3,413 |
-| Forks | 353 |
-| Stars this month | 1,540 |
-
----
-
-## 13. [jub0t/Concat](https://github.com/jub0t/Concat)
-
-The open-source CapCut alternative.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,425 |
-| Forks | 3,018 |
-| Stars this month | 10,584 |
-
----
-
-## 14. [crmne/zapfast](https://github.com/crmne/zapfast)
-
-ZapFast: a fast, native WhatsApp client in Rust and egui
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 5,552 |
-| Forks | 590 |
-| Stars this month | 3,131 |
-
----
-
-## 15. [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm)
-
-Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 4,290 |
-| Forks | 543 |
-| Stars this month | 414 |
-
----
-
-## 16. [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
-
-Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 113,501 |
-| Forks | 4,264 |
-| Stars this month | 1,890 |
-
----
-
-## 17. [denoland/deno](https://github.com/denoland/deno)
-
-A modern runtime for JavaScript and TypeScript.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 109,127 |
-| Forks | 6,722 |
-| Stars this month | 1,283 |
-
----
-
-## 18. [oven-sh/bun](https://github.com/oven-sh/bun)
-
-Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 97,210 |
-| Forks | 5,239 |
-| Stars this month | 1,166 |
-
----
-
-## 19. [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
-
-Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 16,746 |
-| Forks | 1,300 |
-| Stars this month | 1,797 |
-
----
-
-## 20. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
-
-Open source Loom alternative. Beautiful, shareable screen recordings.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 25,928 |
-| Forks | 2,485 |
-| Stars this month | 1,664 |
-
----
-
-## 21. [rust-lang/cargo](https://github.com/rust-lang/cargo)
+## 10. [rust-lang/cargo](https://github.com/rust-lang/cargo)
 
 The Rust package manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,860 |
-| Forks | 3,300 |
+| Stars | 15,867 |
+| Forks | 3,304 |
 | Stars this month | 234 |
+
+---
+
+## 11. [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
+
+Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 113,555 |
+| Forks | 4,269 |
+| Stars this month | 1,926 |
+
+---
+
+## 12. [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) 🆕
+
+Comfortably monitor your network traffic 🕵️‍♂️
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 43,524 |
+| Forks | 2,034 |
+| Stars this month | 1,760 |
+
+---
+
+## 13. [confeden/Antigravity](https://github.com/confeden/Antigravity) 🆕
+
+Antigravity в России без VPN и смены региона аккаунта Google
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 2,069 |
+| Forks | 111 |
+| Stars this month | 895 |
+
+---
+
+## 14. [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph)
+
+Object-storage native graph database with branching and typed ontology
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 3,421 |
+| Forks | 354 |
+| Stars this month | 1,538 |
+
+---
+
+## 15. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) 🆕
+
+Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 21,987 |
+| Forks | 1,381 |
+| Stars this month | 3,008 |
+
+---
+
+## 16. [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) 🆕
+
+Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 10,525 |
+| Forks | 473 |
+| Stars this month | 810 |
 
 ---

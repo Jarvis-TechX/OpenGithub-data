@@ -1,191 +1,204 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-04T01:01:11Z
-**Total Repositories:** 14
-**New Entries:** 1
+**Snapshot Time:** 2026-12-05T07:36:13Z
+**Total Repositories:** 15
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go)
-
-OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 2,575 |
-| Forks | 379 |
-| Stars today | 19 |
-
----
-
-## 2. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
-
-Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 35,641 |
-| Forks | 5,811 |
-| Stars today | 88 |
-
----
-
-## 3. [Tencent/LoopForge](https://github.com/Tencent/LoopForge)
-
-Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 6,255 |
-| Forks | 880 |
-| Stars today | 118 |
-
----
-
-## 4. [agent-substrate/substrate](https://github.com/agent-substrate/substrate)
-
-Agent Substrate: the core system
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,758 |
-| Forks | 981 |
-| Stars today | 41 |
-
----
-
-## 5. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
-
-Modern Docker Management, Designed for Everyone
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 10,816 |
-| Forks | 565 |
-| Stars today | 27 |
-
----
-
-## 6. [multica-ai/multica](https://github.com/multica-ai/multica)
-
-Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 59,025 |
-| Forks | 7,777 |
-| Stars today | 164 |
-
----
-
-## 7. [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
-
-Secure, Fast, and Extensible Sandbox runtime for AI agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 18,141 |
-| Forks | 1,773 |
-| Stars today | 22 |
-
----
-
-## 8. [nats-io/nats-server](https://github.com/nats-io/nats-server)
-
-High-Performance server for NATS.io, the cloud and edge native messaging system.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 21,310 |
-| Forks | 2,082 |
-| Stars today | 26 |
-
----
-
-## 9. [gastownhall/beads](https://github.com/gastownhall/beads)
-
-Beads - A memory upgrade for your coding agent
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,363 |
-| Forks | 1,977 |
-| Stars today | 36 |
-
----
-
-## 10. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) 🆕
+## 1. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)
 
 Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,814 |
-| Forks | 4,322 |
-| Stars today | 135 |
+| Stars | 5,967 |
+| Forks | 4,375 |
+| Stars today | 203 |
 
 ---
 
-## 11. [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)
+## 2. [weave-os/router](https://github.com/weave-os/router) 🆕
 
-Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
+Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,546 |
-| Forks | 1,258 |
-| Stars today | 15 |
+| Stars | 5,708 |
+| Forks | 198 |
+| Stars today | 13 |
 
 ---
 
-## 12. [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry)
+## 3. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) 🆕
 
-ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes
+Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,792 |
-| Forks | 768 |
-| Stars today | 12 |
+| Stars | 47,029 |
+| Forks | 10,250 |
+| Stars today | 50 |
 
 ---
 
-## 13. [egoist/mygo](https://github.com/egoist/mygo)
+## 4. [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) 🆕
 
-Develop desktop apps with native UI or web frontend in Go
+The cross-harness, self-improving memory layer for AI agents. Join our community:https://discord.com/invite/zdNChS2fBu
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 7,476 |
-| Forks | 492 |
-| Stars today | 65 |
+| Stars | 3,989 |
+| Forks | 351 |
+| Stars today | 82 |
 
 ---
 
-## 14. [putyy/res-downloader](https://github.com/putyy/res-downloader)
+## 5. [project-zot/zot](https://github.com/project-zot/zot) 🆕
 
-视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!
+zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specification)
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 21,721 |
-| Forks | 2,660 |
-| Stars today | 17 |
+| Stars | 3,134 |
+| Forks | 322 |
+| Stars today | 6 |
+
+---
+
+## 6. [helm/helm](https://github.com/helm/helm) 🆕
+
+The Kubernetes Package Manager
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,589 |
+| Forks | 7,952 |
+| Stars today | 13 |
+
+---
+
+## 7. [multica-ai/multica](https://github.com/multica-ai/multica)
+
+Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 59,208 |
+| Forks | 7,793 |
+| Stars today | 197 |
+
+---
+
+## 8. [Tencent/WeKnora](https://github.com/Tencent/WeKnora) 🆕
+
+Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 38,886 |
+| Forks | 5,505 |
+| Stars today | 92 |
+
+---
+
+## 9. [FiloSottile/age](https://github.com/FiloSottile/age) 🆕
+
+A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 24,732 |
+| Forks | 706 |
+| Stars today | 51 |
+
+---
+
+## 10. [kyverno/kyverno](https://github.com/kyverno/kyverno) 🆕
+
+Unified Policy as Code
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,413 |
+| Forks | 1,791 |
+| Stars today | 2 |
+
+---
+
+## 11. [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) 🆕
+
+🧑‍🎨 A collection of Golang agentic skills that works
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 4,073 |
+| Forks | 276 |
+| Stars today | 22 |
+
+---
+
+## 12. [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) 🆕
+
+Awesome list of 300+ agentic AI resources
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,068 |
+| Forks | 801 |
+| Stars today | 13 |
+
+---
+
+## 13. [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) 🆕
+
+simple terminal UI for git commands
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 84,322 |
+| Forks | 3,253 |
+| Stars today | 36 |
+
+---
+
+## 14. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
+
+Fully autonomous AI Agents system capable of performing complex penetration testing tasks
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 35,711 |
+| Forks | 5,828 |
+| Stars today | 76 |
+
+---
+
+## 15. [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) 🆕
+
+Release engineering, simplified
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 16,187 |
+| Forks | 1,221 |
+| Stars today | 8 |
 
 ---

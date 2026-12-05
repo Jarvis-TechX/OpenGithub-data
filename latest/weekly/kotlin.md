@@ -1,49 +1,49 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-04T01:01:36Z
-**Total Repositories:** 17
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:34Z
+**Total Repositories:** 16
+**New Entries:** 13
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang)
+## 1. [SantoshKurmi/antigem](https://github.com/SantoshKurmi/antigem) 🆕
 
-翻墙-科学上网
+A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 58,486 |
-| Forks | 8,874 |
-| Stars this week | 237 |
+| Stars | 571 |
+| Forks | 177 |
+| Stars this week | 187 |
 
 ---
 
-## 2. [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop)
+## 2. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
 
-YunX（云析）的官方 windows 桌面端
+A modern, cool, sleek music player. made with <3
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,822 |
-| Forks | 681 |
-| Stars this week | 968 |
+| Stars | 3,936 |
+| Forks | 177 |
+| Stars this week | 1,148 |
 
 ---
 
-## 3. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
+## 3. [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) 🆕
 
-安卓 TV 红果短剧客户端
+A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,177 |
-| Forks | 336 |
-| Stars this week | 375 |
+| Stars | 3,200 |
+| Forks | 398 |
+| Stars this week | 335 |
 
 ---
 
@@ -54,177 +54,164 @@ Made for listening, not logging in. Levyra is an open-source music player for An
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,807 |
-| Forks | 87 |
-| Stars this week | 1,245 |
+| Stars | 3,004 |
+| Forks | 89 |
+| Stars this week | 1,190 |
 
 ---
 
-## 5. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
+## 5. [justshivv/Opentune](https://github.com/justshivv/Opentune) 🆕
 
-A cross-platform music app using YouTube Music for backend
+A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,218 |
-| Forks | 840 |
-| Stars this week | 318 |
+| Stars | 862 |
+| Forks | 79 |
+| Stars this week | 357 |
 
 ---
 
-## 6. [samolego/Canta](https://github.com/samolego/Canta)
+## 6. [ktorio/ktor](https://github.com/ktorio/ktor) 🆕
 
-Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!
+Framework for quickly creating connected applications in Kotlin with minimal effort
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,058 |
-| Forks | 214 |
-| Stars this week | 248 |
+| Stars | 14,590 |
+| Forks | 1,338 |
+| Stars this week | 22 |
 
 ---
 
-## 7. [HapeLee/legado-with-MD3](https://github.com/HapeLee/legado-with-MD3)
+## 7. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
 
-使用 Material Design 3 全新设计的阅读 3.0
+The Kotlin Programming Language.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,491 |
-| Forks | 872 |
-| Stars this week | 193 |
+| Stars | 53,762 |
+| Forks | 6,498 |
+| Stars this week | 126 |
 
 ---
 
-## 8. [aistra0528/Hail](https://github.com/aistra0528/Hail)
+## 8. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) 🆕
 
-Disable / Hide / Suspend / Uninstall Android apps without root.
+Android GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,600 |
-| Forks | 304 |
-| Stars this week | 117 |
+| Stars | 1,192 |
+| Forks | 82 |
+| Stars this week | 214 |
 
 ---
 
-## 9. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
+## 9. [NihilDigit/piko](https://github.com/NihilDigit/piko) 🆕
 
-Kernel-based Android Root Solution & KPM
+优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,638 |
-| Forks | 1,478 |
-| Stars this week | 157 |
-
----
-
-## 10. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
-
-A modern, cool, sleek music player. made with <3
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,683 |
-| Forks | 168 |
-| Stars this week | 1,101 |
-
----
-
-## 11. [bitwarden/android](https://github.com/bitwarden/android)
-
-Bitwarden mobile apps (Password Manager and Authenticator) for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 9,742 |
-| Forks | 1,180 |
-| Stars this week | 50 |
-
----
-
-## 12. [2dust/v2rayNG](https://github.com/2dust/v2rayNG)
-
-A V2Ray client for Android, support Xray core and v2fly core
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 67,069 |
-| Forks | 8,828 |
-| Stars this week | 525 |
-
----
-
-## 13. [tasks/tasks](https://github.com/tasks/tasks)
-
-Bringing Astrid Tasks back from the dead
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 5,837 |
-| Forks | 692 |
-| Stars this week | 33 |
-
----
-
-## 14. [CYQawa/YunX](https://github.com/CYQawa/YunX)
-
-YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 9,985 |
-| Forks | 500 |
-| Stars this week | 747 |
-
----
-
-## 15. [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer)
-
-🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,463 |
+| Stars | 1,542 |
 | Forks | 68 |
-| Stars this week | 84 |
+| Stars this week | 412 |
 
 ---
 
-## 16. [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub)
+## 10. [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) 🆕
 
-RikkaHub is an Android APP that supports for multiple LLM providers.
+An YouTube Music Client
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,376 |
-| Forks | 960 |
-| Stars this week | 155 |
+| Stars | 3,005 |
+| Forks | 316 |
+| Stars this week | 196 |
 
 ---
 
-## 17. [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)
+## 11. [yairm210/Unciv](https://github.com/yairm210/Unciv) 🆕
 
-A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
+Open-source Android/Desktop remake of Civ V
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 25,573 |
-| Forks | 2,878 |
-| Stars this week | 103 |
+| Stars | 11,696 |
+| Forks | 2,099 |
+| Stars this week | 45 |
+
+---
+
+## 12. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
+
+安卓 TV 红果短剧客户端
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,231 |
+| Forks | 343 |
+| Stars this week | 358 |
+
+---
+
+## 13. [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store) 🆕
+
+The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to YouTube Morphe, YT Music Morphe, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,599 |
+| Forks | 165 |
+| Stars this week | 167 |
+
+---
+
+## 14. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) 🆕
+
+Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 35,568 |
+| Forks | 3,877 |
+| Stars this week | 716 |
+
+---
+
+## 15. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) 🆕
+
+短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 29,275 |
+| Forks | 3,567 |
+| Stars this week | 213 |
+
+---
+
+## 16. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) 🆕
+
+Compose Multiplatform Liquid Glass effect
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,961 |
+| Forks | 408 |
+| Stars this week | 129 |
 
 ---

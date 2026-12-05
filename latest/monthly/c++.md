@@ -1,62 +1,62 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-04T01:01:56Z
-**Total Repositories:** 19
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:49Z
+**Total Repositories:** 18
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+## 1. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 
-Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.
+LLM inference in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 50,370 |
-| Forks | 5,733 |
-| Stars this month | 11,513 |
+| Stars | 137,349 |
+| Forks | 26,558 |
+| Stars this month | 5,228 |
 
 ---
 
-## 2. [godotengine/godot](https://github.com/godotengine/godot)
+## 2. [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)
 
-Godot Engine – Multi-platform 2D and 3D game engine
+Multi-Joint dynamics with Contact. A general purpose physics simulator.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 121,416 |
-| Forks | 27,779 |
-| Stars this month | 2,205 |
+| Stars | 18,734 |
+| Forks | 2,262 |
+| Stars this month | 2,713 |
 
 ---
 
-## 3. [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland)
+## 3. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) 🆕
 
-Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.
+Port of OpenAI's Whisper model in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 40,899 |
-| Forks | 2,213 |
-| Stars this month | 844 |
+| Stars | 55,903 |
+| Forks | 6,397 |
+| Stars this month | 1,098 |
 
 ---
 
-## 4. [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)
+## 4. [ggml-org/ggml](https://github.com/ggml-org/ggml) 🆕
 
-An MCP-based chatbot | 一个基于MCP的聊天机器人
+Tensor library for machine learning
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,183 |
-| Forks | 8,282 |
-| Stars this month | 1,697 |
+| Stars | 16,343 |
+| Forks | 2,050 |
+| Stars this month | 789 |
 
 ---
 
@@ -67,100 +67,100 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 6,783 |
-| Forks | 497 |
-| Stars this month | 5,845 |
+| Stars | 6,851 |
+| Forks | 506 |
+| Stars this month | 5,903 |
 
 ---
 
-## 6. [aardappel/goose](https://github.com/aardappel/goose)
+## 6. [orailnoor/cross-platform-llm-client](https://github.com/orailnoor/cross-platform-llm-client) 🆕
 
-The Goose Programming Language
+A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,026 |
-| Forks | 213 |
-| Stars this month | 1,121 |
+| Stars | 2,861 |
+| Forks | 548 |
+| Stars this month | 1,668 |
 
 ---
 
-## 7. [electron/electron](https://github.com/electron/electron)
+## 7. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) 🆕
 
-Build cross-platform desktop apps with JavaScript, HTML, and CSS
+Self-hosted game stream host for Moonlight.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 124,290 |
-| Forks | 17,940 |
-| Stars this month | 748 |
+| Stars | 44,363 |
+| Forks | 2,514 |
+| Stars this month | 1,517 |
 
 ---
 
-## 8. [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)
+## 8. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker)
 
-Multi-Joint dynamics with Contact. A general purpose physics simulator.
+DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,701 |
-| Forks | 2,257 |
-| Stars this month | 2,700 |
+| Stars | 3,233 |
+| Forks | 106 |
+| Stars this month | 1,379 |
 
 ---
 
-## 9. [geode-sdk/geode](https://github.com/geode-sdk/geode)
+## 9. [throneproj/Throne](https://github.com/throneproj/Throne) 🆕
 
-The ultimate Geometry Dash modding framework
+Cross-platform GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,431 |
-| Forks | 672 |
-| Stars this month | 220 |
+| Stars | 8,551 |
+| Forks | 548 |
+| Stars this month | 893 |
 
 ---
 
-## 10. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
-
-A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 12,723 |
-| Forks | 1,098 |
-| Stars this month | 571 |
-
----
-
-## 11. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
-
-LLM inference in C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 137,170 |
-| Forks | 26,475 |
-| Stars this month | 5,192 |
-
----
-
-## 12. [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
+## 10. [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
 
 A library for efficient similarity search and clustering of dense vectors.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,027 |
-| Forks | 4,697 |
-| Stars this month | 814 |
+| Stars | 42,044 |
+| Forks | 4,700 |
+| Stars this month | 827 |
+
+---
+
+## 11. [microsoft/BitNet](https://github.com/microsoft/BitNet) 🆕
+
+Official inference framework for 1-bit LLMs
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 42,686 |
+| Forks | 4,041 |
+| Stars this month | 1,306 |
+
+---
+
+## 12. [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)
+
+An MCP-based chatbot | 一个基于MCP的聊天机器人
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 34,215 |
+| Forks | 8,302 |
+| Stars this month | 1,679 |
 
 ---
 
@@ -171,9 +171,9 @@ OpenToonz - An open-source full-featured 2D animation creation software
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,430 |
-| Forks | 981 |
-| Stars this month | 531 |
+| Stars | 8,437 |
+| Forks | 985 |
+| Stars this month | 507 |
 
 ---
 
@@ -184,73 +184,60 @@ Snow Shot is free, open-source screenshot software and a screen recording tool f
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,134 |
-| Forks | 552 |
-| Stars this month | 1,571 |
+| Stars | 8,233 |
+| Forks | 562 |
+| Stars this month | 1,617 |
 
 ---
 
-## 15. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker)
-
-DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,192 |
-| Forks | 103 |
-| Stars this month | 1,365 |
-
----
-
-## 16. [esphome/esphome](https://github.com/esphome/esphome)
-
-ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 12,236 |
-| Forks | 5,869 |
-| Stars this month | 237 |
-
----
-
-## 17. [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
-
-Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 36,030 |
-| Forks | 6,513 |
-| Stars this month | 992 |
-
----
-
-## 18. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
+## 15. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
 
 G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,761 |
-| Forks | 3,619 |
+| Stars | 16,773 |
+| Forks | 3,628 |
 | Stars this month | 481 |
 
 ---
 
-## 19. [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc)
+## 16. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) 🆕
 
-KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.
+ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 30,362 |
-| Forks | 2,106 |
-| Stars this month | 684 |
+| Stars | 51,373 |
+| Forks | 9,376 |
+| Stars this month | 712 |
+
+---
+
+## 17. [godotengine/godot](https://github.com/godotengine/godot)
+
+Godot Engine – Multi-platform 2D and 3D game engine
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 121,503 |
+| Forks | 27,798 |
+| Stars this month | 2,219 |
+
+---
+
+## 18. [amnezia-vpn/amnezia-client](https://github.com/amnezia-vpn/amnezia-client) 🆕
+
+Amnezia VPN Client (Desktop+Mobile)
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 16,277 |
+| Forks | 1,349 |
+| Stars this month | 612 |
 
 ---

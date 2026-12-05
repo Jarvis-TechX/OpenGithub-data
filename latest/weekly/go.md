@@ -1,204 +1,243 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-04T01:01:30Z
-**Total Repositories:** 15
-**New Entries:** 1
+**Snapshot Time:** 2026-12-05T07:36:28Z
+**Total Repositories:** 18
+**New Entries:** 18
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+## 1. [google/agentmesh](https://github.com/google/agentmesh) 🆕
 
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+Agent Mesh
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 58,058 |
-| Forks | 4,616 |
-| Stars this week | 1,511 |
+| Stars | 1,879 |
+| Forks | 256 |
+| Stars this week | 327 |
 
 ---
 
-## 2. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) 🆕
+## 2. [zzet/gortex](https://github.com/zzet/gortex) 🆕
 
-Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord:https://discord.gg/39MFHu3J5d
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,814 |
-| Forks | 4,322 |
-| Stars this week | 658 |
+| Stars | 2,812 |
+| Forks | 287 |
+| Stars this week | 706 |
 
 ---
 
-## 3. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
+## 3. [tailscale/tailcat](https://github.com/tailscale/tailcat) 🆕
 
-Modern Docker Management, Designed for Everyone
+like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,816 |
-| Forks | 565 |
-| Stars this week | 272 |
+| Stars | 12,055 |
+| Forks | 574 |
+| Stars this week | 1,761 |
 
 ---
 
-## 4. [agent-substrate/substrate](https://github.com/agent-substrate/substrate)
+## 4. [grafana/grafana](https://github.com/grafana/grafana) 🆕
 
-Agent Substrate: the core system
+The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,758 |
-| Forks | 981 |
-| Stars this week | 364 |
+| Stars | 78,460 |
+| Forks | 15,081 |
+| Stars this week | 338 |
 
 ---
 
-## 5. [runkids/skillshare](https://github.com/runkids/skillshare)
+## 5. [netdata/netdata](https://github.com/netdata/netdata) 🆕
 
-📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
+Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,563 |
-| Forks | 306 |
-| Stars this week | 201 |
+| Stars | 81,781 |
+| Forks | 6,753 |
+| Stars this week | 138 |
 
 ---
 
-## 6. [Tencent/LoopForge](https://github.com/Tencent/LoopForge)
+## 6. [FiloSottile/age](https://github.com/FiloSottile/age) 🆕
 
-Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
+A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,255 |
-| Forks | 880 |
-| Stars this week | 713 |
+| Stars | 24,732 |
+| Forks | 706 |
+| Stars this week | 219 |
 
 ---
 
-## 7. [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
+## 7. [avelino/awesome-go](https://github.com/avelino/awesome-go) 🆕
 
-Secure, Fast, and Extensible Sandbox runtime for AI agents.
+A curated list of awesome Go frameworks, libraries and software
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,141 |
-| Forks | 1,773 |
-| Stars this week | 204 |
+| Stars | 197,627 |
+| Forks | 13,820 |
+| Stars this week | 1,361 |
 
 ---
 
-## 8. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+## 8. [meshery/meshery](https://github.com/meshery/meshery) 🆕
 
-why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
+Meshery, the cloud native manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 124,719 |
-| Forks | 7,306 |
-| Stars this week | 1,776 |
+| Stars | 12,425 |
+| Forks | 4,389 |
+| Stars this week | 84 |
 
 ---
 
-## 9. [kagent-dev/kagent](https://github.com/kagent-dev/kagent)
+## 9. [go-chi/chi](https://github.com/go-chi/chi) 🆕
 
-Cloud Native Agentic AI | Discord:https://bit.ly/kagentdiscord
+lightweight, idiomatic and composable router for building Go HTTP services
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,623 |
-| Forks | 961 |
-| Stars this week | 74 |
+| Stars | 23,281 |
+| Forks | 1,672 |
+| Stars this week | 101 |
 
 ---
 
-## 10. [gogs/gogs](https://github.com/gogs/gogs)
+## 10. [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) 🆕
 
-The painless way to host your own Git service
+Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 48,026 |
-| Forks | 5,075 |
-| Stars this week | 30 |
+| Stars | 18,182 |
+| Forks | 1,143 |
+| Stars this week | 242 |
 
 ---
 
-## 11. [cli/cli](https://github.com/cli/cli)
+## 11. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) 🆕
 
-GitHub’s official command line tool
+An (experimental) CLI for the Gemini API
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,469 |
-| Forks | 9,513 |
-| Stars this week | 280 |
+| Stars | 4,905 |
+| Forks | 343 |
+| Stars this week | 736 |
 
 ---
 
-## 12. [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail)
+## 12. [hashicorp/terraform](https://github.com/hashicorp/terraform) 🆕
 
-BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord:https://discord.gg/asfXzBUhZr
+Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 16,520 |
-| Forks | 1,842 |
-| Stars this week | 47 |
+| Stars | 50,500 |
+| Forks | 10,610 |
+| Stars this week | 171 |
 
 ---
 
-## 13. [kubescape/kubescape](https://github.com/kubescape/kubescape)
+## 13. [spf13/viper](https://github.com/spf13/viper) 🆕
 
-Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.
+Go configuration with fangs
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,036 |
-| Forks | 1,152 |
-| Stars this week | 44 |
+| Stars | 30,609 |
+| Forks | 2,354 |
+| Stars this week | 60 |
 
 ---
 
-## 14. [docker/compose](https://github.com/docker/compose)
+## 14. [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) 🆕
 
-Define and run multi-container applications with Docker
+CNCF Jaeger, a Distributed Tracing Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,225 |
-| Forks | 6,078 |
-| Stars this week | 430 |
+| Stars | 23,482 |
+| Forks | 3,311 |
+| Stars this week | 49 |
 
 ---
 
-## 15. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+## 15. [d2lang/d2](https://github.com/d2lang/d2) 🆕
 
-Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+D2 is a modern diagram scripting language that turns text to diagrams.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,014 |
-| Forks | 990 |
-| Stars this week | 236 |
+| Stars | 26,027 |
+| Forks | 797 |
+| Stars this week | 76 |
+
+---
+
+## 16. [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) 🆕
+
+A powerful little TUI framework 🏗
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 46,042 |
+| Forks | 1,831 |
+| Stars this week | 158 |
+
+---
+
+## 17. [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) 🆕
+
+Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 7,139 |
+| Forks | 1,253 |
+| Stars this week | 759 |
+
+---
+
+## 18. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) 🆕
+
+A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 28,820 |
+| Forks | 1,884 |
+| Stars this week | 697 |
 
 ---

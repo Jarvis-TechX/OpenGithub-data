@@ -1,62 +1,62 @@
 # GitHub Trending - Python
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-04T01:01:42Z
-**Total Repositories:** 19
-**New Entries:** 1
+**Snapshot Time:** 2026-12-05T07:36:38Z
+**Total Repositories:** 20
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [anthropics/skills](https://github.com/anthropics/skills)
+## 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+
+A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 35,429 |
+| Forks | 3,503 |
+| Stars this month | 29,974 |
+
+---
+
+## 2. [anthropics/skills](https://github.com/anthropics/skills)
 
 Public repository for Agent Skills
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 204,042 |
-| Forks | 23,885 |
-| Stars this month | 17,590 |
+| Stars | 204,494 |
+| Forks | 23,966 |
+| Stars this month | 17,628 |
 
 ---
 
-## 2. [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
+## 3. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,767 |
-| Forks | 1,829 |
-| Stars this month | 6,997 |
+| Stars | 80,796 |
+| Forks | 7,505 |
+| Stars this month | 14,334 |
 
 ---
 
-## 3. [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)
+## 4. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) 🆕
 
-DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 65,424 |
-| Forks | 7,870 |
-| Stars this month | 11,071 |
-
----
-
-## 4. [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) 🆕
-
-Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 11,365 |
-| Forks | 2,087 |
-| Stars this month | 4,073 |
+| Stars | 71,086 |
+| Forks | 6,696 |
+| Stars this month | 12,922 |
 
 ---
 
@@ -67,35 +67,35 @@ Hunt down social media accounts by username across social networks
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 120,801 |
-| Forks | 13,718 |
-| Stars this month | 25,668 |
+| Stars | 121,151 |
+| Forks | 13,743 |
+| Stars this month | 25,867 |
 
 ---
 
-## 6. [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
+## 6. [p-e-w/heretic](https://github.com/p-e-w/heretic) 🆕
 
-Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
+Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 34,503 |
-| Forks | 4,316 |
-| Stars this month | 8,402 |
+| Stars | 45,564 |
+| Forks | 8,638 |
+| Stars this month | 6,402 |
 
 ---
 
-## 7. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+## 7. [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) 🆕
 
-A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 34,468 |
-| Forks | 3,370 |
-| Stars this month | 28,887 |
+| Stars | 19,230 |
+| Forks | 1,752 |
+| Stars this month | 15,591 |
 
 ---
 
@@ -106,151 +106,164 @@ Local video editor for coding agents: 41 FFmpeg tools with a machine-readable co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 14,017 |
-| Forks | 1,099 |
-| Stars this month | 9,538 |
+| Stars | 14,342 |
+| Forks | 1,118 |
+| Stars this month | 9,734 |
 
 ---
 
-## 9. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+## 9. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) 🆕
+
+Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,811 |
+| Forks | 1,531 |
+| Stars this month | 6,149 |
+
+---
+
+## 10. [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) 🆕
+
+Open-source plugin for designing and reviewing software with agents
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 25,078 |
+| Forks | 1,857 |
+| Stars this month | 13,408 |
+
+---
+
+## 11. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🆕
+
+LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 76,030 |
+| Forks | 59,485 |
+| Stars this month | 8,748 |
+
+---
+
+## 12. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 158,221 |
-| Forks | 16,664 |
-| Stars this month | 13,999 |
+| Stars | 158,891 |
+| Forks | 16,739 |
+| Stars this month | 14,136 |
 
 ---
 
-## 10. [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
+## 13. [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
 
-Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
+Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 37,587 |
-| Forks | 4,191 |
-| Stars this month | 3,101 |
+| Stars | 12,131 |
+| Forks | 1,881 |
+| Stars this month | 7,276 |
 
 ---
 
-## 11. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
-
-TradingAgents: Towards Agentic Finance Research
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 124,620 |
-| Forks | 23,831 |
-| Stars this month | 4,689 |
-
----
-
-## 12. [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)
-
-Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 28,707 |
-| Forks | 2,587 |
-| Stars this month | 4,564 |
-
----
-
-## 13. [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
-
-🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here:https://discord.gg/EMgGbDceNQand follow here for daily tips and tricks:https://x.com/Scrapling_dev
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 107,863 |
-| Forks | 11,363 |
-| Stars this month | 14,050 |
-
----
-
-## 14. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 80,230 |
-| Forks | 7,391 |
-| Stars this month | 14,019 |
-
----
-
-## 15. [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)
-
-AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 47,907 |
-| Forks | 3,735 |
-| Stars this month | 2,314 |
-
----
-
-## 16. [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent)
-
-🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 16,854 |
-| Forks | 2,275 |
-| Stars this month | 2,560 |
-
----
-
-## 17. [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
-
-利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 147,462 |
-| Forks | 23,810 |
-| Stars this month | 9,855 |
-
----
-
-## 18. [blader/humanizer](https://github.com/blader/humanizer)
+## 14. [blader/humanizer](https://github.com/blader/humanizer)
 
 Agent skill that removes signs of AI-generated writing from text
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,724 |
-| Forks | 6,043 |
-| Stars this month | 12,604 |
+| Stars | 77,167 |
+| Forks | 6,082 |
+| Stars this month | 12,530 |
 
 ---
 
-## 19. [fastapi/fastapi](https://github.com/fastapi/fastapi)
+## 15. [jingyaogong/minimind](https://github.com/jingyaogong/minimind) 🆕
 
-FastAPI framework, high performance, easy to learn, fast to code, ready for production
+🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 105,234 |
-| Forks | 10,411 |
-| Stars this month | 2,307 |
+| Stars | 75,612 |
+| Forks | 10,052 |
+| Stars this month | 11,015 |
+
+---
+
+## 16. [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) 🆕
+
+A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 22,077 |
+| Forks | 3,628 |
+| Stars this month | 3,016 |
+
+---
+
+## 17. [bradautomates/claude-video](https://github.com/bradautomates/claude-video) 🆕
+
+Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 22,774 |
+| Forks | 2,475 |
+| Stars this month | 2,938 |
+
+---
+
+## 18. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) 🆕
+
+Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 37,298 |
+| Forks | 3,440 |
+| Stars this month | 4,033 |
+
+---
+
+## 19. [google/skills](https://github.com/google/skills) 🆕
+
+Agent Skills for Google products and technologies
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 25,597 |
+| Forks | 2,115 |
+| Stars this month | 3,718 |
+
+---
+
+## 20. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) 🆕
+
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 8,395 |
+| Forks | 1,766 |
+| Stars this month | 4,011 |
 
 ---

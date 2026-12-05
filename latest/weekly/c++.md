@@ -1,280 +1,243 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-04T01:01:34Z
-**Total Repositories:** 21
-**New Entries:** 0
-**Quality Score:** 98.10/100
+**Snapshot Time:** 2026-12-05T07:36:32Z
+**Total Repositories:** 18
+**New Entries:** 14
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
-
-A library for efficient similarity search and clustering of dense vectors.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 42,027 |
-| Forks | 4,697 |
-| Stars this week | 95 |
-
----
-
-## 2. [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)
-
-Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 6,783 |
-| Forks | 497 |
-| Stars this week | 664 |
-
----
-
-## 3. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
-
-LLM inference in C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 137,170 |
-| Forks | 26,475 |
-| Stars this week | 1,041 |
-
----
-
-## 4. [google/googletest](https://github.com/google/googletest)
-
-GoogleTest - Google Testing and Mocking Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 39,818 |
-| Forks | 11,020 |
-| Stars this week | 38 |
-
----
-
-## 5. [ggml-org/ggml](https://github.com/ggml-org/ggml)
-
-Tensor library for machine learning
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,319 |
-| Forks | 2,050 |
-| Stars this week | 101 |
-
----
-
-## 6. [microsoft/BitNet](https://github.com/microsoft/BitNet)
-
-Official inference framework for 1-bit LLMs
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 42,602 |
-| Forks | 4,028 |
-| Stars this week | 121 |
-
----
-
-## 7. [alibaba/MNN](https://github.com/alibaba/MNN)
-
-MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,702 |
-| Forks | 2,564 |
-| Stars this week | 79 |
-
----
-
-## 8. [dariulone/cyberpunk-vr-port](https://github.com/dariulone/cyberpunk-vr-port)
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 858 |
-| Forks | 97 |
-| Stars this week | 80 |
-
----
-
-## 9. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+## 1. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
 
 OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,744 |
-| Forks | 4,051 |
-| Stars this week | 959 |
+| Stars | 13,798 |
+| Forks | 4,100 |
+| Stars this week | 904 |
 
 ---
 
-## 10. [BruceDevices/firmware](https://github.com/BruceDevices/firmware)
+## 2. [throneproj/Throne](https://github.com/throneproj/Throne) 🆕
 
-Predatory ESP32 Firmware
+Cross-platform GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,517 |
-| Forks | 2,582 |
-| Stars this week | 97 |
+| Stars | 8,551 |
+| Forks | 548 |
+| Stars this week | 455 |
 
 ---
 
-## 11. [deskflow/deskflow](https://github.com/deskflow/deskflow)
+## 3. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) 🆕
 
-Share a single keyboard and mouse between multiple computers.
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 32,108 |
-| Forks | 5,253 |
-| Stars this week | 369 |
+| Stars | 11,731 |
+| Forks | 1,297 |
+| Stars this week | 2,913 |
 
 ---
 
-## 12. [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)
+## 4. [SerenityOS/serenity](https://github.com/SerenityOS/serenity) 🆕
 
-Multi-Joint dynamics with Contact. A general purpose physics simulator.
+The Serenity Operating System 🐞
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,701 |
-| Forks | 2,257 |
-| Stars this week | 205 |
+| Stars | 34,075 |
+| Forks | 3,484 |
+| Stars this week | 62 |
 
 ---
 
-## 13. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+## 5. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) 🆕
+
+Self-hosted game stream host for Moonlight.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 44,363 |
+| Forks | 2,514 |
+| Stars this week | 394 |
+
+---
+
+## 6. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
 
 Port of OpenAI's Whisper model in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 55,856 |
-| Forks | 6,388 |
-| Stars this week | 329 |
+| Stars | 55,903 |
+| Forks | 6,397 |
+| Stars this week | 339 |
 
 ---
 
-## 14. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
+## 7. [incoai/splash](https://github.com/incoai/splash) 🆕
+
+A local inference engine for Apple silicon, built around the model.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 3,254 |
+| Forks | 314 |
+| Stars this week | 268 |
+
+---
+
+## 8. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) 🆕
+
+Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,377 |
+| Forks | 141 |
+| Stars this week | 157 |
+
+---
+
+## 9. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
 
 Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,804 |
-| Forks | 538 |
-| Stars this week | 372 |
+| Stars | 1,836 |
+| Forks | 546 |
+| Stars this week | 364 |
 
 ---
 
-## 15. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
+## 10. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop) 🆕
+
+Telegram Desktop messaging app
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 33,805 |
+| Forks | 7,806 |
+| Stars this week | 113 |
+
+---
+
+## 11. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) 🆕
+
+Mesh optimization library that makes meshes smaller and faster to render
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 9,083 |
+| Forks | 785 |
+| Stars this week | 124 |
+
+---
+
+## 12. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
 
 qBittorrent BitTorrent client
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,199 |
+| Stars | 42,226 |
 | Forks | 5,040 |
 | Stars this week | 250 |
 
 ---
 
-## 16. [carla-simulator/carla](https://github.com/carla-simulator/carla)
+## 13. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) 🆕
 
-Open-source simulator for autonomous driving research.
+Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 14,761 |
-| Forks | 4,764 |
-| Stars this week | 50 |
+| Stars | 8,233 |
+| Forks | 562 |
+| Stars this week | 550 |
 
 ---
 
-## 17. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 14. [microsoft/terminal](https://github.com/microsoft/terminal) 🆕
 
-ClickHouse® is a real-time analytics database management system
+The new Windows Terminal and the original Windows console host, all in the same place!
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,338 |
-| Forks | 9,365 |
-| Stars this week | 184 |
+| Stars | 105,593 |
+| Forks | 9,772 |
+| Stars this week | 115 |
 
 ---
 
-## 18. [azahar-emu/azahar](https://github.com/azahar-emu/azahar)
+## 15. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) 🆕
 
-An open-source 3DS emulator project based on Citra.
+Industry-standard navigation-mesh toolset for games
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,889 |
-| Forks | 898 |
-| Stars this week | 97 |
+| Stars | 8,417 |
+| Forks | 1,879 |
+| Stars this week | 165 |
 
 ---
 
-## 19. [sonicnext-dev/MarathonRecomp](https://github.com/sonicnext-dev/MarathonRecomp)
+## 16. [doitsujin/dxvk](https://github.com/doitsujin/dxvk) 🆕
 
-An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation
+Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,030 |
-| Forks | 249 |
-| Stars this week | 29 |
+| Stars | 18,654 |
+| Forks | 1,374 |
+| Stars this week | 70 |
 
 ---
 
-## 20. [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps)
+## 17. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker) 🆕
 
-🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!
+DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,242 |
-| Forks | 1,764 |
-| Stars this week | 113 |
+| Stars | 3,233 |
+| Forks | 106 |
+| Stars this week | 317 |
 
 ---
 
-## 21. [f3d-app/f3d](https://github.com/f3d-app/f3d)
+## 18. [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler) 🆕
 
-Fast and minimalist 3D viewer.
+OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,131 |
-| Forks | 491 |
-| Stars this week | 30 |
+| Stars | 13,297 |
+| Forks | 633 |
+| Stars this week | 229 |
 
 ---

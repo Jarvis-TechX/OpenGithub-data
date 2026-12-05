@@ -1,88 +1,88 @@
 # GitHub Trending - C#
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-04T01:01:38Z
-**Total Repositories:** 15
-**New Entries:** 0
-**Quality Score:** 97.33/100
+**Snapshot Time:** 2026-12-05T07:36:36Z
+**Total Repositories:** 18
+**New Entries:** 15
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [dotnet/skills](https://github.com/dotnet/skills)
-
-Repository for skills to assist AI coding agents with .NET and C#
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,441 |
-| Forks | 520 |
-| Stars this week | 70 |
-
----
-
-## 2. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
-
-Free, open-source Windows optimization tool for performance, privacy, and simplicity.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 13,882 |
-| Forks | 616 |
-| Stars this week | 686 |
-
----
-
-## 3. [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game)
-
-Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change after play. No injection, no telemetry. GPL-3.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 2,838 |
-| Forks | 119 |
-| Stars this week | 184 |
-
----
-
-## 4. [ppy/osu](https://github.com/ppy/osu)
+## 1. [ppy/osu](https://github.com/ppy/osu)
 
 rhythm is just a *click* away!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,631 |
-| Forks | 2,940 |
-| Stars this week | 111 |
+| Stars | 19,644 |
+| Forks | 2,943 |
+| Stars this week | 104 |
 
 ---
 
-## 5. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
+## 2. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox) 🆕
 
-FluentCleaner is the transparent, community-powered CCleaner alternative for Windows.
+一款面向安卓开发的多功能玩机工具箱
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,932 |
-| Forks | 266 |
-| Stars this week | 200 |
+| Stars | 2,172 |
+| Forks | 202 |
+| Stars this week | 514 |
 
 ---
 
-## 6. [2dust/v2rayN](https://github.com/2dust/v2rayN)
+## 3. [memstechtips/Winhance](https://github.com/memstechtips/Winhance) 🆕
 
-A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+Application designed to optimize, customize and enhance your Windows experience.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 122,052 |
-| Forks | 16,461 |
-| Stars this week | 624 |
+| Stars | 15,418 |
+| Forks | 721 |
+| Stars this week | 263 |
+
+---
+
+## 4. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
+
+Free, open-source Windows optimization tool for performance, privacy, and simplicity.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 13,938 |
+| Forks | 616 |
+| Stars this week | 671 |
+
+---
+
+## 5. [QuantConnect/Lean](https://github.com/QuantConnect/Lean) 🆕
+
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 22,875 |
+| Forks | 5,491 |
+| Stars this week | 129 |
+
+---
+
+## 6. [yksr-melt/Meltype](https://github.com/yksr-melt/Meltype) 🆕
+
+雪解けのように、半角/全角の壁を溶かす日本語入力。
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,848 |
+| Forks | 145 |
+| Stars this week | 142 |
 
 ---
 
@@ -93,110 +93,151 @@ UniGetUI: The Graphical Interface for your package managers. Could be terribly d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,445 |
-| Forks | 1,004 |
-| Stars this week | 187 |
+| Stars | 27,486 |
+| Forks | 1,006 |
+| Stars this week | 203 |
 
 ---
 
-## 8. [Radarr/Radarr](https://github.com/Radarr/Radarr)
+## 8. [hellzerg/optimizer](https://github.com/hellzerg/optimizer) 🆕
 
-Movie organizer/manager for usenet and torrent users.
+The finest Windows Optimizer
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,939 |
-| Forks | 1,277 |
-| Stars this week | 55 |
+| Stars | 18,453 |
+| Forks | 1,238 |
+| Stars this week | 123 |
 
 ---
 
-## 9. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)
+## 9. [luolangaga/tubatools](https://github.com/luolangaga/tubatools) 🆕
 
-the subtitle editor :)
+这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,216 |
-| Forks | 1,412 |
-| Stars this week | 91 |
+| Stars | 6,745 |
+| Forks | 199 |
+| Stars this week | 257 |
 
 ---
 
-## 10. [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck)
+## 10. [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) 🆕
 
-A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.
+AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,166 |
-| Forks | 110 |
-| Stars this week | 241 |
+| Stars | 4,787 |
+| Forks | 427 |
+| Stars this week | 84 |
 
 ---
 
-## 11. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher)
+## 11. [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) 🆕
 
-A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
+Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,522 |
-| Forks | 4,128 |
-| Stars this week | 111 |
+| Stars | 17,931 |
+| Forks | 3,137 |
+| Stars this week | 92 |
 
 ---
 
-## 12. [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills)
+## 12. [tModLoader/tModLoader](https://github.com/tModLoader/tModLoader) 🆕
+
+A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 13,951 |
-| Forks | 1,214 |
-| Stars this week | 44 |
+| Stars | 5,844 |
+| Forks | 2,227 |
+| Stars this week | 26 |
 
 ---
 
-## 13. [umlx5h/LLPlayer](https://github.com/umlx5h/LLPlayer)
+## 13. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) 🆕
 
-The media player for language learning, with dual subtitles, AI-generated subtitles, real-time translation, and more!
+Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,841 |
+| Stars | 28,835 |
+| Forks | 4,908 |
+| Stars this week | 36 |
+
+---
+
+## 14. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 🆕
+
+Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,539 |
+| Forks | 1,077 |
+| Stars this week | 66 |
+
+---
+
+## 15. [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) 🆕
+
+Open a video. Subtitles follow. Windows player with live dual-language subtitles.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,691 |
+| Forks | 138 |
+| Stars this week | 313 |
+
+---
+
+## 16. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) 🆕
+
+A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 10,364 |
+| Forks | 556 |
+| Stars this week | 538 |
+
+---
+
+## 17. [AutoDarkMode/Windows-Auto-Night-Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) 🆕
+
+Automatically switches between the dark and light theme of Windows 10 and Windows 11
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,893 |
 | Forks | 313 |
-| Stars this week | 40 |
+| Stars this week | 47 |
 
 ---
 
-## 14. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
+## 18. [keros68/binglan](https://github.com/keros68/binglan) 🆕
 
-ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
+冰蓝桌面：Windows 11 桌面伴侣，统一桌面信息卡片、待办便签、安全分组盒、Dock 与任务栏外观
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,559 |
-| Forks | 11,430 |
-| Stars this week | 32 |
-
----
-
-## 15. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell)
-
-PowerShell for every system!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 56,406 |
-| Forks | 8,583 |
-| Stars this week | 108 |
+| Stars | 264 |
+| Forks | 28 |
+| Stars this week | 82 |
 
 ---

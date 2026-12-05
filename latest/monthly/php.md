@@ -1,170 +1,157 @@
 # GitHub Trending - Php
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-04T01:01:49Z
-**Total Repositories:** 20
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:44Z
+**Total Repositories:** 19
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [coollabsio/coolify](https://github.com/coollabsio/coolify)
-
-An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 67,635 |
-| Forks | 6,204 |
-| Stars this month | 2,181 |
-
----
-
-## 2. [symfony/symfony](https://github.com/symfony/symfony)
-
-The Symfony PHP framework
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 31,526 |
-| Forks | 9,975 |
-| Stars this month | 589 |
-
----
-
-## 3. [nextcloud/server](https://github.com/nextcloud/server)
-
-☁️ Nextcloud server, a safe home for all your data
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 37,719 |
-| Forks | 5,434 |
-| Stars this month | 405 |
-
----
-
-## 4. [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized)
-
-mailcow: dockerized - 🐮 + 🐋 = 💕
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 13,914 |
-| Forks | 1,887 |
-| Stars this month | 200 |
-
----
-
-## 5. [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail)
-
-The Roundcube Webmail suite
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,317 |
-| Forks | 1,829 |
-| Stars this month | 67 |
-
----
-
-## 6. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce)
-
-A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,620 |
-| Forks | 10,670 |
-| Stars this month | 63 |
-
----
-
-## 7. [laravel/framework](https://github.com/laravel/framework)
+## 1. [laravel/framework](https://github.com/laravel/framework)
 
 Laravel is a web application framework with expressive, elegant syntax.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,376 |
-| Forks | 12,310 |
-| Stars this month | 433 |
+| Stars | 35,401 |
+| Forks | 12,335 |
+| Stars this month | 464 |
 
 ---
 
-## 8. [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one)
+## 2. [coollabsio/coolify](https://github.com/coollabsio/coolify)
 
-📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,932 |
-| Forks | 1,137 |
-| Stars this month | 183 |
+| Stars | 67,797 |
+| Forks | 6,214 |
+| Stars this month | 2,271 |
 
 ---
 
-## 9. [composer/composer](https://github.com/composer/composer)
+## 3. [metadist/synaplan](https://github.com/metadist/synaplan)
 
-Dependency Manager for PHP
+Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 29,601 |
-| Forks | 4,877 |
-| Stars this month | 55 |
+| Stars | 1,567 |
+| Forks | 161 |
+| Stars this month | 1,336 |
 
 ---
 
-## 10. [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault)
+## 4. [nextcloud/server](https://github.com/nextcloud/server)
 
-openmediavault is the next generation network attached storage (NAS) solution based on Debian Linux. Thanks to the modular design of the framework it can be enhanced via plugins. openmediavault is primarily designed to be used in home environments or small home offices.
+☁️ Nextcloud server, a safe home for all your data
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,137 |
-| Forks | 622 |
-| Stars this month | 84 |
+| Stars | 37,729 |
+| Forks | 5,437 |
+| Stars this month | 402 |
 
 ---
 
-## 11. [kimai/kimai](https://github.com/kimai/kimai)
+## 5. [symfony/symfony](https://github.com/symfony/symfony)
 
-Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version:https://www.kimai.org
+The Symfony PHP framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,200 |
-| Forks | 900 |
-| Stars this month | 76 |
+| Stars | 31,537 |
+| Forks | 9,982 |
+| Stars this month | 621 |
 
 ---
 
-## 12. [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer)
+## 6. [glpi-project/glpi](https://github.com/glpi-project/glpi) 🆕
 
-The classic email sending library for PHP
+GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 22,362 |
-| Forks | 9,753 |
-| Stars this month | 57 |
+| Stars | 6,706 |
+| Forks | 1,932 |
+| Stars this month | 168 |
 
 ---
 
-## 13. [grokability/snipe-it](https://github.com/grokability/snipe-it)
+## 7. [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized)
+
+mailcow: dockerized - 🐮 + 🐋 = 💕
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 13,909 |
+| Forks | 1,887 |
+| Stars this month | 203 |
+
+---
+
+## 8. [espocrm/espocrm](https://github.com/espocrm/espocrm) 🆕
+
+EspoCRM – Open Source CRM Application
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 3,701 |
+| Forks | 1,070 |
+| Stars this month | 167 |
+
+---
+
+## 9. [filamentphp/filament](https://github.com/filamentphp/filament) 🆕
+
+An open-source framework for building polished, maintainable business software with Laravel.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 32,649 |
+| Forks | 4,265 |
+| Stars this month | 293 |
+
+---
+
+## 10. [mautic/mautic](https://github.com/mautic/mautic) 🆕
+
+Mautic: Open Source Marketing Automation Software.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 11,166 |
+| Forks | 3,589 |
+| Stars this month | 245 |
+
+---
+
+## 11. [cedar2025/Xboard](https://github.com/cedar2025/Xboard) 🆕
+
+High-performance panel based on V2board secondary development supporting new protocols and new features
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 4,939 |
+| Forks | 1,397 |
+| Stars this month | 114 |
+
+---
+
+## 12. [grokability/snipe-it](https://github.com/grokability/snipe-it)
 
 A free open source IT asset/license management system
 
@@ -173,97 +160,97 @@ A free open source IT asset/license management system
 | Language | PHP |
 | Stars | 15,326 |
 | Forks | 4,103 |
-| Stars this month | 208 |
+| Stars this month | 209 |
 
 ---
 
-## 14. [guzzle/guzzle](https://github.com/guzzle/guzzle)
+## 13. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) 🆕
 
-Guzzle, an extensible PHP HTTP client
+SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 23,449 |
-| Forks | 2,402 |
-| Stars this month | 24 |
+| Stars | 75,150 |
+| Forks | 25,210 |
+| Stars this month | 674 |
 
 ---
 
-## 15. [livewire/livewire](https://github.com/livewire/livewire)
+## 14. [MISP/MISP](https://github.com/MISP/MISP) 🆕
 
-A full-stack framework for Laravel that takes the pain out of building dynamic UIs.
+MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 23,602 |
-| Forks | 1,769 |
-| Stars this month | 35 |
+| Stars | 6,738 |
+| Forks | 1,693 |
+| Stars this month | 99 |
 
 ---
 
-## 16. [metadist/synaplan](https://github.com/metadist/synaplan)
+## 15. [opnsense/core](https://github.com/opnsense/core) 🆕
 
-Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.
+OPNsense GUI, API and systems backend
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,492 |
-| Forks | 156 |
-| Stars this month | 1,317 |
+| Stars | 4,862 |
+| Forks | 1,053 |
+| Stars this month | 88 |
 
 ---
 
-## 17. [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja)
+## 16. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) 🆕
 
-A source-available invoice, quote, project and time-tracking app built with Laravel
+Free and Open Source ERP software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,648 |
-| Forks | 2,825 |
-| Stars this month | 183 |
+| Stars | 12,342 |
+| Forks | 646 |
+| Stars this month | 200 |
 
 ---
 
-## 18. [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM)
+## 17. [kanboard/kanboard](https://github.com/kanboard/kanboard) 🆕
 
-SuiteCRM - Open source CRM for the world
+Kanban project management software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,895 |
-| Forks | 2,449 |
-| Stars this month | 67 |
+| Stars | 9,999 |
+| Forks | 2,031 |
+| Stars this month | 77 |
 
 ---
 
-## 19. [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit)
+## 18. [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) 🆕
 
-The PHP Unit Testing framework.
+WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket onhttps://core.trac.wordpress.org/with every pull request.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 20,080 |
-| Forks | 2,211 |
-| Stars this month | 30 |
+| Stars | 3,522 |
+| Forks | 3,805 |
+| Stars this month | 28 |
 
 ---
 
-## 20. [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin)
+## 19. [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) 🆕
 
-A web interface for MySQL and MariaDB
+Firefly III: a personal finances manager
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,985 |
-| Forks | 3,628 |
-| Stars this month | 32 |
+| Stars | 25,402 |
+| Forks | 2,427 |
+| Stars this month | 394 |
 
 ---

@@ -1,126 +1,87 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-04T01:01:06Z
-**Total Repositories:** 9
-**New Entries:** 0
+**Snapshot Time:** 2026-12-05T07:36:08Z
+**Total Repositories:** 6
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 1. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🆕
+
+Production-grade engineering skills for AI coding agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 122,725 |
+| Forks | 12,760 |
+| Stars today | 235 |
+
+---
+
+## 2. [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) 🆕
+
+⭐️ Companies that don't have a broken hiring process
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 53,888 |
+| Forks | 4,010 |
+| Stars today | 27 |
+
+---
+
+## 3. [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) 🆕
+
+Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 41,367 |
+| Forks | 3,987 |
+| Stars today | 25 |
+
+---
+
+## 4. [tt-a1i/archify](https://github.com/tt-a1i/archify) 🆕
+
+Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 103,433 |
+| Forks | 7,064 |
+| Stars today | 452 |
+
+---
+
+## 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 315,954 |
-| Forks | 46,296 |
-| Stars today | 659 |
+| Stars | 316,717 |
+| Forks | 46,381 |
+| Stars today | 729 |
 
 ---
 
-## 2. [sveltejs/svelte](https://github.com/sveltejs/svelte)
+## 6. [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) 🆕
 
-web development for the rest of us
+AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 90,201 |
-| Forks | 5,992 |
-| Stars today | 55 |
-
----
-
-## 3. [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)
-
-This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 10,517 |
-| Forks | 1,317 |
+| Stars | 1,365 |
+| Forks | 115 |
 | Stars today | 11 |
-
----
-
-## 4. [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
-
-Vercel's official collection of agent skills
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 35,422 |
-| Forks | 3,094 |
-| Stars today | 62 |
-
----
-
-## 5. [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)
-
-Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 5,197 |
-| Forks | 500 |
-| Stars today | 54 |
-
----
-
-## 6. [micromatch/picomatch](https://github.com/micromatch/picomatch)
-
-Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i…
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 1,353 |
-| Forks | 208 |
-| Stars today | 2 |
-
----
-
-## 7. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-
-Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 204,309 |
-| Forks | 11,730 |
-| Stars today | 686 |
-
----
-
-## 8. [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)
-
-Use Codex from Claude Code to review code or delegate tasks.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 35,675 |
-| Forks | 2,502 |
-| Stars today | 46 |
-
----
-
-## 9. [jquery/jquery](https://github.com/jquery/jquery)
-
-jQuery JavaScript Library
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 60,159 |
-| Forks | 20,637 |
-| Stars today | 12 |
 
 ---

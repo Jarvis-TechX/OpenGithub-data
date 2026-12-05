@@ -1,252 +1,202 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-04T01:01:54Z
-**Total Repositories:** 19
-**New Entries:** 0
-**Quality Score:** 95.79/100
+**Snapshot Time:** 2026-12-05T07:36:48Z
+**Total Repositories:** 15
+**New Entries:** 7
+**Quality Score:** 97.33/100
 
 ---
 
-## 1. [php/php-src](https://github.com/php/php-src)
-
-The PHP Interpreter
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 41,890 |
-| Forks | 8,548 |
-| Stars this month | 209 |
-
----
-
-## 2. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
-
-A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 12,928 |
-| Forks | 2,001 |
-| Stars this month | 3,261 |
-
----
-
-## 3. [diabl0w/DFRoot](https://github.com/diabl0w/DFRoot)
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 1,230 |
-| Forks | 546 |
-| Stars this month | 538 |
-
----
-
-## 4. [openssl/openssl](https://github.com/openssl/openssl)
-
-General purpose TLS and crypto library
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 31,618 |
-| Forks | 11,677 |
-| Stars this month | 531 |
-
----
-
-## 5. [JustVugg/colibri](https://github.com/JustVugg/colibri)
-
-A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 54,548 |
-| Forks | 6,571 |
-| Stars this month | 7,629 |
-
----
-
-## 6. [lz4/lz4](https://github.com/lz4/lz4)
-
-Extremely Fast Compression algorithm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 12,953 |
-| Forks | 1,684 |
-| Stars this month | 803 |
-
----
-
-## 7. [obsproject/obs-studio](https://github.com/obsproject/obs-studio)
-
-OBS Studio - Free and open source software for live streaming and screen recording
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 80,469 |
-| Forks | 11,453 |
-| Stars this month | 2,428 |
-
----
-
-## 8. [mpv-player/mpv](https://github.com/mpv-player/mpv)
-
-🎥 Command line media player
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 38,423 |
-| Forks | 3,707 |
-| Stars this month | 836 |
-
----
-
-## 9. [redis/redis](https://github.com/redis/redis)
-
-For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 77,940 |
-| Forks | 24,987 |
-| Stars this month | 1,669 |
-
----
-
-## 10. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-
-Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 141,759 |
-| Forks | 8,763 |
-| Stars this month | 1,610 |
-
----
-
-## 11. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)
-
-An advanced Kernel based root solution for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 5,068 |
-| Forks | 1,332 |
-| Stars this month | 392 |
-
----
-
-## 12. [HarbourMasters/Shipwright](https://github.com/HarbourMasters/Shipwright)
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 6,209 |
-| Forks | 1,043 |
-| Stars this month | 400 |
-
----
-
-## 13. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
-
-Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 17,253 |
-| Forks | 10,642 |
-| Stars this month | 300 |
-
----
-
-## 14. [nginx/nginx](https://github.com/nginx/nginx)
+## 1. [nginx/nginx](https://github.com/nginx/nginx)
 
 The official NGINX Open Source repository.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,356 |
-| Forks | 8,695 |
-| Stars this month | 2,405 |
+| Stars | 34,417 |
+| Forks | 8,743 |
+| Stars this month | 2,481 |
 
 ---
 
-## 15. [systemd/systemd](https://github.com/systemd/systemd)
+## 2. [openssl/openssl](https://github.com/openssl/openssl)
 
-The systemd System and Service Manager
+General purpose TLS and crypto library
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,083 |
-| Forks | 4,889 |
-| Stars this month | 116 |
+| Stars | 31,632 |
+| Forks | 11,678 |
+| Stars this month | 536 |
 
 ---
 
-## 16. [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav)
+## 3. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) 🆕
 
-ClamAV - Documentation is here:https://docs.clamav.net
+Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,804 |
-| Forks | 999 |
-| Stars this month | 318 |
+| Stars | 1,717 |
+| Forks | 155 |
+| Stars this month | 1,039 |
 
 ---
 
-## 17. [curl/curl](https://github.com/curl/curl)
+## 4. [meta/zstd](https://github.com/meta/zstd) 🆕
+
+Zstandard - Fast real-time compression algorithm
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,477 |
+| Forks | 2,737 |
+| Stars this month | 356 |
+
+---
+
+## 5. [obsproject/obs-studio](https://github.com/obsproject/obs-studio)
+
+OBS Studio - Free and open source software for live streaming and screen recording
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 80,522 |
+| Forks | 11,470 |
+| Stars this month | 2,403 |
+
+---
+
+## 6. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
+
+A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 12,947 |
+| Forks | 2,003 |
+| Stars this month | 2,936 |
+
+---
+
+## 7. [redis/redis](https://github.com/redis/redis)
+
+For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 77,965 |
+| Forks | 24,987 |
+| Stars this month | 1,715 |
+
+---
+
+## 8. [daijro/camoufox](https://github.com/daijro/camoufox) 🆕
+
+🦊 Anti-detect browser
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 14,199 |
+| Forks | 1,261 |
+| Stars this month | 1,196 |
+
+---
+
+## 9. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) 🆕
+
+Display and control your Android device
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 156,604 |
+| Forks | 14,351 |
+| Stars this month | 2,815 |
+
+---
+
+## 10. [curl/curl](https://github.com/curl/curl)
 
 A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,797 |
-| Forks | 7,549 |
-| Stars this month | 647 |
+| Stars | 43,820 |
+| Forks | 7,547 |
+| Stars this month | 683 |
 
 ---
 
-## 18. [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ)
-
-ehviewer，用爱发电，快乐前行
+## 11. [V4bel/dirtyfrag](https://github.com/V4bel/dirtyfrag) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,884 |
-| Forks | 804 |
-| Stars this month | 1,335 |
+| Stars | 5,367 |
+| Forks | 834 |
+| Stars this month | 163 |
 
 ---
 
-## 19. [espressif/esp-idf](https://github.com/espressif/esp-idf)
+## 12. [bol-van/zapret2](https://github.com/bol-van/zapret2) 🆕
 
-Espressif IoT Development Framework. Official development framework for Espressif SoCs.
+anti-dpi software
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 19,669 |
-| Forks | 8,639 |
-| Stars this month | 273 |
+| Stars | 6,579 |
+| Forks | 312 |
+| Stars this month | 703 |
+
+---
+
+## 13. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+
+Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 141,788 |
+| Forks | 8,768 |
+| Stars this month | 1,585 |
+
+---
+
+## 14. [mpv-player/mpv](https://github.com/mpv-player/mpv)
+
+🎥 Command line media player
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 38,441 |
+| Forks | 3,714 |
+| Stars this month | 843 |
+
+---
+
+## 15. [madler/zlib](https://github.com/madler/zlib) 🆕
+
+A massively spiffy yet delicately unobtrusive compression library.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 7,331 |
+| Forks | 2,933 |
+| Stars this month | 154 |
 
 ---
