@@ -1,139 +1,139 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-05T07:36:17Z
+**Snapshot Time:** 2026-12-06T07:23:26Z
 **Total Repositories:** 10
-**New Entries:** 8
+**New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) 🆕
+## 1. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
 Bitcoin Core integration/staging tree
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 91,122 |
-| Forks | 39,568 |
-| Stars today | 49 |
+| Stars | 91,370 |
+| Forks | 39,668 |
+| Stars today | 307 |
 
 ---
 
-## 2. [google/googletest](https://github.com/google/googletest) 🆕
+## 2. [Niko1221/Strata](https://github.com/Niko1221/Strata) 🆕
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 52,328 |
+| Forks | 6,060 |
+| Stars today | 804 |
+
+---
+
+## 3. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) 🆕
+
+LLM inference in C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 137,749 |
+| Forks | 26,691 |
+| Stars today | 173 |
+
+---
+
+## 4. [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) 🆕
+
+Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 36,136 |
+| Forks | 6,523 |
+| Stars today | 43 |
+
+---
+
+## 5. [google/googletest](https://github.com/google/googletest)
 
 GoogleTest - Google Testing and Mocking Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 39,825 |
-| Forks | 11,026 |
-| Stars today | 8 |
+| Stars | 39,829 |
+| Forks | 11,027 |
+| Stars today | 7 |
 
 ---
 
-## 3. [nlohmann/json](https://github.com/nlohmann/json)
+## 6. [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) 🆕
 
-JSON for Modern C++
+Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,111 |
-| Forks | 7,612 |
-| Stars today | 23 |
+| Stars | 644 |
+| Forks | 53 |
+| Stars today | 28 |
 
 ---
 
-## 4. [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) 🆕
+## 7. [microsoft/BitNet](https://github.com/microsoft/BitNet) 🆕
 
-Protocol Buffers - Google's data interchange format
+Official inference framework for 1-bit LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 72,213 |
-| Forks | 16,382 |
-| Stars today | 5 |
+| Stars | 42,705 |
+| Forks | 4,042 |
+| Stars today | 19 |
 
 ---
 
-## 5. [cloudflare/workerd](https://github.com/cloudflare/workerd) 🆕
+## 8. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) 🆕
+
+Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,409 |
+| Forks | 146 |
+| Stars today | 48 |
+
+---
+
+## 9. [cloudflare/workerd](https://github.com/cloudflare/workerd)
 
 The JavaScript / Wasm runtime that powers Cloudflare Workers
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,569 |
-| Forks | 859 |
-| Stars today | 147 |
+| Stars | 9,616 |
+| Forks | 861 |
+| Stars today | 65 |
 
 ---
 
-## 6. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) 🆕
+## 10. [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) 🆕
 
-A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+The 2013 edition of the Source SDK
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 11,731 |
-| Forks | 1,297 |
-| Stars today | 272 |
-
----
-
-## 7. [carla-simulator/carla](https://github.com/carla-simulator/carla)
-
-Open-source simulator for autonomous driving research.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 14,769 |
-| Forks | 4,765 |
-| Stars today | 9 |
-
----
-
-## 8. [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio) 🆕
-
-Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,085 |
-| Forks | 537 |
-| Stars today | 5 |
-
----
-
-## 9. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) 🆕
-
-Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,233 |
-| Forks | 562 |
-| Stars today | 83 |
-
----
-
-## 10. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
-
-DuckDB is a high-performance analytical database system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 43,751 |
-| Forks | 4,256 |
-| Stars today | 72 |
+| Stars | 10,212 |
+| Forks | 3,131 |
+| Stars today | 23 |
 
 ---

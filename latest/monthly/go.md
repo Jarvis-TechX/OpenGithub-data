@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-05T07:36:45Z
-**Total Repositories:** 21
-**New Entries:** 9
+**Snapshot Time:** 2026-12-06T07:23:59Z
+**Total Repositories:** 20
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing fr
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,967 |
-| Forks | 4,375 |
-| Stars this month | 3,287 |
+| Stars | 6,013 |
+| Forks | 4,405 |
+| Stars this month | 3,274 |
 
 ---
 
@@ -28,9 +28,9 @@ GitHub’s official command line tool
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,502 |
-| Forks | 9,517 |
-| Stars this month | 780 |
+| Stars | 47,538 |
+| Forks | 9,520 |
+| Stars this month | 788 |
 
 ---
 
@@ -41,22 +41,22 @@ Secure, Fast, and Extensible Sandbox runtime for AI agents.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,167 |
-| Forks | 1,778 |
-| Stars this month | 1,762 |
+| Stars | 18,185 |
+| Forks | 1,784 |
+| Stars this month | 1,764 |
 
 ---
 
-## 4. [grafana/grafana](https://github.com/grafana/grafana) 🆕
+## 4. [grafana/grafana](https://github.com/grafana/grafana)
 
 The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 78,460 |
-| Forks | 15,081 |
-| Stars this month | 1,056 |
+| Stars | 78,470 |
+| Forks | 15,084 |
+| Stars this month | 1,037 |
 
 ---
 
@@ -67,22 +67,22 @@ Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 45,823 |
-| Forks | 4,220 |
-| Stars this month | 16,579 |
+| Stars | 46,057 |
+| Forks | 4,259 |
+| Stars this month | 16,153 |
 
 ---
 
-## 6. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) 🆕
+## 6. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
 
 why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 124,956 |
-| Forks | 7,324 |
-| Stars this month | 7,977 |
+| Stars | 125,120 |
+| Forks | 7,339 |
+| Stars this month | 7,934 |
 
 ---
 
@@ -93,87 +93,87 @@ The easiest, most secure way to use WireGuard and 2FA.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,295 |
-| Forks | 3,641 |
-| Stars this month | 1,752 |
+| Stars | 40,361 |
+| Forks | 3,650 |
+| Stars this month | 1,758 |
 
 ---
 
-## 8. [agent-substrate/substrate](https://github.com/agent-substrate/substrate) 🆕
+## 8. [agent-substrate/substrate](https://github.com/agent-substrate/substrate)
 
 Agent Substrate: the core system
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,791 |
-| Forks | 989 |
-| Stars this month | 2,748 |
+| Stars | 8,808 |
+| Forks | 990 |
+| Stars this month | 2,751 |
 
 ---
 
-## 9. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) 🆕
+## 9. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
 
 An (experimental) CLI for the Gemini API
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,905 |
-| Forks | 343 |
-| Stars this month | 4,517 |
+| Stars | 4,933 |
+| Forks | 346 |
+| Stars this month | 4,533 |
 
 ---
 
-## 10. [traefik/traefik](https://github.com/traefik/traefik) 🆕
+## 10. [traefik/traefik](https://github.com/traefik/traefik)
 
 The Cloud Native Application Proxy
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 65,971 |
-| Forks | 6,344 |
-| Stars this month | 629 |
+| Stars | 65,998 |
+| Forks | 6,345 |
+| Stars this month | 639 |
 
 ---
 
-## 11. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
-
-Modern Docker Management, Designed for Everyone
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 10,848 |
-| Forks | 565 |
-| Stars this month | 2,707 |
-
----
-
-## 12. [docker/compose](https://github.com/docker/compose)
+## 11. [docker/compose](https://github.com/docker/compose)
 
 Define and run multi-container applications with Docker
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,250 |
-| Forks | 6,078 |
-| Stars this month | 1,780 |
+| Stars | 39,274 |
+| Forks | 6,080 |
+| Stars this month | 1,792 |
 
 ---
 
-## 13. [tailscale/tailcat](https://github.com/tailscale/tailcat) 🆕
+## 12. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
+
+Modern Docker Management, Designed for Everyone
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 10,871 |
+| Forks | 568 |
+| Stars this month | 2,718 |
+
+---
+
+## 13. [tailscale/tailcat](https://github.com/tailscale/tailcat)
 
 like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,055 |
-| Forks | 574 |
-| Stars this month | 3,285 |
+| Stars | 12,161 |
+| Forks | 579 |
+| Stars this month | 3,385 |
 
 ---
 
@@ -184,9 +184,9 @@ Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 189,167 |
-| Forks | 19,407 |
-| Stars this month | 4,178 |
+| Stars | 189,296 |
+| Forks | 19,429 |
+| Stars this month | 4,187 |
 
 ---
 
@@ -197,86 +197,73 @@ Shared task board where people and AI coding agents work as teammates. Source-av
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 59,208 |
-| Forks | 7,793 |
-| Stars this month | 4,514 |
+| Stars | 59,265 |
+| Forks | 7,801 |
+| Stars this month | 4,449 |
 
 ---
 
-## 16. [prometheus/prometheus](https://github.com/prometheus/prometheus)
-
-The Prometheus monitoring system and time series database.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 68,186 |
-| Forks | 11,102 |
-| Stars this month | 1,712 |
-
----
-
-## 17. [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) 🆕
+## 16. [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks)
 
 Find secrets with Gitleaks 🔑
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 31,557 |
-| Forks | 2,442 |
-| Stars this month | 940 |
+| Stars | 31,583 |
+| Forks | 2,452 |
+| Stars this month | 928 |
 
 ---
 
-## 18. [google/agentmesh](https://github.com/google/agentmesh) 🆕
-
-Agent Mesh
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,879 |
-| Forks | 256 |
-| Stars this month | 699 |
-
----
-
-## 19. [netdata/netdata](https://github.com/netdata/netdata) 🆕
+## 17. [netdata/netdata](https://github.com/netdata/netdata)
 
 Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 81,781 |
-| Forks | 6,753 |
-| Stars this month | 618 |
+| Stars | 81,795 |
+| Forks | 6,756 |
+| Stars this month | 611 |
 
 ---
 
-## 20. [etcd-io/etcd](https://github.com/etcd-io/etcd)
-
-Distributed reliable key-value store for the most critical data of a distributed system
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 52,698 |
-| Forks | 10,652 |
-| Stars this month | 529 |
-
----
-
-## 21. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+## 18. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
 
 Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,035 |
-| Forks | 997 |
-| Stars this month | 1,107 |
+| Stars | 40,051 |
+| Forks | 1,001 |
+| Stars this month | 1,091 |
+
+---
+
+## 19. [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke) 🆕
+
+NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 1,262 |
+| Forks | 188 |
+| Stars this month | 1,202 |
+
+---
+
+## 20. [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) 🆕
+
+Find, verify, and analyze leaked credentials
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 29,879 |
+| Forks | 2,841 |
+| Stars this month | 1,052 |
 
 ---

@@ -1,215 +1,204 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-05T07:36:31Z
-**Total Repositories:** 16
-**New Entries:** 14
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-06T07:23:42Z
+**Total Repositories:** 15
+**New Entries:** 2
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [meta/zstd](https://github.com/meta/zstd) 🆕
-
-Zstandard - Fast real-time compression algorithm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,477 |
-| Forks | 2,737 |
-| Stars this week | 120 |
-
----
-
-## 2. [nginx/nginx](https://github.com/nginx/nginx)
-
-The official NGINX Open Source repository.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 34,417 |
-| Forks | 8,743 |
-| Stars this week | 808 |
-
----
-
-## 3. [daijro/camoufox](https://github.com/daijro/camoufox) 🆕
-
-🦊 Anti-detect browser
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 14,199 |
-| Forks | 1,261 |
-| Stars this week | 433 |
-
----
-
-## 4. [madler/zlib](https://github.com/madler/zlib) 🆕
+## 1. [madler/zlib](https://github.com/madler/zlib)
 
 A massively spiffy yet delicately unobtrusive compression library.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,331 |
+| Stars | 7,336 |
 | Forks | 2,933 |
-| Stars this week | 69 |
+| Stars this week | 64 |
 
 ---
 
-## 5. [karpathy/llama2.c](https://github.com/karpathy/llama2.c) 🆕
+## 2. [meta/zstd](https://github.com/meta/zstd)
+
+Zstandard - Fast real-time compression algorithm
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,487 |
+| Forks | 2,736 |
+| Stars this week | 117 |
+
+---
+
+## 3. [karpathy/llama2.c](https://github.com/karpathy/llama2.c)
 
 Inference Llama 2 in one file of pure C
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 20,511 |
+| Stars | 20,517 |
 | Forks | 2,698 |
-| Stars this week | 185 |
+| Stars this week | 186 |
 
 ---
 
-## 6. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) 🆕
+## 4. [daijro/camoufox](https://github.com/daijro/camoufox)
 
-Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+🦊 Anti-detect browser
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 49,614 |
-| Forks | 4,172 |
-| Stars this week | 395 |
+| Stars | 14,218 |
+| Forks | 1,262 |
+| Stars this week | 354 |
 
 ---
 
-## 7. [jqlang/jq](https://github.com/jqlang/jq) 🆕
+## 5. [nginx/nginx](https://github.com/nginx/nginx)
 
-Command-line JSON processor
+The official NGINX Open Source repository.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 36,612 |
-| Forks | 2,268 |
-| Stars this week | 302 |
+| Stars | 34,425 |
+| Forks | 8,741 |
+| Stars this week | 735 |
 
 ---
 
-## 8. [microsoft/PowerToys](https://github.com/microsoft/PowerToys) 🆕
-
-Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 141,788 |
-| Forks | 8,768 |
-| Stars this week | 397 |
-
----
-
-## 9. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
+## 6. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
 
 Display and control your Android device
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 156,604 |
-| Forks | 14,351 |
-| Stars this week | 717 |
+| Stars | 156,680 |
+| Forks | 14,354 |
+| Stars this week | 710 |
 
 ---
 
-## 10. [mbm110/MSN-GUARD](https://github.com/mbm110/MSN-GUARD) 🆕
+## 7. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
 
-Device-wide Android VPN for difficult networks: WireGuard, MASQUE, WARP-on-WARP, Psiphon, Tor, Foxy and SHARD — with Rust core, endpoint discovery, MTU scanning, multiple TUN engines, profiles and verified connections.
+Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 793 |
-| Forks | 139 |
-| Stars this week | 36 |
+| Stars | 49,676 |
+| Forks | 4,176 |
+| Stars this week | 401 |
 
 ---
 
-## 11. [EchoStretch/kstuff-lite](https://github.com/EchoStretch/kstuff-lite) 🆕
+## 8. [jqlang/jq](https://github.com/jqlang/jq)
+
+Command-line JSON processor
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,065 |
-| Forks | 85 |
-| Stars this week | 55 |
+| Stars | 36,630 |
+| Forks | 2,272 |
+| Stars this week | 290 |
 
 ---
 
-## 12. [curl/curl](https://github.com/curl/curl) 🆕
-
-A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 43,820 |
-| Forks | 7,547 |
-| Stars this week | 170 |
-
----
-
-## 13. [valkey-io/valkey](https://github.com/valkey-io/valkey) 🆕
+## 9. [valkey-io/valkey](https://github.com/valkey-io/valkey)
 
 A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,012 |
-| Forks | 1,533 |
-| Stars this week | 106 |
+| Stars | 28,032 |
+| Forks | 1,534 |
+| Stars this week | 112 |
 
 ---
 
-## 14. [tmux/tmux](https://github.com/tmux/tmux) 🆕
+## 10. [curl/curl](https://github.com/curl/curl)
+
+A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 43,841 |
+| Forks | 7,575 |
+| Stars this week | 163 |
+
+---
+
+## 11. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+
+Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 141,827 |
+| Forks | 8,776 |
+| Stars this week | 393 |
+
+---
+
+## 12. [tmux/tmux](https://github.com/tmux/tmux)
 
 tmux source code
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 50,805 |
-| Forks | 3,069 |
-| Stars this week | 272 |
+| Stars | 50,832 |
+| Forks | 3,072 |
+| Stars this week | 237 |
 
 ---
 
-## 15. [nmap/nmap](https://github.com/nmap/nmap) 🆕
+## 13. [erincatto/box3d](https://github.com/erincatto/box3d) 🆕
 
-Nmap - the Network Mapper. Github mirror of official SVN repository.
+Box3D is a 3D physics engine for games
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,188 |
-| Forks | 3,020 |
-| Stars this week | 83 |
+| Stars | 6,861 |
+| Forks | 407 |
+| Stars this week | 37 |
 
 ---
 
-## 16. [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) 🆕
+## 14. [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge)
 
 Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,573 |
-| Forks | 479 |
-| Stars this week | 186 |
+| Stars | 7,592 |
+| Forks | 480 |
+| Stars this week | 176 |
+
+---
+
+## 15. [git/git](https://github.com/git/git) 🆕
+
+Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 64,648 |
+| Forks | 28,732 |
+| Stars this week | 149 |
 
 ---

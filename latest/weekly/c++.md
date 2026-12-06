@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-05T07:36:32Z
-**Total Repositories:** 18
-**New Entries:** 14
+**Snapshot Time:** 2026-12-06T07:23:43Z
+**Total Repositories:** 16
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
@@ -15,229 +15,203 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,798 |
-| Forks | 4,100 |
-| Stars this week | 904 |
+| Stars | 13,808 |
+| Forks | 4,109 |
+| Stars this week | 809 |
 
 ---
 
-## 2. [throneproj/Throne](https://github.com/throneproj/Throne) 🆕
-
-Cross-platform GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,551 |
-| Forks | 548 |
-| Stars this week | 455 |
-
----
-
-## 3. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) 🆕
+## 2. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
 
 A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 11,731 |
-| Forks | 1,297 |
-| Stars this week | 2,913 |
+| Stars | 11,912 |
+| Forks | 1,322 |
+| Stars this week | 2,930 |
 
 ---
 
-## 4. [SerenityOS/serenity](https://github.com/SerenityOS/serenity) 🆕
+## 3. [throneproj/Throne](https://github.com/throneproj/Throne)
 
-The Serenity Operating System 🐞
+Cross-platform GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,075 |
-| Forks | 3,484 |
-| Stars this week | 62 |
+| Stars | 8,641 |
+| Forks | 575 |
+| Stars this week | 513 |
 
 ---
 
-## 5. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) 🆕
+## 4. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) 🆕
 
-Self-hosted game stream host for Moonlight.
+Bitcoin Core integration/staging tree
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 44,363 |
-| Forks | 2,514 |
-| Stars this week | 394 |
+| Stars | 91,370 |
+| Forks | 39,668 |
+| Stars this week | 496 |
 
 ---
 
-## 6. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
-
-Port of OpenAI's Whisper model in C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 55,903 |
-| Forks | 6,397 |
-| Stars this week | 339 |
-
----
-
-## 7. [incoai/splash](https://github.com/incoai/splash) 🆕
-
-A local inference engine for Apple silicon, built around the model.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,254 |
-| Forks | 314 |
-| Stars this week | 268 |
-
----
-
-## 8. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) 🆕
+## 5. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
 
 Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,377 |
-| Forks | 141 |
-| Stars this week | 157 |
+| Stars | 1,409 |
+| Forks | 146 |
+| Stars this week | 185 |
 
 ---
 
-## 9. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
+## 6. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
 
 Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,836 |
-| Forks | 546 |
-| Stars this week | 364 |
+| Stars | 1,852 |
+| Forks | 551 |
+| Stars this week | 353 |
 
 ---
 
-## 10. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop) 🆕
+## 7. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
 
 Telegram Desktop messaging app
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 33,805 |
-| Forks | 7,806 |
-| Stars this week | 113 |
+| Stars | 33,823 |
+| Forks | 7,811 |
+| Stars this week | 109 |
 
 ---
 
-## 11. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) 🆕
+## 8. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+
+Port of OpenAI's Whisper model in C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 55,939 |
+| Forks | 6,399 |
+| Stars this week | 344 |
+
+---
+
+## 9. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
 
 Mesh optimization library that makes meshes smaller and faster to render
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,083 |
-| Forks | 785 |
-| Stars this week | 124 |
+| Stars | 9,117 |
+| Forks | 786 |
+| Stars this week | 127 |
 
 ---
 
-## 12. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
+## 10. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
 
-qBittorrent BitTorrent client
+Self-hosted game stream host for Moonlight.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,226 |
-| Forks | 5,040 |
-| Stars this week | 250 |
+| Stars | 44,424 |
+| Forks | 2,522 |
+| Stars this week | 389 |
 
 ---
 
-## 13. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) 🆕
+## 11. [deskflow/deskflow](https://github.com/deskflow/deskflow) 🆕
 
-Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
+Share a single keyboard and mouse between multiple computers.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,233 |
-| Forks | 562 |
-| Stars this week | 550 |
+| Stars | 32,217 |
+| Forks | 5,264 |
+| Stars this week | 378 |
 
 ---
 
-## 14. [microsoft/terminal](https://github.com/microsoft/terminal) 🆕
+## 12. [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) 🆕
 
-The new Windows Terminal and the original Windows console host, all in the same place!
+CUDA Templates and Python DSLs for High-Performance Linear Algebra
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 105,593 |
-| Forks | 9,772 |
-| Stars this week | 115 |
+| Stars | 10,805 |
+| Forks | 2,221 |
+| Stars this week | 24 |
 
 ---
 
-## 15. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) 🆕
+## 13. [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) 🆕
 
-Industry-standard navigation-mesh toolset for games
+FlashMLA: Efficient Multi-head Latent Attention Kernels
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,417 |
-| Forks | 1,879 |
-| Stars this week | 165 |
+| Stars | 13,342 |
+| Forks | 1,297 |
+| Stars this week | 41 |
 
 ---
 
-## 16. [doitsujin/dxvk](https://github.com/doitsujin/dxvk) 🆕
+## 14. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
 
-Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine
+DuckDB is a high-performance analytical database system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,654 |
-| Forks | 1,374 |
-| Stars this week | 70 |
+| Stars | 43,783 |
+| Forks | 4,259 |
+| Stars this week | 354 |
 
 ---
 
-## 17. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker) 🆕
+## 15. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) 🆕
 
-DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs
+A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,233 |
-| Forks | 106 |
-| Stars this week | 317 |
+| Stars | 12,775 |
+| Forks | 1,107 |
+| Stars this week | 234 |
 
 ---
 
-## 18. [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler) 🆕
+## 16. [SerenityOS/serenity](https://github.com/SerenityOS/serenity)
 
-OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
+The Serenity Operating System 🐞
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,297 |
-| Forks | 633 |
-| Stars this week | 229 |
+| Stars | 34,086 |
+| Forks | 3,486 |
+| Stars this week | 53 |
 
 ---

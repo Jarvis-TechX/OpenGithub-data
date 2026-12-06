@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-05T07:36:49Z
+**Snapshot Time:** 2026-12-06T07:24:04Z
 **Total Repositories:** 18
-**New Entries:** 8
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 137,349 |
-| Forks | 26,558 |
-| Stars this month | 5,228 |
+| Stars | 137,749 |
+| Forks | 26,691 |
+| Stars this month | 5,425 |
 
 ---
 
@@ -28,35 +28,35 @@ Multi-Joint dynamics with Contact. A general purpose physics simulator.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,734 |
-| Forks | 2,262 |
-| Stars this month | 2,713 |
+| Stars | 18,748 |
+| Forks | 2,266 |
+| Stars this month | 2,723 |
 
 ---
 
-## 3. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) 🆕
+## 3. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
 
 Port of OpenAI's Whisper model in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 55,903 |
-| Forks | 6,397 |
-| Stars this month | 1,098 |
+| Stars | 55,939 |
+| Forks | 6,399 |
+| Stars this month | 1,101 |
 
 ---
 
-## 4. [ggml-org/ggml](https://github.com/ggml-org/ggml) 🆕
+## 4. [ggml-org/ggml](https://github.com/ggml-org/ggml)
 
 Tensor library for machine learning
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,343 |
-| Forks | 2,050 |
-| Stars this month | 789 |
+| Stars | 16,362 |
+| Forks | 2,053 |
+| Stars this month | 804 |
 
 ---
 
@@ -67,152 +67,152 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 6,851 |
-| Forks | 506 |
-| Stars this month | 5,903 |
+| Stars | 6,911 |
+| Forks | 510 |
+| Stars this month | 5,943 |
 
 ---
 
-## 6. [orailnoor/cross-platform-llm-client](https://github.com/orailnoor/cross-platform-llm-client) 🆕
+## 6. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd) 🆕
+
+Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,852 |
+| Forks | 551 |
+| Stars this month | 644 |
+
+---
+
+## 7. [orailnoor/cross-platform-llm-client](https://github.com/orailnoor/cross-platform-llm-client)
 
 A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,861 |
+| Stars | 2,866 |
 | Forks | 548 |
-| Stars this month | 1,668 |
+| Stars this month | 1,446 |
 
 ---
 
-## 7. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) 🆕
+## 8. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
 
 Self-hosted game stream host for Moonlight.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 44,363 |
-| Forks | 2,514 |
-| Stars this month | 1,517 |
+| Stars | 44,424 |
+| Forks | 2,522 |
+| Stars this month | 1,520 |
 
 ---
 
-## 8. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker)
+## 9. [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker)
 
 DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,233 |
-| Forks | 106 |
-| Stars this month | 1,379 |
+| Stars | 3,263 |
+| Forks | 107 |
+| Stars this month | 1,307 |
 
 ---
 
-## 9. [throneproj/Throne](https://github.com/throneproj/Throne) 🆕
+## 10. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) 🆕
+
+A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 12,775 |
+| Forks | 1,107 |
+| Stars this month | 591 |
+
+---
+
+## 11. [throneproj/Throne](https://github.com/throneproj/Throne)
 
 Cross-platform GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,551 |
-| Forks | 548 |
-| Stars this month | 893 |
+| Stars | 8,641 |
+| Forks | 575 |
+| Stars this month | 958 |
 
 ---
 
-## 10. [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
-
-A library for efficient similarity search and clustering of dense vectors.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 42,044 |
-| Forks | 4,700 |
-| Stars this month | 827 |
-
----
-
-## 11. [microsoft/BitNet](https://github.com/microsoft/BitNet) 🆕
+## 12. [microsoft/BitNet](https://github.com/microsoft/BitNet)
 
 Official inference framework for 1-bit LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,686 |
-| Forks | 4,041 |
-| Stars this month | 1,306 |
+| Stars | 42,705 |
+| Forks | 4,042 |
+| Stars this month | 1,318 |
 
 ---
 
-## 12. [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)
+## 13. [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
 
-An MCP-based chatbot | 一个基于MCP的聊天机器人
+A library for efficient similarity search and clustering of dense vectors.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,215 |
-| Forks | 8,302 |
-| Stars this month | 1,679 |
+| Stars | 42,050 |
+| Forks | 4,701 |
+| Stars this month | 839 |
 
 ---
 
-## 13. [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz)
+## 14. [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz)
 
 OpenToonz - An open-source full-featured 2D animation creation software
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,437 |
-| Forks | 985 |
-| Stars this month | 507 |
+| Stars | 8,440 |
+| Forks | 989 |
+| Stars this month | 462 |
 
 ---
 
-## 14. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
-
-Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,233 |
-| Forks | 562 |
-| Stars this month | 1,617 |
-
----
-
-## 15. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
-
-G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,773 |
-| Forks | 3,628 |
-| Stars this month | 481 |
-
----
-
-## 16. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) 🆕
+## 15. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
 ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,373 |
-| Forks | 9,376 |
-| Stars this month | 712 |
+| Stars | 51,391 |
+| Forks | 9,382 |
+| Stars this month | 720 |
+
+---
+
+## 16. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
+
+G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 16,789 |
+| Forks | 3,637 |
+| Stars this month | 475 |
 
 ---
 
@@ -223,21 +223,21 @@ Godot Engine – Multi-platform 2D and 3D game engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 121,503 |
-| Forks | 27,798 |
-| Stars this month | 2,219 |
+| Stars | 121,567 |
+| Forks | 27,807 |
+| Stars this month | 2,234 |
 
 ---
 
-## 18. [amnezia-vpn/amnezia-client](https://github.com/amnezia-vpn/amnezia-client) 🆕
+## 18. [google/googletest](https://github.com/google/googletest) 🆕
 
-Amnezia VPN Client (Desktop+Mobile)
+GoogleTest - Google Testing and Mocking Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,277 |
-| Forks | 1,349 |
-| Stars this month | 612 |
+| Stars | 39,829 |
+| Forks | 11,027 |
+| Stars this month | 169 |
 
 ---

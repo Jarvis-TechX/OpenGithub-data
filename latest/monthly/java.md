@@ -1,23 +1,23 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-05T07:36:50Z
+**Snapshot Time:** 2026-12-06T07:24:05Z
 **Total Repositories:** 20
-**New Entries:** 13
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [keycloak/keycloak](https://github.com/keycloak/keycloak) 🆕
+## 1. [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 Open Source Identity and Access Management For Modern Applications and Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,232 |
-| Forks | 9,293 |
-| Stars this month | 580 |
+| Stars | 38,246 |
+| Forks | 9,299 |
+| Stars this month | 577 |
 
 ---
 
@@ -28,9 +28,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,413 |
-| Forks | 473 |
-| Stars this month | 882 |
+| Stars | 5,434 |
+| Forks | 474 |
+| Stars this month | 893 |
 
 ---
 
@@ -41,61 +41,61 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 78,951 |
+| Stars | 78,964 |
 | Forks | 26,131 |
-| Stars this month | 1,240 |
+| Stars this month | 1,247 |
 
 ---
 
-## 4. [apache/kafka](https://github.com/apache/kafka) 🆕
+## 4. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) 🆕
 
-Apache Kafka - A distributed event streaming platform
+The launcher for Minecraft: Bedrock Edition on Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,409 |
-| Forks | 16,694 |
-| Stars this month | 422 |
+| Stars | 766 |
+| Forks | 230 |
+| Stars this month | 97 |
 
 ---
 
-## 5. [termux/termux-app](https://github.com/termux/termux-app) 🆕
-
-Termux - a terminal emulator application for Android OS extendible by variety of packages.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 66,341 |
-| Forks | 8,599 |
-| Stars this month | 2,416 |
-
----
-
-## 6. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) 🆕
+## 5. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
 
 The main repository of Telegram X — official alternative Telegram client for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,298 |
-| Forks | 1,237 |
-| Stars this month | 164 |
+| Stars | 6,303 |
+| Forks | 1,241 |
+| Stars this month | 161 |
 
 ---
 
-## 7. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
+## 6. [apache/kafka](https://github.com/apache/kafka)
 
-A libre lightweight streaming front-end for Android.
+Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,139 |
-| Forks | 4,067 |
-| Stars this month | 823 |
+| Stars | 34,418 |
+| Forks | 16,795 |
+| Stars this month | 421 |
+
+---
+
+## 7. [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
+
+LSPosed Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 25,814 |
+| Forks | 3,595 |
+| Stars this month | 568 |
 
 ---
 
@@ -106,164 +106,164 @@ Code on the Go is an IDE that lets you build Android apps on Android phones, wit
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 709 |
+| Stars | 715 |
 | Forks | 159 |
-| Stars this month | 161 |
+| Stars this month | 163 |
 
 ---
 
-## 9. [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
-
-LSPosed Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,795 |
-| Forks | 3,594 |
-| Stars this month | 574 |
-
----
-
-## 10. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
+## 9. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
 
 All Algorithms implemented in Java
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,436 |
+| Stars | 67,452 |
 | Forks | 21,560 |
-| Stars this month | 788 |
+| Stars this month | 796 |
 
 ---
 
-## 11. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) 🆕
+## 10. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
 
 Telegram for Android source
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,533 |
-| Forks | 10,906 |
-| Stars this month | 384 |
+| Stars | 30,548 |
+| Forks | 10,922 |
+| Stars this month | 393 |
 
 ---
 
-## 12. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 11. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 
 Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,344 |
-| Forks | 39,018 |
-| Stars this month | 126 |
+| Stars | 60,345 |
+| Forks | 39,019 |
+| Stars this month | 124 |
 
 ---
 
-## 13. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) 🆕
+## 12. [termux/termux-app](https://github.com/termux/termux-app)
+
+Termux - a terminal emulator application for Android OS extendible by variety of packages.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 66,412 |
+| Forks | 8,610 |
+| Stars this month | 2,406 |
+
+---
+
+## 13. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair)
 
 No clever tagline needed.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 14,087 |
-| Forks | 1,871 |
-| Stars this month | 297 |
+| Stars | 14,092 |
+| Forks | 1,872 |
+| Stars this month | 292 |
 
 ---
 
-## 14. [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro) 🆕
+## 14. [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro)
 
 Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,903 |
-| Forks | 776 |
-| Stars this month | 79 |
+| Stars | 1,906 |
+| Forks | 777 |
+| Stars this month | 81 |
 
 ---
 
-## 15. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube) 🆕
-
-SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,143 |
-| Forks | 75 |
-| Stars this month | 469 |
-
----
-
-## 16. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram) 🆕
+## 15. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram)
 
 Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,489 |
-| Forks | 99 |
-| Stars this month | 324 |
+| Stars | 1,498 |
+| Forks | 102 |
+| Stars this month | 327 |
 
 ---
 
-## 17. [termux/termux-api](https://github.com/termux/termux-api) 🆕
+## 16. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube)
+
+SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,155 |
+| Forks | 77 |
+| Stars this month | 471 |
+
+---
+
+## 17. [termux/termux-api](https://github.com/termux/termux-api)
 
 Termux add-on app which exposes device functionality as API to command line programs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,777 |
-| Forks | 1,040 |
-| Stars this month | 198 |
+| Stars | 4,783 |
+| Forks | 1,046 |
+| Stars this month | 202 |
 
 ---
 
-## 18. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 🆕
-
-HyperOS enhancement module - Make HyperOS Great Again!
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,886 |
-| Forks | 491 |
-| Stars this month | 256 |
-
----
-
-## 19. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) 🆕
-
-🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 521 |
-| Forks | 31 |
-| Stars this month | 233 |
-
----
-
-## 20. [apache/cassandra](https://github.com/apache/cassandra) 🆕
+## 18. [apache/cassandra](https://github.com/apache/cassandra)
 
 Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,181 |
-| Forks | 4,060 |
-| Stars this month | 73 |
+| Stars | 10,184 |
+| Forks | 4,058 |
+| Stars this month | 71 |
+
+---
+
+## 19. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
+
+A libre lightweight streaming front-end for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 41,169 |
+| Forks | 4,075 |
+| Stars this month | 837 |
+
+---
+
+## 20. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) 🆕
+
+Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 81,997 |
+| Forks | 42,591 |
+| Stars this month | 1,035 |
 
 ---

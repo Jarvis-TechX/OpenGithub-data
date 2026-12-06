@@ -1,87 +1,87 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-05T07:36:08Z
+**Snapshot Time:** 2026-12-06T07:23:17Z
 **Total Repositories:** 6
 **New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🆕
+## 1. [mksglu/context-mode](https://github.com/mksglu/context-mode) 🆕
 
-Production-grade engineering skills for AI coding agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 122,725 |
-| Forks | 12,760 |
-| Stars today | 235 |
-
----
-
-## 2. [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) 🆕
-
-⭐️ Companies that don't have a broken hiring process
+Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 53,888 |
-| Forks | 4,010 |
-| Stars today | 27 |
+| Stars | 34,879 |
+| Forks | 2,411 |
+| Stars today | 70 |
 
 ---
 
-## 3. [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) 🆕
+## 2. [CesiumGS/cesium](https://github.com/CesiumGS/cesium) 🆕
 
-Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
+An open-source JavaScript library for world-class 3D globes and maps 🌎
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,367 |
-| Forks | 3,987 |
-| Stars today | 25 |
+| Stars | 16,019 |
+| Forks | 3,911 |
+| Stars today | 2 |
 
 ---
 
-## 4. [tt-a1i/archify](https://github.com/tt-a1i/archify) 🆕
-
-Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 103,433 |
-| Forks | 7,064 |
-| Stars today | 452 |
-
----
-
-## 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 3. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 316,717 |
-| Forks | 46,381 |
-| Stars today | 729 |
+| Stars | 317,264 |
+| Forks | 46,474 |
+| Stars today | 570 |
 
 ---
 
-## 6. [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) 🆕
+## 4. [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) 🆕
 
-AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.
+Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,365 |
-| Forks | 115 |
-| Stars today | 11 |
+| Stars | 11,530 |
+| Forks | 715 |
+| Stars today | 34 |
+
+---
+
+## 5. [algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) 🆕
+
+🎆Interactive Online Platform that Visualizes Algorithms from Code
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 49,703 |
+| Forks | 7,681 |
+| Stars today | 13 |
+
+---
+
+## 6. [hakimel/reveal.js](https://github.com/hakimel/reveal.js) 🆕
+
+The HTML Presentation Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 72,707 |
+| Forks | 17,010 |
+| Stars today | 12 |
 
 ---

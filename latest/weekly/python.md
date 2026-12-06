@@ -1,36 +1,36 @@
 # GitHub Trending - Python
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-05T07:36:22Z
-**Total Repositories:** 17
-**New Entries:** 12
+**Snapshot Time:** 2026-12-06T07:23:33Z
+**Total Repositories:** 16
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [p-e-w/heretic](https://github.com/p-e-w/heretic) 🆕
+## 1. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
 Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 45,564 |
-| Forks | 8,638 |
-| Stars this week | 2,050 |
+| Stars | 45,765 |
+| Forks | 8,787 |
+| Stars this week | 2,158 |
 
 ---
 
-## 2. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+## 2. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 35,429 |
-| Forks | 3,503 |
-| Stars this week | 9,864 |
+| Stars | 81,160 |
+| Forks | 7,542 |
+| Stars this week | 4,425 |
 
 ---
 
@@ -41,190 +41,177 @@ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MC
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 22,177 |
-| Forks | 3,080 |
-| Stars this week | 4,676 |
+| Stars | 22,431 |
+| Forks | 3,112 |
+| Stars this week | 4,478 |
 
 ---
 
-## 4. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 80,796 |
-| Forks | 7,505 |
-| Stars this week | 4,550 |
-
----
-
-## 5. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) 🆕
+## 4. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
 "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 71,086 |
-| Forks | 6,696 |
-| Stars this week | 4,236 |
+| Stars | 71,333 |
+| Forks | 6,732 |
+| Stars this week | 3,951 |
 
 ---
 
-## 6. [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) 🆕
-
-Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 35,440 |
-| Forks | 3,034 |
-| Stars this week | 2,367 |
-
----
-
-## 7. [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) 🆕
-
-Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,413 |
-| Forks | 348 |
-| Stars this week | 442 |
-
----
-
-## 8. [encode/httpx](https://github.com/encode/httpx) 🆕
-
-A next generation HTTP client for Python. 🦋
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 15,978 |
-| Forks | 2,020 |
-| Stars this week | 114 |
-
----
-
-## 9. [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) 🆕
+## 5. [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
 
 The only downloader you need. 下载器的集大成者。
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 24,752 |
-| Forks | 1,786 |
-| Stars this week | 5,097 |
+| Stars | 24,872 |
+| Forks | 1,800 |
+| Stars this week | 4,566 |
 
 ---
 
-## 10. [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) 🆕
-
-Official, Anthropic-managed directory of high quality Claude Code Plugins.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 49,175 |
-| Forks | 5,205 |
-| Stars this week | 746 |
-
----
-
-## 11. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) 🆕
+## 6. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 
 Skills for the Gemini API, SDK and model/agent interactions
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 5,081 |
-| Forks | 554 |
+| Stars | 5,104 |
+| Forks | 560 |
 | Stars this week | 294 |
 
 ---
 
-## 12. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
-
-🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 75,612 |
-| Forks | 10,052 |
-| Stars this week | 3,552 |
-
----
-
-## 13. [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify) 🆕
-
-Download and listen to your music, playlists, and podcasts, along with album art and metadata
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 1,261 |
-| Forks | 141 |
-| Stars this week | 299 |
-
----
-
-## 14. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) 🆕
+## 7. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
 
 A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 64,434 |
-| Forks | 3,801 |
-| Stars this week | 1,570 |
+| Stars | 64,730 |
+| Forks | 3,807 |
+| Stars this week | 1,788 |
 
 ---
 
-## 15. [PostHog/posthog](https://github.com/PostHog/posthog)
+## 8. [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
 
-🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.
+Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,373 |
-| Forks | 3,777 |
-| Stars this week | 189 |
+| Stars | 35,495 |
+| Forks | 3,038 |
+| Stars this week | 2,409 |
 
 ---
 
-## 16. [ManimCommunity/manim](https://github.com/ManimCommunity/manim) 🆕
+## 9. [encode/httpx](https://github.com/encode/httpx)
+
+A next generation HTTP client for Python. 🦋
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 15,997 |
+| Forks | 2,021 |
+| Stars this week | 139 |
+
+---
+
+## 10. [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)
+
+Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 3,440 |
+| Forks | 352 |
+| Stars this week | 259 |
+
+---
+
+## 11. [ManimCommunity/manim](https://github.com/ManimCommunity/manim)
 
 A community-maintained Python framework for creating mathematical animations.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 43,487 |
-| Forks | 3,502 |
-| Stars this week | 468 |
+| Stars | 43,568 |
+| Forks | 3,519 |
+| Stars this week | 498 |
 
 ---
 
-## 17. [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) 🆕
+## 12. [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
 
-High-Quality Voice Cloning TTS for 600+ Languages
+Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,754 |
-| Forks | 2,608 |
-| Stars this week | 641 |
+| Stars | 49,252 |
+| Forks | 5,216 |
+| Stars this week | 704 |
+
+---
+
+## 13. [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify)
+
+Download and listen to your music, playlists, and podcasts, along with album art and metadata
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 1,279 |
+| Forks | 143 |
+| Stars this week | 318 |
+
+---
+
+## 14. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+
+🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 75,714 |
+| Forks | 10,063 |
+| Stars this week | 3,262 |
+
+---
+
+## 15. [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) 🆕
+
+The open-source agent for CI/CD reliability.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 18,254 |
+| Forks | 2,479 |
+| Stars this week | 1,976 |
+
+---
+
+## 16. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) 🆕
+
+Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 77,513 |
+| Forks | 12,111 |
+| Stars this week | 3,397 |
 
 ---
