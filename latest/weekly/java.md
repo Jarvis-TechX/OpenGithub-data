@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-06T07:23:45Z
-**Total Repositories:** 20
-**New Entries:** 6
+**Snapshot Time:** 2026-12-08T10:53:04Z
+**Total Repositories:** 18
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@ Apache Kafka - A distributed event streaming platform
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,418 |
-| Forks | 16,795 |
-| Stars this week | 122 |
+| Stars | 34,461 |
+| Forks | 16,804 |
+| Stars this week | 80 |
 
 ---
 
-## 2. [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba)
+## 2. [libgdx/libgdx](https://github.com/libgdx/libgdx)
 
-Agentic AI Framework for Java Developers
+Desktop/Android/HTML5/iOS Java game development framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 11,223 |
-| Forks | 2,489 |
-| Stars this week | 38 |
+| Stars | 25,611 |
+| Forks | 6,531 |
+| Stars this week | 42 |
 
 ---
 
@@ -41,229 +41,202 @@ Open source transactional distributed database. Linear scalability and proven fa
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,184 |
-| Forks | 4,058 |
-| Stars this week | 19 |
+| Stars | 10,189 |
+| Forks | 4,061 |
+| Stars this week | 18 |
 
 ---
 
-## 4. [AndroidIDEOfficial/AndroidIDE](https://github.com/AndroidIDEOfficial/AndroidIDE)
-
-AndroidIDE is an IDE for Android to develop full featured Android apps.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 3,508 |
-| Forks | 799 |
-| Stars this week | 45 |
-
----
-
-## 5. [termux/termux-app](https://github.com/termux/termux-app)
-
-Termux - a terminal emulator application for Android OS extendible by variety of packages.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 66,412 |
-| Forks | 8,610 |
-| Stars this week | 522 |
-
----
-
-## 6. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard)
-
-Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,998 |
-| Forks | 109 |
-| Stars this week | 159 |
-
----
-
-## 7. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
+## 4. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
 
 Telegram for Android source
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,548 |
-| Forks | 10,922 |
-| Stars this week | 114 |
+| Stars | 30,577 |
+| Forks | 10,951 |
+| Stars this week | 123 |
 
 ---
 
-## 8. [libgdx/libgdx](https://github.com/libgdx/libgdx) 🆕
-
-Desktop/Android/HTML5/iOS Java game development framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,594 |
-| Forks | 6,528 |
-| Stars this week | 36 |
-
----
-
-## 9. [keycloak/keycloak](https://github.com/keycloak/keycloak)
-
-Open Source Identity and Access Management For Modern Applications and Services
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 38,246 |
-| Forks | 9,299 |
-| Stars this week | 141 |
-
----
-
-## 10. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube)
-
-SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,155 |
-| Forks | 77 |
-| Stars this week | 169 |
-
----
-
-## 11. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
-
-The main repository of Telegram X — official alternative Telegram client for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,303 |
-| Forks | 1,241 |
-| Stars this week | 43 |
-
----
-
-## 12. [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
-
-OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 26,890 |
-| Forks | 7,794 |
-| Stars this week | 19 |
-
----
-
-## 13. [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram)
-
-Telegram client based on Android sources with new features
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,961 |
-| Forks | 592 |
-| Stars this week | 95 |
-
----
-
-## 14. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) 🆕
+## 5. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
 
 Morphe Patches
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,434 |
-| Forks | 474 |
-| Stars this week | 199 |
+| Stars | 5,487 |
+| Forks | 486 |
+| Stars this week | 209 |
 
 ---
 
-## 15. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
-
-Spring Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 60,345 |
-| Forks | 39,019 |
-| Stars this week | 30 |
-
----
-
-## 16. [AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod)
-
-A podcast manager for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 8,426 |
-| Forks | 2,129 |
-| Stars this week | 49 |
-
----
-
-## 17. [traccar/traccar](https://github.com/traccar/traccar) 🆕
+## 6. [traccar/traccar](https://github.com/traccar/traccar)
 
 Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,272 |
-| Forks | 3,536 |
-| Stars this week | 71 |
+| Stars | 8,282 |
+| Forks | 3,537 |
+| Stars this week | 69 |
 
 ---
 
-## 18. [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) 🆕
+## 7. [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba)
+
+Agentic AI Framework for Java Developers
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 11,227 |
+| Forks | 2,491 |
+| Stars this week | 35 |
+
+---
+
+## 8. [termux/termux-api](https://github.com/termux/termux-api) 🆕
+
+Termux add-on app which exposes device functionality as API to command line programs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,797 |
+| Forks | 1,052 |
+| Stars this week | 52 |
+
+---
+
+## 9. [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) 🆕
+
+🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,724 |
+| Forks | 5,078 |
+| Stars this week | 72 |
+
+---
+
+## 10. [crimera/piko](https://github.com/crimera/piko) 🆕
+
+morphe patches for twitter and instagram
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,239 |
+| Forks | 304 |
+| Stars this week | 79 |
+
+---
+
+## 11. [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot)
 
 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 48,739 |
-| Forks | 16,219 |
-| Stars this week | 103 |
+| Stars | 48,755 |
+| Forks | 16,220 |
+| Stars this week | 92 |
 
 ---
 
-## 19. [tlaplus/tlaplus](https://github.com/tlaplus/tlaplus) 🆕
+## 12. [microg/GmsCore](https://github.com/microg/GmsCore) 🆕
 
-TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.
+Free implementation of Play Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 3,369 |
-| Forks | 295 |
-| Stars this week | 51 |
+| Stars | 15,639 |
+| Forks | 3,431 |
+| Stars this week | 85 |
 
 ---
 
-## 20. [apache/hbase](https://github.com/apache/hbase) 🆕
+## 13. [DataDog/dd-trace-java](https://github.com/DataDog/dd-trace-java) 🆕
 
-Apache HBase
+Datadog APM client for Java
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,572 |
-| Forks | 3,402 |
+| Stars | 739 |
+| Forks | 365 |
+| Stars this week | 1 |
+
+---
+
+## 14. [kestra-io/kestra](https://github.com/kestra-io/kestra) 🆕
+
+Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 30,480 |
+| Forks | 3,588 |
+| Stars this week | 90 |
+
+---
+
+## 15. [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram)
+
+Telegram client based on Android sources with new features
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,981 |
+| Forks | 599 |
+| Stars this week | 85 |
+
+---
+
+## 16. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) 🆕
+
+A libre lightweight streaming front-end for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 41,276 |
+| Forks | 4,090 |
+| Stars this week | 253 |
+
+---
+
+## 17. [apache/commons-lang](https://github.com/apache/commons-lang) 🆕
+
+Apache Commons Lang
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,019 |
+| Forks | 2,082 |
 | Stars this week | 2 |
+
+---
+
+## 18. [apache/camel-quarkus](https://github.com/apache/camel-quarkus) 🆕
+
+Apache Camel Quarkus
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 305 |
+| Forks | 238 |
 
 ---

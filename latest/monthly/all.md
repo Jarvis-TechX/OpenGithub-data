@@ -1,23 +1,23 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-06T07:23:50Z
+**Snapshot Time:** 2026-12-08T10:53:10Z
 **Total Repositories:** 17
-**New Entries:** 1
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
+## 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🆕
 
-The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 16,645 |
-| Forks | 1,439 |
-| Stars this month | 6,788 |
+| Language | Python |
+| Stars | 36,548 |
+| Forks | 3,455 |
+| Stars this month | 31,033 |
 
 ---
 
@@ -28,22 +28,22 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,807 |
-| Forks | 1,931 |
-| Stars this month | 8,026 |
+| Stars | 17,280 |
+| Forks | 1,815 |
+| Stars this month | 8,521 |
 
 ---
 
-## 3. [anthropics/skills](https://github.com/anthropics/skills)
+## 3. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 
-Public repository for Agent Skills
+The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 204,867 |
-| Forks | 24,018 |
-| Stars this month | 17,641 |
+| Language | TypeScript |
+| Stars | 16,920 |
+| Forks | 1,402 |
+| Stars this month | 7,015 |
 
 ---
 
@@ -54,87 +54,87 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 81,160 |
-| Forks | 7,542 |
-| Stars this month | 14,560 |
+| Stars | 82,166 |
+| Forks | 7,496 |
+| Stars this month | 15,187 |
 
 ---
 
-## 5. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+## 5. [anthropics/skills](https://github.com/anthropics/skills)
+
+Public repository for Agent Skills
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 205,713 |
+| Forks | 24,102 |
+| Stars this month | 17,676 |
+
+---
+
+## 6. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
 "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 71,333 |
-| Forks | 6,732 |
-| Stars this month | 13,168 |
+| Stars | 71,873 |
+| Forks | 6,643 |
+| Stars this month | 13,558 |
 
 ---
 
-## 6. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+## 7. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
 Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 45,765 |
-| Forks | 8,787 |
-| Stars this month | 6,332 |
+| Stars | 46,342 |
+| Forks | 9,189 |
+| Stars this month | 6,560 |
 
 ---
 
-## 7. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+## 8. [meta/astryx](https://github.com/meta/astryx) 🆕
 
-The best way to control Claude Code, Codex and more from any computer or phone
+An open source design system that's fully customizable and agent ready
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 90,515 |
-| Forks | 15,609 |
-| Stars this month | 43,200 |
+| Stars | 35,462 |
+| Forks | 2,773 |
+| Stars this month | 20,751 |
 
 ---
 
-## 8. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+## 9. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
 Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 14,566 |
-| Forks | 1,132 |
-| Stars this month | 9,887 |
+| Stars | 15,104 |
+| Forks | 1,152 |
+| Stars this month | 10,248 |
 
 ---
 
-## 9. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+## 10. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
-Open-source Grok Bot alternative with a virtual machine that bots can use
+The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,892 |
-| Forks | 4,393 |
-| Stars this month | 18,546 |
-
----
-
-## 10. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
-
-Hunt down social media accounts by username across social networks
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 121,414 |
-| Forks | 13,763 |
-| Stars this month | 25,862 |
+| Stars | 92,946 |
+| Forks | 15,904 |
+| Stars this month | 42,034 |
 
 ---
 
@@ -145,86 +145,86 @@ Claude Code skills for equity investors and traders — market analysis, technic
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,953 |
-| Forks | 1,549 |
-| Stars this month | 6,238 |
+| Stars | 10,227 |
+| Forks | 1,538 |
+| Stars this month | 6,495 |
 
 ---
 
-## 12. [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
-
-Browser automation CLI for AI agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 55,681 |
-| Forks | 3,881 |
-| Stars this month | 10,182 |
-
----
-
-## 13. [obra/superpowers](https://github.com/obra/superpowers)
-
-An agentic skills framework & software development methodology that works.
-
-| Metric | Value |
-|--------|-------|
-| Language | Shell |
-| Stars | 333,452 |
-| Forks | 29,901 |
-| Stars this month | 24,523 |
-
----
-
-## 14. [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
-
-Open-source plugin for designing and reviewing software with agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 25,354 |
-| Forks | 1,879 |
-| Stars this month | 13,183 |
-
----
-
-## 15. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
+## 12. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
 
 LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,230 |
-| Forks | 59,564 |
-| Stars this month | 8,847 |
+| Stars | 76,768 |
+| Forks | 59,735 |
+| Stars this month | 9,253 |
 
 ---
 
-## 16. [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
-
-Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 19,408 |
-| Forks | 1,769 |
-| Stars this month | 13,148 |
-
----
-
-## 17. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) 🆕
+## 13. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 
 Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 56,537 |
-| Forks | 3,986 |
-| Stars this month | 5,713 |
+| Stars | 57,270 |
+| Forks | 4,022 |
+| Stars this month | 6,218 |
+
+---
+
+## 14. [obra/superpowers](https://github.com/obra/superpowers)
+
+An agentic skills framework & software development methodology that works.
+
+| Metric | Value |
+|--------|-------|
+| Language | Shell |
+| Stars | 334,720 |
+| Forks | 29,905 |
+| Stars this month | 24,541 |
+
+---
+
+## 15. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) 🆕
+
+Truly independent web browser
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 70,992 |
+| Forks | 3,432 |
+| Stars this month | 4,251 |
+
+---
+
+## 16. [jingyaogong/minimind](https://github.com/jingyaogong/minimind) 🆕
+
+🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 76,040 |
+| Forks | 9,978 |
+| Stars this month | 11,195 |
+
+---
+
+## 17. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) 🆕
+
+LLM inference in C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 138,144 |
+| Forks | 26,829 |
+| Stars this month | 5,764 |
 
 ---

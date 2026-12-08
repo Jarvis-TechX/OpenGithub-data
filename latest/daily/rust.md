@@ -1,100 +1,139 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-06T07:23:23Z
-**Total Repositories:** 7
-**New Entries:** 5
+**Snapshot Time:** 2026-12-08T10:52:41Z
+**Total Repositories:** 10
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
+## 1. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) 🆕
 
-programmatic video rendering framework that is actually fast
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,861 |
-| Forks | 173 |
-| Stars today | 512 |
+| Stars | 12,337 |
+| Forks | 1,026 |
+| Stars today | 1,026 |
 
 ---
 
-## 2. [google/comprehensive-rust](https://github.com/google/comprehensive-rust) 🆕
+## 2. [rust-lang/cargo](https://github.com/rust-lang/cargo) 🆕
 
-This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.
+The Rust package manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 33,638 |
-| Forks | 2,114 |
+| Stars | 15,894 |
+| Forks | 3,288 |
 | Stars today | 12 |
 
 ---
 
-## 3. [rustls/rustls](https://github.com/rustls/rustls)
+## 3. [flectar/mail](https://github.com/flectar/mail) 🆕
 
-A modern TLS library in Rust
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 7,934 |
-| Forks | 971 |
-| Stars today | 23 |
-
----
-
-## 4. [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) 🆕
-
-Algorithm powering the For You feed on X
+Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 34,585 |
-| Forks | 5,560 |
-| Stars today | 16 |
+| Stars | 3,423 |
+| Forks | 312 |
+| Stars today | 270 |
 
 ---
 
-## 5. [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) 🆕
+## 4. [rust-lang/rust](https://github.com/rust-lang/rust) 🆕
 
-The Most Private Anti-Detect Browser 🍩
+Empowering everyone to build reliable and efficient software.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,717 |
-| Forks | 511 |
-| Stars today | 63 |
+| Stars | 122,557 |
+| Forks | 16,651 |
+| Stars today | 70 |
 
 ---
 
-## 6. [trycua/cua](https://github.com/trycua/cua) 🆕
+## 5. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) 🆕
+
+An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 133,960 |
+| Forks | 21,907 |
+| Stars today | 278 |
+
+---
+
+## 6. [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) 🆕
+
+ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 70,936 |
+| Forks | 3,428 |
+| Stars today | 54 |
+
+---
+
+## 7. [hyperium/hyper](https://github.com/hyperium/hyper) 🆕
+
+An HTTP library for Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 16,607 |
+| Forks | 1,867 |
+| Stars today | 21 |
+
+---
+
+## 8. [matthart1983/netwatch](https://github.com/matthart1983/netwatch) 🆕
+
+Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 4,107 |
+| Forks | 204 |
+| Stars today | 19 |
+
+---
+
+## 9. [trycua/cua](https://github.com/trycua/cua)
 
 Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 34,412 |
-| Forks | 2,598 |
-| Stars today | 106 |
+| Stars | 35,049 |
+| Forks | 2,630 |
+| Stars today | 342 |
 
 ---
 
-## 7. [hydra-db/hydradb](https://github.com/hydra-db/hydradb) 🆕
+## 10. [vercel/turborepo](https://github.com/vercel/turborepo) 🆕
 
-HydraDB - fast graph database on object storage
+The build system for coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 13,169 |
-| Forks | 5,358 |
-| Stars today | 15 |
+| Stars | 31,449 |
+| Forks | 2,518 |
+| Stars today | 14 |
 
 ---

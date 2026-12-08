@@ -1,62 +1,62 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-06T07:23:43Z
-**Total Repositories:** 16
+**Snapshot Time:** 2026-12-08T10:53:03Z
+**Total Repositories:** 17
 **New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+## 1. [jesdga95/basalt](https://github.com/jesdga95/basalt) 🆕
 
-OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,808 |
-| Forks | 4,109 |
-| Stars this week | 809 |
-
----
-
-## 2. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
-
-A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+Local inference engine optimized for NVIDIA Blackwell
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 11,912 |
-| Forks | 1,322 |
-| Stars this week | 2,930 |
+| Stars | 4,333 |
+| Forks | 844 |
+| Stars this week | 1,296 |
 
 ---
 
-## 3. [throneproj/Throne](https://github.com/throneproj/Throne)
-
-Cross-platform GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,641 |
-| Forks | 575 |
-| Stars this week | 513 |
-
----
-
-## 4. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) 🆕
+## 2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
 Bitcoin Core integration/staging tree
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 91,370 |
-| Forks | 39,668 |
-| Stars this week | 496 |
+| Stars | 92,181 |
+| Forks | 39,898 |
+| Stars this week | 1,243 |
+
+---
+
+## 3. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
+
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 12,620 |
+| Forks | 1,394 |
+| Stars this week | 2,738 |
+
+---
+
+## 4. [Niko1221/Strata](https://github.com/Niko1221/Strata) 🆕
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 57,155 |
+| Forks | 6,628 |
+| Stars this week | 6,488 |
 
 ---
 
@@ -67,48 +67,48 @@ Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,409 |
-| Forks | 146 |
-| Stars this week | 185 |
+| Stars | 1,458 |
+| Forks | 151 |
+| Stars this week | 184 |
 
 ---
 
-## 6. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
+## 6. [incoai/splash](https://github.com/incoai/splash) 🆕
 
-Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
+A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,852 |
-| Forks | 551 |
-| Stars this week | 353 |
+| Stars | 3,598 |
+| Forks | 346 |
+| Stars this week | 442 |
 
 ---
 
-## 7. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
+## 7. [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) 🆕
 
-Telegram Desktop messaging app
+Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 33,823 |
-| Forks | 7,811 |
-| Stars this week | 109 |
+| Stars | 1,241 |
+| Forks | 78 |
+| Stars this week | 223 |
 
 ---
 
-## 8. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+## 8. [throneproj/Throne](https://github.com/throneproj/Throne)
 
-Port of OpenAI's Whisper model in C/C++
+Cross-platform GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 55,939 |
-| Forks | 6,399 |
-| Stars this week | 344 |
+| Stars | 8,746 |
+| Forks | 592 |
+| Stars this week | 495 |
 
 ---
 
@@ -119,99 +119,112 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,117 |
-| Forks | 786 |
-| Stars this week | 127 |
+| Stars | 9,216 |
+| Forks | 796 |
+| Stars this week | 211 |
 
 ---
 
-## 10. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
+## 10. [cloudflare/workerd](https://github.com/cloudflare/workerd) 🆕
 
-Self-hosted game stream host for Moonlight.
+The JavaScript / Wasm runtime that powers Cloudflare Workers
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 44,424 |
-| Forks | 2,522 |
-| Stars this week | 389 |
+| Stars | 9,700 |
+| Forks | 865 |
+| Stars this week | 377 |
 
 ---
 
-## 11. [deskflow/deskflow](https://github.com/deskflow/deskflow) 🆕
+## 11. [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) 🆕
 
-Share a single keyboard and mouse between multiple computers.
+The 2013 edition of the Source SDK
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 32,217 |
-| Forks | 5,264 |
-| Stars this week | 378 |
+| Stars | 10,224 |
+| Forks | 3,140 |
+| Stars this week | 51 |
 
 ---
 
-## 12. [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) 🆕
-
-CUDA Templates and Python DSLs for High-Performance Linear Algebra
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 10,805 |
-| Forks | 2,221 |
-| Stars this week | 24 |
-
----
-
-## 13. [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) 🆕
+## 12. [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA)
 
 FlashMLA: Efficient Multi-head Latent Attention Kernels
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,342 |
-| Forks | 1,297 |
-| Stars this week | 41 |
+| Stars | 13,352 |
+| Forks | 1,302 |
+| Stars this week | 32 |
 
 ---
 
-## 14. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
+## 13. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+
+OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 13,826 |
+| Forks | 3,980 |
+| Stars this week | 578 |
+
+---
+
+## 14. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+
+Port of OpenAI's Whisper model in C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 56,010 |
+| Forks | 6,419 |
+| Stars this week | 312 |
+
+---
+
+## 15. [duckdb/duckdb](https://github.com/duckdb/duckdb)
 
 DuckDB is a high-performance analytical database system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 43,783 |
-| Forks | 4,259 |
-| Stars this week | 354 |
+| Stars | 43,858 |
+| Forks | 4,273 |
+| Stars this week | 358 |
 
 ---
 
-## 15. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) 🆕
+## 16. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
+
+Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,887 |
+| Forks | 555 |
+| Stars this week | 251 |
+
+---
+
+## 17. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 
 A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,775 |
-| Forks | 1,107 |
-| Stars this week | 234 |
-
----
-
-## 16. [SerenityOS/serenity](https://github.com/SerenityOS/serenity)
-
-The Serenity Operating System 🐞
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 34,086 |
-| Forks | 3,486 |
-| Stars this week | 53 |
+| Stars | 12,870 |
+| Forks | 1,128 |
+| Stars this week | 256 |
 
 ---

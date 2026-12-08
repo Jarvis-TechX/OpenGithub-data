@@ -1,62 +1,62 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-06T07:23:16Z
-**Total Repositories:** 14
-**New Entries:** 10
-**Quality Score:** 97.14/100
+**Snapshot Time:** 2026-12-08T10:52:31Z
+**Total Repositories:** 20
+**New Entries:** 17
+**Quality Score:** 98.00/100
 
 ---
 
-## 1. [jundot/omlx](https://github.com/jundot/omlx) 🆕
+## 1. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) 🆕
 
-LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 24,555 |
-| Forks | 2,363 |
-| Stars today | 81 |
+| Stars | 9,533 |
+| Forks | 896 |
+| Stars today | 1,293 |
 
 ---
 
-## 2. [unslothai/unsloth](https://github.com/unslothai/unsloth) 🆕
+## 2. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 🆕
+
+Learn AI Engineering! Learn it. Build it. Ship it for others.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 82,116 |
+| Forks | 14,828 |
+| Stars today | 219 |
+
+---
+
+## 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕
+
+Autonomous Hacking Agent for Red Team
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 8,870 |
+| Forks | 1,786 |
+| Stars today | 684 |
+
+---
+
+## 4. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 81,340 |
-| Forks | 7,683 |
-| Stars today | 181 |
-
----
-
-## 3. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) 🆕
-
-Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 77,513 |
-| Forks | 12,111 |
-| Stars today | 397 |
-
----
-
-## 4. [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)
-
-A guide on how to use the Figma MCP server
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 2,447 |
-| Forks | 308 |
-| Stars today | 14 |
+| Stars | 82,337 |
+| Forks | 7,918 |
+| Stars today | 483 |
 
 ---
 
@@ -65,125 +65,203 @@ A guide on how to use the Figma MCP server
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 20,998 |
-| Forks | 3,048 |
-| Stars today | 423 |
+| Stars | 21,989 |
+| Forks | 3,260 |
+| Stars today | 720 |
 
 ---
 
-## 6. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
+## 6. [vllm-project/vllm](https://github.com/vllm-project/vllm) 🆕
 
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+A high-throughput and memory-efficient inference and serving engine for LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 123,671 |
-| Forks | 13,863 |
-| Stars today | 756 |
+| Stars | 98,461 |
+| Forks | 25,878 |
+| Stars today | 98 |
 
 ---
 
-## 7. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+## 7. [zulip/zulip](https://github.com/zulip/zulip) 🆕
 
-Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+Zulip server and web application. Open-source team chat that helps teams stay productive and focused.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,616 |
-| Forks | 1,813 |
-| Stars today | 182 |
+| Stars | 26,396 |
+| Forks | 10,788 |
+| Stars today | 13 |
 
 ---
 
-## 8. [karpathy/autoresearch](https://github.com/karpathy/autoresearch) 🆕
-
-AI agents running research on single-GPU nanochat training automatically
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 101,455 |
-| Forks | 13,889 |
-| Stars today | 277 |
-
----
-
-## 9. [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) 🆕
-
-TokenSpeed is a speed-of-light LLM inference engine.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,031 |
-| Forks | 446 |
-| Stars today | 9 |
-
----
-
-## 10. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) 🆕
+## 8. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
 
 A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 64,730 |
-| Forks | 3,807 |
-| Stars today | 349 |
+| Stars | 65,395 |
+| Forks | 3,849 |
+| Stars today | 337 |
 
 ---
 
-## 11. [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) 🆕
+## 9. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) 🆕
 
-Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.
+Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,983 |
-| Forks | 1,658 |
-| Stars today | 30 |
+| Stars | 19,989 |
+| Forks | 1,871 |
+| Stars today | 338 |
 
 ---
 
-## 12. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) 🆕
+## 10. [cactus-compute/cactus](https://github.com/cactus-compute/cactus) 🆕
 
-📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
+Sub-50mb agentic, voice and vision intelligence for consumer devices.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 88,791 |
-| Forks | 11,106 |
-| Stars today | 74 |
+| Stars | 15,226 |
+| Forks | 1,105 |
+| Stars today | 65 |
 
 ---
 
-## 13. [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) 🆕
+## 11. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🆕
 
-Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
+LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,267 |
-| Forks | 1,908 |
-| Stars today | 159 |
+| Stars | 76,768 |
+| Forks | 59,736 |
+| Stars today | 245 |
 
 ---
 
-## 14. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+## 12. [expo/skills](https://github.com/expo/skills) 🆕
 
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+A collection of AI agent skills for working with Expo projects and Expo Application Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 159,574 |
-| Forks | 16,794 |
-| Stars today | 558 |
+| Stars | 4,348 |
+| Forks | 292 |
+| Stars today | 12 |
+
+---
+
+## 13. [jamiepine/voicebox](https://github.com/jamiepine/voicebox) 🆕
+
+The open-source AI voice studio. Clone, dictate, create.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 62,011 |
+| Forks | 7,861 |
+| Stars today | 88 |
+
+---
+
+## 14. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) 🆕
+
+Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 118,526 |
+| Forks | 10,725 |
+| Stars today | 809 |
+
+---
+
+## 15. [apache/superset](https://github.com/apache/superset) 🆕
+
+Apache Superset is a Data Visualization and Data Exploration Platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 75,836 |
+| Forks | 18,695 |
+| Stars today | 22 |
+
+---
+
+## 16. [vinta/awesome-python](https://github.com/vinta/awesome-python) 🆕
+
+The definitive list that answers "I want to do X in Python, which tool should I use?"
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 338,751 |
+| Forks | 29,203 |
+| Stars today | 295 |
+
+---
+
+## 17. [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) 🆕
+
+Open-Source Unified Vulnerability Management, DevSecOps & ASPM
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 5,367 |
+| Forks | 2,085 |
+| Stars today | 6 |
+
+---
+
+## 18. [jaredpalmer/kev](https://github.com/jaredpalmer/kev) 🆕
+
+Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 10,503 |
+| Forks | 731 |
+| Stars today | 184 |
+
+---
+
+## 19. [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) 🆕
+
+An AI Hedge Fund Team
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 65,044 |
+| Forks | 11,413 |
+| Stars today | 21 |
+
+---
+
+## 20. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
+
+3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 51,081 |
+| Forks | 7,422 |
+| Stars today | 114 |
 
 ---

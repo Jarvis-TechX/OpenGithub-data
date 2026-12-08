@@ -1,23 +1,23 @@
 # GitHub Trending - Python
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-06T07:23:52Z
-**Total Repositories:** 19
-**New Entries:** 1
+**Snapshot Time:** 2026-12-08T10:53:13Z
+**Total Repositories:** 21
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [anthropics/skills](https://github.com/anthropics/skills)
+## 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🆕
 
-Public repository for Agent Skills
+A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 204,867 |
-| Forks | 24,018 |
-| Stars this month | 17,641 |
+| Stars | 36,548 |
+| Forks | 3,455 |
+| Stars this month | 31,033 |
 
 ---
 
@@ -28,61 +28,61 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 81,160 |
-| Forks | 7,542 |
-| Stars this month | 14,560 |
+| Stars | 82,166 |
+| Forks | 7,496 |
+| Stars this month | 15,187 |
 
 ---
 
-## 3. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+## 3. [anthropics/skills](https://github.com/anthropics/skills)
+
+Public repository for Agent Skills
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 205,713 |
+| Forks | 24,102 |
+| Stars this month | 17,676 |
+
+---
+
+## 4. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
 "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 71,333 |
-| Forks | 6,732 |
-| Stars this month | 13,168 |
+| Stars | 71,873 |
+| Forks | 6,643 |
+| Stars this month | 13,558 |
 
 ---
 
-## 4. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+## 5. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
 Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 45,765 |
-| Forks | 8,787 |
-| Stars this month | 6,332 |
+| Stars | 46,342 |
+| Forks | 9,189 |
+| Stars this month | 6,560 |
 
 ---
 
-## 5. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+## 6. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
 Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 14,566 |
-| Forks | 1,132 |
-| Stars this month | 9,887 |
-
----
-
-## 6. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
-
-Hunt down social media accounts by username across social networks
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 121,414 |
-| Forks | 13,763 |
-| Stars this month | 25,862 |
+| Stars | 15,104 |
+| Forks | 1,152 |
+| Stars this month | 10,248 |
 
 ---
 
@@ -93,87 +93,87 @@ Claude Code skills for equity investors and traders — market analysis, technic
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,953 |
-| Forks | 1,549 |
-| Stars this month | 6,238 |
+| Stars | 10,227 |
+| Forks | 1,538 |
+| Stars this month | 6,495 |
 
 ---
 
-## 8. [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
-
-Open-source plugin for designing and reviewing software with agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 25,354 |
-| Forks | 1,879 |
-| Stars this month | 13,183 |
-
----
-
-## 9. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
+## 8. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
 
 LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,230 |
-| Forks | 59,564 |
-| Stars this month | 8,847 |
+| Stars | 76,768 |
+| Forks | 59,735 |
+| Stars this month | 9,253 |
 
 ---
 
-## 10. [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
-
-Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 19,408 |
-| Forks | 1,769 |
-| Stars this month | 13,148 |
-
----
-
-## 11. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 159,574 |
-| Forks | 16,794 |
-| Stars this month | 14,215 |
-
----
-
-## 12. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+## 9. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
 
 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 75,714 |
-| Forks | 10,063 |
-| Stars this month | 11,039 |
+| Stars | 76,040 |
+| Forks | 9,978 |
+| Stars this month | 11,195 |
 
 ---
 
-## 13. [blader/humanizer](https://github.com/blader/humanizer)
+## 10. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 160,929 |
+| Forks | 16,905 |
+| Stars this month | 14,411 |
+
+---
+
+## 11. [blader/humanizer](https://github.com/blader/humanizer)
 
 Agent skill that removes signs of AI-generated writing from text
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 77,452 |
-| Forks | 6,112 |
-| Stars this month | 12,419 |
+| Stars | 78,211 |
+| Forks | 6,175 |
+| Stars this month | 12,354 |
+
+---
+
+## 12. [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
+
+Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 19,622 |
+| Forks | 1,805 |
+| Stars this month | 10,038 |
+
+---
+
+## 13. [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) 🆕
+
+Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 6,221 |
+| Forks | 801 |
+| Stars this month | 3,554 |
 
 ---
 
@@ -184,73 +184,99 @@ Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook f
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,267 |
-| Forks | 1,908 |
-| Stars this month | 7,299 |
+| Stars | 12,628 |
+| Forks | 1,967 |
+| Stars this month | 7,307 |
 
 ---
 
-## 15. [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts)
-
-A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 22,102 |
-| Forks | 3,634 |
-| Stars this month | 3,033 |
-
----
-
-## 16. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
-
-Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 22,877 |
-| Forks | 2,493 |
-| Stars this month | 2,965 |
-
----
-
-## 17. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
-
-Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 37,472 |
-| Forks | 3,455 |
-| Stars this month | 4,122 |
-
----
-
-## 18. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+## 15. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
 
 Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,616 |
-| Forks | 1,813 |
-| Stars this month | 4,073 |
+| Stars | 9,067 |
+| Forks | 1,914 |
+| Stars this month | 4,212 |
 
 ---
 
-## 19. [PostHog/posthog](https://github.com/PostHog/posthog) 🆕
+## 16. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
+
+Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 37,850 |
+| Forks | 3,494 |
+| Stars this month | 4,321 |
+
+---
+
+## 17. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
+
+Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 23,066 |
+| Forks | 2,523 |
+| Stars this month | 2,969 |
+
+---
+
+## 18. [PostHog/posthog](https://github.com/PostHog/posthog)
 
 🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,389 |
-| Forks | 3,780 |
-| Stars this month | 818 |
+| Stars | 41,434 |
+| Forks | 3,785 |
+| Stars this month | 823 |
+
+---
+
+## 19. [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts)
+
+A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 22,202 |
+| Forks | 3,640 |
+| Stars this month | 3,094 |
+
+---
+
+## 20. [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) 🆕
+
+Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 35,123 |
+| Forks | 4,480 |
+| Stars this month | 7,940 |
+
+---
+
+## 21. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) 🆕
+
+A feature-rich command-line audio/video downloader
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 213,830 |
+| Forks | 19,021 |
+| Stars this month | 8,259 |
 
 ---

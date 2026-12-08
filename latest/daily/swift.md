@@ -1,187 +1,138 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-06T07:23:30Z
-**Total Repositories:** 14
-**New Entries:** 10
+**Snapshot Time:** 2026-12-08T10:52:49Z
+**Total Repositories:** 10
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) 🆕
+## 1. [momenbasel/PureMac](https://github.com/momenbasel/PureMac) 🆕
 
-Free open-source iPhone location teleport (MIT)
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 727 |
-| Forks | 125 |
-| Stars today | 9 |
-
----
-
-## 2. [swiftlang/swift](https://github.com/swiftlang/swift)
-
-The Swift Programming Language
+Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 70,673 |
-| Forks | 11,204 |
-| Stars today | 10 |
+| Stars | 8,348 |
+| Forks | 484 |
+| Stars today | 167 |
 
 ---
 
-## 3. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
+## 2. [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) 🆕
 
-Telegram-iOS
+Free and open-source macOS menu bar toolkit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,584 |
-| Forks | 3,488 |
-| Stars today | 17 |
+| Stars | 38,078 |
+| Forks | 2,068 |
+| Stars today | 200 |
 
 ---
 
-## 4. [swiftlang/swift-package-manager](https://github.com/swiftlang/swift-package-manager) 🆕
+## 3. [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) 🆕
 
-The Package Manager for the Swift Programming Language
+FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 10,262 |
-| Forks | 1,561 |
-| Stars today | 1 |
+| Stars | 10,398 |
+| Forks | 439 |
+| Stars today | 16 |
 
 ---
 
-## 5. [DataDog/dd-sdk-ios](https://github.com/DataDog/dd-sdk-ios) 🆕
+## 4. [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) 🆕
 
-Datadog SDK for iOS - Swift and Objective-C.
+Move and resize windows on macOS with keyboard shortcuts and snap areas
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 291 |
-| Forks | 177 |
+| Stars | 30,474 |
+| Forks | 1,060 |
+| Stars today | 53 |
 
 ---
 
-## 6. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit)
-
-Conduit — native SwiftUI iOS client for Hermes Agent
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 779 |
-| Forks | 112 |
-| Stars today | 10 |
-
----
-
-## 7. [xtool-org/xtool](https://github.com/xtool-org/xtool) 🆕
+## 5. [xtool-org/xtool](https://github.com/xtool-org/xtool)
 
 Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 16,414 |
-| Forks | 1,022 |
-| Stars today | 36 |
+| Stars | 16,529 |
+| Forks | 1,038 |
+| Stars today | 61 |
 
 ---
 
-## 8. [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios) 🆕
+## 6. [exelban/stats](https://github.com/exelban/stats) 🆕
 
-In-app purchases and subscriptions made easy. Support for iOS, watchOS, tvOS, macOS, and visionOS.
+macOS system monitor in your menu bar
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,101 |
-| Forks | 470 |
+| Stars | 43,912 |
+| Forks | 1,685 |
+| Stars today | 32 |
 
 ---
 
-## 9. [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) 🆕
+## 7. [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus)
 
-A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects
+Free open-source iPhone location teleport (MIT)
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 54,219 |
-| Forks | 7,026 |
-| Stars today | 17 |
+| Stars | 742 |
+| Forks | 126 |
+| Stars today | 9 |
 
 ---
 
-## 10. [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa) 🆕
+## 8. [ProjectClash/Clash-Client](https://github.com/ProjectClash/Clash-Client) 🆕
 
-The official Sentry SDK for iOS, tvOS, macOS, watchOS, iPadOS and visionOS.
+Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,144 |
-| Forks | 441 |
+| Stars | 575 |
+| Forks | 61 |
+| Stars today | 11 |
 
 ---
 
-## 11. [stripe/stripe-ios](https://github.com/stripe/stripe-ios) 🆕
+## 9. [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) 🆕
 
-Stripe iOS SDK
+Protect your SSH keys with your Mac's Secure Enclave
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,581 |
-| Forks | 1,084 |
+| Stars | 9,664 |
+| Forks | 258 |
+| Stars today | 10 |
 
 ---
 
-## 12. [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) 🆕
+## 10. [onevcat/Kingfisher](https://github.com/onevcat/Kingfisher) 🆕
 
-bluetooth mesh chat, IRC vibes
+A lightweight, pure-Swift library for downloading and caching images from the web.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,262 |
-| Forks | 5,901 |
-| Stars today | 13 |
-
----
-
-## 13. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) 🆕
-
-Run iOS apps without actually installing them!
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,154 |
-| Forks | 1,421 |
-| Stars today | 51 |
-
----
-
-## 14. [steipete/CodexBar](https://github.com/steipete/CodexBar)
-
-Show usage stats for OpenAI Codex and Claude Code, without having to login.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 23,606 |
-| Forks | 2,298 |
-| Stars today | 22 |
+| Stars | 24,418 |
+| Forks | 2,780 |
 
 ---

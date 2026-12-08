@@ -1,10 +1,10 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-06T07:24:08Z
-**Total Repositories:** 21
-**New Entries:** 2
-**Quality Score:** 98.10/100
+**Snapshot Time:** 2026-12-08T10:53:29Z
+**Total Repositories:** 19
+**New Entries:** 4
+**Quality Score:** 97.89/100
 
 ---
 
@@ -15,9 +15,9 @@ Repository for skills to assist AI coding agents with .NET and C#
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,465 |
-| Forks | 522 |
-| Stars this month | 628 |
+| Stars | 6,505 |
+| Forks | 525 |
+| Stars this month | 656 |
 
 ---
 
@@ -28,9 +28,9 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 13,973 |
-| Forks | 620 |
-| Stars this month | 3,060 |
+| Stars | 14,071 |
+| Forks | 630 |
+| Stars this month | 3,057 |
 
 ---
 
@@ -41,22 +41,22 @@ Open-source Windows game resource manager. Suppresses background processes, give
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,877 |
+| Stars | 2,906 |
 | Forks | 122 |
-| Stars this month | 2,065 |
+| Stars this month | 1,995 |
 
 ---
 
-## 4. [ShareX/ShareX](https://github.com/ShareX/ShareX)
+## 4. [ppy/osu](https://github.com/ppy/osu)
 
-ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
+rhythm is just a *click* away!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 41,752 |
-| Forks | 4,141 |
-| Stars this month | 1,220 |
+| Stars | 19,660 |
+| Forks | 2,941 |
+| Stars this month | 337 |
 
 ---
 
@@ -67,98 +67,100 @@ FluentCleaner is the transparent, community-powered CCleaner alternative for Win
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,033 |
-| Forks | 267 |
-| Stars this month | 1,364 |
+| Stars | 8,102 |
+| Forks | 269 |
+| Stars this month | 1,326 |
 
 ---
 
-## 6. [ppy/osu](https://github.com/ppy/osu)
+## 6. [ShareX/ShareX](https://github.com/ShareX/ShareX)
 
-rhythm is just a *click* away!
+ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,651 |
-| Forks | 2,942 |
-| Stars this month | 333 |
+| Stars | 41,842 |
+| Forks | 4,153 |
+| Stars this month | 1,200 |
 
 ---
 
-## 7. [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)
-
-Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 34,185 |
-| Forks | 1,965 |
-| Stars this month | 11,842 |
-
----
-
-## 8. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
-
-Windows Llama App Companion
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 601 |
-| Forks | 84 |
-| Stars this month | 236 |
-
----
-
-## 9. [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player)
-
-Open a video. Subtitles follow. Windows player with live dual-language subtitles.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 1,714 |
-| Forks | 144 |
-| Stars this month | 843 |
-
----
-
-## 10. [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
+## 7. [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
 
 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,044 |
-| Forks | 1,785 |
-| Stars this month | 729 |
+| Stars | 28,109 |
+| Forks | 1,786 |
+| Stars this month | 758 |
 
 ---
 
-## 11. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
+## 8. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
 
 一款面向安卓开发的多功能玩机工具箱
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,224 |
-| Forks | 210 |
-| Stars this month | 1,469 |
+| Stars | 2,307 |
+| Forks | 216 |
+| Stars this month | 1,504 |
 
 ---
 
-## 12. [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio)
+## 9. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) 🆕
+
+Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,371 |
-| Forks | 451 |
-| Stars this month | 4,305 |
+| Stars | 28,854 |
+| Forks | 4,911 |
+| Stars this month | 145 |
+
+---
+
+## 10. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
+
+UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 27,577 |
+| Forks | 1,011 |
+| Stars this month | 778 |
+
+---
+
+## 11. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 🆕
+
+Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,571 |
+| Forks | 1,079 |
+| Stars this month | 243 |
+
+---
+
+## 12. [2dust/v2rayN](https://github.com/2dust/v2rayN)
+
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 122,376 |
+| Forks | 16,485 |
+| Stars this month | 2,557 |
 
 ---
 
@@ -169,112 +171,84 @@ A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,547 |
-| Forks | 4,129 |
-| Stars this month | 517 |
+| Stars | 39,577 |
+| Forks | 4,133 |
+| Stars this month | 521 |
 
 ---
 
-## 14. [2dust/v2rayN](https://github.com/2dust/v2rayN)
-
-A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 122,231 |
-| Forks | 16,467 |
-| Stars this month | 2,581 |
-
----
-
-## 15. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
-
-UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 27,520 |
-| Forks | 1,006 |
-| Stars this month | 757 |
-
----
-
-## 16. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
+## 14. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
 
 Telegram for Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,595 |
+| Stars | 5,603 |
 | Forks | 734 |
-| Stars this month | 119 |
+| Stars this month | 116 |
 
 ---
 
-## 17. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)
+## 15. [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player)
 
-the subtitle editor :)
+Open a video. Subtitles follow. Windows player with live dual-language subtitles.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,231 |
-| Forks | 1,422 |
-| Stars this month | 407 |
+| Stars | 1,771 |
+| Forks | 149 |
+| Stars this month | 885 |
 
 ---
 
-## 18. [RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror)
-
-Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 2,389 |
-| Forks | 185 |
-| Stars this month | 677 |
-
----
-
-## 19. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion)
+## 16. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion)
 
 A Fable 2 & 3 Remake
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 693 |
+| Stars | 705 |
 | Forks | 34 |
-| Stars this month | 277 |
+| Stars this month | 286 |
 
 ---
 
-## 20. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) 🆕
+## 17. [QuantConnect/Lean](https://github.com/QuantConnect/Lean) 🆕
 
-PowerShell for every system!
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 56,419 |
-| Forks | 8,590 |
-| Stars this month | 502 |
+| Stars | 22,933 |
+| Forks | 5,506 |
+| Stars this month | 546 |
 
 ---
 
-## 21. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) 🆕
+## 18. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
 
-ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
+Windows Llama App Companion
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,566 |
-| Forks | 11,435 |
-| Stars this month | 148 |
+| Stars | 619 |
+| Forks | 87 |
+| Stars this month | 241 |
+
+---
+
+## 19. [Orbmu2k/nvidiaProfileInspector](https://github.com/Orbmu2k/nvidiaProfileInspector) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 7,779 |
+| Forks | 409 |
+| Stars this month | 263 |
 
 ---

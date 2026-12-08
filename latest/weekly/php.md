@@ -1,195 +1,144 @@
 # GitHub Trending - Php
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-06T07:23:38Z
-**Total Repositories:** 24
-**New Entries:** 4
+**Snapshot Time:** 2026-12-08T10:52:58Z
+**Total Repositories:** 22
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [coollabsio/coolify](https://github.com/coollabsio/coolify)
-
-An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 67,897 |
-| Forks | 6,238 |
-| Stars this week | 875 |
-
----
-
-## 2. [laravel/framework](https://github.com/laravel/framework)
-
-Laravel is a web application framework with expressive, elegant syntax.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 35,403 |
-| Forks | 12,333 |
-| Stars this week | 193 |
-
----
-
-## 3. [nextcloud/server](https://github.com/nextcloud/server)
-
-☁️ Nextcloud server, a safe home for all your data
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 37,733 |
-| Forks | 5,444 |
-| Stars this week | 96 |
-
----
-
-## 4. [metadist/synaplan](https://github.com/metadist/synaplan)
+## 1. [metadist/synaplan](https://github.com/metadist/synaplan)
 
 Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,627 |
-| Forks | 168 |
-| Stars this week | 310 |
+| Stars | 1,796 |
+| Forks | 182 |
+| Stars this week | 406 |
 
 ---
 
-## 5. [symfony/symfony](https://github.com/symfony/symfony)
+## 2. [coollabsio/coolify](https://github.com/coollabsio/coolify)
 
-The Symfony PHP framework
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,534 |
-| Forks | 9,981 |
-| Stars this week | 94 |
+| Stars | 68,041 |
+| Forks | 6,259 |
+| Stars this week | 704 |
 
 ---
 
-## 6. [grokability/snipe-it](https://github.com/grokability/snipe-it)
+## 3. [laravel/framework](https://github.com/laravel/framework)
+
+Laravel is a web application framework with expressive, elegant syntax.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 35,405 |
+| Forks | 12,221 |
+| Stars this week | 147 |
+
+---
+
+## 4. [grokability/snipe-it](https://github.com/grokability/snipe-it)
 
 A free open source IT asset/license management system
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,335 |
-| Forks | 4,103 |
-| Stars this week | 71 |
+| Stars | 15,345 |
+| Forks | 4,107 |
+| Stars this week | 61 |
 
 ---
 
-## 7. [monicahq/monica](https://github.com/monicahq/monica)
+## 5. [nextcloud/server](https://github.com/nextcloud/server)
+
+☁️ Nextcloud server, a safe home for all your data
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 37,758 |
+| Forks | 5,460 |
+| Stars this week | 88 |
+
+---
+
+## 6. [monicahq/monica](https://github.com/monicahq/monica)
 
 Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 25,933 |
-| Forks | 2,648 |
-| Stars this week | 91 |
+| Stars | 25,955 |
+| Forks | 2,650 |
+| Stars this week | 99 |
 
 ---
 
-## 8. [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin)
-
-A web interface for MySQL and MariaDB
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,987 |
-| Forks | 3,629 |
-| Stars this week | 10 |
-
----
-
-## 9. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
-
-A self hostable app that tracks prices and sends you notifications when prices match your preferences
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,793 |
-| Forks | 127 |
-| Stars this week | 252 |
-
----
-
-## 10. [MISP/MISP](https://github.com/MISP/MISP)
+## 7. [MISP/MISP](https://github.com/MISP/MISP)
 
 MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,748 |
-| Forks | 1,695 |
-| Stars this week | 37 |
+| Stars | 6,756 |
+| Forks | 1,699 |
+| Stars this week | 42 |
 
 ---
 
-## 11. [filamentphp/filament](https://github.com/filamentphp/filament)
+## 8. [symfony/symfony](https://github.com/symfony/symfony)
 
-An open-source framework for building polished, maintainable business software with Laravel.
+The Symfony PHP framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 32,654 |
-| Forks | 4,263 |
-| Stars this week | 71 |
+| Stars | 31,538 |
+| Forks | 10,028 |
+| Stars this week | 90 |
 
 ---
 
-## 12. [cedar2025/Xboard](https://github.com/cedar2025/Xboard)
+## 9. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) 🆕
 
-High-performance panel based on V2board secondary development supporting new protocols and new features
+Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,942 |
-| Forks | 1,397 |
-| Stars this week | 45 |
+| Stars | 1,013 |
+| Forks | 639 |
+| Stars this week | 9 |
 
 ---
 
-## 13. [openemr/openemr](https://github.com/openemr/openemr)
+## 10. [bagisto/bagisto](https://github.com/bagisto/bagisto) 🆕
 
-The most popular open source electronic health records and medical practice management solution.
+Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,669 |
-| Forks | 3,167 |
-| Stars this week | 32 |
+| Stars | 28,491 |
+| Forks | 3,417 |
+| Stars this week | 65 |
 
 ---
 
-## 14. [Automattic/woocommerce-payments](https://github.com/Automattic/woocommerce-payments) 🆕
-
-Securely accept major credit and debit cards, and allow customers to pay you directly without leaving your WooCommerce store. View and manage transactions from one convenient place - your WordPress dashboard.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 190 |
-| Forks | 84 |
-
----
-
-## 15. [Automattic/jetpack](https://github.com/Automattic/jetpack)
+## 11. [Automattic/jetpack](https://github.com/Automattic/jetpack)
 
 Security, performance, marketing, and design tools — Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your traffic.
 
@@ -197,124 +146,148 @@ Security, performance, marketing, and design tools — Jetpack is made by WordPr
 |--------|-------|
 | Language | PHP |
 | Stars | 1,861 |
-| Forks | 916 |
+| Forks | 919 |
 | Stars this week | 2 |
 
 ---
 
-## 16. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+## 12. [DataDog/dd-trace-php](https://github.com/DataDog/dd-trace-php) 🆕
 
-SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+Datadog PHP Clients
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,166 |
-| Forks | 25,212 |
-| Stars this week | 166 |
+| Stars | 559 |
+| Forks | 192 |
 
 ---
 
-## 17. [librenms/librenms](https://github.com/librenms/librenms)
+## 13. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) 🆕
 
-Community-based GPL-licensed network monitoring system
+Free and Open Source ERP software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,055 |
-| Forks | 2,899 |
-| Stars this week | 20 |
+| Stars | 12,379 |
+| Forks | 649 |
+| Stars this week | 74 |
 
 ---
 
-## 18. [krayin/laravel-crm](https://github.com/krayin/laravel-crm)
+## 14. [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) 🆕
 
-Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
+⚙️ WP-CLI framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 24,263 |
-| Forks | 1,714 |
-| Stars this week | 46 |
+| Stars | 5,183 |
+| Forks | 1,040 |
+| Stars this week | 7 |
 
 ---
 
-## 19. [pimcore/pimcore](https://github.com/pimcore/pimcore)
+## 15. [filamentphp/filament](https://github.com/filamentphp/filament)
 
-Core Framework for the Open Core Data & Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS & Digital Commerce)
+An open-source framework for building polished, maintainable business software with Laravel.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,893 |
-| Forks | 1,508 |
-| Stars this week | 2 |
+| Stars | 32,669 |
+| Forks | 4,263 |
+| Stars this week | 69 |
 
 ---
 
-## 20. [doctrine/dbal](https://github.com/doctrine/dbal) 🆕
+## 16. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
 
-Doctrine Database Abstraction Layer
+A self hostable app that tracks prices and sends you notifications when prices match your preferences
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,704 |
-| Forks | 1,389 |
-| Stars this week | 1 |
+| Stars | 1,808 |
+| Forks | 131 |
+| Stars this week | 98 |
 
 ---
 
-## 21. [magento/magento2](https://github.com/magento/magento2) 🆕
+## 17. [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin)
 
-Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at:https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and subsidiaries (collectively “Adobe”) are subject to the terms of the Adobe Contributor License Agreement.
+A web interface for MySQL and MariaDB
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 12,246 |
-| Forks | 9,357 |
+| Stars | 7,991 |
+| Forks | 3,634 |
 | Stars this week | 12 |
 
 ---
 
-## 22. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
+## 18. [vimeo/psalm](https://github.com/vimeo/psalm) 🆕
 
-Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
+A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,932 |
-| Forks | 3,650 |
-| Stars this week | 21 |
+| Stars | 5,943 |
+| Forks | 767 |
+| Stars this week | 14 |
 
 ---
 
-## 23. [koel/koel](https://github.com/koel/koel) 🆕
+## 19. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) 🆕
 
-Music streaming solution that works.
+FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 17,364 |
-| Forks | 2,127 |
-| Stars this week | 19 |
+| Stars | 4,696 |
+| Forks | 765 |
+| Stars this week | 13 |
 
 ---
 
-## 24. [ellite/Wallos](https://github.com/ellite/Wallos)
+## 20. [relaticle/relaticle](https://github.com/relaticle/relaticle) 🆕
 
-Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.
+Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks and notes. REST API, self-hosted or cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 8,952 |
-| Forks | 478 |
-| Stars this week | 41 |
+| Stars | 1,963 |
+| Forks | 249 |
+| Stars this week | 14 |
+
+---
+
+## 21. [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) 🆕
+
+The RSS feed for websites missing it
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 9,400 |
+| Forks | 1,277 |
+| Stars this week | 18 |
+
+---
+
+## 22. [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) 🆕
+
+PHPStan's source code. This is where development happens. Checkhttps://github.com/phpstan/phpstanfor the distribution repository.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 404 |
+| Forks | 623 |
 
 ---

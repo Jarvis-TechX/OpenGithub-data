@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-06T07:23:41Z
-**Total Repositories:** 6
-**New Entries:** 1
+**Snapshot Time:** 2026-12-08T10:53:00Z
+**Total Repositories:** 9
+**New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
@@ -15,73 +15,112 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,875 |
-| Forks | 736 |
-| Stars this week | 639 |
+| Stars | 12,337 |
+| Forks | 1,026 |
+| Stars this week | 2,079 |
 
 ---
 
-## 2. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
+## 2. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) 🆕
 
-Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
+programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 34,989 |
-| Forks | 3,659 |
-| Stars this week | 580 |
+| Stars | 6,394 |
+| Forks | 202 |
+| Stars this week | 3,381 |
 
 ---
 
-## 3. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
+## 3. [trycua/cua](https://github.com/trycua/cua) 🆕
+
+Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 35,049 |
+| Forks | 2,630 |
+| Stars this week | 1,532 |
+
+---
+
+## 4. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 133,445 |
-| Forks | 21,765 |
-| Stars this week | 1,519 |
+| Stars | 133,959 |
+| Forks | 21,907 |
+| Stars this week | 1,673 |
 
 ---
 
-## 4. [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) 🆕
+## 5. [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) 🆕
 
-A smarter cd command. Supports all major shells.
+NVForever Rebuilt New Vegas Game Engine in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 41,047 |
-| Forks | 1,046 |
-| Stars this week | 268 |
+| Stars | 391 |
+| Forks | 63 |
+| Stars this week | 140 |
 
 ---
 
-## 5. [pydantic/monty](https://github.com/pydantic/monty)
+## 6. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) 🆕
 
-A secure Python sandbox, written in Rust, for code written by AI.
+Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,259 |
-| Forks | 534 |
-| Stars this week | 112 |
+| Stars | 657 |
+| Forks | 97 |
+| Stars this week | 237 |
 
 ---
 
-## 6. [hyperium/hyper](https://github.com/hyperium/hyper)
+## 7. [macro-inc/macro](https://github.com/macro-inc/macro) 🆕
 
-An HTTP library for Rust
+Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 16,570 |
-| Forks | 1,859 |
-| Stars this week | 72 |
+| Stars | 6,880 |
+| Forks | 675 |
+| Stars this week | 229 |
+
+---
+
+## 8. [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API) 🆕
+
+Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 3,449 |
+| Forks | 945 |
+| Stars this week | 451 |
+
+---
+
+## 9. [trymirai/uzu](https://github.com/trymirai/uzu) 🆕
+
+A high-performance inference engine for AI models
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 3,578 |
+| Forks | 258 |
+| Stars this week | 183 |
 
 ---

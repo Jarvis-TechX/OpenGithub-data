@@ -1,36 +1,36 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-06T07:23:40Z
-**Total Repositories:** 17
-**New Entries:** 3
+**Snapshot Time:** 2026-12-08T10:52:59Z
+**Total Repositories:** 16
+**New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [zzet/gortex](https://github.com/zzet/gortex)
+## 1. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
 
-High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord:https://discord.gg/39MFHu3J5d
+A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,837 |
-| Forks | 293 |
-| Stars this week | 724 |
+| Stars | 29,247 |
+| Forks | 1,923 |
+| Stars this week | 908 |
 
 ---
 
-## 2. [tailscale/tailcat](https://github.com/tailscale/tailcat)
+## 2. [avelino/awesome-go](https://github.com/avelino/awesome-go)
 
-like netcat, but over Tailscale's data plane, without Tailscale's control plane
+A curated list of awesome Go frameworks, libraries and software
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,161 |
-| Forks | 579 |
-| Stars this week | 1,880 |
+| Stars | 198,381 |
+| Forks | 13,914 |
+| Stars this week | 1,327 |
 
 ---
 
@@ -41,190 +41,177 @@ A simple, modern and secure encryption tool (and Go library) with small explicit
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 24,765 |
-| Forks | 707 |
-| Stars this week | 239 |
+| Stars | 24,852 |
+| Forks | 709 |
+| Stars this week | 275 |
 
 ---
 
-## 4. [grafana/grafana](https://github.com/grafana/grafana)
+## 4. [tailscale/tailcat](https://github.com/tailscale/tailcat)
 
-The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
+like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 78,470 |
-| Forks | 15,084 |
-| Stars this week | 315 |
+| Stars | 12,305 |
+| Forks | 591 |
+| Stars this week | 1,439 |
 
 ---
 
-## 5. [google/agentmesh](https://github.com/google/agentmesh)
+## 5. [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) 🆕
 
-Agent Mesh
+The cross-harness, self-improving memory layer for AI agents. Join our community:https://discord.com/invite/zdNChS2fBu
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,888 |
-| Forks | 258 |
-| Stars this week | 192 |
+| Stars | 4,224 |
+| Forks | 380 |
+| Stars this week | 515 |
 
 ---
 
-## 6. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
+## 6. [istio/istio](https://github.com/istio/istio) 🆕
 
-A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+Connect, secure, control, and observe services.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 28,940 |
-| Forks | 1,897 |
-| Stars this week | 768 |
+| Stars | 38,570 |
+| Forks | 8,479 |
+| Stars this week | 29 |
 
 ---
 
-## 7. [netdata/netdata](https://github.com/netdata/netdata)
-
-Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 81,795 |
-| Forks | 6,756 |
-| Stars this week | 137 |
-
----
-
-## 8. [avelino/awesome-go](https://github.com/avelino/awesome-go)
-
-A curated list of awesome Go frameworks, libraries and software
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 197,773 |
-| Forks | 13,822 |
-| Stars this week | 1,329 |
-
----
-
-## 9. [meshery/meshery](https://github.com/meshery/meshery)
-
-Meshery, the cloud native manager
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 12,426 |
-| Forks | 4,396 |
-| Stars this week | 85 |
-
----
-
-## 10. [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
-
-Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 18,190 |
-| Forks | 1,143 |
-| Stars this week | 244 |
-
----
-
-## 11. [hashicorp/terraform](https://github.com/hashicorp/terraform)
-
-Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 50,509 |
-| Forks | 10,610 |
-| Stars this week | 160 |
-
----
-
-## 12. [spf13/viper](https://github.com/spf13/viper)
-
-Go configuration with fangs
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 30,621 |
-| Forks | 2,353 |
-| Stars this week | 65 |
-
----
-
-## 13. [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms)
-
-Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 7,168 |
-| Forks | 1,255 |
-| Stars this week | 733 |
-
----
-
-## 14. [traefik/traefik](https://github.com/traefik/traefik) 🆕
+## 7. [traefik/traefik](https://github.com/traefik/traefik)
 
 The Cloud Native Application Proxy
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 65,998 |
-| Forks | 6,345 |
-| Stars this week | 240 |
+| Stars | 66,052 |
+| Forks | 6,349 |
+| Stars this week | 231 |
 
 ---
 
-## 15. [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) 🆕
+## 8. [zzet/gortex](https://github.com/zzet/gortex)
+
+High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord:https://discord.gg/39MFHu3J5d
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 2,869 |
+| Forks | 303 |
+| Stars this week | 224 |
+
+---
+
+## 9. [microsoft/TypeScript](https://github.com/microsoft/TypeScript) 🆕
+
+TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 112,029 |
+| Forks | 14,537 |
+| Stars this week | 115 |
+
+---
+
+## 10. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) 🆕
+
+Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,459 |
+| Forks | 662 |
+| Stars this week | 97 |
+
+---
+
+## 11. [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox)
 
 MCP Toolbox for Databases is an open source MCP server for databases.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 17,081 |
-| Forks | 1,831 |
-| Stars this week | 104 |
+| Stars | 17,163 |
+| Forks | 1,845 |
+| Stars this week | 147 |
 
 ---
 
-## 16. [go-chi/chi](https://github.com/go-chi/chi)
+## 12. [k3s-io/k3s](https://github.com/k3s-io/k3s) 🆕
 
-lightweight, idiomatic and composable router for building Go HTTP services
+Lightweight Kubernetes
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 23,299 |
-| Forks | 1,673 |
-| Stars this week | 106 |
+| Stars | 34,720 |
+| Forks | 2,807 |
+| Stars this week | 145 |
 
 ---
 
-## 17. [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) 🆕
+## 13. [charmbracelet/glow](https://github.com/charmbracelet/glow) 🆕
 
-OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.
+Render markdown on the CLI, with pizzazz! 💅🏻
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,595 |
-| Forks | 384 |
-| Stars this week | 209 |
+| Stars | 28,427 |
+| Forks | 854 |
+| Stars this week | 175 |
+
+---
+
+## 14. [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) 🆕
+
+CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 32,670 |
+| Forks | 4,188 |
+| Stars this week | 32 |
+
+---
+
+## 15. [netdata/netdata](https://github.com/netdata/netdata)
+
+Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 81,824 |
+| Forks | 6,763 |
+| Stars this week | 132 |
+
+---
+
+## 16. [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
+
+Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 18,197 |
+| Forks | 1,148 |
+| Stars this week | 244 |
 
 ---

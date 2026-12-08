@@ -1,36 +1,36 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-06T07:23:18Z
+**Snapshot Time:** 2026-12-08T10:52:35Z
 **Total Repositories:** 16
-**New Entries:** 7
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Infisical/infisical](https://github.com/Infisical/infisical)
+## 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+Chrome DevTools for coding agents
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 32,152 |
-| Forks | 2,733 |
-| Stars today | 499 |
+| Stars | 61,961 |
+| Forks | 5,239 |
+| Stars today | 432 |
 
 ---
 
-## 2. [cursor/plugins](https://github.com/cursor/plugins)
+## 2. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) 🆕
 
-Cursor plugin specification and official plugins
+🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,974 |
-| Forks | 2,764 |
-| Stars today | 274 |
+| Stars | 83,162 |
+| Forks | 9,814 |
+| Stars today | 135 |
 
 ---
 
@@ -41,177 +41,176 @@ The Open Standard for Generative UI
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,499 |
-| Forks | 1,350 |
-| Stars today | 964 |
+| Stars | 21,128 |
+| Forks | 1,657 |
+| Stars today | 1,306 |
 
 ---
 
-## 4. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+## 4. [nrwl/nx](https://github.com/nrwl/nx) 🆕
 
-Chrome DevTools for coding agents
+The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 61,095 |
-| Forks | 5,053 |
-| Stars today | 345 |
+| Stars | 29,516 |
+| Forks | 2,975 |
+| Stars today | 8 |
 
 ---
 
-## 5. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) 🆕
+## 5. [vercel/ai](https://github.com/vercel/ai) 🆕
+
+The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 28,438 |
+| Forks | 5,857 |
+| Stars today | 13 |
+
+---
+
+## 6. [mattermost/mattermost](https://github.com/mattermost/mattermost) 🆕
+
+Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 39,826 |
+| Forks | 9,156 |
+| Stars today | 13 |
+
+---
+
+## 7. [Infisical/infisical](https://github.com/Infisical/infisical)
+
+Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 33,274 |
+| Forks | 2,954 |
+| Stars today | 582 |
+
+---
+
+## 8. [yamadashy/repomix](https://github.com/yamadashy/repomix) 🆕
+
+📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 29,730 |
+| Forks | 1,682 |
+| Stars today | 55 |
+
+---
+
+## 9. [elastic/kibana](https://github.com/elastic/kibana) 🆕
+
+Your window into all of your data
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 21,415 |
+| Forks | 8,673 |
+| Stars today | 6 |
+
+---
+
+## 10. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) 🆕
+
+Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 91,648 |
+| Forks | 14,313 |
+| Stars today | 50 |
+
+---
+
+## 11. [actions/setup-node](https://github.com/actions/setup-node) 🆕
+
+Set up your GitHub Actions workflow with a specific version of node.js
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 5,039 |
+| Forks | 1,735 |
+
+---
+
+## 12. [openclaw/openclaw](https://github.com/openclaw/openclaw) 🆕
+
+The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 395,844 |
+| Forks | 83,117 |
+| Stars today | 137 |
+
+---
+
+## 13. [laurent22/joplin](https://github.com/laurent22/joplin) 🆕
+
+Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 57,520 |
+| Forks | 6,509 |
+| Stars today | 22 |
+
+---
+
+## 14. [TanStack/query](https://github.com/TanStack/query) 🆕
+
+🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 50,882 |
+| Forks | 4,250 |
+| Stars today | 26 |
+
+---
+
+## 15. [logto-io/logto](https://github.com/logto-io/logto) 🆕
+
+🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 15,037 |
+| Forks | 1,233 |
+| Stars today | 3 |
+
+---
+
+## 16. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
 
 Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,345 |
-| Forks | 7,372 |
-| Stars today | 167 |
-
----
-
-## 6. [m14r41/PentestingEverything](https://github.com/m14r41/PentestingEverything) 🆕
-
-Complete Solution for VAPT/AppSec and Pentesting Guide: Web | Mobile | API | Thick Client | Source Code Review | DevSecOps | Wireless | Network Pentesting | SAST | DAST etc...
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 2,464 |
-| Forks | 559 |
-| Stars today | 43 |
-
----
-
-## 7. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
-
-TradingAgents: Towards Agentic Finance Research
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 125,500 |
-| Forks | 24,011 |
-| Stars today | 641 |
-
----
-
-## 8. [flyhero/antumi](https://github.com/flyhero/antumi)
-
-多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 950 |
-| Forks | 134 |
-| Stars today | 51 |
-
----
-
-## 9. [GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp) 🆕
-
-Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 1,036 |
-| Forks | 342 |
-| Stars today | 35 |
-
----
-
-## 10. [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) 🆕
-
-One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 11,654 |
-| Forks | 1,046 |
-| Stars today | 18 |
-
----
-
-## 11. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) 🆕
-
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 16,807 |
-| Forks | 1,931 |
-| Stars today | 261 |
-
----
-
-## 12. [stablyai/orca](https://github.com/stablyai/orca)
-
-Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 158,796 |
-| Forks | 10,245 |
-| Stars today | 1,858 |
-
----
-
-## 13. [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) 🆕
-
-AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 25,194 |
-| Forks | 2,270 |
-| Stars today | 225 |
-
----
-
-## 14. [Hao0321/Editkin](https://github.com/Hao0321/Editkin)
-
-Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 1,092 |
-| Forks | 142 |
-| Stars today | 219 |
-
----
-
-## 15. [langfuse/langfuse](https://github.com/langfuse/langfuse) 🆕
-
-🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 38,260 |
-| Forks | 4,397 |
-| Stars today | 24 |
-
----
-
-## 16. [meta/astryx](https://github.com/meta/astryx)
-
-An open source design system that's fully customizable and agent ready
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 35,106 |
-| Forks | 2,749 |
-| Stars today | 126 |
+| Stars | 3,880 |
+| Forks | 7,638 |
+| Stars today | 376 |
 
 ---
