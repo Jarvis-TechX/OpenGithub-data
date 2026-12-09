@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-08T10:53:17Z
-**Total Repositories:** 22
-**New Entries:** 4
+**Snapshot Time:** 2026-12-09T11:11:13Z
+**Total Repositories:** 21
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ The personal finance app for everyone (by everyone)
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,338 |
-| Forks | 1,689 |
-| Stars this month | 8,559 |
+| Stars | 19,378 |
+| Forks | 1,706 |
+| Stars this month | 8,319 |
 
 ---
 
@@ -28,9 +28,9 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 41,161 |
-| Forks | 10,046 |
-| Stars this month | 2,193 |
+| Stars | 41,205 |
+| Forks | 10,059 |
+| Stars this month | 2,064 |
 
 ---
 
@@ -41,9 +41,9 @@ OpenProject is the leading open source project management software for product, 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,090 |
-| Forks | 3,900 |
-| Stars this month | 1,015 |
+| Stars | 18,113 |
+| Forks | 3,910 |
+| Stars this month | 1,007 |
 
 ---
 
@@ -54,9 +54,9 @@ Your self-hosted, globally interconnected microblogging community
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,698 |
-| Forks | 7,563 |
-| Stars this month | 946 |
+| Stars | 50,702 |
+| Forks | 7,567 |
+| Stars this month | 951 |
 
 ---
 
@@ -68,7 +68,7 @@ The Ruby Programming Language
 |--------|-------|
 | Language | Ruby |
 | Stars | 23,904 |
-| Forks | 5,728 |
+| Forks | 5,731 |
 | Stars this month | 160 |
 
 ---
@@ -80,35 +80,35 @@ Metasploit Framework
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,768 |
+| Stars | 39,782 |
 | Forks | 15,085 |
 | Stars this month | 478 |
 
 ---
 
-## 7. [rails/rails](https://github.com/rails/rails)
-
-Ruby on Rails
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 59,219 |
-| Forks | 22,957 |
-| Stars this month | 998 |
-
----
-
-## 8. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
+## 7. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
 
 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,719 |
-| Forks | 14,010 |
-| Stars this month | 84 |
+| Stars | 15,721 |
+| Forks | 14,011 |
+| Stars this month | 85 |
+
+---
+
+## 8. [rails/rails](https://github.com/rails/rails)
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,223 |
+| Forks | 22,961 |
+| Stars this month | 999 |
 
 ---
 
@@ -119,22 +119,22 @@ Ruby on Rails
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 5,899 |
-| Forks | 1,627 |
-| Stars this month | 74 |
+| Stars | 5,901 |
+| Forks | 1,628 |
+| Stars this month | 75 |
 
 ---
 
-## 10. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+## 10. [docusealco/docuseal](https://github.com/docusealco/docuseal)
 
-🚀 The easiest way to automate building and releasing your iOS and Android apps
+Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,600 |
-| Forks | 6,068 |
-| Stars this month | 269 |
+| Stars | 19,301 |
+| Forks | 2,013 |
+| Stars this month | 314 |
 
 ---
 
@@ -145,9 +145,9 @@ API Documentation Browser
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,701 |
-| Forks | 2,663 |
-| Stars this month | 120 |
+| Stars | 39,707 |
+| Forks | 2,664 |
+| Stars this month | 123 |
 
 ---
 
@@ -158,35 +158,35 @@ The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Proje
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,479 |
+| Stars | 2,480 |
 | Forks | 915 |
-| Stars this month | 100 |
+| Stars this month | 99 |
 
 ---
 
-## 13. [github-linguist/linguist](https://github.com/github-linguist/linguist)
+## 13. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+
+🚀 The easiest way to automate building and releasing your iOS and Android apps
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 42,608 |
+| Forks | 6,070 |
+| Stars this month | 270 |
+
+---
+
+## 14. [github-linguist/linguist](https://github.com/github-linguist/linguist)
 
 Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 13,835 |
-| Forks | 5,565 |
+| Stars | 13,837 |
+| Forks | 5,568 |
 | Stars this month | 85 |
-
----
-
-## 14. [docusealco/docuseal](https://github.com/docusealco/docuseal) 🆕
-
-Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 19,288 |
-| Forks | 2,011 |
-| Stars this month | 299 |
 
 ---
 
@@ -197,9 +197,9 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,339 |
-| Forks | 12,246 |
-| Stars this month | 67 |
+| Stars | 22,340 |
+| Forks | 12,254 |
+| Stars this month | 69 |
 
 ---
 
@@ -211,85 +211,72 @@ A Ruby/Rack web server built for parallelism
 |--------|-------|
 | Language | Ruby |
 | Stars | 7,938 |
-| Forks | 1,530 |
+| Forks | 1,531 |
 | Stars this month | 21 |
 
 ---
 
-## 17. [TarteelAI/quranic-universal-library](https://github.com/TarteelAI/quranic-universal-library) 🆕
-
-A comprehensive collection of Quran resources
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 1,187 |
-| Forks | 155 |
-| Stars this month | 78 |
-
----
-
-## 18. [huginn/huginn](https://github.com/huginn/huginn)
+## 17. [huginn/huginn](https://github.com/huginn/huginn)
 
 Create agents that monitor and act on your behalf. Your agents are standing by!
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,735 |
+| Stars | 50,747 |
 | Forks | 4,383 |
-| Stars this month | 425 |
+| Stars this month | 370 |
 
 ---
 
-## 19. [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs)
-
-A curated list of engineering blogs
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 39,114 |
-| Forks | 2,082 |
-| Stars this month | 253 |
-
----
-
-## 20. [jekyll/jekyll](https://github.com/jekyll/jekyll) 🆕
-
-🌐 Jekyll is a blog-aware static site generator in Ruby
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 51,819 |
-| Forks | 10,304 |
-| Stars this month | 109 |
-
----
-
-## 21. [Homebrew/brew](https://github.com/Homebrew/brew) 🆕
+## 18. [Homebrew/brew](https://github.com/Homebrew/brew)
 
 🍺 The Package Manager for Everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,535 |
-| Forks | 11,466 |
-| Stars this month | 366 |
+| Stars | 50,547 |
+| Forks | 11,473 |
+| Stars this month | 356 |
 
 ---
 
-## 22. [forem/forem](https://github.com/forem/forem)
+## 19. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) 🆕
+
+Datadog's client library for Ruby
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 420 |
+| Forks | 431 |
+| Stars this month | 3 |
+
+---
+
+## 20. [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs)
+
+A curated list of engineering blogs
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,118 |
+| Forks | 2,082 |
+| Stars this month | 250 |
+
+---
+
+## 21. [forem/forem](https://github.com/forem/forem)
 
 For empowering community 🌱
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,838 |
-| Forks | 4,208 |
-| Stars this month | 47 |
+| Stars | 22,841 |
+| Forks | 4,207 |
+| Stars this month | 50 |
 
 ---

@@ -1,204 +1,178 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-08T10:52:44Z
-**Total Repositories:** 15
-**New Entries:** 13
+**Snapshot Time:** 2026-12-09T11:10:34Z
+**Total Repositories:** 13
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) 🆕
+## 1. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
 
 Mesh optimization library that makes meshes smaller and faster to render
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,216 |
-| Forks | 796 |
-| Stars today | 60 |
+| Stars | 9,395 |
+| Forks | 829 |
+| Stars today | 181 |
 
 ---
 
-## 2. [jesdga95/basalt](https://github.com/jesdga95/basalt) 🆕
+## 2. [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) 🆕
+
+Protocol Buffers - Google's data interchange format
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 72,226 |
+| Forks | 16,389 |
+| Stars today | 7 |
+
+---
+
+## 3. [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) 🆕
+
+Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 7,232 |
+| Forks | 1,600 |
+| Stars today | 12 |
+
+---
+
+## 4. [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
 Local inference engine optimized for NVIDIA Blackwell
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,333 |
-| Forks | 844 |
-| Stars today | 523 |
+| Stars | 4,851 |
+| Forks | 949 |
+| Stars today | 527 |
 
 ---
 
-## 3. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
-
-Bitcoin Core integration/staging tree
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 92,181 |
-| Forks | 39,898 |
-| Stars today | 573 |
-
----
-
-## 4. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+## 5. [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
 Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 57,155 |
-| Forks | 6,628 |
-| Stars today | 2,852 |
+| Stars | 58,352 |
+| Forks | 6,755 |
+| Stars today | 1,758 |
 
 ---
 
-## 5. [dmlc/xgboost](https://github.com/dmlc/xgboost) 🆕
+## 6. [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) 🆕
 
-Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+ggml speech-to-text inference for 16+ model families
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 29,073 |
-| Forks | 9,011 |
+| Stars | 2,260 |
+| Forks | 194 |
 | Stars today | 14 |
 
 ---
 
-## 6. [grpc/grpc](https://github.com/grpc/grpc) 🆕
+## 7. [ocornut/imgui](https://github.com/ocornut/imgui) 🆕
 
-C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 45,495 |
-| Forks | 11,355 |
-| Stars today | 11 |
-
----
-
-## 7. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) 🆕
-
-ClickHouse® is a real-time analytics database management system
+Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,452 |
-| Forks | 9,393 |
-| Stars today | 36 |
+| Stars | 77,436 |
+| Forks | 12,112 |
+| Stars today | 27 |
 
 ---
 
-## 8. [incoai/splash](https://github.com/incoai/splash) 🆕
+## 8. [incoai/splash](https://github.com/incoai/splash)
 
 A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,598 |
-| Forks | 346 |
-| Stars today | 110 |
+| Stars | 3,702 |
+| Forks | 362 |
+| Stars today | 119 |
 
 ---
 
-## 9. [dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly) 🆕
+## 9. [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot) 🆕
 
-A modern replacement for Redis and Memcached
+ArduPlane, ArduCopter, ArduRover, ArduSub source
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 32,065 |
-| Forks | 1,313 |
-| Stars today | 18 |
+| Stars | 16,523 |
+| Forks | 21,946 |
+| Stars today | 15 |
 
 ---
 
-## 10. [envoyproxy/envoy](https://github.com/envoyproxy/envoy) 🆕
+## 10. [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2) 🆕
 
-Cloud-native high-performance edge/middle/service proxy
+ROS 2 Navigation Framework and System
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 29,360 |
-| Forks | 5,781 |
-| Stars today | 9 |
-
----
-
-## 11. [phforner0/Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) 🆕
-
-Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 310 |
-| Forks | 26 |
-| Stars today | 9 |
-
----
-
-## 12. [MariaDB/server](https://github.com/MariaDB/server) 🆕
-
-MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,735 |
-| Forks | 2,261 |
+| Stars | 5,176 |
+| Forks | 2,058 |
 | Stars today | 13 |
 
 ---
 
-## 13. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) 🆕
+## 11. [jimmgreen/pulse](https://github.com/jimmgreen/pulse) 🆕
 
-Industry-standard navigation-mesh toolset for games
+为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | QQ Group 1043250162
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,528 |
-| Forks | 1,896 |
-| Stars today | 47 |
+| Stars | 2,544 |
+| Forks | 201 |
+| Stars today | 54 |
 
 ---
 
-## 14. [microsoft/WSL](https://github.com/microsoft/WSL) 🆕
+## 12. [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) 🆕
 
-Windows Subsystem for Linux
+A sleek, customizable desktop shell crafted for Wayland.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,581 |
-| Forks | 1,914 |
-| Stars today | 18 |
+| Stars | 12,576 |
+| Forks | 1,071 |
+| Stars today | 38 |
 
 ---
 
-## 15. [rizinorg/cutter](https://github.com/rizinorg/cutter) 🆕
+## 13. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) 🆕
 
-Free and Open Source Reverse Engineering Platform powered by rizin
+LLM inference in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 20,364 |
-| Forks | 1,582 |
-| Stars today | 23 |
+| Stars | 138,412 |
+| Forks | 26,899 |
+| Stars today | 277 |
 
 ---

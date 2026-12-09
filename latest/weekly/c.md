@@ -1,36 +1,36 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-08T10:53:02Z
-**Total Repositories:** 13
-**New Entries:** 5
+**Snapshot Time:** 2026-12-09T11:10:55Z
+**Total Repositories:** 10
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-
-Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 141,915 |
-| Forks | 8,794 |
-| Stars this week | 392 |
-
----
-
-## 2. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) 🆕
+## 1. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi)
 
 Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 591 |
-| Forks | 95 |
-| Stars this week | 45 |
+| Stars | 613 |
+| Forks | 96 |
+| Stars this week | 50 |
+
+---
+
+## 2. [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) 🆕
+
+ehviewer，用爱发电，快乐前行
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 30,135 |
+| Forks | 809 |
+| Stars this week | 342 |
 
 ---
 
@@ -41,138 +41,99 @@ Zstandard - Fast real-time compression algorithm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,536 |
-| Forks | 2,744 |
-| Stars this week | 136 |
+| Stars | 28,553 |
+| Forks | 2,748 |
+| Stars this week | 140 |
 
 ---
 
-## 4. [git/git](https://github.com/git/git)
+## 4. [openwrt/openwrt](https://github.com/openwrt/openwrt) 🆕
 
-Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 64,672 |
-| Forks | 28,744 |
-| Stars this week | 148 |
+| Stars | 29,560 |
+| Forks | 13,635 |
+| Stars this week | 123 |
 
 ---
 
-## 5. [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) 🆕
-
-C library for prototyping and experimenting with quantum-resistant cryptography
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,217 |
-| Forks | 833 |
-| Stars this week | 71 |
-
----
-
-## 6. [jqlang/jq](https://github.com/jqlang/jq)
-
-Command-line JSON processor
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 36,707 |
-| Forks | 2,274 |
-| Stars this week | 247 |
-
----
-
-## 7. [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) 🆕
+## 5. [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)
 
 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 16,696 |
-| Forks | 2,858 |
-| Stars this week | 193 |
+| Stars | 16,721 |
+| Forks | 2,862 |
+| Stars this week | 196 |
 
 ---
 
-## 8. [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge)
+## 6. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
-Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic
+Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,652 |
-| Forks | 484 |
-| Stars this week | 199 |
+| Stars | 141,989 |
+| Forks | 8,798 |
+| Stars this week | 392 |
 
 ---
 
-## 9. [valkey-io/valkey](https://github.com/valkey-io/valkey)
+## 7. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) 🆕
 
-A flexible distributed key-value database that is optimized for caching and other realtime workloads.
+Open source SDK to build Muse gadgets
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,065 |
-| Forks | 1,544 |
-| Stars this week | 139 |
+| Stars | 3,088 |
+| Forks | 741 |
+| Stars this week | 134 |
 
 ---
 
-## 10. [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) 🆕
+## 8. [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules) 🆕
 
-Streamline Integration Framework
+NVIDIA Linux open GPU kernel module source
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,524 |
-| Forks | 190 |
-| Stars this week | 74 |
+| Stars | 17,716 |
+| Forks | 2,048 |
+| Stars this week | 47 |
 
 ---
 
-## 11. [HansKristian-Work/vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) 🆕
+## 9. [jqlang/jq](https://github.com/jqlang/jq)
 
-Fork of VKD3D. Development branches for Proton's Direct3D 12 implementation.
+Command-line JSON processor
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,087 |
-| Forks | 404 |
-| Stars this week | 19 |
+| Stars | 36,718 |
+| Forks | 2,278 |
+| Stars this week | 240 |
 
 ---
 
-## 12. [curl/curl](https://github.com/curl/curl)
+## 10. [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs)
 
-A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+C library for prototyping and experimenting with quantum-resistant cryptography
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,855 |
-| Forks | 7,585 |
-| Stars this week | 159 |
-
----
-
-## 13. [madler/zlib](https://github.com/madler/zlib)
-
-A massively spiffy yet delicately unobtrusive compression library.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,347 |
-| Forks | 2,938 |
-| Stars this week | 64 |
+| Stars | 3,224 |
+| Forks | 834 |
+| Stars this week | 78 |
 
 ---

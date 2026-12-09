@@ -1,10 +1,10 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-08T10:52:29Z
-**Total Repositories:** 21
-**New Entries:** 18
-**Quality Score:** 98.10/100
+**Snapshot Time:** 2026-12-09T11:10:18Z
+**Total Repositories:** 13
+**New Entries:** 6
+**Quality Score:** 100.00/100
 
 ---
 
@@ -15,266 +15,164 @@ Chrome DevTools for coding agents
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 61,961 |
-| Forks | 5,239 |
-| Stars today | 432 |
+| Stars | 62,539 |
+| Forks | 5,271 |
+| Stars today | 577 |
 
 ---
 
-## 2. [helm/helm](https://github.com/helm/helm) 🆕
-
-The Kubernetes Package Manager
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 30,640 |
-| Forks | 7,965 |
-| Stars today | 17 |
-
----
-
-## 3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) 🆕
-
-Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 9,533 |
-| Forks | 896 |
-| Stars today | 1,293 |
-
----
-
-## 4. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) 🆕
-
-🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 83,162 |
-| Forks | 9,814 |
-| Stars today | 135 |
-
----
-
-## 5. [prettier/prettier](https://github.com/prettier/prettier) 🆕
-
-Prettier is an opinionated code formatter.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 52,522 |
-| Forks | 5,077 |
-| Stars today | 17 |
-
----
-
-## 6. [fluxcd/flux2](https://github.com/fluxcd/flux2) 🆕
-
-Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,591 |
-| Forks | 840 |
-| Stars today | 5 |
-
----
-
-## 7. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 🆕
-
-Learn AI Engineering! Learn it. Build it. Ship it for others.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 82,115 |
-| Forks | 14,828 |
-| Stars today | 219 |
-
----
-
-## 8. [thesysdev/openui](https://github.com/thesysdev/openui)
-
-The Open Standard for Generative UI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 21,128 |
-| Forks | 1,657 |
-| Stars today | 1,306 |
-
----
-
-## 9. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) 🆕
-
-Free and Open Source, Distributed, RESTful Search Engine
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 78,996 |
-| Forks | 26,134 |
-| Stars today | 40 |
-
----
-
-## 10. [nodejs/node](https://github.com/nodejs/node) 🆕
-
-Node.js JavaScript runtime ✨🐢🚀✨
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 123,669 |
-| Forks | 37,963 |
-| Stars today | 79 |
-
----
-
-## 11. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) 🆕
+## 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 12,337 |
-| Forks | 1,026 |
-| Stars today | 1,026 |
+| Stars | 13,929 |
+| Forks | 1,170 |
+| Stars today | 1,585 |
 
 ---
 
-## 12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕
+## 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,870 |
-| Forks | 1,786 |
-| Stars today | 684 |
+| Stars | 9,474 |
+| Forks | 1,858 |
+| Stars today | 602 |
 
 ---
 
-## 13. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 4. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 82,337 |
-| Forks | 7,918 |
-| Stars today | 483 |
+| Stars | 82,669 |
+| Forks | 7,956 |
+| Stars today | 344 |
 
 ---
 
-## 14. [rancher/rancher](https://github.com/rancher/rancher) 🆕
+## 5. [hindsightai/hindsight](https://github.com/hindsightai/hindsight) 🆕
+
+Hindsight: Agent Memory That Learns
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 66,921 |
+| Forks | 7,884 |
+| Stars today | 1,563 |
+
+---
+
+## 6. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+
+🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 83,611 |
+| Forks | 9,874 |
+| Stars today | 470 |
+
+---
+
+## 7. [mksglu/context-mode](https://github.com/mksglu/context-mode) 🆕
+
+Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 35,206 |
+| Forks | 2,429 |
+| Stars today | 117 |
+
+---
+
+## 8. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) 🆕
+
+The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 5,700 |
+| Forks | 900 |
+| Stars today | 463 |
+
+---
+
+## 9. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) 🆕
+
+Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 20,248 |
+| Forks | 1,921 |
+| Stars today | 282 |
+
+---
+
+## 10. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) 🆕
+
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,317 |
+| Forks | 1,964 |
+| Stars today | 241 |
+
+---
+
+## 11. [rancher/rancher](https://github.com/rancher/rancher)
 
 Complete container management platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,126 |
-| Forks | 3,251 |
-| Stars today | 2 |
+| Stars | 26,293 |
+| Forks | 3,279 |
+| Stars today | 168 |
 
 ---
 
-## 15. [goharbor/harbor](https://github.com/goharbor/harbor) 🆕
+## 12. [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) 🆕
 
-Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
+ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.
 
 | Metric | Value |
 |--------|-------|
-| Language | Go |
-| Stars | 29,881 |
-| Forks | 5,467 |
-| Stars today | 22 |
+| Language | CSS |
+| Stars | 9,285 |
+| Forks | 862 |
+| Stars today | 217 |
 
 ---
 
-## 16. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) 🆕
+## 13. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
 
-Mesh optimization library that makes meshes smaller and faster to render
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 9,216 |
-| Forks | 796 |
-| Stars today | 60 |
-
----
-
-## 17. [jesdga95/basalt](https://github.com/jesdga95/basalt) 🆕
-
-Local inference engine optimized for NVIDIA Blackwell
+Free and Open Source, Distributed, RESTful Search Engine
 
 | Metric | Value |
 |--------|-------|
-| Language | C++ |
-| Stars | 4,333 |
-| Forks | 844 |
-| Stars today | 523 |
-
----
-
-## 18. [prometheus/prometheus](https://github.com/prometheus/prometheus) 🆕
-
-The Prometheus monitoring system and time series database.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 68,301 |
-| Forks | 11,115 |
-| Stars today | 42 |
-
----
-
-## 19. [grafana/loki](https://github.com/grafana/loki) 🆕
-
-Like Prometheus, but for logs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,408 |
-| Forks | 4,240 |
-| Stars today | 28 |
-
----
-
-## 20. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) 🆕
-
-Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 32,511 |
-| Forks | 3,253 |
-| Stars today | 124 |
-
----
-
-## 21. [andrewyng/openworker](https://github.com/andrewyng/openworker) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 21,989 |
-| Forks | 3,260 |
-| Stars today | 720 |
+| Language | Java |
+| Stars | 79,188 |
+| Forks | 26,182 |
+| Stars today | 196 |
 
 ---

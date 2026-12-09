@@ -1,267 +1,256 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-08T10:52:31Z
-**Total Repositories:** 20
-**New Entries:** 17
-**Quality Score:** 98.00/100
+**Snapshot Time:** 2026-12-09T11:10:20Z
+**Total Repositories:** 19
+**New Entries:** 12
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) 🆕
-
-Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 9,533 |
-| Forks | 896 |
-| Stars today | 1,293 |
-
----
-
-## 2. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 🆕
-
-Learn AI Engineering! Learn it. Build it. Ship it for others.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 82,116 |
-| Forks | 14,828 |
-| Stars today | 219 |
-
----
-
-## 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕
+## 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,870 |
-| Forks | 1,786 |
-| Stars today | 684 |
+| Stars | 9,474 |
+| Forks | 1,858 |
+| Stars today | 602 |
 
 ---
 
-## 4. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 2. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 82,337 |
-| Forks | 7,918 |
-| Stars today | 483 |
+| Stars | 82,669 |
+| Forks | 7,956 |
+| Stars today | 344 |
 
 ---
 
-## 5. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+## 3. [hindsightai/hindsight](https://github.com/hindsightai/hindsight) 🆕
+
+Hindsight: Agent Memory That Learns
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 21,989 |
-| Forks | 3,260 |
-| Stars today | 720 |
+| Stars | 66,921 |
+| Forks | 7,884 |
+| Stars today | 1,563 |
 
 ---
 
-## 6. [vllm-project/vllm](https://github.com/vllm-project/vllm) 🆕
-
-A high-throughput and memory-efficient inference and serving engine for LLMs
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 98,461 |
-| Forks | 25,878 |
-| Stars today | 98 |
-
----
-
-## 7. [zulip/zulip](https://github.com/zulip/zulip) 🆕
-
-Zulip server and web application. Open-source team chat that helps teams stay productive and focused.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 26,396 |
-| Forks | 10,788 |
-| Stars today | 13 |
-
----
-
-## 8. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
-
-A skill to stop your coding agent from burying the answer. ADHD-friendly output.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 65,395 |
-| Forks | 3,849 |
-| Stars today | 337 |
-
----
-
-## 9. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) 🆕
+## 4. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
 Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 19,989 |
-| Forks | 1,871 |
-| Stars today | 338 |
+| Stars | 20,248 |
+| Forks | 1,921 |
+| Stars today | 282 |
 
 ---
 
-## 10. [cactus-compute/cactus](https://github.com/cactus-compute/cactus) 🆕
+## 5. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) 🆕
+
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,317 |
+| Forks | 1,964 |
+| Stars today | 241 |
+
+---
+
+## 6. [volcengine/OpenViking](https://github.com/volcengine/OpenViking) 🆕
+
+Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 43,416 |
+| Forks | 3,662 |
+| Stars today | 50 |
+
+---
+
+## 7. [cactus-compute/cactus](https://github.com/cactus-compute/cactus)
 
 Sub-50mb agentic, voice and vision intelligence for consumer devices.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,226 |
-| Forks | 1,105 |
-| Stars today | 65 |
+| Stars | 15,307 |
+| Forks | 1,114 |
+| Stars today | 66 |
 
 ---
 
-## 11. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🆕
+## 8. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 
-LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,768 |
-| Forks | 59,736 |
-| Stars today | 245 |
+| Stars | 10,367 |
+| Forks | 986 |
+| Stars today | 842 |
 
 ---
 
-## 12. [expo/skills](https://github.com/expo/skills) 🆕
+## 9. [github/copilot-cli](https://github.com/github/copilot-cli) 🆕
 
-A collection of AI agent skills for working with Expo projects and Expo Application Services
+GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 4,348 |
-| Forks | 292 |
-| Stars today | 12 |
+| Stars | 11,538 |
+| Forks | 1,977 |
+| Stars today | 14 |
 
 ---
 
-## 13. [jamiepine/voicebox](https://github.com/jamiepine/voicebox) 🆕
+## 10. [microsoft/markitdown](https://github.com/microsoft/markitdown) 🆕
+
+Python tool for converting files and office documents to Markdown.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 200,540 |
+| Forks | 15,331 |
+| Stars today | 203 |
+
+---
+
+## 11. [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) 🆕
+
+Academic Research Skills for Claude Code: research → write → review → revise → finalize
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 60,181 |
+| Forks | 4,567 |
+| Stars today | 152 |
+
+---
+
+## 12. [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) 🆕
+
+MCP Server for Computer Use in Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 12,650 |
+| Forks | 1,353 |
+| Stars today | 44 |
+
+---
+
+## 13. [jamiepine/voicebox](https://github.com/jamiepine/voicebox)
 
 The open-source AI voice studio. Clone, dictate, create.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 62,011 |
-| Forks | 7,861 |
-| Stars today | 88 |
+| Stars | 62,265 |
+| Forks | 7,910 |
+| Stars today | 95 |
 
 ---
 
-## 14. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) 🆕
+## 14. [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) 🆕
 
-Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 118,526 |
-| Forks | 10,725 |
-| Stars today | 809 |
+| Stars | 21,910 |
+| Forks | 3,485 |
+| Stars today | 113 |
 
 ---
 
-## 15. [apache/superset](https://github.com/apache/superset) 🆕
+## 15. [vllm-project/vllm](https://github.com/vllm-project/vllm)
 
-Apache Superset is a Data Visualization and Data Exploration Platform
+A high-throughput and memory-efficient inference and serving engine for LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 75,836 |
-| Forks | 18,695 |
-| Stars today | 22 |
+| Stars | 98,549 |
+| Forks | 25,943 |
+| Stars today | 100 |
 
 ---
 
-## 16. [vinta/awesome-python](https://github.com/vinta/awesome-python) 🆕
+## 16. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) 🆕
 
-The definitive list that answers "I want to do X in Python, which tool should I use?"
+📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 338,751 |
-| Forks | 29,203 |
-| Stars today | 295 |
+| Stars | 89,526 |
+| Forks | 11,179 |
+| Stars today | 166 |
 
 ---
 
-## 17. [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) 🆕
+## 17. [github/spec-kit](https://github.com/github/spec-kit) 🆕
 
-Open-Source Unified Vulnerability Management, DevSecOps & ASPM
+💫 Toolkit to help you get started with SDD or any other process!
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 5,367 |
-| Forks | 2,085 |
-| Stars today | 6 |
+| Stars | 154,697 |
+| Forks | 13,890 |
+| Stars today | 240 |
 
 ---
 
-## 18. [jaredpalmer/kev](https://github.com/jaredpalmer/kev) 🆕
+## 18. [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) 🆕
 
-Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own
+Open source software that helps you create and deploy high-frequency crypto trading bots
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,503 |
-| Forks | 731 |
-| Stars today | 184 |
+| Stars | 21,566 |
+| Forks | 5,202 |
+| Stars today | 27 |
 
 ---
 
-## 19. [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) 🆕
+## 19. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) 🆕
 
-An AI Hedge Fund Team
+Kronos: A Foundation Model for the Language of Financial Markets
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 65,044 |
-| Forks | 11,413 |
-| Stars today | 21 |
-
----
-
-## 20. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
-
-3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 51,081 |
-| Forks | 7,422 |
-| Stars today | 114 |
+| Stars | 48,633 |
+| Forks | 8,050 |
+| Stars today | 34 |
 
 ---

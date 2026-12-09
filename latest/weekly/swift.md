@@ -1,140 +1,138 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-08T10:53:08Z
-**Total Repositories:** 14
-**New Entries:** 8
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-09T11:11:02Z
+**Total Repositories:** 16
+**New Entries:** 4
+**Quality Score:** 97.50/100
 
 ---
 
-## 1. [swiftlang/swift](https://github.com/swiftlang/swift)
-
-The Swift Programming Language
+## 1. [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 70,688 |
-| Forks | 11,084 |
-| Stars this week | 58 |
+| Stars | 209 |
+| Forks | 138 |
+| Stars this week | 78 |
 
 ---
 
-## 2. [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) 🆕
+## 2. [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat)
 
 bluetooth mesh chat, IRC vibes
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,287 |
-| Forks | 5,901 |
-| Stars this week | 79 |
+| Stars | 37,296 |
+| Forks | 5,904 |
+| Stars this week | 82 |
 
 ---
 
-## 3. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
-
-Telegram-iOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 9,605 |
-| Forks | 3,504 |
-| Stars this week | 106 |
-
----
-
-## 4. [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) 🆕
-
-Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 8,277 |
-| Forks | 505 |
-| Stars this week | 59 |
-
----
-
-## 5. [momenbasel/PureMac](https://github.com/momenbasel/PureMac) 🆕
+## 3. [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
 
 Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,348 |
-| Forks | 484 |
-| Stars this week | 326 |
+| Stars | 8,397 |
+| Forks | 485 |
+| Stars this week | 342 |
 
 ---
 
-## 6. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit)
+## 4. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit)
 
 Conduit — native SwiftUI iOS client for Hermes Agent
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 799 |
-| Forks | 116 |
-| Stars this week | 60 |
+| Stars | 811 |
+| Forks | 120 |
+| Stars this week | 63 |
 
 ---
 
-## 7. [openai/tart](https://github.com/openai/tart) 🆕
+## 5. [swiftlang/swift](https://github.com/swiftlang/swift)
 
-macOS and Linux VMs on Apple Silicon to use in CI and other automations
+The Swift Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,206 |
-| Forks | 465 |
-| Stars this week | 109 |
+| Stars | 70,693 |
+| Forks | 11,054 |
+| Stars this week | 63 |
 
 ---
 
-## 8. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) 🆕
+## 6. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli)
 
 Run a virtual iPhone on an Apple Silicon Mac.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,323 |
-| Forks | 2,033 |
-| Stars this week | 222 |
+| Stars | 17,344 |
+| Forks | 2,036 |
+| Stars this week | 209 |
 
 ---
 
-## 9. [groue/GRDB.swift](https://github.com/groue/GRDB.swift) 🆕
+## 7. [youshen2/MeloX](https://github.com/youshen2/MeloX) 🆕
 
-A toolkit for SQLite databases, with a focus on application development
+专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。 / A native third-party NetEase Cloud Music client for iOS and macOS, built with SwiftUI and Liquid Glass, inspired by Apple Music on iOS 26.6 and macOS 26.6, with unique features of its own.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,772 |
-| Forks | 1,131 |
-| Stars this week | 9 |
+| Stars | 699 |
+| Forks | 68 |
+| Stars this week | 137 |
 
 ---
 
-## 10. [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) 🆕
+## 8. [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
 
-Free open-source iPhone location teleport (MIT)
+Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 742 |
-| Forks | 126 |
-| Stars this week | 43 |
+| Stars | 8,280 |
+| Forks | 506 |
+| Stars this week | 48 |
+
+---
+
+## 9. [openai/tart](https://github.com/openai/tart)
+
+macOS and Linux VMs on Apple Silicon to use in CI and other automations
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,225 |
+| Forks | 468 |
+| Stars this week | 97 |
+
+---
+
+## 10. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
+
+Telegram-iOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 9,616 |
+| Forks | 3,512 |
+| Stars this week | 101 |
 
 ---
 
@@ -145,26 +143,65 @@ Free open-source iPhone location teleport (MIT)
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 120,475 |
-| Forks | 11,085 |
-| Stars this week | 556 |
+| Stars | 120,550 |
+| Forks | 11,121 |
+| Stars this week | 567 |
 
 ---
 
-## 12. [steipete/CodexBar](https://github.com/steipete/CodexBar)
+## 12. [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus)
+
+Free open-source iPhone location teleport (MIT)
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 750 |
+| Forks | 129 |
+| Stars this week | 48 |
+
+---
+
+## 13. [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) 🆕
+
+Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 5,593 |
+| Forks | 426 |
+| Stars this week | 37 |
+
+---
+
+## 14. [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) 🆕
+
+A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 54,257 |
+| Forks | 7,033 |
+| Stars this week | 95 |
+
+---
+
+## 15. [steipete/CodexBar](https://github.com/steipete/CodexBar)
 
 Show usage stats for OpenAI Codex and Claude Code, without having to login.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 23,636 |
-| Forks | 2,310 |
-| Stars this week | 172 |
+| Stars | 23,658 |
+| Forks | 2,312 |
+| Stars this week | 165 |
 
 ---
 
-## 13. [DataDog/dd-sdk-ios](https://github.com/DataDog/dd-sdk-ios)
+## 16. [DataDog/dd-sdk-ios](https://github.com/DataDog/dd-sdk-ios)
 
 Datadog SDK for iOS - Swift and Objective-C.
 
@@ -174,18 +211,5 @@ Datadog SDK for iOS - Swift and Objective-C.
 | Stars | 292 |
 | Forks | 178 |
 | Stars this week | 2 |
-
----
-
-## 14. [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) 🆕
-
-Move and resize windows on macOS with keyboard shortcuts and snap areas
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 30,474 |
-| Forks | 1,060 |
-| Stars this week | 110 |
 
 ---

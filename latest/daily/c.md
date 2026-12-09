@@ -1,215 +1,228 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-08T10:52:43Z
-**Total Repositories:** 16
-**New Entries:** 13
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-09T11:10:33Z
+**Total Repositories:** 17
+**New Entries:** 11
+**Quality Score:** 97.65/100
 
 ---
 
-## 1. [jqlang/jq](https://github.com/jqlang/jq) 🆕
+## 1. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) 🆕
 
-Command-line JSON processor
+Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 36,707 |
-| Forks | 2,274 |
-| Stars today | 29 |
+| Stars | 1,890 |
+| Forks | 169 |
+| Stars today | 72 |
 
 ---
 
-## 2. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) 🆕
-
-Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 591 |
-| Forks | 95 |
-| Stars today | 14 |
-
----
-
-## 3. [php/php-src](https://github.com/php/php-src) 🆕
-
-The PHP Interpreter
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 41,900 |
-| Forks | 8,549 |
-| Stars today | 11 |
-
----
-
-## 4. [valkey-io/valkey](https://github.com/valkey-io/valkey) 🆕
-
-A flexible distributed key-value database that is optimized for caching and other realtime workloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,065 |
-| Forks | 1,544 |
-| Stars today | 22 |
-
----
-
-## 5. [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)
-
-🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 16,696 |
-| Forks | 2,858 |
-| Stars today | 103 |
-
----
-
-## 6. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) 🆕
-
-Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 17,290 |
-| Forks | 10,666 |
-| Stars today | 19 |
-
----
-
-## 7. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) 🆕
+## 2. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
 
 A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 13,066 |
-| Forks | 2,031 |
-| Stars today | 54 |
+| Stars | 13,098 |
+| Forks | 2,034 |
+| Stars today | 66 |
 
 ---
 
-## 8. [openwrt/openwrt](https://github.com/openwrt/openwrt) 🆕
+## 3. [JustVugg/colibri](https://github.com/JustVugg/colibri) 🆕
+
+A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 55,555 |
+| Forks | 6,687 |
+| Stars today | 216 |
+
+---
+
+## 4. [lvgl/lvgl](https://github.com/lvgl/lvgl) 🆕
+
+A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates without reflashing.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 25,352 |
+| Forks | 4,486 |
+| Stars today | 4 |
+
+---
+
+## 5. [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux) 🆕
+
+Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,050 |
+| Forks | 171 |
+| Stars today | 26 |
+
+---
+
+## 6. [pgvector/pgvector](https://github.com/pgvector/pgvector) 🆕
+
+Open-source vector similarity search for Postgres
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 23,979 |
+| Forks | 1,428 |
+| Stars today | 15 |
+
+---
+
+## 7. [openwrt/openwrt](https://github.com/openwrt/openwrt)
 
 This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,532 |
-| Forks | 13,627 |
+| Stars | 29,560 |
+| Forks | 13,635 |
+| Stars today | 24 |
+
+---
+
+## 8. [microsoft/mimalloc](https://github.com/microsoft/mimalloc) 🆕
+
+mimalloc is a compact general purpose allocator with excellent performance.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 13,617 |
+| Forks | 1,235 |
+| Stars today | 4 |
+
+---
+
+## 9. [mstewart248/Q2RTX-MOD](https://github.com/mstewart248/Q2RTX-MOD) 🆕
+
+Quake2 RTX
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 104 |
+| Forks | 9 |
+| Stars today | 12 |
+
+---
+
+## 10. [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,458 |
+| Forks | 389 |
+| Stars today | 29 |
+
+---
+
+## 11. [meta/zstd](https://github.com/meta/zstd) 🆕
+
+Zstandard - Fast real-time compression algorithm
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,553 |
+| Forks | 2,748 |
 | Stars today | 15 |
 
 ---
 
-## 9. [bol-van/zapret2](https://github.com/bol-van/zapret2)
+## 12. [armory3d/armory](https://github.com/armory3d/armory) 🆕
 
-anti-dpi software
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 6,679 |
-| Forks | 320 |
-| Stars today | 32 |
-
----
-
-## 10. [Klipper3d/klipper](https://github.com/Klipper3d/klipper) 🆕
-
-Klipper is a 3d-printer firmware
+3D Graphics Creation Tools
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 12,130 |
-| Forks | 5,974 |
-| Stars today | 8 |
+| Stars | 5,570 |
+| Forks | 670 |
+| Stars today | 2 |
 
 ---
 
-## 11. [effekseer/Effekseer](https://github.com/effekseer/Effekseer) 🆕
+## 13. [ExpressLRS/ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) 🆕
+
+High Performance Open Source Radio Control Link
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,409 |
-| Forks | 385 |
-| Stars today | 15 |
+| Stars | 5,550 |
+| Forks | 1,623 |
+| Stars today | 4 |
 
 ---
 
-## 12. [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) 🆕
+## 14. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi)
 
-A free Windows-compatible Operating System
+Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,747 |
-| Forks | 171 |
-| Stars today | 54 |
+| Stars | 613 |
+| Forks | 96 |
+| Stars today | 19 |
 
 ---
 
-## 13. [ventoy/Ventoy](https://github.com/ventoy/Ventoy) 🆕
-
-A new bootable USB solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 81,586 |
-| Forks | 5,116 |
-| Stars today | 57 |
-
----
-
-## 14. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) 🆕
+## 15. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 49,792 |
+| Stars | 49,845 |
 | Forks | 4,165 |
-| Stars today | 73 |
+| Stars today | 66 |
 
 ---
 
-## 15. [tmux/tmux](https://github.com/tmux/tmux)
+## 16. [php/php-src](https://github.com/php/php-src)
 
-tmux source code
+The PHP Interpreter
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 50,919 |
-| Forks | 3,078 |
-| Stars today | 33 |
+| Stars | 41,907 |
+| Forks | 8,549 |
+| Stars today | 8 |
 
 ---
 
-## 16. [redis/redis](https://github.com/redis/redis) 🆕
+## 17. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) 🆕
 
-For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
+Open source SDK to build Muse gadgets
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 78,053 |
-| Forks | 24,997 |
-| Stars today | 36 |
+| Stars | 3,088 |
+| Forks | 741 |
+| Stars today | 24 |
 
 ---

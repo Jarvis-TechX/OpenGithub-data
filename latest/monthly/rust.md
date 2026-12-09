@@ -1,10 +1,10 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-08T10:53:21Z
-**Total Repositories:** 13
-**New Entries:** 6
-**Quality Score:** 96.92/100
+**Snapshot Time:** 2026-12-09T11:11:18Z
+**Total Repositories:** 9
+**New Entries:** 2
+**Quality Score:** 95.56/100
 
 ---
 
@@ -15,9 +15,9 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 70,992 |
-| Forks | 3,432 |
-| Stars this month | 4,251 |
+| Stars | 71,140 |
+| Forks | 3,447 |
+| Stars this month | 4,369 |
 
 ---
 
@@ -28,9 +28,9 @@ Browser automation CLI for AI agents
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 55,846 |
-| Forks | 3,888 |
-| Stars this month | 9,426 |
+| Stars | 55,938 |
+| Forks | 3,898 |
+| Stars this month | 8,736 |
 
 ---
 
@@ -41,9 +41,9 @@ Local voice dictation for mac, windows and linux
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,956 |
-| Forks | 737 |
-| Stars this month | 4,293 |
+| Stars | 10,072 |
+| Forks | 750 |
+| Stars this month | 4,283 |
 
 ---
 
@@ -54,35 +54,35 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 133,959 |
-| Forks | 21,907 |
-| Stars this month | 5,590 |
+| Stars | 134,205 |
+| Forks | 21,996 |
+| Stars this month | 5,719 |
 
 ---
 
-## 5. [rust-lang/cargo](https://github.com/rust-lang/cargo) 🆕
-
-The Rust package manager
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 15,894 |
-| Forks | 3,288 |
-| Stars this month | 247 |
-
----
-
-## 6. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) 🆕
+## 5. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 12,337 |
-| Forks | 1,026 |
-| Stars this month | 3,690 |
+| Stars | 13,929 |
+| Forks | 1,171 |
+| Stars this month | 4,951 |
+
+---
+
+## 6. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein) 🆕
+
+Tiny, Performant & 100% Native client for Discord made in Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 2,221 |
+| Forks | 261 |
+| Stars this month | 1,104 |
 
 ---
 
@@ -93,84 +93,32 @@ An extremely fast Python linter and code formatter, written in Rust.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 51,959 |
-| Forks | 2,827 |
-| Stars this month | 2,045 |
+| Stars | 51,979 |
+| Forks | 2,830 |
+| Stars this month | 1,873 |
 
 ---
 
-## 8. [dariulone/cyberpunk-vr-port](https://github.com/dariulone/cyberpunk-vr-port) 🆕
+## 8. [dariulone/cyberpunk-vr-port](https://github.com/dariulone/cyberpunk-vr-port)
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 897 |
+| Stars | 918 |
 | Forks | 102 |
-| Stars this month | 393 |
+| Stars this month | 391 |
 
 ---
 
-## 9. [cjpais/Handy](https://github.com/cjpais/Handy) 🆕
+## 9. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) 🆕
 
-A free, open source, and extensible speech-to-text application that works completely offline.
+Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 41,772 |
-| Forks | 3,956 |
-| Stars this month | 3,924 |
-
----
-
-## 10. [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
-
-Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 113,647 |
-| Forks | 4,272 |
-| Stars this month | 1,978 |
-
----
-
-## 11. [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph)
-
-Object-storage native graph database with branching and typed ontology
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 3,457 |
-| Forks | 357 |
-| Stars this month | 1,541 |
-
----
-
-## 12. [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) 🆕
-
-Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 72,282 |
-| Forks | 3,639 |
-| Stars this month | 2,008 |
-
----
-
-## 13. [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API) 🆕
-
-Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 3,449 |
-| Forks | 945 |
-| Stars this month | 1,490 |
+| Stars | 35,272 |
+| Forks | 3,680 |
+| Stars this month | 2,541 |
 
 ---

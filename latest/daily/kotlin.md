@@ -1,165 +1,111 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-08T10:52:47Z
-**Total Repositories:** 12
-**New Entries:** 9
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-09T11:10:37Z
+**Total Repositories:** 8
+**New Entries:** 5
+**Quality Score:** 95.00/100
 
 ---
 
-## 1. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) 🆕
-
-A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,313 |
-| Forks | 116 |
-| Stars today | 346 |
-
----
-
-## 2. [vivizzz007/vivi-music](https://github.com/vivizzz007/vivi-music) 🆕
-
-Vivi-Music is an expressive Material 3–based YouTube Music client for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 4,353 |
-| Forks | 167 |
-| Stars today | 22 |
-
----
-
-## 3. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) 🆕
-
-Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 691 |
-| Forks | 87 |
-| Stars today | 36 |
-
----
-
-## 4. [AbrahamPaulJ/nightmare-mobile](https://github.com/AbrahamPaulJ/nightmare-mobile) 🆕
-
-On-device, ComfyUI-style node graph for image/video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter & LivePortrait. Fully offline, no server, no account.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 395 |
-| Forks | 40 |
-| Stars today | 15 |
-
----
-
-## 5. [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music)
-
-A free, open-source YouTube Music client for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,111 |
-| Forks | 328 |
-| Stars today | 37 |
-
----
-
-## 6. [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 🆕
-
-System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,475 |
-| Forks | 416 |
-| Stars today | 31 |
-
----
-
-## 7. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid)
-
-Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,773 |
-| Forks | 151 |
-| Stars today | 219 |
-
----
-
-## 8. [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) 🆕
-
-All in one emulator on Android!
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 214 |
-| Forks | 14 |
-| Stars today | 41 |
-
----
-
-## 9. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
+## 1. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
 
 A modern, cool, sleek music player. made with <3
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,736 |
-| Forks | 190 |
-| Stars today | 225 |
+| Stars | 5,312 |
+| Forks | 206 |
+| Stars today | 342 |
 
 ---
 
-## 10. [PimpinPumpkin/Vela](https://github.com/PimpinPumpkin/Vela) 🆕
+## 2. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
 
-Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras
+Android app for streaming and downloading media.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,959 |
-| Forks | 164 |
-| Stars today | 14 |
-
----
-
-## 11. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) 🆕
-
-BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,191 |
-| Forks | 991 |
-| Stars today | 90 |
-
----
-
-## 12. [Ackites/Nrfr](https://github.com/Ackites/Nrfr) 🆕
-
-🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 9,886 |
-| Forks | 717 |
+| Stars | 11,560 |
+| Forks | 1,279 |
 | Stars today | 17 |
+
+---
+
+## 3. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+
+A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,444 |
+| Forks | 122 |
+| Stars today | 291 |
+
+---
+
+## 4. [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative) 🆕
+
+Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 12,304 |
+| Forks | 546 |
+| Stars today | 29 |
+
+---
+
+## 5. [android/skills](https://github.com/android/skills) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 10,942 |
+| Forks | 732 |
+| Stars today | 20 |
+
+---
+
+## 6. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) 🆕
+
+短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 29,404 |
+| Forks | 3,580 |
+| Stars today | 37 |
+
+---
+
+## 7. [jay3-yy/BiliPai](https://github.com/jay3-yy/BiliPai) 🆕
+
+原生、纯净、可扩展 —— 重新定义你的 B 站体验
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 5,625 |
+| Forks | 470 |
+| Stars today | 22 |
+
+---
+
+## 8. [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid)
+
+All in one emulator on Android!
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 241 |
+| Forks | 16 |
+| Stars today | 26 |
 
 ---

@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-08T10:53:23Z
-**Total Repositories:** 17
-**New Entries:** 3
-**Quality Score:** 97.65/100
+**Snapshot Time:** 2026-12-09T11:11:19Z
+**Total Repositories:** 16
+**New Entries:** 2
+**Quality Score:** 97.50/100
 
 ---
 
@@ -15,35 +15,35 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,438 |
-| Forks | 8,619 |
-| Stars this month | 2,484 |
+| Stars | 34,447 |
+| Forks | 8,576 |
+| Stars this month | 2,488 |
 
 ---
 
-## 2. [meta/zstd](https://github.com/meta/zstd)
-
-Zstandard - Fast real-time compression algorithm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,536 |
-| Forks | 2,744 |
-| Stars this month | 383 |
-
----
-
-## 3. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+## 2. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
 
 Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,820 |
-| Forks | 163 |
-| Stars this month | 976 |
+| Stars | 1,890 |
+| Forks | 169 |
+| Stars this month | 995 |
+
+---
+
+## 3. [bol-van/zapret2](https://github.com/bol-van/zapret2)
+
+anti-dpi software
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 6,706 |
+| Forks | 322 |
+| Stars this month | 775 |
 
 ---
 
@@ -54,22 +54,22 @@ OBS Studio - Free and open source software for live streaming and screen recordi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 80,704 |
-| Forks | 11,522 |
-| Stars this month | 2,405 |
+| Stars | 80,760 |
+| Forks | 11,542 |
+| Stars this month | 2,411 |
 
 ---
 
-## 5. [bol-van/zapret2](https://github.com/bol-van/zapret2)
+## 5. [nothings/stb](https://github.com/nothings/stb) 🆕
 
-anti-dpi software
+stb single-file public domain libraries for C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,679 |
-| Forks | 320 |
-| Stars this month | 765 |
+| Stars | 35,193 |
+| Forks | 8,132 |
+| Stars this month | 340 |
 
 ---
 
@@ -80,9 +80,9 @@ For developers, who are building real-time data-driven applications, Redis is th
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 78,053 |
+| Stars | 78,067 |
 | Forks | 24,997 |
-| Stars this month | 1,717 |
+| Stars this month | 1,729 |
 
 ---
 
@@ -93,87 +93,87 @@ A command line tool and library for transferring data with URL syntax, supportin
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,855 |
-| Forks | 7,585 |
-| Stars this month | 649 |
+| Stars | 43,867 |
+| Forks | 7,586 |
+| Stars this month | 647 |
 
 ---
 
-## 8. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
-
-Display and control your Android device
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 156,843 |
-| Forks | 14,372 |
-| Stars this month | 2,808 |
-
----
-
-## 9. [daijro/camoufox](https://github.com/daijro/camoufox)
-
-🦊 Anti-detect browser
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 14,284 |
-| Forks | 1,278 |
-| Stars this month | 1,223 |
-
----
-
-## 10. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-
-Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 141,915 |
-| Forks | 8,794 |
-| Stars this month | 1,518 |
-
----
-
-## 11. [valkey-io/valkey](https://github.com/valkey-io/valkey)
-
-A flexible distributed key-value database that is optimized for caching and other realtime workloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,065 |
-| Forks | 1,544 |
-| Stars this month | 479 |
-
----
-
-## 12. [openssl/openssl](https://github.com/openssl/openssl)
+## 8. [openssl/openssl](https://github.com/openssl/openssl)
 
 General purpose TLS and crypto library
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 31,663 |
-| Forks | 11,698 |
-| Stars this month | 353 |
+| Stars | 31,676 |
+| Forks | 11,701 |
+| Stars this month | 355 |
 
 ---
 
-## 13. [openssh/openssh-portable](https://github.com/openssh/openssh-portable) 🆕
+## 9. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
+
+Display and control your Android device
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 156,943 |
+| Forks | 14,380 |
+| Stars this month | 2,802 |
+
+---
+
+## 10. [meta/zstd](https://github.com/meta/zstd)
+
+Zstandard - Fast real-time compression algorithm
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,553 |
+| Forks | 2,748 |
+| Stars this month | 386 |
+
+---
+
+## 11. [openssh/openssh-portable](https://github.com/openssh/openssh-portable)
 
 Portable OpenSSH
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,217 |
-| Forks | 2,255 |
-| Stars this month | 129 |
+| Stars | 4,225 |
+| Forks | 2,258 |
+| Stars this month | 130 |
+
+---
+
+## 12. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+
+Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 141,989 |
+| Forks | 8,798 |
+| Stars this month | 1,538 |
+
+---
+
+## 13. [valkey-io/valkey](https://github.com/valkey-io/valkey)
+
+A flexible distributed key-value database that is optimized for caching and other realtime workloads.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,081 |
+| Forks | 1,550 |
+| Stars this month | 481 |
 
 ---
 
@@ -182,47 +182,34 @@ Portable OpenSSH
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 5,385 |
-| Forks | 840 |
-| Stars this month | 164 |
+| Stars | 5,391 |
+| Forks | 841 |
+| Stars this month | 161 |
 
 ---
 
-## 15. [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav)
-
-ClamAV - Documentation is here:https://docs.clamav.net
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,822 |
-| Forks | 1,003 |
-| Stars this month | 315 |
-
----
-
-## 16. [nmap/nmap](https://github.com/nmap/nmap) 🆕
+## 15. [nmap/nmap](https://github.com/nmap/nmap)
 
 Nmap - the Network Mapper. Github mirror of official SVN repository.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,212 |
+| Stars | 14,223 |
 | Forks | 3,026 |
-| Stars this month | 283 |
+| Stars this month | 279 |
 
 ---
 
-## 17. [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) 🆕
+## 16. [openwrt/openwrt](https://github.com/openwrt/openwrt) 🆕
 
-A new lightweight, hybrid routing mesh protocol for packet radios
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,236 |
-| Forks | 1,720 |
-| Stars this month | 228 |
+| Stars | 29,560 |
+| Forks | 13,635 |
+| Stars this month | 455 |
 
 ---

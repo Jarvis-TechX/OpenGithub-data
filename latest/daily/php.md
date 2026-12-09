@@ -1,78 +1,221 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-08T10:52:38Z
-**Total Repositories:** 22
-**New Entries:** 13
+**Snapshot Time:** 2026-12-09T11:10:28Z
+**Total Repositories:** 21
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [nextcloud/server](https://github.com/nextcloud/server) 🆕
+## 1. [mautic/mautic](https://github.com/mautic/mautic) 🆕
 
-☁️ Nextcloud server, a safe home for all your data
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 37,758 |
-| Forks | 5,460 |
-| Stars today | 14 |
-
----
-
-## 2. [symfony/symfony](https://github.com/symfony/symfony)
-
-The Symfony PHP framework
+Mautic: Open Source Marketing Automation Software.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,538 |
-| Forks | 10,028 |
-| Stars today | 5 |
+| Stars | 11,191 |
+| Forks | 3,597 |
+| Stars today | 4 |
 
 ---
 
-## 3. [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) 🆕
+## 2. [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) 🆕
+
+个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 6,041 |
+| Forks | 1,168 |
+| Stars today | 17 |
+
+---
+
+## 3. [filamentphp/filament](https://github.com/filamentphp/filament)
+
+An open-source framework for building polished, maintainable business software with Laravel.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 32,682 |
+| Forks | 4,271 |
+| Stars today | 10 |
+
+---
+
+## 4. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce)
+
+A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 10,624 |
+| Forks | 10,675 |
+| Stars today | 2 |
+
+---
+
+## 5. [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) 🆕
+
+Firefly III: a personal finances manager
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 25,453 |
+| Forks | 2,445 |
+| Stars today | 30 |
+
+---
+
+## 6. [composer/composer](https://github.com/composer/composer) 🆕
+
+Dependency Manager for PHP
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 29,595 |
+| Forks | 4,880 |
+| Stars today | 4 |
+
+---
+
+## 7. [elementor/elementor](https://github.com/elementor/elementor) 🆕
+
+The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 7,109 |
+| Forks | 1,566 |
+| Stars today | 2 |
+
+---
+
+## 8. [monicahq/monica](https://github.com/monicahq/monica) 🆕
+
+Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 25,972 |
+| Forks | 2,651 |
+| Stars today | 17 |
+
+---
+
+## 9. [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop)
 
 WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket onhttps://core.trac.wordpress.org/with every pull request.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,525 |
-| Forks | 3,809 |
+| Stars | 3,527 |
+| Forks | 3,812 |
 
 ---
 
-## 4. [grokability/snipe-it](https://github.com/grokability/snipe-it)
+## 10. [digininja/DVWA](https://github.com/digininja/DVWA)
 
-A free open source IT asset/license management system
+Damn Vulnerable Web Application (DVWA)
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,345 |
-| Forks | 4,107 |
-| Stars today | 9 |
+| Stars | 14,149 |
+| Forks | 5,309 |
+| Stars today | 2 |
 
 ---
 
-## 5. [metadist/synaplan](https://github.com/metadist/synaplan)
+## 11. [Bubka/2FAuth](https://github.com/Bubka/2FAuth) 🆕
 
-Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.
+A Web app to manage your Two-Factor Authentication (2FA) accounts and generate their security codes
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,796 |
-| Forks | 182 |
-| Stars today | 75 |
+| Stars | 4,304 |
+| Forks | 319 |
+| Stars today | 24 |
 
 ---
 
-## 6. [DataDog/dd-trace-php](https://github.com/DataDog/dd-trace-php)
+## 12. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+
+SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 75,213 |
+| Forks | 25,215 |
+| Stars today | 18 |
+
+---
+
+## 13. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)
+
+Free and Open Source ERP software
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 12,397 |
+| Forks | 650 |
+| Stars today | 12 |
+
+---
+
+## 14. [vimeo/psalm](https://github.com/vimeo/psalm) 🆕
+
+A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 5,945 |
+| Forks | 769 |
+| Stars today | 2 |
+
+---
+
+## 15. [glpi-project/glpi](https://github.com/glpi-project/glpi)
+
+GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 6,727 |
+| Forks | 1,934 |
+| Stars today | 6 |
+
+---
+
+## 16. [nextcloud/server](https://github.com/nextcloud/server)
+
+☁️ Nextcloud server, a safe home for all your data
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 37,773 |
+| Forks | 5,468 |
+| Stars today | 17 |
+
+---
+
+## 17. [DataDog/dd-trace-php](https://github.com/DataDog/dd-trace-php)
 
 Datadog PHP Clients
 
@@ -80,213 +223,58 @@ Datadog PHP Clients
 |--------|-------|
 | Language | PHP |
 | Stars | 559 |
-| Forks | 192 |
+| Forks | 193 |
 
 ---
 
-## 7. [openemr/openemr](https://github.com/openemr/openemr)
+## 18. [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) 🆕
 
-The most popular open source electronic health records and medical practice management solution.
+SuiteCRM - Open source CRM for the world
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,676 |
-| Forks | 3,165 |
-| Stars today | 6 |
-
----
-
-## 8. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) 🆕
-
-A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,623 |
-| Forks | 10,678 |
-| Stars today | 1 |
-
----
-
-## 9. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) 🆕
-
-SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 75,192 |
-| Forks | 25,215 |
-| Stars today | 16 |
-
----
-
-## 10. [glpi-project/glpi](https://github.com/glpi-project/glpi)
-
-GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 6,721 |
-| Forks | 1,934 |
+| Stars | 5,905 |
+| Forks | 2,453 |
 | Stars today | 5 |
 
 ---
 
-## 11. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop) 🆕
-
-PrestaShop is the universal open-source software platform to build your e-commerce solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 9,276 |
-| Forks | 5,066 |
-| Stars today | 1 |
-
----
-
-## 12. [relaticle/relaticle](https://github.com/relaticle/relaticle) 🆕
-
-Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks and notes. REST API, self-hosted or cloud.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,963 |
-| Forks | 249 |
-| Stars today | 2 |
-
----
-
-## 13. [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer) 🆕
+## 19. [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer)
 
 The classic email sending library for PHP
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 22,358 |
+| Stars | 22,360 |
 | Forks | 9,753 |
 | Stars today | 3 |
 
 ---
 
-## 14. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) 🆕
+## 20. [laravel/ai](https://github.com/laravel/ai) 🆕
+
+The Laravel AI SDK provides a unified, expressive API for interacting with AI providers such as OpenAI, Anthropic, Gemini, and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 1,302 |
+| Forks | 404 |
+| Stars today | 4 |
+
+---
+
+## 21. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout)
 
 FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,696 |
-| Forks | 765 |
-| Stars today | 3 |
-
----
-
-## 15. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) 🆕
-
-Free and Open Source ERP software
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 12,379 |
-| Forks | 649 |
-| Stars today | 12 |
-
----
-
-## 16. [karatektus/pl_mail](https://github.com/karatektus/pl_mail) 🆕
-
-Self-hosted, Gmail-style mail client. Multi-account IMAP, threaded conversations, real-time push via IMAP IDLE + Mercure. Built with Symfony, FrankenPHP, Hotwire Turbo. Clone and docker compose up.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 754 |
-| Forks | 65 |
-| Stars today | 29 |
-
----
-
-## 17. [kanboard/kanboard](https://github.com/kanboard/kanboard) 🆕
-
-Kanban project management software
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 9,998 |
-| Forks | 2,035 |
-
----
-
-## 18. [digininja/DVWA](https://github.com/digininja/DVWA)
-
-Damn Vulnerable Web Application (DVWA)
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 14,140 |
-| Forks | 5,309 |
-| Stars today | 2 |
-
----
-
-## 19. [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) 🆕
-
-The Roundcube Webmail suite
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,327 |
-| Forks | 1,828 |
+| Stars | 4,701 |
+| Forks | 768 |
 | Stars today | 4 |
-
----
-
-## 20. [unopim/unopim](https://github.com/unopim/unopim)
-
-Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manage, enrich, and scale product data and digital assets beyond 10 million products. Free forever.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 11,192 |
-| Forks | 203 |
-| Stars today | 12 |
-
----
-
-## 21. [magento/magento2](https://github.com/magento/magento2)
-
-Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at:https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and subsidiaries (collectively “Adobe”) are subject to the terms of the Adobe Contributor License Agreement.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 12,248 |
-| Forks | 9,352 |
-| Stars today | 2 |
-
----
-
-## 22. [filamentphp/filament](https://github.com/filamentphp/filament) 🆕
-
-An open-source framework for building polished, maintainable business software with Laravel.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 32,669 |
-| Forks | 4,263 |
-| Stars today | 8 |
 
 ---
