@@ -1,36 +1,36 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-09T11:10:58Z
+**Snapshot Time:** 2026-12-10T14:21:50Z
 **Total Repositories:** 18
-**New Entries:** 7
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [libgdx/libgdx](https://github.com/libgdx/libgdx)
-
-Desktop/Android/HTML5/iOS Java game development framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,611 |
-| Forks | 6,531 |
-| Stars this week | 45 |
-
----
-
-## 2. [apache/cassandra](https://github.com/apache/cassandra)
+## 1. [apache/cassandra](https://github.com/apache/cassandra)
 
 Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,189 |
-| Forks | 4,065 |
-| Stars this week | 19 |
+| Stars | 10,188 |
+| Forks | 4,061 |
+| Stars this week | 17 |
+
+---
+
+## 2. [libgdx/libgdx](https://github.com/libgdx/libgdx)
+
+Desktop/Android/HTML5/iOS Java game development framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 25,609 |
+| Forks | 6,529 |
+| Stars this week | 38 |
 
 ---
 
@@ -41,65 +41,91 @@ Telegram for Android source
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,601 |
-| Forks | 10,980 |
-| Stars this week | 123 |
+| Stars | 30,614 |
+| Forks | 10,993 |
+| Stars this week | 125 |
 
 ---
 
-## 4. [apache/kafka](https://github.com/apache/kafka)
+## 4. [kestra-io/kestra](https://github.com/kestra-io/kestra)
+
+Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 30,498 |
+| Forks | 3,596 |
+| Stars this week | 77 |
+
+---
+
+## 5. [apache/kafka](https://github.com/apache/kafka)
 
 Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,470 |
+| Stars | 34,467 |
 | Forks | 16,805 |
-| Stars this week | 87 |
+| Stars this week | 88 |
 
 ---
 
-## 5. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-
-Morphe Patches
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,505 |
-| Forks | 489 |
-| Stars this week | 209 |
-
----
-
-## 6. [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects)
-
-🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,735 |
-| Forks | 5,093 |
-| Stars this week | 73 |
-
----
-
-## 7. [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) 🆕
+## 6. [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium)
 
 A browser automation framework and ecosystem.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,631 |
-| Forks | 8,744 |
-| Stars this week | 24 |
+| Stars | 34,646 |
+| Forks | 8,745 |
+| Stars this week | 25 |
 
 ---
 
-## 8. [google/gson](https://github.com/google/gson) 🆕
+## 7. [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects)
+
+🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,737 |
+| Forks | 5,102 |
+| Stars this week | 80 |
+
+---
+
+## 8. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+
+Morphe Patches
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,525 |
+| Forks | 492 |
+| Stars this week | 200 |
+
+---
+
+## 9. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
+
+Free and Open Source, Distributed, RESTful Search Engine
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 79,352 |
+| Forks | 26,190 |
+| Stars this week | 411 |
+
+---
+
+## 10. [google/gson](https://github.com/google/gson)
 
 A Java serialization/deserialization library to convert Java Objects into JSON and back
 
@@ -107,137 +133,111 @@ A Java serialization/deserialization library to convert Java Objects into JSON a
 |--------|-------|
 | Language | Java |
 | Stars | 24,238 |
-| Forks | 4,568 |
+| Forks | 4,571 |
 | Stars this week | 7 |
 
 ---
 
-## 9. [traccar/traccar](https://github.com/traccar/traccar)
+## 11. [quarkusio/quarkus](https://github.com/quarkusio/quarkus) 🆕
 
-Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
+Quarkus: Supersonic Subatomic Java.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,289 |
-| Forks | 3,539 |
-| Stars this week | 71 |
+| Stars | 16,034 |
+| Forks | 3,410 |
+| Stars this week | 23 |
 
 ---
 
-## 10. [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) 🆕
+## 12. [conductor-oss/conductor](https://github.com/conductor-oss/conductor) 🆕
+
+Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 32,571 |
+| Forks | 1,108 |
+| Stars this week | 65 |
+
+---
+
+## 13. [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis)
 
 A free, secure and open source app for Android to manage your 2-step verification tokens.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 13,762 |
+| Stars | 13,782 |
 | Forks | 640 |
-| Stars this week | 80 |
+| Stars this week | 84 |
 
 ---
 
-## 11. [freerouting/freerouting](https://github.com/freerouting/freerouting) 🆕
+## 14. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) 🆕
 
-Advanced PCB auto-router
+Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,344 |
-| Forks | 374 |
-| Stars this week | 38 |
+| Stars | 432 |
+| Forks | 84 |
+| Stars this week | 60 |
 
 ---
 
-## 12. [termux/termux-api](https://github.com/termux/termux-api)
+## 15. [termux/termux-api](https://github.com/termux/termux-api)
 
 Termux add-on app which exposes device functionality as API to command line programs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,803 |
-| Forks | 1,052 |
-| Stars this week | 51 |
+| Stars | 4,813 |
+| Forks | 1,057 |
+| Stars this week | 54 |
 
 ---
 
-## 13. [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) 🆕
+## 16. [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram) 🆕
 
-This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.
+HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 patches for Instagram 457.0.0.55.73.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 24,265 |
-| Forks | 13,634 |
-| Stars this week | 42 |
+| Stars | 600 |
+| Forks | 42 |
+| Stars this week | 62 |
 
 ---
 
-## 14. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) 🆕
+## 17. [researchxxl/syncthing-android](https://github.com/researchxxl/syncthing-android) 🆕
 
-Free and Open Source, Distributed, RESTful Search Engine
+Syncthing-Fork - A Syncthing Wrapper for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 79,188 |
-| Forks | 26,182 |
-| Stars this week | 359 |
+| Stars | 3,569 |
+| Forks | 155 |
+| Stars this week | 91 |
 
 ---
 
-## 15. [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba)
+## 18. [yash-srivastava/Overdrive-release](https://github.com/yash-srivastava/Overdrive-release) 🆕
 
-Agentic AI Framework for Java Developers
+Advanced Sentry Mode for BYD Vehicles
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 11,230 |
-| Forks | 2,493 |
-| Stars this week | 33 |
-
----
-
-## 16. [kestra-io/kestra](https://github.com/kestra-io/kestra)
-
-Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 30,488 |
-| Forks | 3,593 |
-| Stars this week | 87 |
-
----
-
-## 17. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
-
-A libre lightweight streaming front-end for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 41,292 |
-| Forks | 4,094 |
-| Stars this week | 255 |
-
----
-
-## 18. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 🆕
-
-HyperOS enhancement module - Make HyperOS Great Again!
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,916 |
-| Forks | 499 |
-| Stars this week | 60 |
+| Stars | 490 |
+| Forks | 137 |
+| Stars this week | 19 |
 
 ---

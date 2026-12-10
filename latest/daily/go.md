@@ -1,62 +1,62 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-09T11:10:30Z
-**Total Repositories:** 20
-**New Entries:** 10
+**Snapshot Time:** 2026-12-10T14:21:19Z
+**Total Repositories:** 23
+**New Entries:** 14
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [rancher/rancher](https://github.com/rancher/rancher)
-
-Complete container management platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,293 |
-| Forks | 3,279 |
-| Stars today | 168 |
-
----
-
-## 2. [grafana/loki](https://github.com/grafana/loki)
+## 1. [grafana/loki](https://github.com/grafana/loki)
 
 Like Prometheus, but for logs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,618 |
-| Forks | 4,270 |
-| Stars today | 214 |
+| Stars | 29,636 |
+| Forks | 4,268 |
+| Stars today | 182 |
 
 ---
 
-## 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+## 2. [weave-os/router](https://github.com/weave-os/router) 🆕
 
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 59,029 |
-| Forks | 4,666 |
-| Stars today | 278 |
+| Stars | 5,815 |
+| Forks | 256 |
+| Stars today | 60 |
 
 ---
 
-## 4. [prometheus/prometheus](https://github.com/prometheus/prometheus)
+## 3. [bex-co/bex](https://github.com/bex-co/bex) 🆕
 
-The Prometheus monitoring system and time series database.
+The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 68,490 |
-| Forks | 11,159 |
-| Stars today | 195 |
+| Stars | 1,932 |
+| Forks | 178 |
+| Stars today | 90 |
+
+---
+
+## 4. [google/ax](https://github.com/google/ax) 🆕
+
+Agent Executor (AX) is Google's open agentic orchestration runtime
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 15,203 |
+| Forks | 846 |
+| Stars today | 58 |
 
 ---
 
@@ -67,203 +67,242 @@ Harbor is a CNCF graduated open-source container registry to manage container im
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,147 |
+| Stars | 30,149 |
 | Forks | 5,511 |
-| Stars today | 274 |
+| Stars today | 200 |
 
 ---
 
-## 6. [milvus-io/milvus](https://github.com/milvus-io/milvus) 🆕
+## 6. [rancher/rancher](https://github.com/rancher/rancher)
 
-Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search
+Complete container management platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 46,837 |
-| Forks | 4,363 |
-| Stars today | 10 |
+| Stars | 26,431 |
+| Forks | 3,281 |
+| Stars today | 143 |
 
 ---
 
-## 7. [maximhq/bifrost](https://github.com/maximhq/bifrost) 🆕
+## 7. [grafana/alloy](https://github.com/grafana/alloy) 🆕
 
-Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.
+OpenTelemetry Collector distribution with programmable pipelines
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,319 |
-| Forks | 1,736 |
-| Stars today | 28 |
+| Stars | 3,744 |
+| Forks | 802 |
+| Stars today | 5 |
 
 ---
 
-## 8. [fluxcd/flux2](https://github.com/fluxcd/flux2)
+## 8. [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) 🆕
 
-Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+Find, verify, and analyze leaked credentials
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,784 |
-| Forks | 868 |
-| Stars today | 198 |
+| Stars | 29,985 |
+| Forks | 2,856 |
+| Stars today | 32 |
 
 ---
 
-## 9. [livekit/livekit](https://github.com/livekit/livekit) 🆕
-
-End-to-end realtime stack for connecting humans and AI
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 22,602 |
-| Forks | 2,656 |
-| Stars today | 19 |
-
----
-
-## 10. [helm/helm](https://github.com/helm/helm)
-
-The Kubernetes Package Manager
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 30,818 |
-| Forks | 7,997 |
-| Stars today | 186 |
-
----
-
-## 11. [avelino/awesome-go](https://github.com/avelino/awesome-go)
-
-A curated list of awesome Go frameworks, libraries and software
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 198,584 |
-| Forks | 13,920 |
-| Stars today | 395 |
-
----
-
-## 12. [netbirdio/netbird](https://github.com/netbirdio/netbird) 🆕
-
-NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 31,643 |
-| Forks | 1,913 |
-| Stars today | 38 |
-
----
-
-## 13. [egoist/mygo](https://github.com/egoist/mygo) 🆕
+## 9. [egoist/mygo](https://github.com/egoist/mygo)
 
 Develop desktop apps with native UI or web frontend in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 7,987 |
-| Forks | 549 |
-| Stars today | 130 |
+| Stars | 8,101 |
+| Forks | 558 |
+| Stars today | 125 |
 
 ---
 
-## 14. [charmbracelet/crush](https://github.com/charmbracelet/crush) 🆕
+## 10. [golangci/golangci-lint](https://github.com/golangci/golangci-lint) 🆕
 
-Glamourous agentic coding for all 💘
+Fast linters runner for Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,313 |
-| Forks | 2,436 |
-| Stars today | 13 |
+| Stars | 19,589 |
+| Forks | 1,650 |
+| Stars today | 4 |
 
 ---
 
-## 15. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) 🆕
+## 11. [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
-Modern Docker Management, Designed for Everyone
+The Prometheus monitoring system and time series database.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,929 |
-| Forks | 526 |
-| Stars today | 13 |
+| Stars | 68,501 |
+| Forks | 11,154 |
+| Stars today | 153 |
 
 ---
 
-## 16. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects)
+## 12. [superplanehq/superplane](https://github.com/superplanehq/superplane) 🆕
+
+Open source workflow engine for building and running your software factory.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 10,377 |
+| Forks | 743 |
+| Stars today | 35 |
+
+---
+
+## 13. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects)
 
 Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 9,967 |
-| Forks | 1,471 |
-| Stars today | 78 |
+| Stars | 10,018 |
+| Forks | 1,480 |
+| Stars today | 65 |
 
 ---
 
-## 17. [ltaoo/wx_channels_download](https://github.com/ltaoo/wx_channels_download) 🆕
+## 14. [multica-ai/multica](https://github.com/multica-ai/multica) 🆕
 
-微信视频号下载器
+The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,118 |
-| Forks | 1,841 |
-| Stars today | 28 |
+| Stars | 60,003 |
+| Forks | 7,878 |
+| Stars today | 188 |
 
 ---
 
-## 18. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
+## 15. [fluxcd/flux2](https://github.com/fluxcd/flux2)
 
-A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,449 |
-| Forks | 1,937 |
-| Stars today | 178 |
+| Stars | 8,781 |
+| Forks | 867 |
+| Stars today | 150 |
 
 ---
 
-## 19. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) 🆕
+## 16. [netbirdio/netbird](https://github.com/netbirdio/netbird)
 
-RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 95,352 |
-| Forks | 11,571 |
-| Stars today | 52 |
+| Stars | 31,681 |
+| Forks | 1,917 |
+| Stars today | 38 |
 
 ---
 
-## 20. [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) 🆕
+## 17. [istio/istio](https://github.com/istio/istio) 🆕
 
-Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.
+Connect, secure, control, and observe services.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 9,877 |
-| Forks | 919 |
-| Stars today | 28 |
+| Stars | 38,575 |
+| Forks | 8,479 |
+| Stars today | 9 |
+
+---
+
+## 18. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) 🆕
+
+Production-Grade Container Scheduling and Management
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 128,938 |
+| Forks | 45,083 |
+| Stars today | 24 |
+
+---
+
+## 19. [zitadel/zitadel](https://github.com/zitadel/zitadel) 🆕
+
+ZITADEL - Identity infrastructure, simplified for you.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 15,762 |
+| Forks | 1,486 |
+| Stars today | 11 |
+
+---
+
+## 20. [helm/helm](https://github.com/helm/helm)
+
+The Kubernetes Package Manager
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,822 |
+| Forks | 7,999 |
+| Stars today | 151 |
+
+---
+
+## 21. [etcd-io/etcd](https://github.com/etcd-io/etcd) 🆕
+
+Distributed reliable key-value store for the most critical data of a distributed system
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 52,707 |
+| Forks | 10,662 |
+| Stars today | 9 |
+
+---
+
+## 22. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) 🆕
+
+🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,415 |
+| Forks | 556 |
+| Stars today | 6 |
+
+---
+
+## 23. [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) 🆕
+
+MCP server for Grafana
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,750 |
+| Forks | 522 |
+| Stars today | 4 |
 
 ---

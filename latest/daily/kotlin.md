@@ -1,10 +1,10 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-09T11:10:37Z
-**Total Repositories:** 8
-**New Entries:** 5
-**Quality Score:** 95.00/100
+**Snapshot Time:** 2026-12-10T14:21:26Z
+**Total Repositories:** 10
+**New Entries:** 6
+**Quality Score:** 100.00/100
 
 ---
 
@@ -15,85 +15,87 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,312 |
-| Forks | 206 |
-| Stars today | 342 |
+| Stars | 5,818 |
+| Forks | 225 |
+| Stars today | 642 |
 
 ---
 
-## 2. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
+## 2. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) 🆕
 
-Android app for streaming and downloading media.
+Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,560 |
-| Forks | 1,279 |
-| Stars today | 17 |
+| Stars | 1,303 |
+| Forks | 222 |
+| Stars today | 108 |
 
 ---
 
-## 3. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+## 3. [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) 🆕
 
-A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
+翻墙-科学上网
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,444 |
-| Forks | 122 |
-| Stars today | 291 |
+| Stars | 58,914 |
+| Forks | 8,901 |
+| Stars today | 169 |
 
 ---
 
-## 4. [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative) 🆕
+## 4. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) 🆕
+
+Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,413 |
+| Forks | 197 |
+| Stars today | 363 |
+
+---
+
+## 5. [NihilDigit/piko](https://github.com/NihilDigit/piko) 🆕
+
+优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,766 |
+| Forks | 89 |
+| Stars today | 40 |
+
+---
+
+## 6. [gkd-kit/gkd](https://github.com/gkd-kit/gkd) 🆕
+
+基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 46,178 |
+| Forks | 2,190 |
+| Stars today | 85 |
+
+---
+
+## 7. [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative)
 
 Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,304 |
-| Forks | 546 |
-| Stars today | 29 |
-
----
-
-## 5. [android/skills](https://github.com/android/skills) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 10,942 |
-| Forks | 732 |
-| Stars today | 20 |
-
----
-
-## 6. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) 🆕
-
-短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 29,404 |
-| Forks | 3,580 |
-| Stars today | 37 |
-
----
-
-## 7. [jay3-yy/BiliPai](https://github.com/jay3-yy/BiliPai) 🆕
-
-原生、纯净、可扩展 —— 重新定义你的 B 站体验
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 5,625 |
-| Forks | 470 |
-| Stars today | 22 |
+| Stars | 12,323 |
+| Forks | 550 |
+| Stars today | 32 |
 
 ---
 
@@ -104,8 +106,34 @@ All in one emulator on Android!
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 241 |
-| Forks | 16 |
-| Stars today | 26 |
+| Stars | 255 |
+| Forks | 18 |
+| Stars today | 22 |
+
+---
+
+## 9. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
+
+Android app for streaming and downloading media.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,579 |
+| Forks | 1,284 |
+| Stars today | 21 |
+
+---
+
+## 10. [bmax121/APatch](https://github.com/bmax121/APatch) 🆕
+
+The patching of Android kernel and Android system
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 8,307 |
+| Forks | 829 |
+| Stars today | 7 |
 
 ---

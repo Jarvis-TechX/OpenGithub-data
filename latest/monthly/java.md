@@ -1,7 +1,7 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-09T11:11:23Z
+**Snapshot Time:** 2026-12-10T14:22:18Z
 **Total Repositories:** 20
 **New Entries:** 2
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,307 |
-| Forks | 9,314 |
-| Stars this month | 593 |
+| Stars | 38,321 |
+| Forks | 9,319 |
+| Stars this month | 589 |
 
 ---
 
@@ -28,9 +28,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,505 |
-| Forks | 489 |
-| Stars this month | 847 |
+| Stars | 5,525 |
+| Forks | 492 |
+| Stars this month | 849 |
 
 ---
 
@@ -41,22 +41,22 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 79,188 |
-| Forks | 26,182 |
-| Stars this month | 1,353 |
+| Stars | 79,352 |
+| Forks | 26,190 |
+| Stars this month | 1,541 |
 
 ---
 
-## 4. [apache/kafka](https://github.com/apache/kafka)
+## 4. [termux/termux-app](https://github.com/termux/termux-app)
 
-Apache Kafka - A distributed event streaming platform
+Termux - a terminal emulator application for Android OS extendible by variety of packages.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,470 |
-| Forks | 16,805 |
-| Stars this month | 419 |
+| Stars | 66,703 |
+| Forks | 8,651 |
+| Stars this month | 2,333 |
 
 ---
 
@@ -67,22 +67,22 @@ The main repository of Telegram X — official alternative Telegram client for A
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,316 |
-| Forks | 1,251 |
-| Stars this month | 158 |
+| Stars | 6,320 |
+| Forks | 1,253 |
+| Stars this month | 162 |
 
 ---
 
-## 6. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
+## 6. [apache/kafka](https://github.com/apache/kafka)
 
-All Algorithms implemented in Java
+Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,481 |
-| Forks | 21,560 |
-| Stars this month | 816 |
+| Stars | 34,467 |
+| Forks | 16,805 |
+| Stars this month | 426 |
 
 ---
 
@@ -93,139 +93,139 @@ LSPosed Framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 25,878 |
-| Forks | 3,596 |
-| Stars this month | 586 |
+| Stars | 25,889 |
+| Forks | 3,595 |
+| Stars this month | 579 |
 
 ---
 
-## 8. [appdevforall/CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo)
-
-Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 727 |
-| Forks | 161 |
-| Stars this month | 151 |
-
----
-
-## 9. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair)
-
-No clever tagline needed.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 14,123 |
-| Forks | 1,883 |
-| Stars this month | 286 |
-
----
-
-## 10. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
+## 8. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
 
 Telegram for Android source
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,601 |
-| Forks | 10,980 |
-| Stars this month | 410 |
+| Stars | 30,614 |
+| Forks | 10,993 |
+| Stars this month | 424 |
 
 ---
 
-## 11. [termux/termux-api](https://github.com/termux/termux-api)
+## 9. [appdevforall/CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo)
+
+Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 731 |
+| Forks | 162 |
+| Stars this month | 150 |
+
+---
+
+## 10. [termux/termux-api](https://github.com/termux/termux-api)
 
 Termux add-on app which exposes device functionality as API to command line programs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,803 |
-| Forks | 1,052 |
-| Stars this month | 202 |
+| Stars | 4,813 |
+| Forks | 1,057 |
+| Stars this month | 205 |
 
 ---
 
-## 12. [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro)
-
-Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,914 |
-| Forks | 778 |
-| Stars this month | 80 |
-
----
-
-## 13. [apache/cassandra](https://github.com/apache/cassandra)
+## 11. [apache/cassandra](https://github.com/apache/cassandra)
 
 Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,189 |
-| Forks | 4,065 |
-| Stars this month | 76 |
+| Stars | 10,188 |
+| Forks | 4,061 |
+| Stars this month | 72 |
 
 ---
 
-## 14. [termux/termux-app](https://github.com/termux/termux-app)
+## 12. [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro)
 
-Termux - a terminal emulator application for Android OS extendible by variety of packages.
+🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 66,617 |
-| Forks | 8,652 |
-| Stars this month | 2,349 |
+| Stars | 40,921 |
+| Forks | 8,762 |
+| Stars this month | 634 |
 
 ---
 
-## 15. [openjdk/jdk](https://github.com/openjdk/jdk) 🆕
-
-JDK main-line developmenthttps://openjdk.org/projects/jdk
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 23,617 |
-| Forks | 6,566 |
-| Stars this month | 154 |
-
----
-
-## 16. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+## 13. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
 
 Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 425 |
-| Forks | 80 |
+| Stars | 432 |
+| Forks | 84 |
 | Stars this month | 225 |
 
 ---
 
-## 17. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 14. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 🆕
+
+HyperOS enhancement module - Make HyperOS Great Again!
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,926 |
+| Forks | 501 |
+| Stars this month | 236 |
+
+---
+
+## 15. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 
 Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,353 |
-| Forks | 39,050 |
-| Stars this month | 134 |
+| Stars | 60,350 |
+| Forks | 39,122 |
+| Stars this month | 140 |
+
+---
+
+## 16. [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro)
+
+Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,916 |
+| Forks | 780 |
+| Stars this month | 81 |
+
+---
+
+## 17. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram)
+
+Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,520 |
+| Forks | 106 |
+| Stars this month | 326 |
 
 ---
 
@@ -236,34 +236,34 @@ SmartTube for phones, unofficial: an open-source YouTube client for Android. Bac
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,184 |
-| Forks | 78 |
-| Stars this month | 483 |
+| Stars | 1,188 |
+| Forks | 81 |
+| Stars this month | 488 |
 
 ---
 
-## 19. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram)
+## 19. [openjdk/jdk](https://github.com/openjdk/jdk)
 
-Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
+JDK main-line developmenthttps://openjdk.org/projects/jdk
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,515 |
-| Forks | 105 |
-| Stars this month | 333 |
+| Stars | 23,619 |
+| Forks | 6,565 |
+| Stars this month | 154 |
 
 ---
 
-## 20. [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) 🆕
+## 20. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API) 🆕
 
-🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！
+The API and the developer guide for Shizuku and Sui.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,881 |
-| Forks | 8,755 |
-| Stars this month | 625 |
+| Stars | 2,914 |
+| Forks | 1,399 |
+| Stars this month | 160 |
 
 ---

@@ -1,8 +1,8 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-09T11:10:21Z
-**Total Repositories:** 10
+**Snapshot Time:** 2026-12-10T14:21:11Z
+**Total Repositories:** 8
 **New Entries:** 5
 **Quality Score:** 100.00/100
 
@@ -15,125 +15,99 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,206 |
-| Forks | 2,429 |
-| Stars today | 117 |
+| Stars | 35,700 |
+| Forks | 2,448 |
+| Stars today | 438 |
 
 ---
 
-## 2. [prettier/prettier](https://github.com/prettier/prettier)
+## 2. [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) 🆕
 
-Prettier is an opinionated code formatter.
+Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,804 |
-| Forks | 5,122 |
-| Stars today | 289 |
+| Stars | 36,564 |
+| Forks | 3,452 |
+| Stars today | 39 |
 
 ---
 
-## 3. [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) 🆕
+## 3. [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) 🆕
 
-Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development
+A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 7,303 |
-| Forks | 1,073 |
-| Stars today | 60 |
+| Stars | 7,865 |
+| Forks | 1,137 |
+| Stars today | 8 |
 
 ---
 
-## 4. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 4. [rorygallagher2024/glasshouse](https://github.com/rorygallagher2024/glasshouse) 🆕
+
+For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 2,597 |
+| Forks | 189 |
+| Stars today | 24 |
+
+---
+
+## 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 319,842 |
-| Forks | 46,845 |
-| Stars today | 1,192 |
+| Stars | 320,640 |
+| Forks | 46,965 |
+| Stars today | 820 |
 
 ---
 
-## 5. [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) 🆕
+## 6. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🆕
 
-24 Lessons, 12 Weeks, Get Started as a Web Developer
+Production-grade engineering skills for AI coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 97,285 |
-| Forks | 16,239 |
-| Stars today | 22 |
+| Stars | 123,902 |
+| Forks | 12,884 |
+| Stars today | 229 |
 
 ---
 
-## 6. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-
-Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 32,983 |
-| Forks | 3,308 |
-| Stars today | 474 |
-
----
-
-## 7. [tt-a1i/archify](https://github.com/tt-a1i/archify)
-
-Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 106,559 |
-| Forks | 7,385 |
-| Stars today | 1,148 |
-
----
-
-## 8. [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) 🆕
-
-基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 1,927 |
-| Forks | 139 |
-| Stars today | 18 |
-
----
-
-## 9. [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) 🆕
+## 7. [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)
 
 God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 68,717 |
-| Forks | 13,698 |
-| Stars today | 214 |
+| Stars | 68,916 |
+| Forks | 13,731 |
+| Stars today | 218 |
 
 ---
 
-## 10. [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) 🆕
+## 8. [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) 🆕
 
-江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes
+Community curated list of templates for the nuclei engine to find security vulnerabilities.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,250 |
-| Forks | 1,229 |
-| Stars today | 67 |
+| Stars | 13,523 |
+| Forks | 3,825 |
+| Stars today | 22 |
 
 ---

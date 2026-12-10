@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-09T11:10:31Z
-**Total Repositories:** 11
-**New Entries:** 8
+**Snapshot Time:** 2026-12-10T14:21:20Z
+**Total Repositories:** 8
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,138 +15,99 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 13,929 |
-| Forks | 1,170 |
-| Stars today | 1,585 |
+| Stars | 15,857 |
+| Forks | 1,309 |
+| Stars today | 1,750 |
 
 ---
 
-## 2. [juspay/hyperswitch](https://github.com/juspay/hyperswitch) 🆕
+## 2. [zed-industries/gpui](https://github.com/zed-industries/gpui) 🆕
+
+A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 4,152 |
+| Forks | 101 |
+| Stars today | 918 |
+
+---
+
+## 3. [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
 
 Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 46,194 |
-| Forks | 6,887 |
-| Stars today | 216 |
+| Stars | 46,417 |
+| Forks | 7,049 |
+| Stars today | 233 |
 
 ---
 
-## 3. [slint-ui/slint](https://github.com/slint-ui/slint) 🆕
-
-Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,883 |
-| Forks | 1,094 |
-| Stars today | 22 |
-
----
-
-## 4. [flectar/mail](https://github.com/flectar/mail)
-
-Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 3,656 |
-| Forks | 331 |
-| Stars today | 825 |
-
----
-
-## 5. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) 🆕
+## 4. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
 
 Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 744 |
-| Forks | 123 |
-| Stars today | 85 |
+| Stars | 893 |
+| Forks | 153 |
+| Stars today | 137 |
 
 ---
 
-## 6. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
+## 5. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) 🆕
 
-An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 134,205 |
-| Forks | 21,996 |
-| Stars today | 256 |
+| Stars | 22,227 |
+| Forks | 1,411 |
+| Stars today | 62 |
 
 ---
 
-## 7. [rust-lang/rust-analyzer](https://github.com/rust-lang/rust-analyzer) 🆕
+## 6. [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) 🆕
 
-A Rust compiler front-end for IDEs
+Algorithm powering the For You feed on X
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 17,048 |
-| Forks | 2,326 |
-| Stars today | 4 |
+| Stars | 34,715 |
+| Forks | 5,570 |
+| Stars today | 27 |
 
 ---
 
-## 8. [block/buzz](https://github.com/block/buzz) 🆕
+## 7. [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) 🆕
 
-A hive mind communication platform
+A WiFi security auditing software
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 38,019 |
-| Forks | 4,966 |
-| Stars today | 38 |
+| Stars | 7,597 |
+| Forks | 1,148 |
+| Stars today | 98 |
 
 ---
 
-## 9. [rtk-ai/rtk](https://github.com/rtk-ai/rtk) 🆕
+## 8. [slint-ui/slint](https://github.com/slint-ui/slint)
 
-CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 89,248 |
-| Forks | 5,782 |
-| Stars today | 142 |
-
----
-
-## 10. [warpdotdev/warp](https://github.com/warpdotdev/warp) 🆕
-
-Warp is an agentic development environment, born out of the terminal.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 66,251 |
-| Forks | 5,828 |
-| Stars today | 17 |
-
----
-
-## 11. [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) 🆕
-
-Fullstack app framework for web, desktop, and mobile.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 40,076 |
-| Forks | 2,012 |
-| Stars today | 19 |
+| Stars | 24,927 |
+| Forks | 1,099 |
+| Stars today | 39 |
 
 ---

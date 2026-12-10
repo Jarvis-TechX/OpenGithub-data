@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-09T11:10:44Z
-**Total Repositories:** 9
-**New Entries:** 4
+**Snapshot Time:** 2026-12-10T14:21:35Z
+**Total Repositories:** 10
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,112 +15,125 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 106,559 |
-| Forks | 7,385 |
-| Stars this week | 4,283 |
+| Stars | 107,266 |
+| Forks | 7,428 |
+| Stars this week | 4,378 |
 
 ---
 
-## 2. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
-
-Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 65,325 |
-| Forks | 9,708 |
-| Stars this week | 1,484 |
-
----
-
-## 3. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-
-Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 32,983 |
-| Forks | 3,308 |
-| Stars this week | 1,143 |
-
----
-
-## 4. [affaan-m/ECC](https://github.com/affaan-m/ECC)
-
-The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 319,842 |
-| Forks | 46,845 |
-| Stars this week | 5,277 |
-
----
-
-## 5. [mksglu/context-mode](https://github.com/mksglu/context-mode) 🆕
+## 2. [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,206 |
-| Forks | 2,429 |
-| Stars this week | 550 |
+| Stars | 35,700 |
+| Forks | 2,448 |
+| Stars this week | 652 |
 
 ---
 
-## 6. [prettier/prettier](https://github.com/prettier/prettier) 🆕
+## 3. [prettier/prettier](https://github.com/prettier/prettier)
 
 Prettier is an opinionated code formatter.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,804 |
-| Forks | 5,122 |
-| Stars this week | 345 |
+| Stars | 52,800 |
+| Forks | 5,119 |
+| Stars this week | 344 |
 
 ---
 
-## 7. [chartjs/Chart.js](https://github.com/chartjs/Chart.js) 🆕
+## 4. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+
+Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 33,075 |
+| Forks | 3,320 |
+| Stars this week | 1,488 |
+
+---
+
+## 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 320,643 |
+| Forks | 46,966 |
+| Stars this week | 5,239 |
+
+---
+
+## 6. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 🆕
+
+A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 27,728 |
+| Forks | 3,695 |
+| Stars this week | 3,117 |
+
+---
+
+## 7. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 65,572 |
+| Forks | 9,749 |
+| Stars this week | 1,448 |
+
+---
+
+## 8. [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-) 🆕
+
+lxmusic(洛雪音乐)全网最新最全音源
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 7,522 |
+| Forks | 368 |
+| Stars this week | 201 |
+
+---
+
+## 9. [chartjs/Chart.js](https://github.com/chartjs/Chart.js)
 
 Simple HTML5 Charts using the <canvas> tag
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 67,873 |
-| Forks | 11,987 |
-| Stars this week | 40 |
+| Stars | 67,867 |
+| Forks | 11,980 |
+| Stars this week | 38 |
 
 ---
 
-## 8. [eslint/eslint](https://github.com/eslint/eslint)
+## 10. [is-a-dev/register](https://github.com/is-a-dev/register) 🆕
 
-Find and fix problems in your JavaScript code.
+Grab your own sweet-looking '.is-a.dev' subdomain.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 27,713 |
-| Forks | 5,232 |
-| Stars this week | 71 |
-
----
-
-## 9. [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) 🆕
-
-Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 41,395 |
-| Forks | 3,989 |
-| Stars this week | 163 |
+| Stars | 12,031 |
+| Forks | 37,865 |
+| Stars this week | 74 |
 
 ---

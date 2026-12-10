@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-09T11:10:48Z
-**Total Repositories:** 19
-**New Entries:** 1
+**Snapshot Time:** 2026-12-10T14:21:39Z
+**Total Repositories:** 20
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,301 |
-| Forks | 2,013 |
-| Stars this week | 100 |
+| Stars | 19,311 |
+| Forks | 2,017 |
+| Stars this week | 109 |
 
 ---
 
@@ -28,52 +28,26 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,904 |
-| Forks | 5,731 |
-| Stars this week | 35 |
+| Stars | 23,900 |
+| Forks | 5,726 |
+| Stars this week | 32 |
 
 ---
 
-## 3. [spree/spree](https://github.com/spree/spree)
-
-Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 15,882 |
-| Forks | 5,334 |
-| Stars this week | 21 |
-
----
-
-## 4. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-
-🤖 Dependabot's core logic for creating update PRs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,901 |
-| Forks | 1,628 |
-| Stars this week | 20 |
-
----
-
-## 5. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
+## 3. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
 
 🍻 Default casks (upstream binary packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,340 |
-| Forks | 12,254 |
-| Stars this week | 15 |
+| Stars | 22,343 |
+| Forks | 12,261 |
+| Stars this week | 16 |
 
 ---
 
-## 6. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
+## 4. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
 
 Datadog's client library for Ruby
 
@@ -85,6 +59,32 @@ Datadog's client library for Ruby
 
 ---
 
+## 5. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
+
+🤖 Dependabot's core logic for creating update PRs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 5,905 |
+| Forks | 1,631 |
+| Stars this week | 18 |
+
+---
+
+## 6. [spree/spree](https://github.com/spree/spree)
+
+Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 15,885 |
+| Forks | 5,335 |
+| Stars this week | 19 |
+
+---
+
 ## 7. [discourse/discourse](https://github.com/discourse/discourse)
 
 A platform for community discussion. Free, open, simple.
@@ -92,35 +92,35 @@ A platform for community discussion. Free, open, simple.
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 48,181 |
-| Forks | 9,063 |
-| Stars this week | 51 |
+| Stars | 48,185 |
+| Forks | 9,065 |
+| Stars this week | 45 |
 
 ---
 
-## 8. [jekyll/jekyll](https://github.com/jekyll/jekyll) 🆕
-
-🌐 Jekyll is a blog-aware static site generator in Ruby
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 51,819 |
-| Forks | 10,308 |
-| Stars this week | 23 |
-
----
-
-## 9. [github-linguist/linguist](https://github.com/github-linguist/linguist)
+## 8. [github-linguist/linguist](https://github.com/github-linguist/linguist)
 
 Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 13,837 |
-| Forks | 5,568 |
-| Stars this week | 22 |
+| Stars | 13,842 |
+| Forks | 5,567 |
+| Stars this week | 23 |
+
+---
+
+## 9. [modelcontextprotocol/ruby-sdk](https://github.com/modelcontextprotocol/ruby-sdk) 🆕
+
+The official Ruby SDK for the Model Context Protocol servers and clients.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 974 |
+| Forks | 152 |
+| Stars this week | 7 |
 
 ---
 
@@ -131,35 +131,35 @@ For empowering community 🌱
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,841 |
-| Forks | 4,207 |
-| Stars this week | 8 |
+| Stars | 22,843 |
+| Forks | 4,209 |
+| Stars this week | 7 |
 
 ---
 
-## 11. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
+## 11. [mastodon/mastodon](https://github.com/mastodon/mastodon)
 
-API Documentation Browser
+Your self-hosted, globally interconnected microblogging community
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,707 |
-| Forks | 2,664 |
-| Stars this week | 24 |
+| Stars | 50,646 |
+| Forks | 7,564 |
+| Stars this week | 118 |
 
 ---
 
-## 12. [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website)
+## 12. [chromebrew/chromebrew](https://github.com/chromebrew/chromebrew)
 
-The Rails application that powers OpenStreetMap
+Package manager for Chrome OS
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,922 |
-| Forks | 1,125 |
-| Stars this week | 12 |
+| Stars | 2,537 |
+| Forks | 424 |
+| Stars this week | 1 |
 
 ---
 
@@ -171,38 +171,76 @@ Official repository for Citation Style Language (CSL) citation styles.
 |--------|-------|
 | Language | Ruby |
 | Stars | 3,946 |
-| Forks | 4,211 |
-| Stars this week | 3 |
+| Forks | 4,213 |
+| Stars this week | 4 |
 
 ---
 
-## 14. [chromebrew/chromebrew](https://github.com/chromebrew/chromebrew)
+## 14. [jekyll/jekyll](https://github.com/jekyll/jekyll)
 
-Package manager for Chrome OS
+🌐 Jekyll is a blog-aware static site generator in Ruby
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,537 |
-| Forks | 424 |
-| Stars this week | 2 |
+| Stars | 51,822 |
+| Forks | 10,309 |
+| Stars this week | 21 |
 
 ---
 
-## 15. [mastodon/mastodon](https://github.com/mastodon/mastodon)
+## 15. [opf/openproject](https://github.com/opf/openproject) 🆕
 
-Your self-hosted, globally interconnected microblogging community
+OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,702 |
-| Forks | 7,567 |
-| Stars this week | 132 |
+| Stars | 18,148 |
+| Forks | 3,918 |
+| Stars this week | 206 |
 
 ---
 
-## 16. [tmm1/rbtrace](https://github.com/tmm1/rbtrace)
+## 16. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
+
+API Documentation Browser
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,705 |
+| Forks | 2,664 |
+| Stars this week | 24 |
+
+---
+
+## 17. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) 🆕
+
+🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 15,725 |
+| Forks | 14,012 |
+| Stars this week | 19 |
+
+---
+
+## 18. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection)
+
+A collection of RBS for gems.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 302 |
+| Forks | 144 |
+
+---
+
+## 19. [tmm1/rbtrace](https://github.com/tmm1/rbtrace)
 
 like strace, but for ruby code
 
@@ -214,20 +252,7 @@ like strace, but for ruby code
 
 ---
 
-## 17. [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud)
-
-Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 12,457 |
-| Forks | 601 |
-| Stars this week | 20 |
-
----
-
-## 18. [eventmachine/eventmachine](https://github.com/eventmachine/eventmachine)
+## 20. [eventmachine/eventmachine](https://github.com/eventmachine/eventmachine)
 
 EventMachine: fast, simple event-processing library for Ruby programs
 
@@ -237,17 +262,5 @@ EventMachine: fast, simple event-processing library for Ruby programs
 | Stars | 4,282 |
 | Forks | 627 |
 | Stars this week | 1 |
-
----
-
-## 19. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection)
-
-A collection of RBS for gems.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 302 |
-| Forks | 143 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-09T11:10:46Z
-**Total Repositories:** 17
-**New Entries:** 4
+**Snapshot Time:** 2026-12-10T14:21:37Z
+**Total Repositories:** 16
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ The Open Standard for Generative UI
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,889 |
-| Forks | 1,713 |
-| Stars this week | 5,688 |
+| Stars | 22,335 |
+| Forks | 1,743 |
+| Stars this week | 6,157 |
 
 ---
 
@@ -28,9 +28,9 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 168,214 |
-| Forks | 10,808 |
-| Stars this week | 17,137 |
+| Stars | 171,818 |
+| Forks | 11,029 |
+| Stars this week | 17,969 |
 
 ---
 
@@ -41,22 +41,22 @@ Infisical is the open-source platform for securing secrets, certificates, access
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,452 |
-| Forks | 2,917 |
-| Stars this week | 2,408 |
+| Stars | 33,593 |
+| Forks | 2,927 |
+| Stars this week | 2,562 |
 
 ---
 
-## 4. [cursor/plugins](https://github.com/cursor/plugins)
+## 4. [laravel/rust](https://github.com/laravel/rust) 🆕
 
-Cursor plugin specification and official plugins
+Laravel Rust is a full-stack web framework for ambitious applications.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,661 |
-| Forks | 2,655 |
-| Stars this week | 1,782 |
+| Stars | 3,077 |
+| Forks | 163 |
+| Stars this week | 987 |
 
 ---
 
@@ -67,164 +67,151 @@ Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeli
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,969 |
-| Forks | 7,687 |
-| Stars this week | 1,051 |
+| Stars | 4,244 |
+| Forks | 7,817 |
+| Stars this week | 1,118 |
 
 ---
 
-## 6. [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame)
+## 6. [cursor/plugins](https://github.com/cursor/plugins)
 
-The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.
+Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,958 |
-| Forks | 686 |
-| Stars this week | 1,874 |
+| Stars | 22,967 |
+| Forks | 2,710 |
+| Stars this week | 1,758 |
 
 ---
 
-## 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+## 7. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) 🆕
 
-Chrome DevTools for coding agents
+🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 62,539 |
-| Forks | 5,272 |
-| Stars this week | 2,125 |
+| Stars | 84,001 |
+| Forks | 9,900 |
+| Stars this week | 1,268 |
 
 ---
 
-## 8. [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 🆕
-
-A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 29,821 |
-| Forks | 2,411 |
-| Stars this week | 559 |
-
----
-
-## 9. [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+## 8. [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
 
 Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,896 |
-| Forks | 393 |
-| Stars this week | 228 |
+| Stars | 3,963 |
+| Forks | 400 |
+| Stars this week | 250 |
 
 ---
 
-## 10. [croffasia/itsaplan](https://github.com/croffasia/itsaplan)
+## 9. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) 🆕
 
-⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.
+Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,284 |
-| Forks | 425 |
-| Stars this week | 460 |
+| Stars | 92,055 |
+| Forks | 14,415 |
+| Stars this week | 570 |
 
 ---
 
-## 11. [iptv-org/iptv](https://github.com/iptv-org/iptv)
+## 10. [honojs/hono](https://github.com/honojs/hono) 🆕
 
-Collection of publicly available IPTV channels from all over the world
+Web framework built on Web Standards
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 146,262 |
-| Forks | 8,767 |
-| Stars this week | 1,200 |
+| Stars | 33,495 |
+| Forks | 1,563 |
+| Stars this week | 262 |
 
 ---
 
-## 12. [tianma-if/edgeever](https://github.com/tianma-if/edgeever) 🆕
+## 11. [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) 🆕
 
-AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.
+Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,184 |
-| Forks | 2,187 |
-| Stars this week | 326 |
+| Stars | 19,677 |
+| Forks | 1,491 |
+| Stars this week | 459 |
 
 ---
 
-## 13. [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline)
-
-Isometric line figures that answer the pointer. For React and for anything with a DOM.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 4,708 |
-| Forks | 311 |
-| Stars this week | 439 |
-
----
-
-## 14. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) 🆕
+## 12. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
 
 The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,702 |
-| Forks | 900 |
-| Stars this week | 844 |
+| Stars | 6,922 |
+| Forks | 994 |
+| Stars this week | 1,204 |
 
 ---
 
-## 15. [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer)
+## 13. [croffasia/itsaplan](https://github.com/croffasia/itsaplan)
 
-A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.
+⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 11,489 |
-| Forks | 918 |
-| Stars this week | 254 |
+| Stars | 3,304 |
+| Forks | 431 |
+| Stars this week | 463 |
 
 ---
 
-## 16. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+## 14. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) 🆕
 
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,491 |
-| Forks | 1,808 |
-| Stars this week | 2,222 |
+| Stars | 2,832 |
+| Forks | 354 |
+| Stars this week | 452 |
 
 ---
 
-## 17. [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) 🆕
+## 15. [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline)
 
-Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
+Isometric line figures that answer the pointer. For React and for anything with a DOM.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,984 |
-| Forks | 1,721 |
-| Stars this week | 356 |
+| Stars | 4,744 |
+| Forks | 314 |
+| Stars this week | 450 |
+
+---
+
+## 16. [iptv-org/iptv](https://github.com/iptv-org/iptv)
+
+Collection of publicly available IPTV channels from all over the world
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 146,362 |
+| Forks | 8,765 |
+| Stars this week | 995 |
 
 ---

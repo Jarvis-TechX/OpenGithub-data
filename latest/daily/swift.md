@@ -1,105 +1,40 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-09T11:10:40Z
+**Snapshot Time:** 2026-12-10T14:21:30Z
 **Total Repositories:** 11
-**New Entries:** 6
+**New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [xtool-org/xtool](https://github.com/xtool-org/xtool)
+## 1. [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) 🆕
 
-Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 16,564 |
-| Forks | 1,041 |
-| Stars today | 66 |
-
----
-
-## 2. [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
-
-Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
+Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,397 |
-| Forks | 485 |
-| Stars today | 83 |
+| Stars | 29,142 |
+| Forks | 2,739 |
+| Stars today | 23 |
 
 ---
 
-## 3. [ARahim3/DigUp](https://github.com/ARahim3/DigUp) 🆕
+## 2. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) 🆕
 
-Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
+Telegram-iOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,788 |
-| Forks | 529 |
-| Stars today | 80 |
+| Stars | 9,619 |
+| Forks | 3,520 |
+| Stars today | 7 |
 
 ---
 
-## 4. [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune)
-
-FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 10,415 |
-| Forks | 443 |
-| Stars today | 18 |
-
----
-
-## 5. [exelban/stats](https://github.com/exelban/stats)
-
-macOS system monitor in your menu bar
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 43,927 |
-| Forks | 1,688 |
-| Stars today | 25 |
-
----
-
-## 6. [openai/tart](https://github.com/openai/tart) 🆕
-
-macOS and Linux VMs on Apple Silicon to use in CI and other automations
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 8,225 |
-| Forks | 468 |
-| Stars today | 18 |
-
----
-
-## 7. [tisfeng/Easydict](https://github.com/tisfeng/Easydict) 🆕
-
-一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,572 |
-| Forks | 839 |
-| Stars today | 9 |
-
----
-
-## 8. [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) 🆕
+## 3. [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk)
 
 Firebase SDK for Apple App Development
 
@@ -107,45 +42,111 @@ Firebase SDK for Apple App Development
 |--------|-------|
 | Language | Swift |
 | Stars | 7,015 |
-| Forks | 1,839 |
+| Forks | 1,838 |
 | Stars today | 1 |
 
 ---
 
-## 9. [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) 🆕
+## 4. [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) 🆕
+
+Free and open-source macOS menu bar toolkit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 38,376 |
+| Forks | 2,095 |
+| Stars today | 142 |
+
+---
+
+## 5. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
+
+Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 6,814 |
+| Forks | 530 |
+| Stars today | 55 |
+
+---
+
+## 6. [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) 🆕
+
+Firefox for iOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 13,084 |
+| Forks | 3,322 |
+| Stars today | 2 |
+
+---
+
+## 7. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) 🆕
+
+Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 3,391 |
+| Forks | 553 |
+| Stars today | 9 |
+
+---
+
+## 8. [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk)
 
 The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 7,316 |
+| Stars | 7,331 |
 | Forks | 1,044 |
+| Stars today | 13 |
+
+---
+
+## 9. [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune)
+
+FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 10,426 |
+| Forks | 447 |
 | Stars today | 16 |
 
 ---
 
-## 10. [YangJiiii/3105](https://github.com/YangJiiii/3105) 🆕
+## 10. [Homebrew/BrewUI](https://github.com/Homebrew/BrewUI) 🆕
 
-Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.
+📺 Homebrew's official macOS GUI
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,033 |
-| Forks | 222 |
+| Stars | 2,954 |
+| Forks | 95 |
+| Stars today | 21 |
 
 ---
 
-## 11. [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive)
+## 11. [alejandrobujan/tendedero](https://github.com/alejandrobujan/tendedero) 🆕
 
-Protect your SSH keys with your Mac's Secure Enclave
+Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,676 |
-| Forks | 260 |
-| Stars today | 5 |
+| Stars | 3,561 |
+| Forks | 312 |
+| Stars today | 12 |
 
 ---

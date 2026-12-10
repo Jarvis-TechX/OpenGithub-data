@@ -1,75 +1,75 @@
 # GitHub Trending - Javascript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-09T11:11:09Z
-**Total Repositories:** 14
-**New Entries:** 1
+**Snapshot Time:** 2026-12-10T14:22:00Z
+**Total Repositories:** 13
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+## 1. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 🆕
+
+A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 27,728 |
+| Forks | 3,695 |
+| Stars this month | 13,551 |
+
+---
+
+## 2. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
 Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 65,325 |
-| Forks | 9,708 |
-| Stars this month | 6,185 |
+| Stars | 65,572 |
+| Forks | 9,749 |
+| Stars this month | 6,209 |
 
 ---
 
-## 2. [mrdoob/three.js](https://github.com/mrdoob/three.js)
+## 3. [mrdoob/three.js](https://github.com/mrdoob/three.js)
 
 JavaScript 3D Library.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 120,745 |
-| Forks | 37,208 |
-| Stars this month | 2,951 |
+| Stars | 120,809 |
+| Forks | 37,220 |
+| Stars this month | 2,976 |
 
 ---
 
-## 3. [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
-
-Vercel's official collection of agent skills
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 35,700 |
-| Forks | 3,126 |
-| Stars this month | 2,051 |
-
----
-
-## 4. [openai/plugins](https://github.com/openai/plugins)
-
-OpenAI Plugins
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 8,621 |
-| Forks | 1,160 |
-| Stars this month | 837 |
-
----
-
-## 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 4. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 319,842 |
-| Forks | 46,845 |
-| Stars this month | 20,990 |
+| Stars | 320,643 |
+| Forks | 46,966 |
+| Stars this month | 21,257 |
+
+---
+
+## 5. [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
+
+Vercel's official collection of agent skills
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 35,766 |
+| Forks | 3,130 |
+| Stars this month | 2,055 |
 
 ---
 
@@ -80,9 +80,9 @@ Create beautiful slides on the web using a coding agent's frontend skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 34,156 |
-| Forks | 2,587 |
-| Stars this month | 2,120 |
+| Stars | 34,253 |
+| Forks | 2,592 |
+| Stars this month | 2,166 |
 
 ---
 
@@ -93,9 +93,9 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 26,958 |
-| Forks | 1,516 |
-| Stars this month | 4,824 |
+| Stars | 27,227 |
+| Forks | 1,531 |
+| Stars this month | 4,874 |
 
 ---
 
@@ -106,35 +106,35 @@ A fancy self-hosted monitoring tool
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 95,367 |
+| Stars | 95,393 |
 | Forks | 8,937 |
-| Stars this month | 2,173 |
+| Stars this month | 2,162 |
 
 ---
 
-## 9. [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills)
+## 9. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) 🆕
 
-ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
+Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 16,465 |
-| Forks | 1,842 |
-| Stars this month | 1,814 |
+| Stars | 33,075 |
+| Forks | 3,320 |
+| Stars this month | 2,174 |
 
 ---
 
-## 10. [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
+## 10. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
 
-在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.
+Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 96,300 |
-| Forks | 2,762 |
-| Stars this month | 32,582 |
+| Stars | 127,863 |
+| Forks | 8,681 |
+| Stars this month | 15,613 |
 
 ---
 
@@ -145,47 +145,34 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,250 |
-| Forks | 1,229 |
-| Stars this month | 5,601 |
+| Stars | 10,316 |
+| Forks | 1,239 |
+| Stars this month | 5,327 |
 
 ---
 
-## 12. [yuaotian/antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) 🆕
+## 12. [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) 🆕
 
-🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。
+Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 6,826 |
-| Forks | 418 |
-| Stars this month | 2,152 |
+| Stars | 38,470 |
+| Forks | 7,374 |
+| Stars this month | 4,847 |
 
 ---
 
-## 13. [cth9191/animate](https://github.com/cth9191/animate)
+## 13. [greensock/GSAP](https://github.com/greensock/GSAP) 🆕
 
-Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.
+GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 2,876 |
-| Forks | 347 |
-| Stars this month | 1,214 |
-
----
-
-## 14. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-
-Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 127,404 |
-| Forks | 8,655 |
-| Stars this month | 15,679 |
+| Stars | 32,100 |
+| Forks | 2,553 |
+| Stars this month | 1,771 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-09T11:10:54Z
+**Snapshot Time:** 2026-12-10T14:21:44Z
 **Total Repositories:** 10
-**New Entries:** 3
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,74 +15,74 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 13,929 |
-| Forks | 1,170 |
-| Stars this week | 3,172 |
+| Stars | 15,857 |
+| Forks | 1,310 |
+| Stars this week | 4,609 |
 
 ---
 
-## 2. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) 🆕
+## 2. [laravel/rust-framework](https://github.com/laravel/rust-framework) 🆕
+
+Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,189 |
+| Forks | 274 |
+| Stars this week | 366 |
+
+---
+
+## 3. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs)
 
 Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,938 |
-| Forks | 340 |
-| Stars this week | 1,531 |
+| Stars | 4,162 |
+| Forks | 360 |
+| Stars this week | 1,547 |
 
 ---
 
-## 3. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
-
-Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 744 |
-| Forks | 123 |
-| Stars this week | 254 |
-
----
-
-## 4. [trycua/cua](https://github.com/trycua/cua)
-
-Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 35,208 |
-| Forks | 2,642 |
-| Stars this week | 1,522 |
-
----
-
-## 5. [macro-inc/macro](https://github.com/macro-inc/macro)
-
-Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,908 |
-| Forks | 679 |
-| Stars this week | 222 |
-
----
-
-## 6. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
+## 4. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 134,205 |
-| Forks | 21,996 |
-| Stars this week | 1,672 |
+| Stars | 134,433 |
+| Forks | 22,069 |
+| Stars this week | 1,608 |
+
+---
+
+## 5. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+
+Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 893 |
+| Forks | 153 |
+| Stars this week | 291 |
+
+---
+
+## 6. [google/comprehensive-rust](https://github.com/google/comprehensive-rust) 🆕
+
+This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 33,686 |
+| Forks | 2,120 |
+| Stars this week | 93 |
 
 ---
 
@@ -93,47 +93,47 @@ NVForever Rebuilt New Vegas Game Engine in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 404 |
-| Forks | 72 |
-| Stars this week | 150 |
+| Stars | 411 |
+| Forks | 74 |
+| Stars this week | 135 |
 
 ---
 
-## 8. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) 🆕
+## 8. [trycua/cua](https://github.com/trycua/cua)
+
+Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 35,363 |
+| Forks | 2,652 |
+| Stars this week | 1,495 |
+
+---
+
+## 9. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
 
 Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,272 |
-| Forks | 3,680 |
-| Stars this week | 569 |
+| Stars | 35,363 |
+| Forks | 3,686 |
+| Stars this week | 565 |
 
 ---
 
-## 9. [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API)
+## 10. [macro-inc/macro](https://github.com/macro-inc/macro)
 
-Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理
+Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,511 |
-| Forks | 964 |
-| Stars this week | 496 |
-
----
-
-## 10. [EpicGames/lore](https://github.com/EpicGames/lore) 🆕
-
-Lore is a next-generation, open source version control system
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 9,343 |
-| Forks | 525 |
-| Stars this week | 79 |
+| Stars | 6,936 |
+| Forks | 681 |
+| Stars this week | 220 |
 
 ---
