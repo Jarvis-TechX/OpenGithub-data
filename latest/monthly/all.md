@@ -1,23 +1,23 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-10T14:21:57Z
-**Total Repositories:** 17
+**Snapshot Time:** 2026-12-11T14:57:42Z
+**Total Repositories:** 18
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
+## 1. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 
 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 36,167 |
-| Forks | 13,111 |
-| Stars this month | 33,995 |
+| Stars | 37,642 |
+| Forks | 13,610 |
+| Stars this month | 34,521 |
 
 ---
 
@@ -28,9 +28,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 37,251 |
-| Forks | 3,482 |
-| Stars this month | 31,784 |
+| Stars | 37,513 |
+| Forks | 3,514 |
+| Stars this month | 32,111 |
 
 ---
 
@@ -41,9 +41,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,682 |
-| Forks | 1,821 |
-| Stars this month | 8,912 |
+| Stars | 17,815 |
+| Forks | 1,829 |
+| Stars this month | 9,074 |
 
 ---
 
@@ -54,9 +54,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,120 |
-| Forks | 1,395 |
-| Stars this month | 7,184 |
+| Stars | 17,193 |
+| Forks | 1,402 |
+| Stars this month | 7,241 |
 
 ---
 
@@ -67,9 +67,9 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 83,083 |
-| Forks | 7,543 |
-| Stars this month | 15,941 |
+| Stars | 83,449 |
+| Forks | 7,579 |
+| Stars this month | 16,266 |
 
 ---
 
@@ -80,35 +80,35 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 46,634 |
-| Forks | 9,416 |
-| Stars this month | 6,628 |
+| Stars | 46,750 |
+| Forks | 9,529 |
+| Stars this month | 6,655 |
 
 ---
 
-## 7. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 🆕
-
-A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 27,728 |
-| Forks | 3,695 |
-| Stars this month | 13,551 |
-
----
-
-## 8. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+## 7. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
 "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 72,415 |
-| Forks | 6,678 |
-| Stars this month | 13,954 |
+| Stars | 72,682 |
+| Forks | 6,701 |
+| Stars this month | 14,158 |
+
+---
+
+## 8. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+
+A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 28,279 |
+| Forks | 3,760 |
+| Stars this month | 13,554 |
 
 ---
 
@@ -119,9 +119,9 @@ Local video editor for coding agents: 41 FFmpeg tools with a machine-readable co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,667 |
-| Forks | 1,194 |
-| Stars this month | 10,563 |
+| Stars | 15,916 |
+| Forks | 1,216 |
+| Stars this month | 10,809 |
 
 ---
 
@@ -132,61 +132,61 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 95,435 |
-| Forks | 16,274 |
-| Stars this month | 41,588 |
+| Stars | 96,640 |
+| Forks | 16,448 |
+| Stars this month | 41,066 |
 
 ---
 
-## 11. [anthropics/skills](https://github.com/anthropics/skills)
-
-Public repository for Agent Skills
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 206,609 |
-| Forks | 24,186 |
-| Stars this month | 16,651 |
-
----
-
-## 12. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+## 11. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 
 Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,494 |
-| Forks | 1,553 |
-| Stars this month | 6,700 |
+| Stars | 10,603 |
+| Forks | 1,566 |
+| Stars this month | 6,808 |
 
 ---
 
-## 13. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+## 12. [anthropics/skills](https://github.com/anthropics/skills)
+
+Public repository for Agent Skills
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 207,014 |
+| Forks | 24,253 |
+| Stars this month | 15,417 |
+
+---
+
+## 13. [arjun988/blender-skills](https://github.com/arjun988/blender-skills) 🆕
+
+94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 6,799 |
+| Forks | 613 |
+| Stars this month | 4,221 |
+
+---
+
+## 14. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 
 Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 57,820 |
-| Forks | 4,041 |
-| Stars this month | 6,518 |
-
----
-
-## 14. [obra/superpowers](https://github.com/obra/superpowers)
-
-An agentic skills framework & software development methodology that works.
-
-| Metric | Value |
-|--------|-------|
-| Language | Shell |
-| Stars | 335,829 |
-| Forks | 29,986 |
-| Stars this month | 24,598 |
+| Stars | 58,077 |
+| Forks | 4,055 |
+| Stars this month | 6,508 |
 
 ---
 
@@ -197,34 +197,47 @@ An agentic skills framework & software development methodology that works.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,405 |
-| Forks | 9,984 |
-| Stars this month | 11,466 |
+| Stars | 76,559 |
+| Forks | 10,000 |
+| Stars this month | 11,593 |
 
 ---
 
-## 16. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
+## 16. [obra/superpowers](https://github.com/obra/superpowers)
+
+An agentic skills framework & software development methodology that works.
+
+| Metric | Value |
+|--------|-------|
+| Language | Shell |
+| Stars | 336,282 |
+| Forks | 30,037 |
+| Stars this month | 24,535 |
+
+---
+
+## 17. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
 
 Truly independent web browser
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 71,258 |
-| Forks | 3,452 |
-| Stars this month | 4,509 |
+| Stars | 71,361 |
+| Forks | 3,455 |
+| Stars this month | 4,548 |
 
 ---
 
-## 17. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
+## 18. [cursor/plugins](https://github.com/cursor/plugins) 🆕
 
-LLM inference in C/C++
+Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
-| Language | C++ |
-| Stars | 138,565 |
-| Forks | 26,960 |
-| Stars this month | 5,979 |
+| Language | TypeScript |
+| Stars | 23,268 |
+| Forks | 2,743 |
+| Stars this month | 7,199 |
 
 ---

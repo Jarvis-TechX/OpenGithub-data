@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-10T14:21:25Z
-**Total Repositories:** 17
-**New Entries:** 7
+**Snapshot Time:** 2026-12-11T14:57:17Z
+**Total Repositories:** 18
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 79,352 |
-| Forks | 26,190 |
-| Stars today | 233 |
+| Stars | 79,489 |
+| Forks | 26,256 |
+| Stars today | 170 |
 
 ---
 
-## 2. [floci-io/floci](https://github.com/floci-io/floci)
+## 2. [bazelbuild/bazel](https://github.com/bazelbuild/bazel) 🆕
 
-Light, fluffy, and always free - The AWS Local Emulator alternative
+a fast, scalable, multi-language and extensible build system
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 32,451 |
-| Forks | 3,646 |
-| Stars today | 25 |
+| Stars | 26,200 |
+| Forks | 4,750 |
+| Stars today | 22 |
 
 ---
 
@@ -41,190 +41,201 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,321 |
-| Forks | 9,319 |
-| Stars today | 22 |
+| Stars | 38,334 |
+| Forks | 9,331 |
+| Stars today | 27 |
 
 ---
 
-## 4. [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) 🆕
-
-The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 16,003 |
-| Forks | 2,563 |
-| Stars today | 12 |
-
----
-
-## 5. [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch)
-
-🔎 Open source distributed and RESTful search engine.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 14,136 |
-| Forks | 3,046 |
-| Stars today | 5 |
-
----
-
-## 6. [halo-dev/halo](https://github.com/halo-dev/halo)
-
-Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 40,612 |
-| Forks | 10,314 |
-| Stars today | 29 |
-
----
-
-## 7. [apache/nifi](https://github.com/apache/nifi) 🆕
-
-Apache NiFi
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,370 |
-| Forks | 3,016 |
-| Stars today | 5 |
-
----
-
-## 8. [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard)
-
-All-in-one IoT Platform - Device management, data collection, processing and visualization.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 22,772 |
-| Forks | 6,590 |
-| Stars today | 9 |
-
----
-
-## 9. [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium)
+## 4. [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium)
 
 A browser automation framework and ecosystem.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,646 |
-| Forks | 8,745 |
-| Stars today | 16 |
+| Stars | 34,654 |
+| Forks | 8,746 |
+| Stars today | 14 |
 
 ---
 
-## 10. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) 🆕
+## 5. [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+
+The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 16,015 |
+| Forks | 2,566 |
+| Stars today | 13 |
+
+---
+
+## 6. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
 
 The launcher for Minecraft: Bedrock Edition on Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 781 |
-| Forks | 236 |
-| Stars today | 4 |
+| Stars | 786 |
+| Forks | 240 |
+| Stars today | 3 |
 
 ---
 
-## 11. [apache/iceberg](https://github.com/apache/iceberg)
+## 7. [apache/iceberg](https://github.com/apache/iceberg)
 
 Apache Iceberg
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,482 |
-| Forks | 3,748 |
-| Stars today | 4 |
+| Stars | 9,489 |
+| Forks | 3,779 |
+| Stars today | 6 |
 
 ---
 
-## 12. [apache/fluss](https://github.com/apache/fluss) 🆕
-
-Apache Fluss is a streaming storage built for real-time analytics.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 2,266 |
-| Forks | 685 |
-| Stars today | 1 |
-
----
-
-## 13. [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro)
+## 8. [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro)
 
 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,921 |
-| Forks | 8,762 |
-| Stars today | 35 |
+| Stars | 40,941 |
+| Forks | 8,764 |
+| Stars today | 42 |
 
 ---
 
-## 14. [ZCShou/GoGoGo](https://github.com/ZCShou/GoGoGo) 🆕
+## 9. [RikkaApps/Sui](https://github.com/RikkaApps/Sui) 🆕
 
-一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆
+Modern super user interface implementation on Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,074 |
-| Forks | 1,383 |
-| Stars today | 16 |
-
----
-
-## 15. [PaperMC/Paper](https://github.com/PaperMC/Paper)
-
-The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 12,874 |
-| Forks | 3,583 |
-| Stars today | 11 |
-
----
-
-## 16. [apache/beam](https://github.com/apache/beam) 🆕
-
-Apache Beam is a unified programming model for Batch and Streaming data processing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 8,736 |
-| Forks | 4,789 |
-| Stars today | 1 |
-
----
-
-## 17. [zed-0xff/ZombieBuddy](https://github.com/zed-0xff/ZombieBuddy) 🆕
-
-Java agent framework for Project Zomboid that enables runtime bytecode patching using ByteBuddy. Annotation-based API for modding game classes without source code access.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 404 |
-| Forks | 110 |
+| Stars | 4,472 |
+| Forks | 514 |
 | Stars today | 4 |
+
+---
+
+## 10. [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) 🆕
+
+Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,609 |
+| Forks | 894 |
+| Stars today | 3 |
+
+---
+
+## 11. [apache/doris](https://github.com/apache/doris) 🆕
+
+Apache Doris is a real-time analytics and hybrid search database for AI agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 16,306 |
+| Forks | 4,060 |
+| Stars today | 7 |
+
+---
+
+## 12. [eddyizm/tempus](https://github.com/eddyizm/tempus) 🆕
+
+An open source and lightweight music client for Subsonic, designed and built natively for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,479 |
+| Forks | 198 |
+| Stars today | 4 |
+
+---
+
+## 13. [floci-io/floci](https://github.com/floci-io/floci)
+
+Light, fluffy, and always free - The AWS Local Emulator alternative
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 32,473 |
+| Forks | 3,649 |
+| Stars today | 31 |
+
+---
+
+## 14. [debezium/debezium](https://github.com/debezium/debezium) 🆕
+
+Change data capture for a variety of databases. Please log issues athttps://github.com/debezium/dbz/issues.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 13,427 |
+| Forks | 3,153 |
+| Stars today | 5 |
+
+---
+
+## 15. [quarkusio/quarkus](https://github.com/quarkusio/quarkus) 🆕
+
+Quarkus: Supersonic Subatomic Java.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 16,034 |
+| Forks | 3,413 |
+| Stars today | 2 |
+
+---
+
+## 16. [apache/lucene](https://github.com/apache/lucene) 🆕
+
+Apache Lucene open-source search software
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,626 |
+| Forks | 1,471 |
+
+---
+
+## 17. [Apicurio/apicurio-registry](https://github.com/Apicurio/apicurio-registry) 🆕
+
+An API/Schema registry - stores APIs and Schemas.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 969 |
+| Forks | 694 |
+
+---
+
+## 18. [Keeperorowner/NagramXF](https://github.com/Keeperorowner/NagramXF) 🆕
+
+A fork of NagramX with additional features.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,264 |
+| Forks | 99 |
+| Stars today | 17 |
 
 ---

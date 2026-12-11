@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-10T14:22:14Z
-**Total Repositories:** 18
-**New Entries:** 3
-**Quality Score:** 97.78/100
+**Snapshot Time:** 2026-12-11T14:57:56Z
+**Total Repositories:** 16
+**New Entries:** 0
+**Quality Score:** 97.50/100
 
 ---
 
@@ -15,22 +15,22 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,458 |
-| Forks | 8,582 |
-| Stars this month | 2,487 |
+| Stars | 34,464 |
+| Forks | 8,584 |
+| Stars this month | 2,498 |
 
 ---
 
-## 2. [madler/zlib](https://github.com/madler/zlib) 🆕
+## 2. [madler/zlib](https://github.com/madler/zlib)
 
 A massively spiffy yet delicately unobtrusive compression library.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,363 |
-| Forks | 2,946 |
-| Stars this month | 161 |
+| Stars | 7,372 |
+| Forks | 2,947 |
+| Stars this month | 163 |
 
 ---
 
@@ -41,9 +41,9 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,921 |
-| Forks | 173 |
-| Stars this month | 1,004 |
+| Stars | 1,991 |
+| Forks | 181 |
+| Stars this month | 1,001 |
 
 ---
 
@@ -54,9 +54,9 @@ anti-dpi software
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,735 |
-| Forks | 323 |
-| Stars this month | 792 |
+| Stars | 6,748 |
+| Forks | 325 |
+| Stars this month | 808 |
 
 ---
 
@@ -67,9 +67,9 @@ OBS Studio - Free and open source software for live streaming and screen recordi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 80,745 |
-| Forks | 11,550 |
-| Stars this month | 2,421 |
+| Stars | 80,791 |
+| Forks | 11,558 |
+| Stars this month | 2,430 |
 
 ---
 
@@ -80,9 +80,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 157,035 |
-| Forks | 14,387 |
-| Stars this month | 2,808 |
+| Stars | 157,113 |
+| Forks | 14,391 |
+| Stars this month | 2,796 |
 
 ---
 
@@ -94,21 +94,21 @@ A command line tool and library for transferring data with URL syntax, supportin
 |--------|-------|
 | Language | C |
 | Stars | 43,878 |
-| Forks | 7,588 |
-| Stars this month | 647 |
+| Forks | 7,590 |
+| Stars this month | 638 |
 
 ---
 
-## 8. [nothings/stb](https://github.com/nothings/stb)
+## 8. [meta/zstd](https://github.com/meta/zstd)
 
-stb single-file public domain libraries for C/C++
+Zstandard - Fast real-time compression algorithm
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 35,205 |
-| Forks | 8,133 |
-| Stars this month | 342 |
+| Stars | 28,567 |
+| Forks | 2,752 |
+| Stars this month | 397 |
 
 ---
 
@@ -119,35 +119,35 @@ General purpose TLS and crypto library
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 31,684 |
-| Forks | 11,705 |
-| Stars this month | 343 |
+| Stars | 31,691 |
+| Forks | 11,707 |
+| Stars this month | 336 |
 
 ---
 
-## 10. [meta/zstd](https://github.com/meta/zstd)
-
-Zstandard - Fast real-time compression algorithm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,560 |
-| Forks | 2,751 |
-| Stars this month | 399 |
-
----
-
-## 11. [openssh/openssh-portable](https://github.com/openssh/openssh-portable)
+## 10. [openssh/openssh-portable](https://github.com/openssh/openssh-portable)
 
 Portable OpenSSH
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,230 |
-| Forks | 2,259 |
-| Stars this month | 138 |
+| Stars | 4,231 |
+| Forks | 2,261 |
+| Stars this month | 139 |
+
+---
+
+## 11. [valkey-io/valkey](https://github.com/valkey-io/valkey)
+
+A flexible distributed key-value database that is optimized for caching and other realtime workloads.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,106 |
+| Forks | 1,550 |
+| Stars this month | 501 |
 
 ---
 
@@ -158,84 +158,58 @@ For developers, who are building real-time data-driven applications, Redis is th
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 77,996 |
+| Stars | 78,001 |
 | Forks | 24,994 |
-| Stars this month | 1,717 |
+| Stars this month | 1,712 |
 
 ---
 
-## 13. [valkey-io/valkey](https://github.com/valkey-io/valkey)
-
-A flexible distributed key-value database that is optimized for caching and other realtime workloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,095 |
-| Forks | 1,549 |
-| Stars this month | 494 |
-
----
-
-## 14. [openwrt/openwrt](https://github.com/openwrt/openwrt)
-
-This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 29,583 |
-| Forks | 13,645 |
-| Stars this month | 460 |
-
----
-
-## 15. [libsdl-org/SDL](https://github.com/libsdl-org/SDL) 🆕
-
-Simple DirectMedia Layer
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 17,178 |
-| Forks | 3,215 |
-| Stars this month | 256 |
-
----
-
-## 16. [V4bel/dirtyfrag](https://github.com/V4bel/dirtyfrag)
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 5,396 |
-| Forks | 843 |
-| Stars this month | 158 |
-
----
-
-## 17. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+## 13. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
 Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 142,051 |
-| Forks | 8,797 |
-| Stars this month | 1,555 |
+| Stars | 142,098 |
+| Forks | 8,801 |
+| Stars this month | 1,564 |
 
 ---
 
-## 18. [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) 🆕
+## 14. [V4bel/dirtyfrag](https://github.com/V4bel/dirtyfrag)
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 5,398 |
+| Forks | 844 |
+| Stars this month | 159 |
+
+---
+
+## 15. [openwrt/openwrt](https://github.com/openwrt/openwrt)
+
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 29,596 |
+| Forks | 13,656 |
+| Stars this month | 457 |
+
+---
+
+## 16. [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore)
 
 A new lightweight, hybrid routing mesh protocol for packet radios
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,256 |
-| Forks | 1,730 |
+| Stars | 4,262 |
+| Forks | 1,741 |
 | Stars this month | 232 |
 
 ---

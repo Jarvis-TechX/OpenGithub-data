@@ -1,113 +1,126 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-10T14:21:20Z
-**Total Repositories:** 8
+**Snapshot Time:** 2026-12-11T14:57:13Z
+**Total Repositories:** 9
 **New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
-
-Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 15,857 |
-| Forks | 1,309 |
-| Stars today | 1,750 |
-
----
-
-## 2. [zed-industries/gpui](https://github.com/zed-industries/gpui) 🆕
+## 1. [zed-industries/gpui](https://github.com/zed-industries/gpui)
 
 A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,152 |
-| Forks | 101 |
-| Stars today | 918 |
+| Stars | 5,159 |
+| Forks | 221 |
+| Stars today | 1,078 |
 
 ---
 
-## 3. [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
+## 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
-Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 46,417 |
-| Forks | 7,049 |
-| Stars today | 233 |
+| Stars | 17,283 |
+| Forks | 1,477 |
+| Stars today | 1,473 |
 
 ---
 
-## 4. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+## 3. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
+
+π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 106,995 |
+| Forks | 13,934 |
+| Stars today | 251 |
+
+---
+
+## 4. [jub0t/Concat](https://github.com/jub0t/Concat) 🆕
+
+The open-source CapCut alternative (with MCP).
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 26,461 |
+| Forks | 3,288 |
+| Stars today | 419 |
+
+---
+
+## 5. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
 
 Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 893 |
-| Forks | 153 |
-| Stars today | 137 |
+| Stars | 961 |
+| Forks | 159 |
+| Stars today | 127 |
 
 ---
 
-## 5. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) 🆕
+## 6. [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) 🆕
+
+A Datacenter Scale Distributed Inference Serving Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 8,663 |
+| Forks | 1,987 |
+| Stars today | 9 |
+
+---
+
+## 7. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 22,227 |
-| Forks | 1,411 |
-| Stars today | 62 |
+| Stars | 22,300 |
+| Forks | 1,420 |
+| Stars today | 74 |
 
 ---
 
-## 6. [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) 🆕
+## 8. [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
 
-Algorithm powering the For You feed on X
+Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 34,715 |
-| Forks | 5,570 |
-| Stars today | 27 |
+| Stars | 46,534 |
+| Forks | 7,136 |
+| Stars today | 164 |
 
 ---
 
-## 7. [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) 🆕
+## 9. [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) 🆕
 
-A WiFi security auditing software
+Fast and lightweight DB Client made in Rust and GPUI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,597 |
-| Forks | 1,148 |
-| Stars today | 98 |
-
----
-
-## 8. [slint-ui/slint](https://github.com/slint-ui/slint)
-
-Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,927 |
-| Forks | 1,099 |
-| Stars today | 39 |
+| Stars | 2,439 |
+| Forks | 134 |
+| Stars today | 45 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-10T14:22:18Z
-**Total Repositories:** 20
-**New Entries:** 2
+**Snapshot Time:** 2026-12-11T14:57:59Z
+**Total Repositories:** 19
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,321 |
-| Forks | 9,319 |
-| Stars this month | 589 |
+| Stars | 38,334 |
+| Forks | 9,331 |
+| Stars this month | 592 |
 
 ---
 
@@ -28,9 +28,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,525 |
-| Forks | 492 |
-| Stars this month | 849 |
+| Stars | 5,542 |
+| Forks | 493 |
+| Stars this month | 836 |
 
 ---
 
@@ -41,9 +41,9 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 79,352 |
-| Forks | 26,190 |
-| Stars this month | 1,541 |
+| Stars | 79,489 |
+| Forks | 26,256 |
+| Stars this month | 1,741 |
 
 ---
 
@@ -54,35 +54,35 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 66,703 |
-| Forks | 8,651 |
-| Stars this month | 2,333 |
+| Stars | 66,777 |
+| Forks | 8,663 |
+| Stars this month | 2,331 |
 
 ---
 
-## 5. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
-
-The main repository of Telegram X — official alternative Telegram client for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,320 |
-| Forks | 1,253 |
-| Stars this month | 162 |
-
----
-
-## 6. [apache/kafka](https://github.com/apache/kafka)
+## 5. [apache/kafka](https://github.com/apache/kafka)
 
 Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,467 |
-| Forks | 16,805 |
-| Stars this month | 426 |
+| Stars | 34,469 |
+| Forks | 16,806 |
+| Stars this month | 424 |
+
+---
+
+## 6. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
+
+The main repository of Telegram X — official alternative Telegram client for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,328 |
+| Forks | 1,257 |
+| Stars this month | 160 |
 
 ---
 
@@ -93,48 +93,48 @@ LSPosed Framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 25,889 |
-| Forks | 3,595 |
-| Stars this month | 579 |
+| Stars | 25,912 |
+| Forks | 3,597 |
+| Stars this month | 573 |
 
 ---
 
-## 8. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
-
-Telegram for Android source
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 30,614 |
-| Forks | 10,993 |
-| Stars this month | 424 |
-
----
-
-## 9. [appdevforall/CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo)
-
-Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 731 |
-| Forks | 162 |
-| Stars this month | 150 |
-
----
-
-## 10. [termux/termux-api](https://github.com/termux/termux-api)
+## 8. [termux/termux-api](https://github.com/termux/termux-api)
 
 Termux add-on app which exposes device functionality as API to command line programs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,813 |
-| Forks | 1,057 |
-| Stars this month | 205 |
+| Stars | 4,824 |
+| Forks | 1,064 |
+| Stars this month | 204 |
+
+---
+
+## 9. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
+
+Telegram for Android source
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 30,627 |
+| Forks | 11,008 |
+| Stars this month | 430 |
+
+---
+
+## 10. [appdevforall/CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo)
+
+Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 735 |
+| Forks | 163 |
+| Stars this month | 147 |
 
 ---
 
@@ -145,9 +145,9 @@ Open source transactional distributed database. Linear scalability and proven fa
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,188 |
+| Stars | 10,189 |
 | Forks | 4,061 |
-| Stars this month | 72 |
+| Stars this month | 73 |
 
 ---
 
@@ -158,9 +158,9 @@ Open source transactional distributed database. Linear scalability and proven fa
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,921 |
-| Forks | 8,762 |
-| Stars this month | 634 |
+| Stars | 40,941 |
+| Forks | 8,764 |
+| Stars this month | 657 |
 
 ---
 
@@ -171,35 +171,35 @@ Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 432 |
-| Forks | 84 |
-| Stars this month | 225 |
+| Stars | 441 |
+| Forks | 85 |
+| Stars this month | 230 |
 
 ---
 
-## 14. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 🆕
-
-HyperOS enhancement module - Make HyperOS Great Again!
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,926 |
-| Forks | 501 |
-| Stars this month | 236 |
-
----
-
-## 15. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 14. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 
 Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,350 |
-| Forks | 39,122 |
-| Stars this month | 140 |
+| Stars | 60,351 |
+| Forks | 39,219 |
+| Stars this month | 138 |
+
+---
+
+## 15. [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) 🆕
+
+GameStream client for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 7,772 |
+| Forks | 1,958 |
+| Stars this month | 343 |
 
 ---
 
@@ -210,60 +210,47 @@ Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,916 |
-| Forks | 780 |
-| Stars this month | 81 |
+| Stars | 1,923 |
+| Forks | 784 |
+| Stars this month | 84 |
 
 ---
 
-## 17. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram)
-
-Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,520 |
-| Forks | 106 |
-| Stars this month | 326 |
-
----
-
-## 18. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube)
+## 17. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube)
 
 SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,188 |
-| Forks | 81 |
-| Stars this month | 488 |
+| Stars | 1,189 |
+| Forks | 83 |
+| Stars this month | 477 |
 
 ---
 
-## 19. [openjdk/jdk](https://github.com/openjdk/jdk)
+## 18. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram)
 
-JDK main-line developmenthttps://openjdk.org/projects/jdk
+Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 23,619 |
-| Forks | 6,565 |
-| Stars this month | 154 |
+| Stars | 1,527 |
+| Forks | 106 |
+| Stars this month | 310 |
 
 ---
 
-## 20. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API) 🆕
+## 19. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
 
 The API and the developer guide for Shizuku and Sui.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,914 |
-| Forks | 1,399 |
-| Stars this month | 160 |
+| Stars | 2,918 |
+| Forks | 1,401 |
+| Stars this month | 163 |
 
 ---

@@ -1,7 +1,7 @@
 # GitHub Trending - Ruby
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-10T14:22:05Z
+**Snapshot Time:** 2026-12-11T14:57:50Z
 **Total Repositories:** 20
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ The personal finance app for everyone (by everyone)
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,421 |
-| Forks | 1,713 |
-| Stars this month | 8,226 |
+| Stars | 19,443 |
+| Forks | 1,723 |
+| Stars this month | 7,612 |
 
 ---
 
@@ -28,9 +28,9 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 41,242 |
-| Forks | 10,075 |
-| Stars this month | 1,852 |
+| Stars | 41,294 |
+| Forks | 10,084 |
+| Stars this month | 1,783 |
 
 ---
 
@@ -41,9 +41,9 @@ OpenProject is the leading open source project management software for product, 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,148 |
-| Forks | 3,918 |
-| Stars this month | 973 |
+| Stars | 18,184 |
+| Forks | 3,926 |
+| Stars this month | 964 |
 
 ---
 
@@ -54,9 +54,9 @@ Your self-hosted, globally interconnected microblogging community
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,646 |
+| Stars | 50,653 |
 | Forks | 7,564 |
-| Stars this month | 948 |
+| Stars this month | 959 |
 
 ---
 
@@ -67,9 +67,9 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,900 |
-| Forks | 5,726 |
-| Stars this month | 158 |
+| Stars | 23,896 |
+| Forks | 5,725 |
+| Stars this month | 154 |
 
 ---
 
@@ -80,9 +80,9 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,725 |
+| Stars | 15,726 |
 | Forks | 14,012 |
-| Stars this month | 86 |
+| Stars this month | 87 |
 
 ---
 
@@ -94,8 +94,8 @@ Ruby on Rails
 |--------|-------|
 | Language | Ruby |
 | Stars | 59,144 |
-| Forks | 22,951 |
-| Stars this month | 997 |
+| Forks | 22,950 |
+| Stars this month | 990 |
 
 ---
 
@@ -107,7 +107,7 @@ Ruby on Rails
 |--------|-------|
 | Language | Ruby |
 | Stars | 5,905 |
-| Forks | 1,631 |
+| Forks | 1,634 |
 | Stars this month | 72 |
 
 ---
@@ -119,48 +119,48 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,311 |
-| Forks | 2,017 |
+| Stars | 19,324 |
+| Forks | 2,019 |
 | Stars this month | 319 |
 
 ---
 
-## 10. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
-
-API Documentation Browser
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 39,705 |
-| Forks | 2,664 |
-| Stars this month | 123 |
-
----
-
-## 11. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+## 10. [fastlane/fastlane](https://github.com/fastlane/fastlane)
 
 🚀 The easiest way to automate building and releasing your iOS and Android apps
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,617 |
-| Forks | 6,070 |
-| Stars this month | 274 |
+| Stars | 42,631 |
+| Forks | 6,071 |
+| Stars this month | 281 |
 
 ---
 
-## 12. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
+## 11. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
 
-Metasploit Framework
+API Documentation Browser
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,792 |
-| Forks | 15,085 |
-| Stars this month | 484 |
+| Stars | 39,711 |
+| Forks | 2,663 |
+| Stars this month | 122 |
+
+---
+
+## 12. [otwcode/otwarchive](https://github.com/otwcode/otwarchive)
+
+The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 2,483 |
+| Forks | 917 |
+| Stars this month | 98 |
 
 ---
 
@@ -172,25 +172,38 @@ Metasploit Framework
 |--------|-------|
 | Language | Ruby |
 | Stars | 22,343 |
-| Forks | 12,261 |
-| Stars this month | 70 |
+| Forks | 12,272 |
+| Stars this month | 71 |
 
 ---
 
-## 14. [otwcode/otwarchive](https://github.com/otwcode/otwarchive)
+## 14. [Homebrew/brew](https://github.com/Homebrew/brew)
 
-The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project
+🍺 The Package Manager for Everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,483 |
-| Forks | 917 |
-| Stars this month | 96 |
+| Stars | 50,562 |
+| Forks | 11,474 |
+| Stars this month | 348 |
 
 ---
 
-## 15. [puma/puma](https://github.com/puma/puma)
+## 15. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
+
+Metasploit Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,801 |
+| Forks | 15,088 |
+| Stars this month | 416 |
+
+---
+
+## 16. [puma/puma](https://github.com/puma/puma)
 
 A Ruby/Rack web server built for parallelism
 
@@ -198,21 +211,8 @@ A Ruby/Rack web server built for parallelism
 |--------|-------|
 | Language | Ruby |
 | Stars | 7,937 |
-| Forks | 1,532 |
-| Stars this month | 20 |
-
----
-
-## 16. [Homebrew/brew](https://github.com/Homebrew/brew)
-
-🍺 The Package Manager for Everywhere
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 50,554 |
-| Forks | 11,473 |
-| Stars this month | 352 |
+| Forks | 1,531 |
+| Stars this month | 19 |
 
 ---
 
@@ -223,9 +223,9 @@ Language Savant. If your repository's language is being reported incorrectly, se
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 13,842 |
+| Stars | 13,844 |
 | Forks | 5,567 |
-| Stars this month | 85 |
+| Stars this month | 83 |
 
 ---
 
@@ -242,28 +242,28 @@ Datadog's client library for Ruby
 
 ---
 
-## 19. [forem/forem](https://github.com/forem/forem)
-
-For empowering community 🌱
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 22,843 |
-| Forks | 4,209 |
-| Stars this month | 50 |
-
----
-
-## 20. [huginn/huginn](https://github.com/huginn/huginn)
+## 19. [huginn/huginn](https://github.com/huginn/huginn)
 
 Create agents that monitor and act on your behalf. Your agents are standing by!
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,753 |
-| Forks | 4,386 |
-| Stars this month | 351 |
+| Stars | 50,757 |
+| Forks | 4,385 |
+| Stars this month | 324 |
+
+---
+
+## 20. [forem/forem](https://github.com/forem/forem)
+
+For empowering community 🌱
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 22,844 |
+| Forks | 4,210 |
+| Stars this month | 51 |
 
 ---

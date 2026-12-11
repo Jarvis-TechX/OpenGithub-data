@@ -1,217 +1,178 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-10T14:21:23Z
-**Total Repositories:** 16
-**New Entries:** 9
+**Snapshot Time:** 2026-12-11T14:57:16Z
+**Total Repositories:** 13
+**New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [google/googletest](https://github.com/google/googletest) 🆕
-
-GoogleTest - Google Testing and Mocking Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 39,860 |
-| Forks | 11,036 |
-| Stars today | 13 |
-
----
-
-## 2. [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot)
-
-ArduPlane, ArduCopter, ArduRover, ArduSub source
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,545 |
-| Forks | 21,958 |
-| Stars today | 18 |
-
----
-
-## 3. [phforner0/Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus) 🆕
-
-Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 344 |
-| Forks | 30 |
-| Stars today | 21 |
-
----
-
-## 4. [man-group/ArcticDB](https://github.com/man-group/ArcticDB) 🆕
-
-ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 2,871 |
-| Forks | 281 |
-| Stars today | 91 |
-
----
-
-## 5. [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere) 🆕
-
-llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (temp=1): 340TPS (5.9K prefill) at 100k depth on qwen4 35a3b; 120+ tok/s at 100k depth for qwen 27b; Supports low memory (12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS@100kdepth
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 537 |
-| Forks | 68 |
-| Stars today | 11 |
-
----
-
-## 6. [simplefoc/Arduino-FOC](https://github.com/simplefoc/Arduino-FOC) 🆕
-
-Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,204 |
-| Forks | 793 |
-| Stars today | 25 |
-
----
-
-## 7. [incoai/splash](https://github.com/incoai/splash)
+## 1. [incoai/splash](https://github.com/incoai/splash)
 
 A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,817 |
-| Forks | 375 |
-| Stars today | 94 |
+| Stars | 3,943 |
+| Forks | 392 |
+| Stars today | 109 |
 
 ---
 
-## 8. [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)
+## 2. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) 🆕
+
+A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 13,060 |
+| Forks | 1,158 |
+| Stars today | 44 |
+
+---
+
+## 3. [simdjson/simdjson](https://github.com/simdjson/simdjson) 🆕
+
+Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 24,881 |
+| Forks | 1,385 |
+| Stars today | 45 |
+
+---
+
+## 4. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
+
+DuckDB is a high-performance analytical database system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 43,991 |
+| Forks | 4,302 |
+| Stars today | 58 |
+
+---
+
+## 5. [google/googletest](https://github.com/google/googletest)
+
+GoogleTest - Google Testing and Mocking Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 39,867 |
+| Forks | 11,040 |
+| Stars today | 14 |
+
+---
+
+## 6. [ceph/ceph](https://github.com/ceph/ceph) 🆕
+
+Ceph is a distributed object, block, and file storage platform
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 17,317 |
+| Forks | 6,610 |
+| Stars today | 9 |
+
+---
+
+## 7. [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)
 
 Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,244 |
-| Forks | 1,621 |
-| Stars today | 14 |
+| Stars | 7,259 |
+| Forks | 1,627 |
+| Stars today | 13 |
 
 ---
 
-## 9. [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf)
+## 8. [man-group/ArcticDB](https://github.com/man-group/ArcticDB)
 
-Protocol Buffers - Google's data interchange format
+ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 72,226 |
-| Forks | 16,390 |
-| Stars today | 8 |
+| Stars | 2,920 |
+| Forks | 286 |
+| Stars today | 67 |
 
 ---
 
-## 10. [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia)
+## 9. [opencv/opencv](https://github.com/opencv/opencv) 🆕
 
-A sleek, customizable desktop shell crafted for Wayland.
+Open Source Computer Vision Library
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,607 |
-| Forks | 1,079 |
-| Stars today | 35 |
+| Stars | 91,986 |
+| Forks | 57,163 |
+| Stars today | 23 |
 
 ---
 
-## 11. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+## 10. [lballabio/QuantLib](https://github.com/lballabio/QuantLib) 🆕
 
-Mesh optimization library that makes meshes smaller and faster to render
+The QuantLib C++ library
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,428 |
-| Forks | 832 |
-| Stars today | 159 |
+| Stars | 7,893 |
+| Forks | 2,424 |
+| Stars today | 5 |
 
 ---
 
-## 12. [LingCore/WinShun](https://github.com/LingCore/WinShun) 🆕
-
-Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 1,759 |
-| Forks | 115 |
-| Stars today | 75 |
-
----
-
-## 13. [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler) 🆕
-
-OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,473 |
-| Forks | 639 |
-| Stars today | 36 |
-
----
-
-## 14. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+## 11. [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
 Local inference engine optimized for NVIDIA Blackwell
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,491 |
-| Forks | 1,022 |
-| Stars today | 532 |
+| Stars | 5,961 |
+| Forks | 1,085 |
+| Stars today | 557 |
 
 ---
 
-## 15. [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) 🆕
+## 12. [LingCore/WinShun](https://github.com/LingCore/WinShun)
 
-A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
+Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,242 |
-| Forks | 188 |
-| Stars today | 43 |
+| Stars | 1,839 |
+| Forks | 121 |
+| Stars today | 75 |
 
 ---
 
-## 16. [aseprite/aseprite](https://github.com/aseprite/aseprite) 🆕
+## 13. [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) 🆕
 
-Animated sprite editor & pixel art tool (Windows, macOS, Linux)
+Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 41,477 |
-| Forks | 9,683 |
-| Stars today | 27 |
+| Stars | 20,534 |
+| Forks | 1,540 |
+| Stars today | 16 |
 
 ---

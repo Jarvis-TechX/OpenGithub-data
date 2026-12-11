@@ -1,10 +1,10 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-10T14:22:22Z
-**Total Repositories:** 18
+**Snapshot Time:** 2026-12-11T14:58:02Z
+**Total Repositories:** 17
 **New Entries:** 1
-**Quality Score:** 97.78/100
+**Quality Score:** 100.00/100
 
 ---
 
@@ -15,9 +15,9 @@ Repository for skills to assist AI coding agents with .NET and C#
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,538 |
-| Forks | 528 |
-| Stars this month | 686 |
+| Stars | 6,548 |
+| Forks | 530 |
+| Stars this month | 663 |
 
 ---
 
@@ -28,9 +28,9 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,177 |
-| Forks | 636 |
-| Stars this month | 2,905 |
+| Stars | 14,207 |
+| Forks | 637 |
+| Stars this month | 2,826 |
 
 ---
 
@@ -42,138 +42,138 @@ rhythm is just a *click* away!
 |--------|-------|
 | Language | C# |
 | Stars | 19,669 |
-| Forks | 2,944 |
-| Stars this month | 331 |
+| Forks | 2,946 |
+| Stars this month | 326 |
 
 ---
 
 ## 4. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
 
-FluentCleaner is the transparent, community-powered CCleaner alternative for Windows.
+A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,162 |
-| Forks | 271 |
-| Stars this month | 1,246 |
+| Stars | 8,190 |
+| Forks | 272 |
+| Stars this month | 1,224 |
 
 ---
 
-## 5. [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game)
-
-Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change after play. No injection, no telemetry. GPL-3.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 2,939 |
-| Forks | 127 |
-| Stars this month | 1,957 |
-
----
-
-## 6. [ShareX/ShareX](https://github.com/ShareX/ShareX)
+## 5. [ShareX/ShareX](https://github.com/ShareX/ShareX)
 
 ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,041 |
+| Stars | 42,103 |
 | Forks | 4,158 |
-| Stars this month | 1,229 |
+| Stars this month | 1,264 |
 
 ---
 
-## 7. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
+## 6. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
 
 UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,647 |
-| Forks | 1,018 |
-| Stars this month | 774 |
+| Stars | 27,683 |
+| Forks | 1,017 |
+| Stars this month | 802 |
 
 ---
 
-## 8. [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player)
-
-Open a video. Subtitles follow. Windows player with live dual-language subtitles.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 1,786 |
-| Forks | 151 |
-| Stars this month | 888 |
-
----
-
-## 9. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
+## 7. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
 
 Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,863 |
-| Forks | 4,917 |
-| Stars this month | 152 |
+| Stars | 28,868 |
+| Forks | 4,916 |
+| Stars this month | 151 |
 
 ---
 
-## 10. [2dust/v2rayN](https://github.com/2dust/v2rayN)
+## 8. [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game)
 
-A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change after play. No injection, no telemetry. GPL-3.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 122,542 |
-| Forks | 16,493 |
-| Stars this month | 2,565 |
+| Stars | 2,954 |
+| Forks | 127 |
+| Stars this month | 1,922 |
 
 ---
 
-## 11. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
+## 9. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
 
 一款面向安卓开发的多功能玩机工具箱
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,384 |
-| Forks | 224 |
-| Stars this month | 1,535 |
+| Stars | 2,410 |
+| Forks | 225 |
+| Stars this month | 1,564 |
 
 ---
 
-## 12. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
+## 10. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
 
 Windows Llama App Companion
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 636 |
+| Stars | 642 |
 | Forks | 88 |
-| Stars this month | 243 |
+| Stars this month | 247 |
 
 ---
 
-## 13. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher)
+## 11. [2dust/v2rayN](https://github.com/2dust/v2rayN)
 
-A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,608 |
-| Forks | 4,133 |
-| Stars this month | 524 |
+| Stars | 122,614 |
+| Forks | 16,495 |
+| Stars this month | 2,570 |
+
+---
+
+## 12. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
+
+Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,605 |
+| Forks | 1,078 |
+| Stars this month | 260 |
+
+---
+
+## 13. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
+
+Telegram for Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 5,609 |
+| Forks | 735 |
+| Stars this month | 105 |
 
 ---
 
@@ -184,33 +184,35 @@ A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,165 |
-| Forks | 1,789 |
-| Stars this month | 797 |
+| Stars | 28,186 |
+| Forks | 1,790 |
+| Stars this month | 774 |
 
 ---
 
-## 15. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
+## 15. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher)
 
-Telegram for Windows
+A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,609 |
-| Forks | 734 |
-| Stars this month | 108 |
+| Stars | 39,627 |
+| Forks | 4,135 |
+| Stars this month | 518 |
 
 ---
 
-## 16. [Orbmu2k/nvidiaProfileInspector](https://github.com/Orbmu2k/nvidiaProfileInspector) 🆕
+## 16. [QuantConnect/Lean](https://github.com/QuantConnect/Lean) 🆕
+
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,794 |
-| Forks | 409 |
-| Stars this month | 266 |
+| Stars | 22,973 |
+| Forks | 5,522 |
+| Stars this month | 541 |
 
 ---
 
@@ -221,21 +223,8 @@ A Fable 2 & 3 Remake
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 710 |
+| Stars | 715 |
 | Forks | 36 |
-| Stars this month | 291 |
-
----
-
-## 18. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
-
-Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 9,596 |
-| Forks | 1,078 |
-| Stars this month | 254 |
+| Stars this month | 294 |
 
 ---

@@ -1,204 +1,241 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-10T14:21:09Z
-**Total Repositories:** 15
-**New Entries:** 10
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-11T14:57:05Z
+**Total Repositories:** 18
+**New Entries:** 12
+**Quality Score:** 97.78/100
 
 ---
 
 ## 1. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
-Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 21,272 |
-| Forks | 1,989 |
-| Stars today | 845 |
+| Stars | 22,718 |
+| Forks | 2,175 |
+| Stars today | 1,555 |
 
 ---
 
-## 2. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) 🆕
+## 2. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) 🆕
 
-Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,260 |
-| Forks | 425 |
-| Stars today | 4 |
+| Stars | 23,364 |
+| Forks | 2,459 |
+| Stars today | 175 |
 
 ---
 
-## 3. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) 🆕
-
-The agent that grows with you
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 269,951 |
-| Forks | 61,638 |
-| Stars today | 376 |
-
----
-
-## 4. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+## 3. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 
 Hindsight: Agent Memory That Learns
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 69,198 |
-| Forks | 8,332 |
-| Stars today | 2,236 |
+| Stars | 70,428 |
+| Forks | 8,621 |
+| Stars today | 1,288 |
 
 ---
 
-## 5. [jamiepine/voicebox](https://github.com/jamiepine/voicebox)
+## 4. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
 
-The open-source AI voice studio. Clone, dictate, create.
+Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 62,484 |
-| Forks | 7,948 |
-| Stars today | 276 |
+| Stars | 1,451 |
+| Forks | 512 |
+| Stars today | 213 |
 
 ---
 
-## 6. [google/artemis](https://github.com/google/artemis) 🆕
+## 5. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) 🆕
 
-ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.
+Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 18,875 |
-| Forks | 2,144 |
-| Stars today | 119 |
+| Stars | 9,965 |
+| Forks | 1,722 |
+| Stars today | 24 |
 
 ---
 
-## 7. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) 🆕
-
-100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 147,532 |
-| Forks | 21,791 |
-| Stars today | 131 |
-
----
-
-## 8. [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
-
-Academic Research Skills for Claude Code: research → write → review → revise → finalize
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 60,345 |
-| Forks | 4,579 |
-| Stars today | 171 |
-
----
-
-## 9. [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) 🆕
-
-Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,617 |
-| Forks | 372 |
-| Stars today | 77 |
-
----
-
-## 10. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 🆕
-
-Learn AI Engineering! Learn it. Build it. Ship it for others.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 82,902 |
-| Forks | 14,943 |
-| Stars today | 155 |
-
----
-
-## 11. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) 🆕
-
-Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 159,363 |
-| Forks | 15,359 |
-| Stars today | 464 |
-
----
-
-## 12. [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) 🆕
-
-The batteries-included agent harness.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 31,926 |
-| Forks | 4,533 |
-| Stars today | 39 |
-
----
-
-## 13. [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) 🆕
-
-Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,905 |
-| Forks | 386 |
-| Stars today | 20 |
-
----
-
-## 14. [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) 🆕
-
-A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 22,312 |
-| Forks | 3,664 |
-| Stars today | 80 |
-
----
-
-## 15. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,435 |
-| Forks | 1,928 |
-| Stars today | 910 |
+| Stars | 10,910 |
+| Forks | 2,001 |
+| Stars today | 844 |
+
+---
+
+## 7. [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) 🆕
+
+Free, open source crypto trading bot
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 57,835 |
+| Forks | 11,907 |
+| Stars today | 50 |
+
+---
+
+## 8. [jamiepine/voicebox](https://github.com/jamiepine/voicebox)
+
+The open-source AI voice studio. Clone, dictate, create.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 62,615 |
+| Forks | 7,967 |
+| Stars today | 200 |
+
+---
+
+## 9. [google-research/harness2](https://github.com/google-research/harness2) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 28,013 |
+| Forks | 2,793 |
+| Stars today | 232 |
+
+---
+
+## 10. [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)
+
+Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 3,664 |
+| Forks | 378 |
+| Stars today | 77 |
+
+---
+
+## 11. [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) 🆕
+
+A framework for efficient model inference with omni-modality models
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 8,293 |
+| Forks | 2,334 |
+| Stars today | 29 |
+
+---
+
+## 12. [usemoss/moss](https://github.com/usemoss/moss) 🆕
+
+Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 4,396 |
+| Forks | 1,650 |
+| Stars today | 516 |
+
+---
+
+## 13. [browser-use/video-use](https://github.com/browser-use/video-use) 🆕
+
+Edit videos with coding agents
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 32,228 |
+| Forks | 3,757 |
+| Stars today | 57 |
+
+---
+
+## 14. [psf/black](https://github.com/psf/black) 🆕
+
+The uncompromising Python code formatter
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 42,284 |
+| Forks | 3,140 |
+| Stars today | 7 |
+
+---
+
+## 15. [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) 🆕
+
+🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here:https://discord.gg/EMgGbDceNQand follow here for daily tips and tricks:https://x.com/Scrapling_dev
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 109,020 |
+| Forks | 11,484 |
+| Stars today | 175 |
+
+---
+
+## 16. [Kruk2/jasna](https://github.com/Kruk2/jasna) 🆕
+
+Video restoration tool
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 6,327 |
+| Forks | 565 |
+| Stars today | 79 |
+
+---
+
+## 17. [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) 🆕
+
+Build resilient agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 46,179 |
+| Forks | 8,023 |
+| Stars today | 81 |
+
+---
+
+## 18. [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) 🆕
+
+A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 81,445 |
+| Forks | 10,232 |
+| Stars today | 82 |
 
 ---

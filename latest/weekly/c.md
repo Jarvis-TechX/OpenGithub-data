@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-10T14:21:46Z
-**Total Repositories:** 9
-**New Entries:** 3
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-11T14:57:33Z
+**Total Repositories:** 12
+**New Entries:** 6
+**Quality Score:** 96.67/100
 
 ---
 
@@ -15,112 +15,149 @@ Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 633 |
+| Stars | 641 |
 | Forks | 101 |
-| Stars this week | 70 |
+| Stars this week | 86 |
 
 ---
 
-## 2. [openwrt/openwrt](https://github.com/openwrt/openwrt)
-
-This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 29,583 |
-| Forks | 13,645 |
-| Stars this week | 126 |
-
----
-
-## 3. [bol-van/zapret2](https://github.com/bol-van/zapret2) 🆕
+## 2. [bol-van/zapret2](https://github.com/bol-van/zapret2)
 
 anti-dpi software
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,735 |
-| Forks | 323 |
-| Stars this week | 207 |
+| Stars | 6,748 |
+| Forks | 325 |
+| Stars this week | 209 |
 
 ---
 
-## 4. [meta/zstd](https://github.com/meta/zstd)
+## 3. [micropython/micropython](https://github.com/micropython/micropython) 🆕
 
-Zstandard - Fast real-time compression algorithm
+MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,560 |
-| Forks | 2,751 |
-| Stars this week | 137 |
+| Stars | 22,344 |
+| Forks | 9,113 |
+| Stars this week | 99 |
 
 ---
 
-## 5. [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ)
+## 4. [openwrt/openwrt](https://github.com/openwrt/openwrt)
 
-ehviewer，用爱发电，快乐前行
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 30,203 |
-| Forks | 813 |
-| Stars this week | 325 |
+| Stars | 29,596 |
+| Forks | 13,656 |
+| Stars this week | 130 |
 
 ---
 
-## 6. [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)
+## 5. [curl/curl](https://github.com/curl/curl) 🆕
 
-🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
+A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 16,745 |
-| Forks | 2,869 |
-| Stars this week | 203 |
+| Stars | 43,878 |
+| Forks | 7,590 |
+| Stars this week | 106 |
 
 ---
 
-## 7. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+## 6. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
 Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 142,051 |
-| Forks | 8,797 |
-| Stars this week | 403 |
+| Stars | 142,098 |
+| Forks | 8,801 |
+| Stars this week | 405 |
 
 ---
 
-## 8. [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) 🆕
+## 7. [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)
+
+🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 16,767 |
+| Forks | 2,873 |
+| Stars this week | 226 |
+
+---
+
+## 8. [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd) 🆕
+
+Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,721 |
+| Forks | 423 |
+| Stars this week | 348 |
+
+---
+
+## 9. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) 🆕
+
+Open source SDK to build Muse gadgets
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 3,142 |
+| Forks | 756 |
+| Stars this week | 140 |
+
+---
+
+## 10. [jqlang/jq](https://github.com/jqlang/jq) 🆕
+
+Command-line JSON processor
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 36,729 |
+| Forks | 2,282 |
+| Stars this week | 181 |
+
+---
+
+## 11. [effekseer/Effekseer](https://github.com/effekseer/Effekseer) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,519 |
+| Forks | 402 |
+| Stars this week | 176 |
+
+---
+
+## 12. [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline)
 
 Streamline Integration Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,579 |
+| Stars | 1,592 |
 | Forks | 194 |
-| Stars this week | 94 |
-
----
-
-## 9. [valkey-io/valkey](https://github.com/valkey-io/valkey) 🆕
-
-A flexible distributed key-value database that is optimized for caching and other realtime workloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,095 |
-| Forks | 1,549 |
-| Stars this week | 136 |
+| Stars this week | 98 |
 
 ---

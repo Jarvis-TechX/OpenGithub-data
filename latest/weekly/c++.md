@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-10T14:21:48Z
-**Total Repositories:** 16
-**New Entries:** 5
+**Snapshot Time:** 2026-12-11T14:57:34Z
+**Total Repositories:** 15
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,491 |
-| Forks | 1,023 |
-| Stars this week | 2,308 |
+| Stars | 5,961 |
+| Forks | 1,085 |
+| Stars this week | 2,859 |
 
 ---
 
@@ -28,9 +28,9 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 59,508 |
-| Forks | 6,872 |
-| Stars this week | 8,593 |
+| Stars | 60,389 |
+| Forks | 6,968 |
+| Stars this week | 9,398 |
 
 ---
 
@@ -41,61 +41,61 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,302 |
-| Forks | 39,875 |
-| Stars this week | 1,541 |
+| Stars | 92,352 |
+| Forks | 39,883 |
+| Stars this week | 1,566 |
 
 ---
 
-## 4. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
-
-A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,257 |
-| Forks | 1,450 |
-| Stars this week | 2,241 |
-
----
-
-## 5. [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel)
-
-A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 2,242 |
-| Forks | 188 |
-| Stars this week | 243 |
-
----
-
-## 6. [incoai/splash](https://github.com/incoai/splash)
+## 4. [incoai/splash](https://github.com/incoai/splash)
 
 A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,817 |
-| Forks | 375 |
-| Stars this week | 607 |
+| Stars | 3,943 |
+| Forks | 392 |
+| Stars this week | 686 |
 
 ---
 
-## 7. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
+## 5. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
 
-Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,507 |
-| Forks | 154 |
-| Stars this week | 188 |
+| Stars | 13,431 |
+| Forks | 1,469 |
+| Stars this week | 1,968 |
+
+---
+
+## 6. [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel)
+
+A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 2,272 |
+| Forks | 192 |
+| Stars this week | 244 |
+
+---
+
+## 7. [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
+
+Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 36,457 |
+| Forks | 6,564 |
+| Stars this week | 433 |
 
 ---
 
@@ -106,112 +106,99 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 138,565 |
-| Forks | 26,960 |
-| Stars this week | 1,596 |
+| Stars | 138,772 |
+| Forks | 27,018 |
+| Stars this week | 1,714 |
 
 ---
 
-## 9. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+## 9. [dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly) 🆕
+
+A modern replacement for Redis and Memcached
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 32,090 |
+| Forks | 1,308 |
+| Stars this week | 93 |
+
+---
+
+## 10. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
 
 Mesh optimization library that makes meshes smaller and faster to render
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,428 |
-| Forks | 832 |
-| Stars this week | 366 |
+| Stars | 9,458 |
+| Forks | 833 |
+| Stars this week | 378 |
 
 ---
 
-## 10. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) 🆕
+## 11. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
+
+Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,537 |
+| Forks | 155 |
+| Stars this week | 190 |
+
+---
+
+## 12. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) 🆕
+
+A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 13,060 |
+| Forks | 1,158 |
+| Stars this week | 300 |
+
+---
+
+## 13. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
 
 A free and strong UCI chess engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,707 |
-| Forks | 3,240 |
+| Stars | 17,717 |
+| Forks | 3,246 |
+| Stars this week | 130 |
+
+---
+
+## 14. [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp) 🆕
+
+A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 15,169 |
+| Forks | 2,859 |
 | Stars this week | 125 |
 
 ---
 
-## 11. [throneproj/Throne](https://github.com/throneproj/Throne)
+## 15. [lemonade-sdk/lemonade](https://github.com/lemonade-sdk/lemonade) 🆕
 
-Cross-platform GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,816 |
-| Forks | 607 |
-| Stars this week | 355 |
-
----
-
-## 12. [cloudflare/workerd](https://github.com/cloudflare/workerd)
-
-The JavaScript / Wasm runtime that powers Cloudflare Workers
+Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord:https://discord.gg/5xXzkMu8Zk
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,741 |
-| Forks | 867 |
-| Stars this week | 396 |
-
----
-
-## 13. [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) 🆕
-
-Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 36,423 |
-| Forks | 6,556 |
-| Stars this week | 439 |
-
----
-
-## 14. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) 🆕
-
-A high performance, editable terrain system for Godot 4.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 5,164 |
-| Forks | 426 |
-| Stars this week | 160 |
-
----
-
-## 15. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
-
-DuckDB is a high-performance analytical database system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 43,938 |
-| Forks | 4,291 |
-| Stars this week | 315 |
-
----
-
-## 16. [f3d-app/f3d](https://github.com/f3d-app/f3d) 🆕
-
-Fast and minimalist 3D viewer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 5,173 |
-| Forks | 513 |
-| Stars this week | 49 |
+| Stars | 6,409 |
+| Forks | 604 |
+| Stars this week | 80 |
 
 ---

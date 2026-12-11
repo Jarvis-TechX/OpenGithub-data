@@ -1,62 +1,62 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-10T14:21:43Z
+**Snapshot Time:** 2026-12-11T14:57:31Z
 **Total Repositories:** 21
-**New Entries:** 5
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
-
-A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,571 |
-| Forks | 1,946 |
-| Stars this week | 1,004 |
-
----
-
-## 2. [fluxcd/flux2](https://github.com/fluxcd/flux2)
+## 1. [fluxcd/flux2](https://github.com/fluxcd/flux2)
 
 Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,781 |
-| Forks | 867 |
-| Stars this week | 228 |
+| Stars | 8,791 |
+| Forks | 868 |
+| Stars this week | 235 |
 
 ---
 
-## 3. [avelino/awesome-go](https://github.com/avelino/awesome-go)
+## 2. [rancher/rancher](https://github.com/rancher/rancher)
+
+Complete container management platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 26,436 |
+| Forks | 3,278 |
+| Stars this week | 350 |
+
+---
+
+## 3. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
+
+A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 29,644 |
+| Forks | 1,952 |
+| Stars this week | 984 |
+
+---
+
+## 4. [avelino/awesome-go](https://github.com/avelino/awesome-go)
 
 A curated list of awesome Go frameworks, libraries and software
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 198,779 |
-| Forks | 13,917 |
-| Stars this week | 1,584 |
-
----
-
-## 4. [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
-
-The cross-harness, self-improving memory layer for AI agents. Join our community:https://discord.com/invite/zdNChS2fBu
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 4,412 |
-| Forks | 398 |
-| Stars this week | 654 |
+| Stars | 198,955 |
+| Forks | 13,914 |
+| Stars this week | 1,617 |
 
 ---
 
@@ -67,61 +67,61 @@ Connect, secure, control, and observe services.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 38,575 |
-| Forks | 8,479 |
-| Stars this week | 33 |
+| Stars | 38,581 |
+| Forks | 8,478 |
+| Stars this week | 39 |
 
 ---
 
-## 6. [helm/helm](https://github.com/helm/helm)
+## 6. [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
+
+The cross-harness, self-improving memory layer for AI agents. Join our community:https://discord.com/invite/zdNChS2fBu
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 4,438 |
+| Forks | 402 |
+| Stars this week | 545 |
+
+---
+
+## 7. [helm/helm](https://github.com/helm/helm)
 
 The Kubernetes Package Manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,822 |
+| Stars | 30,830 |
 | Forks | 7,999 |
-| Stars this week | 289 |
+| Stars this week | 280 |
 
 ---
 
-## 7. [traefik/traefik](https://github.com/traefik/traefik)
+## 8. [ollama/ollama](https://github.com/ollama/ollama)
 
-The Cloud Native Application Proxy
+Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 66,078 |
-| Forks | 6,347 |
-| Stars this week | 230 |
+| Stars | 189,938 |
+| Forks | 19,535 |
+| Stars this week | 1,019 |
 
 ---
 
-## 8. [FiloSottile/age](https://github.com/FiloSottile/age)
+## 9. [grafana/loki](https://github.com/grafana/loki)
 
-A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
+Like Prometheus, but for logs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 24,897 |
-| Forks | 710 |
-| Stars this week | 283 |
-
----
-
-## 9. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
-
-Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,489 |
-| Forks | 670 |
-| Stars this week | 114 |
+| Stars | 29,642 |
+| Forks | 4,270 |
+| Stars this week | 332 |
 
 ---
 
@@ -132,151 +132,151 @@ Harbor is a CNCF graduated open-source container registry to manage container im
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,149 |
-| Forks | 5,511 |
-| Stars this week | 331 |
+| Stars | 30,156 |
+| Forks | 5,513 |
+| Stars this week | 328 |
 
 ---
 
-## 11. [ollama/ollama](https://github.com/ollama/ollama)
-
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 189,831 |
-| Forks | 19,507 |
-| Stars this week | 1,040 |
-
----
-
-## 12. [d2lang/d2](https://github.com/d2lang/d2) 🆕
+## 11. [d2lang/d2](https://github.com/d2lang/d2)
 
 D2 is a modern diagram scripting language that turns text to diagrams.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,091 |
+| Stars | 26,104 |
 | Forks | 806 |
-| Stars this week | 91 |
+| Stars this week | 89 |
 
 ---
 
-## 13. [k3s-io/k3s](https://github.com/k3s-io/k3s)
+## 12. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) 🆕
 
-Lightweight Kubernetes
+Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 34,745 |
-| Forks | 2,806 |
-| Stars this week | 141 |
+| Stars | 10,034 |
+| Forks | 1,483 |
+| Stars this week | 282 |
 
 ---
 
-## 14. [rancher/rancher](https://github.com/rancher/rancher)
-
-Complete container management platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,431 |
-| Forks | 3,281 |
-| Stars this week | 246 |
-
----
-
-## 15. [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) 🆕
-
-MCP Toolbox for Databases is an open source MCP server for databases.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 17,192 |
-| Forks | 1,849 |
-| Stars this week | 160 |
-
----
-
-## 16. [derailed/k9s](https://github.com/derailed/k9s)
+## 13. [derailed/k9s](https://github.com/derailed/k9s)
 
 🐶 Kubernetes CLI To Manage Your Clusters In Style!
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 35,286 |
-| Forks | 2,407 |
-| Stars this week | 137 |
+| Stars | 35,297 |
+| Forks | 2,409 |
+| Stars this week | 134 |
 
 ---
 
-## 17. [microsoft/TypeScript](https://github.com/microsoft/TypeScript)
+## 14. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
 
-TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
+Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 112,046 |
-| Forks | 14,524 |
+| Stars | 3,507 |
+| Forks | 679 |
 | Stars this week | 122 |
 
 ---
 
-## 18. [syncthing/syncthing](https://github.com/syncthing/syncthing) 🆕
+## 15. [syncthing/syncthing](https://github.com/syncthing/syncthing)
 
 Open Source Continuous File Synchronization
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 91,604 |
-| Forks | 5,664 |
-| Stars this week | 464 |
+| Stars | 91,647 |
+| Forks | 5,666 |
+| Stars this week | 465 |
 
 ---
 
-## 19. [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) 🆕
+## 16. [charmbracelet/vhs](https://github.com/charmbracelet/vhs) 🆕
 
-Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.
+Your CLI home video recorder 📼
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,442 |
-| Forks | 578 |
-| Stars this week | 71 |
+| Stars | 21,651 |
+| Forks | 514 |
+| Stars this week | 131 |
 
 ---
 
-## 20. [meshery/meshery](https://github.com/meshery/meshery) 🆕
+## 17. [k3s-io/k3s](https://github.com/k3s-io/k3s)
 
-Meshery, the cloud native manager
+Lightweight Kubernetes
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,466 |
-| Forks | 4,422 |
-| Stars this week | 75 |
+| Stars | 34,751 |
+| Forks | 2,806 |
+| Stars this week | 144 |
 
 ---
 
-## 21. [grafana/loki](https://github.com/grafana/loki)
+## 18. [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox)
 
-Like Prometheus, but for logs.
+MCP Toolbox for Databases is an open source MCP server for databases.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,636 |
-| Forks | 4,268 |
-| Stars this week | 334 |
+| Stars | 17,200 |
+| Forks | 1,851 |
+| Stars this week | 157 |
+
+---
+
+## 19. [FiloSottile/age](https://github.com/FiloSottile/age)
+
+A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 24,923 |
+| Forks | 712 |
+| Stars this week | 265 |
+
+---
+
+## 20. [microsoft/TypeScript](https://github.com/microsoft/TypeScript)
+
+TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 112,059 |
+| Forks | 14,528 |
+| Stars this week | 116 |
+
+---
+
+## 21. [hashicorp/terraform](https://github.com/hashicorp/terraform) 🆕
+
+Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 50,551 |
+| Forks | 10,615 |
+| Stars this week | 113 |
 
 ---

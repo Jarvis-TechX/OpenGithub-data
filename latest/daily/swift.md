@@ -1,152 +1,126 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-10T14:21:30Z
-**Total Repositories:** 11
+**Snapshot Time:** 2026-12-11T14:57:20Z
+**Total Repositories:** 9
 **New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) 🆕
+## 1. [xtool-org/xtool](https://github.com/xtool-org/xtool) 🆕
 
-Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 29,142 |
-| Forks | 2,739 |
-| Stars today | 23 |
-
----
-
-## 2. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) 🆕
-
-Telegram-iOS
+Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,619 |
-| Forks | 3,520 |
-| Stars today | 7 |
+| Stars | 17,250 |
+| Forks | 1,149 |
+| Stars today | 531 |
 
 ---
 
-## 3. [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk)
+## 2. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) 🆕
 
-Firebase SDK for Apple App Development
+An an app that installs Sidestore on iOS 27, fully on-device
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 7,015 |
-| Forks | 1,838 |
-| Stars today | 1 |
+| Stars | 2,761 |
+| Forks | 227 |
+| Stars today | 32 |
 
 ---
 
-## 4. [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) 🆕
+## 3. [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) 🆕
 
-Free and open-source macOS menu bar toolkit.
+AeroSpace is an i3-like tiling window manager for macOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 38,376 |
-| Forks | 2,095 |
-| Stars today | 142 |
+| Stars | 24,104 |
+| Forks | 865 |
+| Stars today | 18 |
 
 ---
 
-## 5. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
-
-Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 6,814 |
-| Forks | 530 |
-| Stars today | 55 |
-
----
-
-## 6. [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) 🆕
-
-Firefox for iOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 13,084 |
-| Forks | 3,322 |
-| Stars today | 2 |
-
----
-
-## 7. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) 🆕
-
-Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 3,391 |
-| Forks | 553 |
-| Stars today | 9 |
-
----
-
-## 8. [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk)
-
-The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 7,331 |
-| Forks | 1,044 |
-| Stars today | 13 |
-
----
-
-## 9. [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune)
-
-FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 10,426 |
-| Forks | 447 |
-| Stars today | 16 |
-
----
-
-## 10. [Homebrew/BrewUI](https://github.com/Homebrew/BrewUI) 🆕
+## 4. [Homebrew/BrewUI](https://github.com/Homebrew/BrewUI)
 
 📺 Homebrew's official macOS GUI
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,954 |
-| Forks | 95 |
-| Stars today | 21 |
+| Stars | 2,967 |
+| Forks | 96 |
+| Stars today | 24 |
 
 ---
 
-## 11. [alejandrobujan/tendedero](https://github.com/alejandrobujan/tendedero) 🆕
+## 5. [Mak5er/AirCard](https://github.com/Mak5er/AirCard) 🆕
 
-Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.
+Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,561 |
-| Forks | 312 |
-| Stars today | 12 |
+| Stars | 7,321 |
+| Forks | 533 |
+| Stars today | 5 |
+
+---
+
+## 6. [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) 🆕
+
+Native iPhone app for your Hermes agent
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 2,175 |
+| Forks | 295 |
+| Stars today | 18 |
+
+---
+
+## 7. [coteditor/CotEditor](https://github.com/coteditor/CotEditor) 🆕
+
+Lightweight Plain Text Editor for macOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,775 |
+| Forks | 555 |
+| Stars today | 18 |
+
+---
+
+## 8. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
+
+Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 3,397 |
+| Forks | 557 |
+| Stars today | 11 |
+
+---
+
+## 9. [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) 🆕
+
+Dynamic Island for macOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 5,465 |
+| Forks | 422 |
+| Stars today | 10 |
 
 ---

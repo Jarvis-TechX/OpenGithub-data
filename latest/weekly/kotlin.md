@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-10T14:21:51Z
-**Total Repositories:** 15
-**New Entries:** 3
+**Snapshot Time:** 2026-12-11T14:57:37Z
+**Total Repositories:** 12
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with ha
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,413 |
-| Forks | 197 |
-| Stars this week | 1,459 |
+| Stars | 2,702 |
+| Forks | 227 |
+| Stars this week | 1,694 |
 
 ---
 
@@ -28,9 +28,9 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,818 |
-| Forks | 225 |
-| Stars this week | 2,031 |
+| Stars | 6,259 |
+| Forks | 234 |
+| Stars this week | 2,328 |
 
 ---
 
@@ -41,9 +41,9 @@ Agentic Android launcher: build your own apps and widgets with AI agents, Omarch
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,303 |
-| Forks | 222 |
-| Stars this week | 363 |
+| Stars | 1,345 |
+| Forks | 232 |
+| Stars this week | 421 |
 
 ---
 
@@ -54,22 +54,22 @@ A feature-rich Shizuku fork with improved setup, reliability, UI, and additional
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,521 |
-| Forks | 124 |
-| Stars this week | 730 |
+| Stars | 3,565 |
+| Forks | 128 |
+| Stars this week | 759 |
 
 ---
 
-## 5. [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)
+## 5. [justshivv/Opentune](https://github.com/justshivv/Opentune)
 
-A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
+A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 25,681 |
-| Forks | 2,899 |
-| Stars this week | 131 |
+| Stars | 1,056 |
+| Forks | 99 |
+| Stars this week | 328 |
 
 ---
 
@@ -80,22 +80,22 @@ A free, open-source YouTube Music client for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,156 |
-| Forks | 330 |
-| Stars this week | 218 |
+| Stars | 3,167 |
+| Forks | 334 |
+| Stars this week | 203 |
 
 ---
 
-## 7. [justshivv/Opentune](https://github.com/justshivv/Opentune) 🆕
+## 7. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
 
-A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
+Android app for streaming and downloading media.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,044 |
-| Forks | 97 |
-| Stars this week | 400 |
+| Stars | 11,593 |
+| Forks | 1,288 |
+| Stars this week | 102 |
 
 ---
 
@@ -106,99 +106,60 @@ A free, open-source Android music app with no ads, synced lyrics, background pla
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,766 |
-| Forks | 89 |
-| Stars this week | 540 |
+| Stars | 1,779 |
+| Forks | 90 |
+| Stars this week | 296 |
 
 ---
 
-## 9. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
+## 9. [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)
 
-Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
+A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 716 |
-| Forks | 89 |
-| Stars this week | 85 |
+| Stars | 25,700 |
+| Forks | 2,904 |
+| Stars this week | 137 |
 
 ---
 
-## 10. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
-
-Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,639 |
-| Forks | 135 |
-| Stars this week | 731 |
-
----
-
-## 11. [ktorio/ktor](https://github.com/ktorio/ktor) 🆕
-
-Framework for quickly creating connected applications in Kotlin with minimal effort
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 14,595 |
-| Forks | 1,340 |
-| Stars this week | 21 |
-
----
-
-## 12. [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge)
-
-微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,793 |
-| Forks | 622 |
-| Stars this week | 214 |
-
----
-
-## 13. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
+## 10. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
 
 Android GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,311 |
-| Forks | 100 |
-| Stars this week | 152 |
+| Stars | 1,328 |
+| Forks | 103 |
+| Stars this week | 147 |
 
 ---
 
-## 14. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder)
+## 11. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) 🆕
+
+Full-featured audio/video downloader for Android using yt-dlp
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,541 |
+| Forks | 567 |
+| Stars this week | 131 |
+
+---
+
+## 12. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder)
 
 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 29,433 |
-| Forks | 3,587 |
-| Stars this week | 231 |
-
----
-
-## 15. [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) 🆕
-
-Painless E2E Automation for Mobile and Web
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 16,680 |
-| Forks | 1,051 |
-| Stars this week | 94 |
+| Stars | 29,487 |
+| Forks | 3,590 |
+| Stars this week | 238 |
 
 ---

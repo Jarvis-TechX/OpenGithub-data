@@ -1,308 +1,293 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-10T14:21:19Z
-**Total Repositories:** 23
-**New Entries:** 14
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-11T14:57:12Z
+**Total Repositories:** 22
+**New Entries:** 19
+**Quality Score:** 98.18/100
 
 ---
 
-## 1. [grafana/loki](https://github.com/grafana/loki)
-
-Like Prometheus, but for logs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,636 |
-| Forks | 4,268 |
-| Stars today | 182 |
-
----
-
-## 2. [weave-os/router](https://github.com/weave-os/router) 🆕
+## 1. [weave-os/router](https://github.com/weave-os/router)
 
 Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,815 |
-| Forks | 256 |
-| Stars today | 60 |
-
----
-
-## 3. [bex-co/bex](https://github.com/bex-co/bex) 🆕
-
-The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,932 |
-| Forks | 178 |
-| Stars today | 90 |
-
----
-
-## 4. [google/ax](https://github.com/google/ax) 🆕
-
-Agent Executor (AX) is Google's open agentic orchestration runtime
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 15,203 |
-| Forks | 846 |
-| Stars today | 58 |
-
----
-
-## 5. [goharbor/harbor](https://github.com/goharbor/harbor)
-
-Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 30,149 |
-| Forks | 5,511 |
-| Stars today | 200 |
-
----
-
-## 6. [rancher/rancher](https://github.com/rancher/rancher)
-
-Complete container management platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,431 |
-| Forks | 3,281 |
-| Stars today | 143 |
-
----
-
-## 7. [grafana/alloy](https://github.com/grafana/alloy) 🆕
-
-OpenTelemetry Collector distribution with programmable pipelines
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,744 |
-| Forks | 802 |
-| Stars today | 5 |
-
----
-
-## 8. [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) 🆕
-
-Find, verify, and analyze leaked credentials
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,985 |
-| Forks | 2,856 |
-| Stars today | 32 |
-
----
-
-## 9. [egoist/mygo](https://github.com/egoist/mygo)
-
-Develop desktop apps with native UI or web frontend in Go
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,101 |
-| Forks | 558 |
-| Stars today | 125 |
-
----
-
-## 10. [golangci/golangci-lint](https://github.com/golangci/golangci-lint) 🆕
-
-Fast linters runner for Go
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 19,589 |
-| Forks | 1,650 |
-| Stars today | 4 |
-
----
-
-## 11. [prometheus/prometheus](https://github.com/prometheus/prometheus)
-
-The Prometheus monitoring system and time series database.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 68,501 |
-| Forks | 11,154 |
-| Stars today | 153 |
-
----
-
-## 12. [superplanehq/superplane](https://github.com/superplanehq/superplane) 🆕
-
-Open source workflow engine for building and running your software factory.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 10,377 |
-| Forks | 743 |
-| Stars today | 35 |
-
----
-
-## 13. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects)
-
-Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 10,018 |
-| Forks | 1,480 |
+| Stars | 5,894 |
+| Forks | 300 |
 | Stars today | 65 |
 
 ---
 
-## 14. [multica-ai/multica](https://github.com/multica-ai/multica) 🆕
+## 2. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) 🆕
+
+Information gathering framework for phone numbers
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 18,833 |
+| Forks | 6,493 |
+| Stars today | 15 |
+
+---
+
+## 3. [yetone/magpie](https://github.com/yetone/magpie) 🆕
+
+Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 47,866 |
+| Forks | 4,479 |
+| Stars today | 370 |
+
+---
+
+## 4. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) 🆕
+
+Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 2,477 |
+| Forks | 339 |
+| Stars today | 93 |
+
+---
+
+## 5. [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) 🆕
+
+Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,521 |
+| Forks | 844 |
+| Stars today | 17 |
+
+---
+
+## 6. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) 🆕
+
+Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,700 |
+| Forks | 2,152 |
+| Stars today | 117 |
+
+---
+
+## 7. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
+
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 37,642 |
+| Forks | 13,610 |
+| Stars today | 1,370 |
+
+---
+
+## 8. [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) 🆕
+
+Find leaked secrets everywhere.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,301 |
+| Forks | 231 |
+| Stars today | 17 |
+
+---
+
+## 9. [temporalio/temporal](https://github.com/temporalio/temporal) 🆕
+
+Temporal service
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 25,018 |
+| Forks | 2,211 |
+| Stars today | 21 |
+
+---
+
+## 10. [multica-ai/multica](https://github.com/multica-ai/multica)
 
 The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 60,003 |
-| Forks | 7,878 |
-| Stars today | 188 |
+| Stars | 60,146 |
+| Forks | 7,901 |
+| Stars today | 190 |
 
 ---
 
-## 15. [fluxcd/flux2](https://github.com/fluxcd/flux2)
+## 11. [GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure) 🆕
 
-Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,781 |
-| Forks | 867 |
-| Stars today | 150 |
+| Stars | 795 |
+| Forks | 116 |
+| Stars today | 5 |
 
 ---
 
-## 16. [netbirdio/netbird](https://github.com/netbirdio/netbird)
-
-NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
+## 12. [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 31,681 |
-| Forks | 1,917 |
-| Stars today | 38 |
+| Stars | 2,180 |
+| Forks | 323 |
+| Stars today | 2 |
 
 ---
 
-## 17. [istio/istio](https://github.com/istio/istio) 🆕
+## 13. [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) 🆕
 
-Connect, secure, control, and observe services.
+Easily sideload the IPA to AppleTV
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 38,575 |
-| Forks | 8,479 |
-| Stars today | 9 |
+| Stars | 1,893 |
+| Forks | 116 |
+| Stars today | 19 |
 
 ---
 
-## 18. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) 🆕
+## 14. [gastownhall/beads](https://github.com/gastownhall/beads) 🆕
 
-Production-Grade Container Scheduling and Management
+Beads - A memory upgrade for your coding agent
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 128,938 |
-| Forks | 45,083 |
-| Stars today | 24 |
+| Stars | 29,572 |
+| Forks | 1,995 |
+| Stars today | 29 |
 
 ---
 
-## 19. [zitadel/zitadel](https://github.com/zitadel/zitadel) 🆕
+## 15. [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) 🆕
 
-ZITADEL - Identity infrastructure, simplified for you.
+A community driven registry service for Model Context Protocol (MCP) servers.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 15,762 |
-| Forks | 1,486 |
-| Stars today | 11 |
-
----
-
-## 20. [helm/helm](https://github.com/helm/helm)
-
-The Kubernetes Package Manager
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 30,822 |
-| Forks | 7,999 |
-| Stars today | 151 |
-
----
-
-## 21. [etcd-io/etcd](https://github.com/etcd-io/etcd) 🆕
-
-Distributed reliable key-value store for the most critical data of a distributed system
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 52,707 |
-| Forks | 10,662 |
-| Stars today | 9 |
-
----
-
-## 22. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) 🆕
-
-🪓 An orchestration engine for background tasks, AI agents, and durable workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,415 |
-| Forks | 556 |
+| Stars | 7,557 |
+| Forks | 1,076 |
 | Stars today | 6 |
 
 ---
 
-## 23. [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) 🆕
+## 16. [google/ax](https://github.com/google/ax)
 
-MCP server for Grafana
+Agent Executor (AX) is Google's open agentic orchestration runtime
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,750 |
-| Forks | 522 |
-| Stars today | 4 |
+| Stars | 15,243 |
+| Forks | 851 |
+| Stars today | 50 |
+
+---
+
+## 17. [siderolabs/talos](https://github.com/siderolabs/talos) 🆕
+
+Talos Linux is a modern Linux distribution built for Kubernetes.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 11,673 |
+| Forks | 976 |
+| Stars today | 9 |
+
+---
+
+## 18. [juicedata/juicefs](https://github.com/juicedata/juicefs) 🆕
+
+JuiceFS is a distributed POSIX file system built on top of Redis and S3.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 14,826 |
+| Forks | 1,395 |
+| Stars today | 8 |
+
+---
+
+## 19. [safing/portmaster](https://github.com/safing/portmaster) 🆕
+
+🏔 Love Freedom - ❌ Block Mass Surveillance
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 14,289 |
+| Forks | 635 |
+| Stars today | 26 |
+
+---
+
+## 20. [opentofu/opentofu](https://github.com/opentofu/opentofu) 🆕
+
+OpenTofu lets you declaratively manage your cloud infrastructure.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 31,165 |
+| Forks | 1,469 |
+| Stars today | 17 |
+
+---
+
+## 21. [Solr159/JavBoss](https://github.com/Solr159/JavBoss) 🆕
+
+开箱即用的本地 JAV/视频 刮削、管理、播放软件，支持命令行一键安装和 Docker 部署。只需简单添加目录，即可打造你的私人 JAV/视频 媒体库，带给你顶级的浏览体验，懒人必备。| Your local JAV/video manager.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 1,131 |
+| Forks | 105 |
+| Stars today | 17 |
+
+---
+
+## 22. [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) 🆕
+
+Contrib repository for the OpenTelemetry Collector
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,092 |
+| Forks | 4,219 |
+| Stars today | 3 |
 
 ---

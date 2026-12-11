@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-10T14:22:02Z
-**Total Repositories:** 20
-**New Entries:** 0
+**Snapshot Time:** 2026-12-11T14:57:48Z
+**Total Repositories:** 21
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,682 |
-| Forks | 1,821 |
-| Stars this month | 8,912 |
+| Stars | 17,815 |
+| Forks | 1,829 |
+| Stars this month | 9,074 |
 
 ---
 
@@ -28,9 +28,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,120 |
-| Forks | 1,395 |
-| Stars this month | 7,184 |
+| Stars | 17,193 |
+| Forks | 1,402 |
+| Stars this month | 7,241 |
 
 ---
 
@@ -41,229 +41,242 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 95,435 |
-| Forks | 16,274 |
-| Stars this month | 41,588 |
+| Stars | 96,640 |
+| Forks | 16,448 |
+| Stars this month | 41,066 |
 
 ---
 
-## 4. [cursor/plugins](https://github.com/cursor/plugins)
+## 4. [arjun988/blender-skills](https://github.com/arjun988/blender-skills) 🆕
+
+94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 6,799 |
+| Forks | 613 |
+| Stars this month | 4,221 |
+
+---
+
+## 5. [cursor/plugins](https://github.com/cursor/plugins)
 
 Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,968 |
-| Forks | 2,710 |
-| Stars this month | 7,027 |
+| Stars | 23,268 |
+| Forks | 2,743 |
+| Stars this month | 7,199 |
 
 ---
 
-## 5. [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
+## 6. [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
 
 A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,947 |
-| Forks | 1,554 |
-| Stars this month | 9,066 |
+| Stars | 16,195 |
+| Forks | 1,586 |
+| Stars this month | 9,251 |
 
 ---
 
-## 6. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+## 7. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 218,868 |
-| Forks | 11,542 |
-| Stars this month | 19,426 |
+| Stars | 219,319 |
+| Forks | 11,558 |
+| Stars this month | 19,371 |
 
 ---
 
-## 7. [stablyai/orca](https://github.com/stablyai/orca)
+## 8. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 171,818 |
-| Forks | 11,029 |
-| Stars this month | 49,844 |
+| Stars | 175,115 |
+| Forks | 11,272 |
+| Stars this month | 51,812 |
 
 ---
 
-## 8. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
-
-Open-source Grok Bot alternative with a virtual machine that bots can use
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 31,694 |
-| Forks | 4,532 |
-| Stars this month | 12,384 |
-
----
-
-## 9. [meta/astryx](https://github.com/meta/astryx)
-
-An open source design system that's fully customizable and agent ready
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 35,868 |
-| Forks | 2,799 |
-| Stars this month | 17,557 |
-
----
-
-## 10. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+## 9. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 
 AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,813 |
-| Forks | 2,021 |
-| Stars this month | 5,790 |
+| Stars | 22,840 |
+| Forks | 2,025 |
+| Stars this month | 5,808 |
 
 ---
 
-## 11. [thesysdev/openui](https://github.com/thesysdev/openui)
+## 10. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+
+Open-source Grok Bot alternative with a virtual machine that bots can use
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 31,858 |
+| Forks | 4,560 |
+| Stars this month | 11,559 |
+
+---
+
+## 11. [meta/astryx](https://github.com/meta/astryx)
+
+An open source design system that's fully customizable and agent ready
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 35,970 |
+| Forks | 2,814 |
+| Stars this month | 14,231 |
+
+---
+
+## 12. [thesysdev/openui](https://github.com/thesysdev/openui)
 
 The Open Standard for Generative UI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 22,335 |
-| Forks | 1,743 |
-| Stars this month | 7,092 |
+| Stars | 22,671 |
+| Forks | 1,761 |
+| Stars this month | 7,404 |
 
 ---
 
-## 12. [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
+## 13. [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
 
 Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 19,645 |
+| Stars | 19,680 |
 | Forks | 1,571 |
-| Stars this month | 2,625 |
+| Stars this month | 2,655 |
 
 ---
 
-## 13. [microsoft/playwright](https://github.com/microsoft/playwright)
+## 14. [microsoft/playwright](https://github.com/microsoft/playwright)
 
 Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 102,251 |
-| Forks | 7,134 |
-| Stars this month | 2,707 |
+| Stars | 102,330 |
+| Forks | 7,148 |
+| Stars this month | 2,715 |
 
 ---
 
-## 14. [vercel-labs/skills](https://github.com/vercel-labs/skills)
+## 15. [vercel-labs/skills](https://github.com/vercel-labs/skills)
 
 The open agent skills tool - npx skills
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 43,080 |
-| Forks | 3,837 |
-| Stars this month | 4,373 |
+| Stars | 43,219 |
+| Forks | 3,856 |
+| Stars this month | 4,394 |
 
 ---
 
-## 15. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)
+## 16. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)
 
 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 64,172 |
-| Forks | 9,517 |
-| Stars this month | 14,700 |
+| Stars | 64,478 |
+| Forks | 9,610 |
+| Stars this month | 14,547 |
 
 ---
 
-## 16. [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
-
-An open-source AI coding agent that lives in your terminal.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 31,267 |
-| Forks | 3,623 |
-| Stars this month | 2,247 |
-
----
-
-## 17. [lobehub/lobehub](https://github.com/lobehub/lobehub)
-
-🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 86,580 |
-| Forks | 16,425 |
-| Stars this month | 2,216 |
-
----
-
-## 18. [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
+## 17. [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
 
 AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,256 |
-| Forks | 2,358 |
-| Stars this month | 8,075 |
+| Stars | 26,476 |
+| Forks | 2,377 |
+| Stars this month | 7,991 |
 
 ---
 
-## 19. [elie222/rakazo](https://github.com/elie222/rakazo)
+## 18. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) 🆕
+
+Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 46,826 |
+| Forks | 7,167 |
+| Stars this month | 3,680 |
+
+---
+
+## 19. [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
+
+An open-source AI coding agent that lives in your terminal.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 31,304 |
+| Forks | 3,624 |
+| Stars this month | 2,243 |
+
+---
+
+## 20. [elie222/rakazo](https://github.com/elie222/rakazo)
 
 Open-source Grok Bot alternative. Choose your own model and sandbox.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 11,568 |
-| Forks | 2,061 |
-| Stars this month | 3,922 |
+| Stars | 11,650 |
+| Forks | 2,111 |
+| Stars this month | 3,862 |
 
 ---
 
-## 20. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+## 21. [lobehub/lobehub](https://github.com/lobehub/lobehub)
 
-The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
+🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,033 |
-| Forks | 1,910 |
-| Stars this month | 4,530 |
+| Stars | 86,603 |
+| Forks | 16,422 |
+| Stars this month | 2,000 |
 
 ---
