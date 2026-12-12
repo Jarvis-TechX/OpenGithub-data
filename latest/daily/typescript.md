@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-11T14:57:08Z
+**Snapshot Time:** 2026-12-12T14:43:36Z
 **Total Repositories:** 17
-**New Entries:** 8
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
@@ -15,35 +15,35 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 92,724 |
-| Forks | 14,545 |
-| Stars today | 673 |
+| Stars | 93,279 |
+| Forks | 14,653 |
+| Stars today | 608 |
 
 ---
 
-## 2. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
+## 2. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) 🆕
 
-MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,239 |
-| Forks | 464 |
-| Stars today | 413 |
+| Stars | 15,364 |
+| Forks | 1,985 |
+| Stars today | 223 |
 
 ---
 
-## 3. [garrytan/gstack](https://github.com/garrytan/gstack) 🆕
+## 3. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) 🆕
 
-Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 143,540 |
-| Forks | 21,332 |
-| Stars today | 290 |
+| Stars | 9,294 |
+| Forks | 968 |
+| Stars today | 1,638 |
 
 ---
 
@@ -54,177 +54,177 @@ Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,395 |
-| Forks | 1,948 |
-| Stars today | 280 |
+| Stars | 14,572 |
+| Forks | 1,957 |
+| Stars today | 187 |
 
 ---
 
-## 5. [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)
+## 5. [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) 🆕
 
-Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
+Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 19,789 |
-| Forks | 1,496 |
-| Stars today | 163 |
+| Stars | 985 |
+| Forks | 49 |
+| Stars today | 262 |
 
 ---
 
-## 6. [anthropics/claude-code](https://github.com/anthropics/claude-code)
+## 6. [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) 🆕
+
+🐧 Self-Evolving Harness OS for RSI
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,811 |
+| Forks | 388 |
+| Stars today | 210 |
+
+---
+
+## 7. [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) 🆕
+
+Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 26,432 |
+| Forks | 2,044 |
+| Stars today | 15 |
+
+---
+
+## 8. [anthropics/claude-code](https://github.com/anthropics/claude-code)
 
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 158,978 |
-| Forks | 25,291 |
-| Stars today | 201 |
+| Stars | 159,047 |
+| Forks | 25,132 |
+| Stars today | 108 |
 
 ---
 
-## 7. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) 🆕
+## 9. [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti) 🆕
 
-Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+Open Cyber Threat Intelligence Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,369 |
-| Forks | 7,883 |
-| Stars today | 144 |
+| Stars | 10,564 |
+| Forks | 1,599 |
+| Stars today | 17 |
 
 ---
 
-## 8. [arduino/arduino-ide](https://github.com/arduino/arduino-ide) 🆕
+## 10. [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) 🆕
 
-Arduino IDE 2.x
+Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,506 |
-| Forks | 679 |
-| Stars today | 20 |
+| Stars | 19,017 |
+| Forks | 1,646 |
+| Stars today | 22 |
 
 ---
 
-## 9. [vercel-labs/json-render](https://github.com/vercel-labs/json-render) 🆕
+## 11. [openclaw/openclaw](https://github.com/openclaw/openclaw) 🆕
 
-The Generative UI framework
+The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 20,088 |
-| Forks | 1,079 |
-| Stars today | 54 |
+| Stars | 396,040 |
+| Forks | 83,162 |
+| Stars today | 111 |
 
 ---
 
-## 10. [AienTech/dossier](https://github.com/AienTech/dossier) 🆕
+## 12. [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) 🆕
 
-A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
+书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,866 |
-| Forks | 1,189 |
-| Stars today | 62 |
+| Stars | 3,258 |
+| Forks | 402 |
+| Stars today | 13 |
 
 ---
 
-## 11. [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) 🆕
+## 13. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
 
-⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 40,982 |
-| Forks | 4,836 |
-| Stars today | 88 |
+| Stars | 3,459 |
+| Forks | 544 |
+| Stars today | 263 |
 
 ---
 
-## 12. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+## 14. [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) 🆕
 
-Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
+AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 46,826 |
-| Forks | 7,167 |
-| Stars today | 207 |
+| Stars | 6,526 |
+| Forks | 1,187 |
+| Stars today | 17 |
 
 ---
 
-## 13. [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) 🆕
+## 15. [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) 🆕
 
-Performant financial charts built with HTML5 canvas
+Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,255 |
-| Forks | 2,794 |
-| Stars today | 30 |
+| Stars | 2,447 |
+| Forks | 387 |
+| Stars today | 41 |
 
 ---
 
-## 14. [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) 🆕
+## 16. [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) 🆕
 
-Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
+Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,540 |
-| Forks | 1,031 |
-| Stars today | 124 |
+| Stars | 4,053 |
+| Forks | 418 |
+| Stars today | 36 |
 
 ---
 
-## 15. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+## 17. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
 
 The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,905 |
-| Forks | 1,111 |
-| Stars today | 1,036 |
-
----
-
-## 16. [stablyai/orca](https://github.com/stablyai/orca)
-
-Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 175,113 |
-| Forks | 11,272 |
-| Stars today | 3,341 |
-
----
-
-## 17. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-
-The best way to control Claude Code, Codex and more from any computer or phone
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 96,640 |
-| Forks | 16,448 |
-| Stars today | 1,216 |
+| Stars | 8,094 |
+| Forks | 1,134 |
+| Stars today | 204 |
 
 ---

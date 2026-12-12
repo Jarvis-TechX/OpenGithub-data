@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-11T14:57:32Z
-**Total Repositories:** 13
-**New Entries:** 5
+**Snapshot Time:** 2026-12-12T14:43:56Z
+**Total Repositories:** 12
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,164 +15,151 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 17,283 |
-| Forks | 1,477 |
-| Stars this week | 6,347 |
+| Stars | 18,090 |
+| Forks | 1,535 |
+| Stars this week | 7,587 |
 
 ---
 
-## 2. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) 🆕
-
-programmatic video rendering framework that is actually fast
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,703 |
-| Forks | 222 |
-| Stars this week | 1,789 |
-
----
-
-## 3. [laravel/rust-framework](https://github.com/laravel/rust-framework)
-
-Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 1,273 |
-| Forks | 277 |
-| Stars this week | 349 |
-
----
-
-## 4. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs)
+## 2. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs)
 
 Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,267 |
-| Forks | 377 |
-| Stars this week | 1,507 |
+| Stars | 4,362 |
+| Forks | 388 |
+| Stars this week | 1,433 |
 
 ---
 
-## 5. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
+## 3. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 134,637 |
-| Forks | 22,121 |
-| Stars this week | 1,575 |
+| Stars | 134,848 |
+| Forks | 22,157 |
+| Stars this week | 1,585 |
 
 ---
 
-## 6. [flectar/mail](https://github.com/flectar/mail) 🆕
+## 4. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
 
-Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,957 |
-| Forks | 351 |
-| Stars this week | 1,837 |
+| Stars | 6,882 |
+| Forks | 230 |
+| Stars this week | 1,748 |
 
 ---
 
-## 7. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+## 5. [laravel/rust-framework](https://github.com/laravel/rust-framework)
 
-Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
+Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 961 |
-| Forks | 159 |
-| Stars this week | 394 |
+| Stars | 1,299 |
+| Forks | 283 |
+| Stars this week | 319 |
 
 ---
 
-## 8. [google/comprehensive-rust](https://github.com/google/comprehensive-rust)
-
-This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 33,704 |
-| Forks | 2,122 |
-| Stars this week | 100 |
-
----
-
-## 9. [zed-industries/gpui](https://github.com/zed-industries/gpui) 🆕
-
-A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 5,159 |
-| Forks | 221 |
-| Stars this week | 2,131 |
-
----
-
-## 10. [vectordotdev/vector](https://github.com/vectordotdev/vector) 🆕
-
-A high-performance observability data pipeline.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,158 |
-| Forks | 2,457 |
-| Stars this week | 115 |
-
----
-
-## 11. [macro-inc/macro](https://github.com/macro-inc/macro)
-
-Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,959 |
-| Forks | 685 |
-| Stars this week | 204 |
-
----
-
-## 12. [trycua/cua](https://github.com/trycua/cua)
+## 6. [trycua/cua](https://github.com/trycua/cua)
 
 Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,480 |
-| Forks | 2,663 |
-| Stars this week | 1,437 |
+| Stars | 35,547 |
+| Forks | 2,665 |
+| Stars this week | 1,312 |
 
 ---
 
-## 13. [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu) 🆕
+## 7. [Ray-lea/Argus](https://github.com/Ray-lea/Argus) 🆕
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 15,638 |
+| Forks | 517 |
+| Stars this week | 11,043 |
+
+---
+
+## 8. [zed-industries/gpui](https://github.com/zed-industries/gpui)
+
+A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 5,759 |
+| Forks | 342 |
+| Stars this week | 2,285 |
+
+---
+
+## 9. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+
+Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,073 |
+| Forks | 174 |
+| Stars this week | 437 |
+
+---
+
+## 10. [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)
 
 reims-vgpu is an experimental virtual GPU for macOS guests
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,127 |
-| Forks | 158 |
+| Stars | 1,158 |
+| Forks | 165 |
 | Stars this week | 198 |
+
+---
+
+## 11. [juspay/hyperswitch](https://github.com/juspay/hyperswitch) 🆕
+
+Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 46,677 |
+| Forks | 7,245 |
+| Stars this week | 679 |
+
+---
+
+## 12. [vectordotdev/vector](https://github.com/vectordotdev/vector)
+
+A high-performance observability data pipeline.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,147 |
+| Forks | 2,459 |
+| Stars this week | 117 |
 
 ---

@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-11T14:57:33Z
-**Total Repositories:** 12
-**New Entries:** 6
-**Quality Score:** 96.67/100
+**Snapshot Time:** 2026-12-12T14:43:57Z
+**Total Repositories:** 13
+**New Entries:** 2
+**Quality Score:** 96.92/100
 
 ---
 
@@ -15,9 +15,9 @@ Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 641 |
-| Forks | 101 |
-| Stars this week | 86 |
+| Stars | 651 |
+| Forks | 103 |
+| Stars this week | 93 |
 
 ---
 
@@ -28,124 +28,124 @@ anti-dpi software
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,748 |
-| Forks | 325 |
-| Stars this week | 209 |
+| Stars | 6,770 |
+| Forks | 327 |
+| Stars this week | 194 |
 
 ---
 
-## 3. [micropython/micropython](https://github.com/micropython/micropython) 🆕
-
-MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 22,344 |
-| Forks | 9,113 |
-| Stars this week | 99 |
-
----
-
-## 4. [openwrt/openwrt](https://github.com/openwrt/openwrt)
-
-This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 29,596 |
-| Forks | 13,656 |
-| Stars this week | 130 |
-
----
-
-## 5. [curl/curl](https://github.com/curl/curl) 🆕
-
-A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 43,878 |
-| Forks | 7,590 |
-| Stars this week | 106 |
-
----
-
-## 6. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+## 3. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
 Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 142,098 |
-| Forks | 8,801 |
-| Stars this week | 405 |
+| Stars | 142,147 |
+| Forks | 8,779 |
+| Stars this week | 422 |
 
 ---
 
-## 7. [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)
+## 4. [micropython/micropython](https://github.com/micropython/micropython)
 
-🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
+MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 16,767 |
-| Forks | 2,873 |
-| Stars this week | 226 |
+| Stars | 22,343 |
+| Forks | 9,115 |
+| Stars this week | 101 |
 
 ---
 
-## 8. [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd) 🆕
-
-Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 2,721 |
-| Forks | 423 |
-| Stars this week | 348 |
-
----
-
-## 9. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) 🆕
+## 5. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
 
 Open source SDK to build Muse gadgets
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,142 |
-| Forks | 756 |
-| Stars this week | 140 |
+| Stars | 3,175 |
+| Forks | 765 |
+| Stars this week | 143 |
 
 ---
 
-## 10. [jqlang/jq](https://github.com/jqlang/jq) 🆕
+## 6. [openwrt/openwrt](https://github.com/openwrt/openwrt)
 
-Command-line JSON processor
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 36,729 |
-| Forks | 2,282 |
-| Stars this week | 181 |
+| Stars | 29,611 |
+| Forks | 13,665 |
+| Stars this week | 133 |
 
 ---
 
-## 11. [effekseer/Effekseer](https://github.com/effekseer/Effekseer) 🆕
+## 7. [curl/curl](https://github.com/curl/curl)
+
+A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,519 |
-| Forks | 402 |
-| Stars this week | 176 |
+| Stars | 43,805 |
+| Forks | 7,583 |
+| Stars this week | 90 |
+
+---
+
+## 8. [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar)
+
+🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 16,776 |
+| Forks | 2,875 |
+| Stars this week | 231 |
+
+---
+
+## 9. [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd)
+
+Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,742 |
+| Forks | 423 |
+| Stars this week | 355 |
+
+---
+
+## 10. [itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) 🆕
+
+A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,019 |
+| Forks | 95 |
+| Stars this week | 69 |
+
+---
+
+## 11. [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,546 |
+| Forks | 406 |
+| Stars this week | 184 |
 
 ---
 
@@ -156,8 +156,21 @@ Streamline Integration Framework
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,592 |
-| Forks | 194 |
-| Stars this week | 98 |
+| Stars | 1,597 |
+| Forks | 197 |
+| Stars this week | 97 |
+
+---
+
+## 13. [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) 🆕
+
+C library for prototyping and experimenting with quantum-resistant cryptography
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 3,239 |
+| Forks | 838 |
+| Stars this week | 61 |
 
 ---

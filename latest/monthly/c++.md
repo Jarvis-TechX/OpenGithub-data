@@ -1,8 +1,8 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-11T14:57:58Z
-**Total Repositories:** 22
+**Snapshot Time:** 2026-12-12T14:44:17Z
+**Total Repositories:** 23
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 138,772 |
-| Forks | 27,019 |
-| Stars this month | 6,088 |
+| Stars | 138,921 |
+| Forks | 27,065 |
+| Stars this month | 6,157 |
 
 ---
 
@@ -28,9 +28,9 @@ Port of OpenAI's Whisper model in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 56,108 |
-| Forks | 6,434 |
-| Stars this month | 1,157 |
+| Stars | 56,105 |
+| Forks | 6,416 |
+| Stars this month | 1,154 |
 
 ---
 
@@ -41,9 +41,9 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,352 |
-| Forks | 39,883 |
-| Stars this month | 1,859 |
+| Stars | 92,380 |
+| Forks | 39,814 |
+| Stars this month | 1,892 |
 
 ---
 
@@ -54,61 +54,61 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,458 |
-| Forks | 833 |
-| Stars this month | 624 |
+| Stars | 9,464 |
+| Forks | 805 |
+| Stars this month | 644 |
 
 ---
 
-## 5. [ggml-org/ggml](https://github.com/ggml-org/ggml)
-
-Tensor library for machine learning
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,447 |
-| Forks | 2,054 |
-| Stars this month | 867 |
-
----
-
-## 6. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+## 5. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 
 A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,060 |
-| Forks | 1,158 |
-| Stars this month | 772 |
+| Stars | 13,070 |
+| Forks | 1,138 |
+| Stars this month | 821 |
 
 ---
 
-## 7. [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)
+## 6. [ggml-org/ggml](https://github.com/ggml-org/ggml)
 
-Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.
+Tensor library for machine learning
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,122 |
-| Forks | 539 |
-| Stars this month | 6,112 |
+| Stars | 16,436 |
+| Forks | 2,055 |
+| Stars this month | 871 |
 
 ---
 
-## 8. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+## 7. [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
 Local inference engine optimized for NVIDIA Blackwell
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,961 |
-| Forks | 1,085 |
-| Stars this month | 4,710 |
+| Stars | 6,324 |
+| Forks | 1,108 |
+| Stars this month | 5,121 |
+
+---
+
+## 8. [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)
+
+Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 7,135 |
+| Forks | 543 |
+| Stars this month | 6,076 |
 
 ---
 
@@ -119,9 +119,9 @@ Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, B
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,923 |
-| Forks | 561 |
-| Stars this month | 696 |
+| Stars | 1,931 |
+| Forks | 564 |
+| Stars this month | 699 |
 
 ---
 
@@ -132,9 +132,9 @@ G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,860 |
-| Forks | 3,676 |
-| Stars this month | 464 |
+| Stars | 16,875 |
+| Forks | 3,680 |
+| Stars this month | 461 |
 
 ---
 
@@ -145,9 +145,9 @@ Cross-platform GUI proxy utility (Empowered by sing-box)
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,844 |
-| Forks | 609 |
-| Stars this month | 1,074 |
+| Stars | 8,875 |
+| Forks | 612 |
+| Stars this month | 1,084 |
 
 ---
 
@@ -158,22 +158,22 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,578 |
-| Forks | 2,001 |
-| Stars this month | 732 |
+| Stars | 16,589 |
+| Forks | 2,004 |
+| Stars this month | 733 |
 
 ---
 
-## 13. [microsoft/BitNet](https://github.com/microsoft/BitNet)
+## 13. [incoai/splash](https://github.com/incoai/splash)
 
-Official inference framework for 1-bit LLMs
+A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,811 |
-| Forks | 4,061 |
-| Stars this month | 1,359 |
+| Stars | 4,015 |
+| Forks | 402 |
+| Stars this month | 1,773 |
 
 ---
 
@@ -184,9 +184,9 @@ Open Source Computer Vision Library
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 91,986 |
+| Stars | 92,002 |
 | Forks | 57,163 |
-| Stars this month | 546 |
+| Stars this month | 547 |
 
 ---
 
@@ -197,74 +197,74 @@ Snow Shot is free, open-source screenshot software and a screen recording tool f
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,581 |
-| Forks | 587 |
-| Stars this month | 1,688 |
+| Stars | 8,634 |
+| Forks | 591 |
+| Stars this month | 1,695 |
 
 ---
 
-## 16. [incoai/splash](https://github.com/incoai/splash) 🆕
-
-A local inference engine for Apple silicon, built around the model.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,943 |
-| Forks | 392 |
-| Stars this month | 1,758 |
-
----
-
-## 17. [google/googletest](https://github.com/google/googletest)
+## 16. [google/googletest](https://github.com/google/googletest)
 
 GoogleTest - Google Testing and Mocking Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 39,867 |
-| Forks | 11,040 |
-| Stars this month | 190 |
+| Stars | 39,870 |
+| Forks | 11,039 |
+| Stars this month | 196 |
 
 ---
 
-## 18. [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
+## 17. [microsoft/BitNet](https://github.com/microsoft/BitNet)
 
-A library for efficient similarity search and clustering of dense vectors.
+Official inference framework for 1-bit LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,100 |
-| Forks | 4,710 |
-| Stars this month | 821 |
+| Stars | 42,831 |
+| Forks | 4,065 |
+| Stars this month | 1,372 |
 
 ---
 
-## 19. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 18. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) 🆕
 
-ClickHouse® is a real-time analytics database management system
+OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,513 |
-| Forks | 9,413 |
-| Stars this month | 746 |
+| Stars | 13,848 |
+| Forks | 3,966 |
+| Stars this month | 2,759 |
 
 ---
 
-## 20. [godotengine/godot](https://github.com/godotengine/godot)
+## 19. [godotengine/godot](https://github.com/godotengine/godot)
 
 Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 121,931 |
-| Forks | 27,886 |
-| Stars this month | 2,265 |
+| Stars | 121,996 |
+| Forks | 27,901 |
+| Stars this month | 2,272 |
+
+---
+
+## 20. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+
+ClickHouse® is a real-time analytics database management system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 51,516 |
+| Forks | 9,421 |
+| Stars this month | 748 |
 
 ---
 
@@ -275,21 +275,34 @@ Predatory ESP32 Firmware
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,618 |
-| Forks | 2,630 |
-| Stars this month | 416 |
+| Stars | 7,632 |
+| Forks | 2,635 |
+| Stars this month | 422 |
 
 ---
 
-## 22. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) 🆕
+## 22. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
 
 A free and strong UCI chess engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,717 |
-| Forks | 3,246 |
-| Stars this month | 431 |
+| Stars | 17,732 |
+| Forks | 3,251 |
+| Stars this month | 432 |
+
+---
+
+## 23. [deskflow/deskflow](https://github.com/deskflow/deskflow) 🆕
+
+Share a single keyboard and mouse between multiple computers.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 32,472 |
+| Forks | 5,297 |
+| Stars this month | 1,576 |
 
 ---

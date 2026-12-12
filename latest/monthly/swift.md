@@ -1,9 +1,9 @@
 # GitHub Trending - Swift
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-11T14:58:03Z
+**Snapshot Time:** 2026-12-12T14:44:22Z
 **Total Repositories:** 18
-**New Entries:** 1
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@ The Swift Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 70,689 |
-| Forks | 11,043 |
-| Stars this month | 228 |
+| Stars | 70,694 |
+| Forks | 11,045 |
+| Stars this month | 227 |
 
 ---
 
-## 2. [apple/container](https://github.com/apple/container)
+## 2. [driceroland/Search](https://github.com/driceroland/Search)
 
-A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+A small, fast WebKit browser for macOS, by Office Commun.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 52,304 |
-| Forks | 1,860 |
-| Stars this month | 1,290 |
+| Stars | 4,703 |
+| Forks | 578 |
+| Stars this month | 1,840 |
 
 ---
 
@@ -41,87 +41,87 @@ A tool for creating and running Linux containers using lightweight virtual machi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 120,663 |
-| Forks | 11,202 |
-| Stars this month | 2,648 |
+| Stars | 120,811 |
+| Forks | 11,228 |
+| Stars this month | 2,639 |
 
 ---
 
-## 4. [driceroland/Search](https://github.com/driceroland/Search)
-
-A small, fast WebKit browser for macOS, by Office Commun.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 4,696 |
-| Forks | 575 |
-| Stars this month | 1,837 |
-
----
-
-## 5. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller)
+## 4. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller)
 
 An an app that installs Sidestore on iOS 27, fully on-device
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,761 |
+| Stars | 2,778 |
 | Forks | 227 |
-| Stars this month | 1,392 |
+| Stars this month | 1,405 |
 
 ---
 
-## 6. [exelban/stats](https://github.com/exelban/stats)
+## 5. [apple/container](https://github.com/apple/container)
 
-macOS system monitor in your menu bar
+A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 43,966 |
-| Forks | 1,693 |
-| Stars this month | 754 |
+| Stars | 52,321 |
+| Forks | 1,832 |
+| Stars this month | 1,282 |
 
 ---
 
-## 7. [frs0n/GestaltEdit](https://github.com/frs0n/GestaltEdit)
-
-iOS 27 MobileGestalt editor
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 1,380 |
-| Forks | 108 |
-| Stars this month | 467 |
-
----
-
-## 8. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
-
-Telegram-iOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 9,624 |
-| Forks | 3,531 |
-| Stars this month | 231 |
-
----
-
-## 9. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)
+## 6. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)
 
 Run iOS apps without actually installing them!
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,346 |
-| Forks | 1,440 |
-| Stars this month | 1,346 |
+| Stars | 15,372 |
+| Forks | 1,445 |
+| Stars this month | 1,327 |
+
+---
+
+## 7. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
+
+Telegram-iOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 9,626 |
+| Forks | 3,535 |
+| Stars this month | 231 |
+
+---
+
+## 8. [exelban/stats](https://github.com/exelban/stats)
+
+macOS system monitor in your menu bar
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 43,976 |
+| Forks | 1,692 |
+| Stars this month | 750 |
+
+---
+
+## 9. [frs0n/GestaltEdit](https://github.com/frs0n/GestaltEdit)
+
+iOS 27 MobileGestalt editor
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 1,385 |
+| Forks | 108 |
+| Stars this month | 430 |
 
 ---
 
@@ -132,9 +132,9 @@ Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + V
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,655 |
-| Forks | 159 |
-| Stars this month | 1,131 |
+| Stars | 3,671 |
+| Forks | 160 |
+| Stars this month | 1,127 |
 
 ---
 
@@ -145,22 +145,22 @@ Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the sub
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 25,044 |
-| Forks | 2,174 |
-| Stars this month | 555 |
+| Stars | 25,053 |
+| Forks | 2,172 |
+| Stars this month | 554 |
 
 ---
 
-## 12. [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
+## 12. [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive)
 
-Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
+Protect your SSH keys with your Mac's Secure Enclave
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,293 |
-| Forks | 507 |
-| Stars this month | 180 |
+| Stars | 9,705 |
+| Forks | 261 |
+| Stars this month | 374 |
 
 ---
 
@@ -171,22 +171,22 @@ iOS 27+ 本机虚拟定位与步行路线测试工具
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,485 |
-| Forks | 182 |
-| Stars this month | 676 |
+| Stars | 1,491 |
+| Forks | 183 |
+| Stars this month | 668 |
 
 ---
 
-## 14. [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive)
+## 14. [bobsupra/NuvioTVOS](https://github.com/bobsupra/NuvioTVOS) 🆕
 
-Protect your SSH keys with your Mac's Secure Enclave
+Nuvio tvOS client
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,701 |
-| Forks | 261 |
-| Stars this month | 429 |
+| Stars | 527 |
+| Forks | 71 |
+| Stars this month | 132 |
 
 ---
 
@@ -197,47 +197,47 @@ Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Nat
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,457 |
+| Stars | 8,482 |
 | Forks | 488 |
-| Stars this month | 741 |
+| Stars this month | 759 |
 
 ---
 
-## 16. [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku)
-
-Manga reading app for iOS, iPadOS, and macOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 4,886 |
-| Forks | 362 |
-| Stars this month | 178 |
-
----
-
-## 17. [claration/feather](https://github.com/claration/feather)
+## 16. [claration/feather](https://github.com/claration/feather)
 
 Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 5,355 |
+| Stars | 5,362 |
 | Forks | 520 |
 | Stars this month | 300 |
 
 ---
 
-## 18. [frankea/Whisky](https://github.com/frankea/Whisky) 🆕
+## 17. [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku)
 
-Active community fork of the archived whisky-app/whisky — a modern Wine wrapper for macOS built with SwiftUI
+Manga reading app for iOS, iPadOS, and macOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,238 |
-| Forks | 84 |
-| Stars this month | 174 |
+| Stars | 4,889 |
+| Forks | 363 |
+| Stars this month | 179 |
+
+---
+
+## 18. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) 🆕
+
+Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 14,362 |
+| Forks | 721 |
+| Stars this month | 388 |
 
 ---

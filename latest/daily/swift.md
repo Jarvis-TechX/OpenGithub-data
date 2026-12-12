@@ -1,126 +1,113 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-11T14:57:20Z
-**Total Repositories:** 9
-**New Entries:** 7
+**Snapshot Time:** 2026-12-12T14:43:46Z
+**Total Repositories:** 8
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [xtool-org/xtool](https://github.com/xtool-org/xtool) 🆕
+## 1. [xtool-org/xtool](https://github.com/xtool-org/xtool)
 
 Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,250 |
-| Forks | 1,149 |
-| Stars today | 531 |
+| Stars | 17,713 |
+| Forks | 1,246 |
+| Stars today | 512 |
 
 ---
 
-## 2. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) 🆕
+## 2. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) 🆕
 
-An an app that installs Sidestore on iOS 27, fully on-device
+Run a virtual iPhone on an Apple Silicon Mac.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,761 |
-| Forks | 227 |
-| Stars today | 32 |
+| Stars | 17,400 |
+| Forks | 2,038 |
+| Stars today | 23 |
 
 ---
 
-## 3. [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) 🆕
-
-AeroSpace is an i3-like tiling window manager for macOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 24,104 |
-| Forks | 865 |
-| Stars today | 18 |
-
----
-
-## 4. [Homebrew/BrewUI](https://github.com/Homebrew/BrewUI)
-
-📺 Homebrew's official macOS GUI
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,967 |
-| Forks | 96 |
-| Stars today | 24 |
-
----
-
-## 5. [Mak5er/AirCard](https://github.com/Mak5er/AirCard) 🆕
-
-Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 7,321 |
-| Forks | 533 |
-| Stars today | 5 |
-
----
-
-## 6. [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) 🆕
-
-Native iPhone app for your Hermes agent
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,175 |
-| Forks | 295 |
-| Stars today | 18 |
-
----
-
-## 7. [coteditor/CotEditor](https://github.com/coteditor/CotEditor) 🆕
+## 3. [coteditor/CotEditor](https://github.com/coteditor/CotEditor)
 
 Lightweight Plain Text Editor for macOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,775 |
+| Stars | 8,778 |
 | Forks | 555 |
-| Stars today | 18 |
+| Stars today | 21 |
 
 ---
 
-## 8. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
+## 4. [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) 🆕
 
-Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+bluetooth mesh chat, IRC vibes
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,397 |
-| Forks | 557 |
-| Stars today | 11 |
+| Stars | 37,327 |
+| Forks | 5,911 |
+| Stars today | 12 |
 
 ---
 
-## 9. [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) 🆕
+## 5. [ARahim3/DigUp](https://github.com/ARahim3/DigUp) 🆕
 
-Dynamic Island for macOS
+Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 5,465 |
-| Forks | 422 |
-| Stars today | 10 |
+| Stars | 6,860 |
+| Forks | 534 |
+| Stars today | 17 |
+
+---
+
+## 6. [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts) 🆕
+
+Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 27,959 |
+| Forks | 5,971 |
+| Stars today | 1 |
+
+---
+
+## 7. [Saffsanity/sill](https://github.com/Saffsanity/sill) 🆕
+
+Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 5,442 |
+| Forks | 360 |
+| Stars today | 22 |
+
+---
+
+## 8. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) 🆕
+
+Free Weather Forecast API for non-commercial use
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 6,805 |
+| Forks | 506 |
+| Stars today | 7 |
 
 ---

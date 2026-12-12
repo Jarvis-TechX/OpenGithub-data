@@ -1,23 +1,23 @@
 # GitHub Trending - C#
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-11T14:57:39Z
-**Total Repositories:** 16
+**Snapshot Time:** 2026-12-12T14:44:02Z
+**Total Repositories:** 17
 **New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
+## 1. [dotnet/runtime](https://github.com/dotnet/runtime)
 
-UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
+.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,683 |
-| Forks | 1,017 |
-| Stars this week | 258 |
+| Stars | 18,493 |
+| Forks | 5,820 |
+| Stars this week | 29 |
 
 ---
 
@@ -28,74 +28,74 @@ A modern file manager that helps users organize their files and folders.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 47,175 |
-| Forks | 3,077 |
-| Stars this week | 238 |
+| Stars | 47,206 |
+| Forks | 3,078 |
+| Stars this week | 261 |
 
 ---
 
-## 3. [dotnet/runtime](https://github.com/dotnet/runtime) 🆕
+## 3. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
 
-.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
+UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,492 |
-| Forks | 5,815 |
-| Stars this week | 33 |
+| Stars | 27,709 |
+| Forks | 1,018 |
+| Stars this week | 254 |
 
 ---
 
-## 4. [bitwarden/server](https://github.com/bitwarden/server)
+## 4. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+
+The Free Software Media System - Server Backend & API
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 60,415 |
+| Forks | 5,985 |
+| Stars this week | 373 |
+
+---
+
+## 5. [bitwarden/server](https://github.com/bitwarden/server)
 
 Bitwarden infrastructure/backend (API, database, Docker, etc).
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 20,823 |
-| Forks | 1,864 |
-| Stars this week | 59 |
+| Stars | 20,831 |
+| Forks | 1,866 |
+| Stars this week | 60 |
 
 ---
 
-## 5. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) 🆕
+## 6. [memstechtips/Winhance](https://github.com/memstechtips/Winhance)
 
-Integrate cutting-edge LLM technology quickly and easily into your apps
+Application designed to optimize, customize and enhance your Windows experience.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,868 |
-| Forks | 4,916 |
-| Stars this week | 39 |
+| Stars | 15,649 |
+| Forks | 732 |
+| Stars this week | 260 |
 
 ---
 
-## 6. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
+## 7. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
 
 Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,602 |
-| Forks | 1,686 |
-| Stars this week | 199 |
-
----
-
-## 7. [hellzerg/optimizer](https://github.com/hellzerg/optimizer)
-
-The finest Windows Optimizer
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 18,612 |
-| Forks | 1,246 |
-| Stars this week | 176 |
+| Stars | 16,627 |
+| Forks | 1,690 |
+| Stars this week | 195 |
 
 ---
 
@@ -106,91 +106,78 @@ s&box is a modern game engine, built on Valve's Source 2 and the latest .NET tec
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,627 |
-| Forks | 723 |
-| Stars this week | 60 |
+| Stars | 6,657 |
+| Forks | 730 |
+| Stars this week | 79 |
 
 ---
 
-## 9. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
+## 9. [1848639272/AzurAssistant](https://github.com/1848639272/AzurAssistant) 🆕
 
-Bring macOS “Quick Look” feature to Windows
+蔚蓝助手（AzurAssistant）是一款基于计算机视觉的《蓝色星原：旅谣》自动化辅助，通过图像识别、OCR 与模拟键鼠操作，处理日常领奖、副本挑战、剧情与采集交互，并提供地图定位和路线管理。
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 26,219 |
-| Forks | 1,400 |
-| Stars this week | 167 |
+| Stars | 246 |
+| Forks | 24 |
+| Stars this week | 69 |
 
 ---
 
-## 10. [selvoxel/corestrap](https://github.com/selvoxel/corestrap)
+## 10. [hellzerg/optimizer](https://github.com/hellzerg/optimizer)
+
+The finest Windows Optimizer
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 18,634 |
+| Forks | 1,246 |
+| Stars this week | 182 |
+
+---
+
+## 11. [selvoxel/corestrap](https://github.com/selvoxel/corestrap)
 
 An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,285 |
-| Forks | 1,138 |
-| Stars this week | 28 |
+| Stars | 3,288 |
+| Forks | 1,141 |
+| Stars this week | 32 |
 
 ---
 
-## 11. [Paving-Base/APK-Installer](https://github.com/Paving-Base/APK-Installer)
+## 12. [ShareX/ShareX](https://github.com/ShareX/ShareX) 🆕
 
-An Android Application Installer for Windows
+ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,146 |
-| Forks | 194 |
-| Stars this week | 174 |
+| Stars | 42,141 |
+| Forks | 4,158 |
+| Stars this week | 443 |
 
 ---
 
-## 12. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+## 13. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
 
-The Free Software Media System - Server Backend & API
+Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 60,389 |
-| Forks | 5,984 |
-| Stars this week | 366 |
+| Stars | 28,875 |
+| Forks | 4,920 |
+| Stars this week | 41 |
 
 ---
 
-## 13. [memstechtips/Winhance](https://github.com/memstechtips/Winhance)
-
-Application designed to optimize, customize and enhance your Windows experience.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 15,628 |
-| Forks | 731 |
-| Stars this week | 272 |
-
----
-
-## 14. [duplicati/duplicati](https://github.com/duplicati/duplicati) 🆕
-
-Store securely encrypted backups in the cloud!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 15,268 |
-| Forks | 1,103 |
-| Stars this week | 30 |
-
----
-
-## 15. [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) 🆕
+## 14. [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
 
 This repository is for active development of the Azure SDK for .NET. For consumers of the SDK we recommend visiting our public developer docs athttps://learn.microsoft.com/dotnet/azure/or our versioned developer docs athttps://azure.github.io/azure-sdk-for-net.
 
@@ -199,19 +186,45 @@ This repository is for active development of the Azure SDK for .NET. For consume
 | Language | C# |
 | Stars | 6,076 |
 | Forks | 5,238 |
-| Stars this week | 3 |
+| Stars this week | 2 |
 
 ---
 
-## 16. [luolangaga/tubatools](https://github.com/luolangaga/tubatools)
+## 15. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) 🆕
+
+ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 38,567 |
+| Forks | 11,299 |
+| Stars this week | 26 |
+
+---
+
+## 16. [dotnet/msbuild](https://github.com/dotnet/msbuild) 🆕
+
+The Microsoft Build Engine (MSBuild) is the build platform for .NET and Visual Studio.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 5,563 |
+| Forks | 1,474 |
+| Stars this week | 8 |
+
+---
+
+## 17. [luolangaga/tubatools](https://github.com/luolangaga/tubatools)
 
 这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,938 |
+| Stars | 6,953 |
 | Forks | 205 |
-| Stars this week | 237 |
+| Stars this week | 223 |
 
 ---

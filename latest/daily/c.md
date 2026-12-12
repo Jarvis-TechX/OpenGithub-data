@@ -1,162 +1,152 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-11T14:57:14Z
-**Total Repositories:** 12
-**New Entries:** 5
-**Quality Score:** 96.67/100
+**Snapshot Time:** 2026-12-12T14:43:41Z
+**Total Repositories:** 11
+**New Entries:** 10
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) 🆕
+## 1. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) 🆕
+
+A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 13,234 |
+| Forks | 2,058 |
+| Stars today | 43 |
+
+---
+
+## 2. [tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass) 🆕
+
+Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,683 |
+| Forks | 426 |
+| Stars today | 7 |
+
+---
+
+## 3. [CTCaer/hekate](https://github.com/CTCaer/hekate) 🆕
+
+hekate - A GUI based Nintendo Switch Bootloader
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 9,120 |
+| Forks | 717 |
+| Stars today | 10 |
+
+---
+
+## 4. [pgvector/pgvector](https://github.com/pgvector/pgvector) 🆕
+
+Open-source vector similarity search for Postgres
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 24,012 |
+| Forks | 1,434 |
+| Stars today | 14 |
+
+---
+
+## 5. [microsoft/mimalloc](https://github.com/microsoft/mimalloc) 🆕
+
+mimalloc is a compact general purpose allocator with excellent performance.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 13,625 |
+| Forks | 1,237 |
+| Stars today | 4 |
+
+---
+
+## 6. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
 
 Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,991 |
-| Forks | 181 |
-| Stars today | 63 |
+| Stars | 2,023 |
+| Forks | 184 |
+| Stars today | 65 |
 
 ---
 
-## 2. [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd) 🆕
+## 7. [lz4/lz4](https://github.com/lz4/lz4) 🆕
 
-Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
+Extremely Fast Compression algorithm
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,721 |
-| Forks | 423 |
-| Stars today | 33 |
+| Stars | 13,032 |
+| Forks | 1,697 |
+| Stars today | 5 |
 
 ---
 
-## 3. [madler/zlib](https://github.com/madler/zlib)
+## 8. [jart/cosmopolitan](https://github.com/jart/cosmopolitan) 🆕
 
-A massively spiffy yet delicately unobtrusive compression library.
+build-once run-anywhere c library
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,372 |
-| Forks | 2,947 |
-| Stars today | 10 |
+| Stars | 21,676 |
+| Forks | 799 |
+| Stars today | 140 |
 
 ---
 
-## 4. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
+## 9. [RfidResearchGroup/proxmark3](https://github.com/RfidResearchGroup/proxmark3) 🆕
 
-Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
+Iceman Fork - Proxmark3
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,318 |
-| Forks | 10,693 |
-| Stars today | 11 |
+| Stars | 6,320 |
+| Forks | 1,496 |
+| Stars today | 3 |
 
 ---
 
-## 5. [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2)
+## 10. [isod89/sloop-fm1](https://github.com/isod89/sloop-fm1) 🆕
 
-Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator
+A live groovebox firmware for the M-VAVE FM-1
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 287 |
-| Forks | 28 |
-| Stars today | 11 |
+| Stars | 1,007 |
+| Forks | 157 |
+| Stars today | 5 |
 
 ---
 
-## 6. [sonic-net/sonic-buildimage](https://github.com/sonic-net/sonic-buildimage) 🆕
+## 11. [apache/nuttx](https://github.com/apache/nuttx) 🆕
 
-Scripts which perform an installable binary image build for SONiC
+Apache NuttX is a mature, real-time embedded operating system (RTOS)
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,047 |
-| Forks | 2,039 |
-
----
-
-## 7. [micropython/micropython](https://github.com/micropython/micropython)
-
-MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 22,344 |
-| Forks | 9,113 |
-| Stars today | 29 |
-
----
-
-## 8. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
-
-Open source SDK to build Muse gadgets
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,142 |
-| Forks | 756 |
-| Stars today | 23 |
-
----
-
-## 9. [Mbed-TLS/mbedtls](https://github.com/Mbed-TLS/mbedtls) 🆕
-
-An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,118 |
-| Forks | 3,051 |
-| Stars today | 4 |
-
----
-
-## 10. [antirez/ds4](https://github.com/antirez/ds4)
-
-DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 24,579 |
-| Forks | 2,411 |
-| Stars today | 16 |
-
----
-
-## 11. [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 2,519 |
-| Forks | 402 |
-| Stars today | 23 |
-
----
-
-## 12. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) 🆕
-
-HandBrake's development repository
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 25,334 |
-| Forks | 1,784 |
-| Stars today | 13 |
+| Stars | 4,167 |
+| Forks | 1,815 |
+| Stars today | 5 |
 
 ---

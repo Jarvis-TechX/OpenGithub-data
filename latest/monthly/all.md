@@ -1,9 +1,9 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-11T14:57:42Z
+**Snapshot Time:** 2026-12-12T14:44:05Z
 **Total Repositories:** 18
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 37,642 |
-| Forks | 13,610 |
-| Stars this month | 34,521 |
+| Stars | 38,679 |
+| Forks | 13,995 |
+| Stars this month | 35,721 |
 
 ---
 
@@ -28,9 +28,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 37,513 |
-| Forks | 3,514 |
-| Stars this month | 32,111 |
+| Stars | 37,748 |
+| Forks | 3,533 |
+| Stars this month | 32,361 |
 
 ---
 
@@ -41,35 +41,35 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,815 |
-| Forks | 1,829 |
-| Stars this month | 9,074 |
+| Stars | 17,886 |
+| Forks | 1,812 |
+| Stars this month | 9,195 |
 
 ---
 
-## 4. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
-
-The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 17,193 |
-| Forks | 1,402 |
-| Stars this month | 7,241 |
-
----
-
-## 5. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+## 4. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
 The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 83,449 |
-| Forks | 7,579 |
-| Stars this month | 16,266 |
+| Stars | 83,718 |
+| Forks | 7,577 |
+| Stars this month | 16,529 |
+
+---
+
+## 5. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
+
+The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 17,244 |
+| Forks | 1,403 |
+| Stars this month | 7,258 |
 
 ---
 
@@ -80,9 +80,9 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 46,750 |
-| Forks | 9,529 |
-| Stars this month | 6,655 |
+| Stars | 46,875 |
+| Forks | 9,617 |
+| Stars this month | 6,681 |
 
 ---
 
@@ -93,9 +93,9 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 72,682 |
-| Forks | 6,701 |
-| Stars this month | 14,158 |
+| Stars | 72,880 |
+| Forks | 6,727 |
+| Stars this month | 14,377 |
 
 ---
 
@@ -106,9 +106,9 @@ A toolbox of film styles made in code for Claude Code: 99 ready to use, and your
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,279 |
-| Forks | 3,760 |
-| Stars this month | 13,554 |
+| Stars | 28,773 |
+| Forks | 3,823 |
+| Stars this month | 13,685 |
 
 ---
 
@@ -119,87 +119,87 @@ Local video editor for coding agents: 41 FFmpeg tools with a machine-readable co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,916 |
-| Forks | 1,216 |
-| Stars this month | 10,809 |
+| Stars | 16,136 |
+| Forks | 1,233 |
+| Stars this month | 10,912 |
 
 ---
 
-## 10. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-
-The best way to control Claude Code, Codex and more from any computer or phone
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 96,640 |
-| Forks | 16,448 |
-| Stars this month | 41,066 |
-
----
-
-## 11. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
-
-Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 10,603 |
-| Forks | 1,566 |
-| Stars this month | 6,808 |
-
----
-
-## 12. [anthropics/skills](https://github.com/anthropics/skills)
+## 10. [anthropics/skills](https://github.com/anthropics/skills)
 
 Public repository for Agent Skills
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 207,014 |
-| Forks | 24,253 |
-| Stars this month | 15,417 |
+| Stars | 207,299 |
+| Forks | 24,283 |
+| Stars this month | 14,784 |
 
 ---
 
-## 13. [arjun988/blender-skills](https://github.com/arjun988/blender-skills) 🆕
+## 11. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
-94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,799 |
-| Forks | 613 |
-| Stars this month | 4,221 |
+| Stars | 97,727 |
+| Forks | 16,599 |
+| Stars this month | 40,904 |
 
 ---
 
-## 14. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+## 12. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 
-Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
 
 | Metric | Value |
 |--------|-------|
-| Language | Shell |
-| Stars | 58,077 |
-| Forks | 4,055 |
-| Stars this month | 6,508 |
+| Language | Python |
+| Stars | 10,712 |
+| Forks | 1,575 |
+| Stars this month | 6,873 |
 
 ---
 
-## 15. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+## 13. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
 
 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,559 |
-| Forks | 10,000 |
-| Stars this month | 11,593 |
+| Stars | 76,677 |
+| Forks | 10,015 |
+| Stars this month | 11,710 |
+
+---
+
+## 14. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
+
+94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 7,041 |
+| Forks | 623 |
+| Stars this month | 4,330 |
+
+---
+
+## 15. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+
+Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+
+| Metric | Value |
+|--------|-------|
+| Language | Shell |
+| Stars | 58,294 |
+| Forks | 4,062 |
+| Stars this month | 6,611 |
 
 ---
 
@@ -210,34 +210,34 @@ An agentic skills framework & software development methodology that works.
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 336,282 |
-| Forks | 30,037 |
-| Stars this month | 24,535 |
+| Stars | 336,719 |
+| Forks | 30,051 |
+| Stars this month | 24,376 |
 
 ---
 
-## 17. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
-
-Truly independent web browser
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 71,361 |
-| Forks | 3,455 |
-| Stars this month | 4,548 |
-
----
-
-## 18. [cursor/plugins](https://github.com/cursor/plugins) 🆕
+## 17. [cursor/plugins](https://github.com/cursor/plugins)
 
 Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 23,268 |
-| Forks | 2,743 |
-| Stars this month | 7,199 |
+| Stars | 23,536 |
+| Forks | 2,770 |
+| Stars this month | 7,384 |
+
+---
+
+## 18. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
+
+Truly independent web browser
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 71,461 |
+| Forks | 3,460 |
+| Stars this month | 4,614 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-11T14:57:13Z
-**Total Repositories:** 9
-**New Entries:** 4
+**Snapshot Time:** 2026-12-12T14:43:40Z
+**Total Repositories:** 6
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,112 +15,73 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,159 |
-| Forks | 221 |
-| Stars today | 1,078 |
+| Stars | 5,759 |
+| Forks | 342 |
+| Stars today | 648 |
 
 ---
 
-## 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 2. [horizon-rust/horizon](https://github.com/horizon-rust/horizon) 🆕
+
+Minecraft 26.3 rewritten in Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 12,087 |
+| Forks | 2,362 |
+| Stars today | 52 |
+
+---
+
+## 3. [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) 🆕
+
+Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,975 |
+| Forks | 494 |
+| Stars today | 51 |
+
+---
+
+## 4. [Ray-lea/Argus](https://github.com/Ray-lea/Argus) 🆕
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 15,638 |
+| Forks | 517 |
+| Stars today | 1,408 |
+
+---
+
+## 5. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 17,283 |
-| Forks | 1,477 |
-| Stars today | 1,473 |
+| Stars | 18,090 |
+| Forks | 1,535 |
+| Stars today | 1,422 |
 
 ---
 
-## 3. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
-
-π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 106,995 |
-| Forks | 13,934 |
-| Stars today | 251 |
-
----
-
-## 4. [jub0t/Concat](https://github.com/jub0t/Concat) 🆕
+## 6. [jub0t/Concat](https://github.com/jub0t/Concat)
 
 The open-source CapCut alternative (with MCP).
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 26,461 |
-| Forks | 3,288 |
-| Stars today | 419 |
-
----
-
-## 5. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
-
-Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 961 |
-| Forks | 159 |
-| Stars today | 127 |
-
----
-
-## 6. [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) 🆕
-
-A Datacenter Scale Distributed Inference Serving Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 8,663 |
-| Forks | 1,987 |
-| Stars today | 9 |
-
----
-
-## 7. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
-
-Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 22,300 |
-| Forks | 1,420 |
-| Stars today | 74 |
-
----
-
-## 8. [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
-
-Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 46,534 |
-| Forks | 7,136 |
-| Stars today | 164 |
-
----
-
-## 9. [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) 🆕
-
-Fast and lightweight DB Client made in Rust and GPUI.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 2,439 |
-| Forks | 134 |
-| Stars today | 45 |
+| Stars | 26,700 |
+| Forks | 3,311 |
+| Stars today | 379 |
 
 ---
