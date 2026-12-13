@@ -1,241 +1,228 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-12T14:43:45Z
-**Total Repositories:** 18
-**New Entries:** 10
-**Quality Score:** 97.78/100
+**Snapshot Time:** 2026-12-13T13:17:38Z
+**Total Repositories:** 17
+**New Entries:** 12
+**Quality Score:** 97.65/100
 
 ---
 
-## 1. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public) 🆕
+## 1. [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) 🆕
+
+WinUI app for building smaller, customized Windows 11 images.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 22,977 |
+| Forks | 1,734 |
+| Stars today | 23 |
+
+---
+
+## 2. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
 
 s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,657 |
-| Forks | 730 |
-| Stars today | 32 |
+| Stars | 6,667 |
+| Forks | 734 |
+| Stars today | 27 |
 
 ---
 
-## 2. [microsoft/mcp](https://github.com/microsoft/mcp)
+## 3. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) 🆕
 
-Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration
+A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,935 |
-| Forks | 706 |
-| Stars today | 1 |
+| Stars | 10,953 |
+| Forks | 590 |
+| Stars today | 156 |
 
 ---
 
-## 3. [actions/runner](https://github.com/actions/runner) 🆕
-
-The Runner for GitHub Actions 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,456 |
-| Forks | 1,523 |
-| Stars today | 5 |
-
----
-
-## 4. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
-
-ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 38,567 |
-| Forks | 11,299 |
-| Stars today | 5 |
-
----
-
-## 5. [dotnet/runtime](https://github.com/dotnet/runtime)
-
-.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 18,493 |
-| Forks | 5,820 |
-| Stars today | 3 |
-
----
-
-## 6. [builtbybel/Flyoobe](https://github.com/builtbybel/Flyoobe) 🆕
-
-Flyoobe is the Control Panel for setting up Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 7,378 |
-| Forks | 393 |
-| Stars today | 3 |
-
----
-
-## 7. [jakobkhansen/SilksongAndroid](https://github.com/jakobkhansen/SilksongAndroid) 🆕
-
-Hollow Knight: Silksong Dual-Screen Android port (+Steam/GoG integration)
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 196 |
-| Forks | 16 |
-| Stars today | 8 |
-
----
-
-## 8. [Unity-Technologies/unity-agent-plugin](https://github.com/Unity-Technologies/unity-agent-plugin) 🆕
-
-Unity plugin for third-party agent platforms
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 736 |
-| Forks | 78 |
-| Stars today | 1 |
-
----
-
-## 9. [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio)
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 11,901 |
-| Forks | 481 |
-| Stars today | 77 |
-
----
-
-## 10. [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)
-
-OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 33,979 |
-| Forks | 2,334 |
-| Stars today | 39 |
-
----
-
-## 11. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) 🆕
-
-PowerShell for every system!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 56,501 |
-| Forks | 8,597 |
-| Stars today | 15 |
-
----
-
-## 12. [nats-io/nats.net](https://github.com/nats-io/nats.net) 🆕
-
-Async .NET client for NATS: pub/sub, request/reply, JetStream, KV, Object Store, Services
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 531 |
-| Forks | 116 |
-| Stars today | 4 |
-
----
-
-## 13. [thebookisclosed/ViVe](https://github.com/thebookisclosed/ViVe)
-
-C# library and console app for using new feature control APIs available in Windows 10 version 2004 and newer
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 8,322 |
-| Forks | 388 |
-| Stars today | 12 |
-
----
-
-## 14. [cagritaskn/SplitWire-Turkey](https://github.com/cagritaskn/SplitWire-Turkey) 🆕
-
-SplitWire-Turkey, çeşitli yöntemlerle kısıt aşma aracı.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 765 |
-| Forks | 50 |
-| Stars today | 6 |
-
----
-
-## 15. [dotnet/skills](https://github.com/dotnet/skills)
-
-Repository for skills to assist AI coding agents with .NET and C#
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,551 |
-| Forks | 530 |
-| Stars today | 10 |
-
----
-
-## 16. [FroggMaster/CreamInstaller](https://github.com/FroggMaster/CreamInstaller) 🆕
-
-Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related DLL locations on the user's computer, parses SteamCMD, Steam Store and Epic Games Store for user-selected games' DLCs, then provides a very simple graphical interface utilizing the gathered information for the maintenance of DLC unlockers.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 2,048 |
-| Forks | 151 |
-| Stars today | 13 |
-
----
-
-## 17. [dafny-lang/dafny](https://github.com/dafny-lang/dafny) 🆕
+## 4. [dafny-lang/dafny](https://github.com/dafny-lang/dafny)
 
 Dafny is a verification-aware programming language
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,707 |
+| Stars | 3,720 |
 | Forks | 346 |
-| Stars today | 19 |
+| Stars today | 20 |
 
 ---
 
-## 18. [Babyhamsta/Aimmy](https://github.com/Babyhamsta/Aimmy)
+## 5. [seerge/g-helper](https://github.com/seerge/g-helper) 🆕
 
-Universal Second Eye for Gamers with Impairments (Universal AI Aim Aligner (AI Aimbot) - ONNX/YOLOv8 - C#)
+Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,666 |
-| Forks | 734 |
+| Stars | 16,445 |
+| Forks | 725 |
+| Stars today | 25 |
+
+---
+
+## 6. [selvoxel/corestrap](https://github.com/selvoxel/corestrap) 🆕
+
+An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 3,291 |
+| Forks | 1,141 |
+| Stars today | 3 |
+
+---
+
+## 7. [PCL-Community/PCL-CE](https://github.com/PCL-Community/PCL-CE) 🆕
+
+PCL 社区版 由社区开发者维护与管理
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 5,282 |
+| Forks | 513 |
 | Stars today | 10 |
+
+---
+
+## 8. [jakobkhansen/SilksongAndroid](https://github.com/jakobkhansen/SilksongAndroid)
+
+Hollow Knight: Silksong Dual-Screen Android port (+Steam/GoG integration)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 207 |
+| Forks | 19 |
+| Stars today | 8 |
+
+---
+
+## 9. [Froststrap/Froststrap](https://github.com/Froststrap/Froststrap) 🆕
+
+Cross-platform Roblox bootstrapper, focused on performance and customization.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 383 |
+| Forks | 56 |
+| Stars today | 7 |
+
+---
+
+## 10. [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) 🆕
+
+Advanced UX and interoperability extension for Wand (WeMod) app
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 33,717 |
+| Forks | 2,542 |
+| Stars today | 14 |
+
+---
+
+## 11. [openutau/OpenUtau](https://github.com/openutau/OpenUtau) 🆕
+
+Open singing synthesis platform / Open source UTAU successor
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 4,738 |
+| Forks | 632 |
+| Stars today | 8 |
+
+---
+
+## 12. [FroggMaster/CreamInstaller](https://github.com/FroggMaster/CreamInstaller)
+
+Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related DLL locations on the user's computer, parses SteamCMD, Steam Store and Epic Games Store for user-selected games' DLCs, then provides a very simple graphical interface utilizing the gathered information for the maintenance of DLC unlockers.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 2,054 |
+| Forks | 153 |
+| Stars today | 14 |
+
+---
+
+## 13. [BepInEx/BepInEx](https://github.com/BepInEx/BepInEx) 🆕
+
+Unity / XNA game patcher and plugin framework
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,211 |
+| Forks | 948 |
+| Stars today | 11 |
+
+---
+
+## 14. [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 11,939 |
+| Forks | 483 |
+| Stars today | 54 |
+
+---
+
+## 15. [HeyOkay/HaloBattery](https://github.com/HeyOkay/HaloBattery) 🆕
+
+Battery levels for wireless devices in the Windows tray. C#/.NET NativeAOT with on-demand WinUI Settings.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 970 |
+| Forks | 123 |
+| Stars today | 16 |
+
+---
+
+## 16. [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) 🆕
+
+🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 28,260 |
+| Forks | 1,792 |
+| Stars today | 44 |
+
+---
+
+## 17. [Jackett/Jackett](https://github.com/Jackett/Jackett) 🆕
+
+API Support for your favorite torrent trackers
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 16,504 |
+| Forks | 1,627 |
+| Stars today | 5 |
 
 ---

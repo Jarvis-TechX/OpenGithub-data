@@ -1,152 +1,165 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-12T14:43:41Z
-**Total Repositories:** 11
-**New Entries:** 10
+**Snapshot Time:** 2026-12-13T13:17:34Z
+**Total Repositories:** 12
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) 🆕
+## 1. [espressif/esp-drone](https://github.com/espressif/esp-drone) 🆕
+
+Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,507 |
+| Forks | 572 |
+| Stars today | 65 |
+
+---
+
+## 2. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
 
 A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 13,234 |
-| Forks | 2,058 |
-| Stars today | 43 |
+| Stars | 13,289 |
+| Forks | 2,068 |
+| Stars today | 66 |
 
 ---
 
-## 2. [tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass) 🆕
-
-Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 1,683 |
-| Forks | 426 |
-| Stars today | 7 |
-
----
-
-## 3. [CTCaer/hekate](https://github.com/CTCaer/hekate) 🆕
-
-hekate - A GUI based Nintendo Switch Bootloader
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 9,120 |
-| Forks | 717 |
-| Stars today | 10 |
-
----
-
-## 4. [pgvector/pgvector](https://github.com/pgvector/pgvector) 🆕
-
-Open-source vector similarity search for Postgres
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 24,012 |
-| Forks | 1,434 |
-| Stars today | 14 |
-
----
-
-## 5. [microsoft/mimalloc](https://github.com/microsoft/mimalloc) 🆕
-
-mimalloc is a compact general purpose allocator with excellent performance.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 13,625 |
-| Forks | 1,237 |
-| Stars today | 4 |
-
----
-
-## 6. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+## 3. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
 
 Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,023 |
-| Forks | 184 |
-| Stars today | 65 |
+| Stars | 2,144 |
+| Forks | 193 |
+| Stars today | 37 |
 
 ---
 
-## 7. [lz4/lz4](https://github.com/lz4/lz4) 🆕
+## 4. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) 🆕
 
-Extremely Fast Compression algorithm
+Display and control your Android device
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 13,032 |
-| Forks | 1,697 |
-| Stars today | 5 |
+| Stars | 157,295 |
+| Forks | 14,403 |
+| Stars today | 121 |
 
 ---
 
-## 8. [jart/cosmopolitan](https://github.com/jart/cosmopolitan) 🆕
+## 5. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) 🆕
 
-build-once run-anywhere c library
+Open source SDK to build Muse gadgets
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 21,676 |
-| Forks | 799 |
-| Stars today | 140 |
+| Stars | 3,197 |
+| Forks | 775 |
+| Stars today | 23 |
 
 ---
 
-## 9. [RfidResearchGroup/proxmark3](https://github.com/RfidResearchGroup/proxmark3) 🆕
+## 6. [JustVugg/colibri](https://github.com/JustVugg/colibri) 🆕
 
-Iceman Fork - Proxmark3
+A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,320 |
-| Forks | 1,496 |
-| Stars today | 3 |
+| Stars | 56,176 |
+| Forks | 6,773 |
+| Stars today | 179 |
 
 ---
 
-## 10. [isod89/sloop-fm1](https://github.com/isod89/sloop-fm1) 🆕
+## 7. [CTCaer/hekate](https://github.com/CTCaer/hekate)
 
-A live groovebox firmware for the M-VAVE FM-1
+hekate - A GUI based Nintendo Switch Bootloader
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,007 |
-| Forks | 157 |
-| Stars today | 5 |
+| Stars | 9,127 |
+| Forks | 718 |
+| Stars today | 8 |
 
 ---
 
-## 11. [apache/nuttx](https://github.com/apache/nuttx) 🆕
+## 8. [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) 🆕
 
-Apache NuttX is a mature, real-time embedded operating system (RTOS)
+ehviewer，用爱发电，快乐前行
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,167 |
-| Forks | 1,815 |
-| Stars today | 5 |
+| Stars | 30,389 |
+| Forks | 812 |
+| Stars today | 59 |
+
+---
+
+## 9. [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler) 🆕
+
+OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 13,593 |
+| Forks | 645 |
+| Stars today | 48 |
+
+---
+
+## 10. [libsdl-org/SDL](https://github.com/libsdl-org/SDL) 🆕
+
+Simple DirectMedia Layer
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 17,201 |
+| Forks | 3,220 |
+| Stars today | 15 |
+
+---
+
+## 11. [brunodev85/winlator](https://github.com/brunodev85/winlator) 🆕
+
+Android application for running Windows applications with Wine and Box86/Box64
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 20,521 |
+| Forks | 2,137 |
+| Stars today | 38 |
+
+---
+
+## 12. [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) 🆕
+
+FreeRDP is a free remote desktop protocol library and clients
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 14,162 |
+| Forks | 15,829 |
+| Stars today | 31 |
 
 ---

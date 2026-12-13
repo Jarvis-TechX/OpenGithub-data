@@ -1,7 +1,7 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-12T14:44:05Z
+**Snapshot Time:** 2026-12-13T13:17:58Z
 **Total Repositories:** 18
 **New Entries:** 0
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 38,679 |
-| Forks | 13,995 |
-| Stars this month | 35,721 |
+| Stars | 39,812 |
+| Forks | 14,516 |
+| Stars this month | 36,633 |
 
 ---
 
@@ -28,9 +28,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 37,748 |
-| Forks | 3,533 |
-| Stars this month | 32,361 |
+| Stars | 38,016 |
+| Forks | 3,555 |
+| Stars this month | 32,560 |
 
 ---
 
@@ -41,126 +41,126 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,886 |
-| Forks | 1,812 |
-| Stars this month | 9,195 |
+| Stars | 17,961 |
+| Forks | 1,817 |
+| Stars this month | 9,275 |
 
 ---
 
-## 4. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 83,718 |
-| Forks | 7,577 |
-| Stars this month | 16,529 |
-
----
-
-## 5. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
-
-The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 17,244 |
-| Forks | 1,403 |
-| Stars this month | 7,258 |
-
----
-
-## 6. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+## 4. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
 Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 46,875 |
-| Forks | 9,617 |
-| Stars this month | 6,681 |
+| Stars | 46,973 |
+| Forks | 9,701 |
+| Stars this month | 6,722 |
 
 ---
 
-## 7. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+## 5. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 84,002 |
+| Forks | 7,600 |
+| Stars this month | 16,702 |
+
+---
+
+## 6. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
 "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 72,880 |
-| Forks | 6,727 |
-| Stars this month | 14,377 |
+| Stars | 73,092 |
+| Forks | 6,754 |
+| Stars this month | 14,533 |
 
 ---
 
-## 8. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+## 7. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 
 A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,773 |
-| Forks | 3,823 |
-| Stars this month | 13,685 |
+| Stars | 29,139 |
+| Forks | 3,870 |
+| Stars this month | 13,775 |
 
 ---
 
-## 9. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+## 8. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 
-Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 16,136 |
-| Forks | 1,233 |
-| Stars this month | 10,912 |
+| Language | TypeScript |
+| Stars | 17,310 |
+| Forks | 1,402 |
+| Stars this month | 7,196 |
 
 ---
 
-## 10. [anthropics/skills](https://github.com/anthropics/skills)
-
-Public repository for Agent Skills
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 207,299 |
-| Forks | 24,283 |
-| Stars this month | 14,784 |
-
----
-
-## 11. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+## 9. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
 The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 97,727 |
-| Forks | 16,599 |
-| Stars this month | 40,904 |
+| Stars | 98,724 |
+| Forks | 16,716 |
+| Stars this month | 40,661 |
 
 ---
 
-## 12. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+## 10. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
-Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,712 |
-| Forks | 1,575 |
-| Stars this month | 6,873 |
+| Stars | 16,341 |
+| Forks | 1,249 |
+| Stars this month | 11,021 |
+
+---
+
+## 11. [anthropics/skills](https://github.com/anthropics/skills)
+
+Public repository for Agent Skills
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 207,623 |
+| Forks | 24,317 |
+| Stars this month | 14,417 |
+
+---
+
+## 12. [cursor/plugins](https://github.com/cursor/plugins)
+
+Cursor plugin specification and official plugins
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 23,886 |
+| Forks | 2,787 |
+| Stars this month | 7,573 |
 
 ---
 
@@ -171,61 +171,61 @@ Claude Code skills for equity investors and traders — market analysis, technic
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,677 |
-| Forks | 10,015 |
-| Stars this month | 11,710 |
+| Stars | 76,760 |
+| Forks | 10,022 |
+| Stars this month | 11,809 |
 
 ---
 
-## 14. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
-
-94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,041 |
-| Forks | 623 |
-| Stars this month | 4,330 |
-
----
-
-## 15. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
-
-Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-
-| Metric | Value |
-|--------|-------|
-| Language | Shell |
-| Stars | 58,294 |
-| Forks | 4,062 |
-| Stars this month | 6,611 |
-
----
-
-## 16. [obra/superpowers](https://github.com/obra/superpowers)
+## 14. [obra/superpowers](https://github.com/obra/superpowers)
 
 An agentic skills framework & software development methodology that works.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 336,719 |
-| Forks | 30,051 |
-| Stars this month | 24,376 |
+| Stars | 337,088 |
+| Forks | 30,093 |
+| Stars this month | 24,298 |
 
 ---
 
-## 17. [cursor/plugins](https://github.com/cursor/plugins)
+## 15. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 
-Cursor plugin specification and official plugins
+Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 10,813 |
+| Forks | 1,581 |
+| Stars this month | 6,975 |
+
+---
+
+## 16. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
+
+94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 23,536 |
-| Forks | 2,770 |
-| Stars this month | 7,384 |
+| Stars | 7,345 |
+| Forks | 634 |
+| Stars this month | 4,486 |
+
+---
+
+## 17. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+
+Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+
+| Metric | Value |
+|--------|-------|
+| Language | Shell |
+| Stars | 58,494 |
+| Forks | 4,072 |
+| Stars this month | 6,663 |
 
 ---
 
@@ -236,8 +236,8 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 71,461 |
-| Forks | 3,460 |
-| Stars this month | 4,614 |
+| Stars | 71,555 |
+| Forks | 3,467 |
+| Stars this month | 4,695 |
 
 ---

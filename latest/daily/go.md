@@ -1,23 +1,23 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-12T14:43:40Z
-**Total Repositories:** 23
-**New Entries:** 15
-**Quality Score:** 98.26/100
+**Snapshot Time:** 2026-12-13T13:17:32Z
+**Total Repositories:** 20
+**New Entries:** 12
+**Quality Score:** 98.00/100
 
 ---
 
-## 1. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+## 1. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
 
-ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 38,678 |
-| Forks | 13,995 |
-| Stars today | 1,501 |
+| Stars | 3,855 |
+| Forks | 435 |
+| Stars today | 169 |
 
 ---
 
@@ -28,279 +28,240 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,174 |
-| Forks | 314 |
-| Stars today | 293 |
+| Stars | 6,429 |
+| Forks | 473 |
+| Stars today | 299 |
 
 ---
 
-## 3. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
+## 3. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 
-Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,791 |
-| Forks | 2,216 |
-| Stars today | 115 |
+| Stars | 39,812 |
+| Forks | 14,516 |
+| Stars today | 1,248 |
 
 ---
 
-## 4. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) 🆕
-
-Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,690 |
-| Forks | 397 |
-| Stars today | 220 |
-
----
-
-## 5. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) 🆕
+## 4. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)
 
 The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,850 |
+| Stars | 10,887 |
 | Forks | 380 |
-| Stars today | 83 |
+| Stars today | 61 |
 
 ---
 
-## 6. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry)
+## 5. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) 🆕
 
-Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,524 |
-| Forks | 345 |
-| Stars today | 95 |
+| Stars | 47,356 |
+| Forks | 10,324 |
+| Stars today | 52 |
 
 ---
 
-## 7. [zitadel/zitadel](https://github.com/zitadel/zitadel) 🆕
+## 6. [charmbracelet/crush](https://github.com/charmbracelet/crush) 🆕
 
-ZITADEL - Identity infrastructure, simplified for you.
+Glamourous agentic coding for all 💘
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 15,795 |
-| Forks | 1,492 |
-| Stars today | 20 |
+| Stars | 29,649 |
+| Forks | 2,421 |
+| Stars today | 82 |
 
 ---
 
-## 8. [siderolabs/talos](https://github.com/siderolabs/talos)
+## 7. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) 🆕
 
-Talos Linux is a modern Linux distribution built for Kubernetes.
+Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,680 |
-| Forks | 978 |
-| Stars today | 11 |
+| Stars | 1,827 |
+| Forks | 247 |
+| Stars today | 24 |
 
 ---
 
-## 9. [agent-substrate/substrate](https://github.com/agent-substrate/substrate) 🆕
+## 8. [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) 🆕
 
-Agent Substrate: the core system
+Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,989 |
-| Forks | 1,020 |
-| Stars today | 29 |
+| Stars | 14,991 |
+| Forks | 1,851 |
+| Stars today | 69 |
 
 ---
 
-## 10. [grafana/alloy](https://github.com/grafana/alloy) 🆕
+## 9. [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry) 🆕
 
-OpenTelemetry Collector distribution with programmable pipelines
+BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,756 |
-| Forks | 807 |
-| Stars today | 5 |
-
----
-
-## 11. [wpsec/ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) 🆕
-
-AI 自主渗透测试系统｜百度“agent+”攻防挑战赛冠军项目 作者已停止维护该项目，仓库保存了最后一版源码，分支为：artex-native-backup。Docker 镜像与预编译 Release 均已不可用，请按照下方说明从源码在本地构建容器并运行，当前为ARTEX-Pro迭代版。
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 130 |
-| Forks | 110 |
-| Stars today | 4 |
-
----
-
-## 12. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) 🆕
-
-Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 36,102 |
-| Forks | 5,935 |
+| Stars | 2,310 |
+| Forks | 235 |
 | Stars today | 62 |
 
 ---
 
-## 13. [opentofu/opentofu](https://github.com/opentofu/opentofu)
-
-OpenTofu lets you declaratively manage your cloud infrastructure.
+## 10. [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion)
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 31,181 |
-| Forks | 1,471 |
-| Stars today | 15 |
+| Stars | 2,197 |
+| Forks | 324 |
+| Stars today | 12 |
 
 ---
 
-## 14. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)
-
-Information gathering framework for phone numbers
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 18,854 |
-| Forks | 6,500 |
-| Stars today | 25 |
-
----
-
-## 15. [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) 🆕
+## 11. [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
 
 Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 60,525 |
-| Forks | 9,262 |
-| Stars today | 58 |
+| Stars | 60,583 |
+| Forks | 9,273 |
+| Stars today | 55 |
 
 ---
 
-## 16. [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) 🆕
+## 12. [d2lang/d2](https://github.com/d2lang/d2) 🆕
 
-A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.
+D2 is a modern diagram scripting language that turns text to diagrams.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,961 |
-| Forks | 356 |
-| Stars today | 4 |
+| Stars | 26,133 |
+| Forks | 809 |
+| Stars today | 18 |
 
 ---
 
-## 17. [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) 🆕
+## 13. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry)
 
-Find, verify, and analyze leaked credentials
+Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,028 |
-| Forks | 2,869 |
-| Stars today | 19 |
+| Stars | 2,551 |
+| Forks | 346 |
+| Stars today | 47 |
 
 ---
 
-## 18. [kagent-dev/kagent](https://github.com/kagent-dev/kagent) 🆕
+## 14. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) 🆕
 
-Cloud Native Agentic AI | Discord:https://bit.ly/kagentdiscord
+🪓 An orchestration engine for background tasks, AI agents, and durable workflows
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,720 |
-| Forks | 981 |
-| Stars today | 19 |
-
----
-
-## 19. [garethgeorge/backrest](https://github.com/garethgeorge/backrest) 🆕
-
-Backrest is a web UI and orchestrator for restic backup.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,114 |
-| Forks | 272 |
-| Stars today | 9 |
-
----
-
-## 20. [redis/go-redis](https://github.com/redis/go-redis) 🆕
-
-Redis Go client
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 22,301 |
-| Forks | 2,668 |
-| Stars today | 2 |
-
----
-
-## 21. [fleetdm/fleet](https://github.com/fleetdm/fleet) 🆕
-
-Open device management
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 7,350 |
-| Forks | 1,230 |
+| Stars | 8,450 |
+| Forks | 561 |
 | Stars today | 5 |
 
 ---
 
-## 22. [QuantumNous/new-api](https://github.com/QuantumNous/new-api) 🆕
+## 15. [evcc-io/evcc](https://github.com/evcc-io/evcc) 🆕
 
-Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
+smart charging ☀️🚘
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 53,388 |
-| Forks | 13,121 |
-| Stars today | 33 |
+| Stars | 7,724 |
+| Forks | 1,679 |
+| Stars today | 4 |
 
 ---
 
-## 23. [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion)
+## 16. [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) 🆕
+
+Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,191 |
-| Forks | 324 |
-| Stars today | 3 |
+| Stars | 6,473 |
+| Forks | 591 |
+| Stars today | 9 |
+
+---
+
+## 17. [meshery/meshery](https://github.com/meshery/meshery) 🆕
+
+Meshery, the cloud native manager
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 12,495 |
+| Forks | 4,461 |
+| Stars today | 10 |
+
+---
+
+## 18. [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) 🆕
+
+CNCF Jaeger, a Distributed Tracing Platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 23,508 |
+| Forks | 3,337 |
+| Stars today | 5 |
+
+---
+
+## 19. [OpenListTeam/OpenList](https://github.com/OpenListTeam/OpenList) 🆕
+
+A new AList Fork to Anti Trust Crisis
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 26,175 |
+| Forks | 2,549 |
+| Stars today | 29 |
+
+---
+
+## 20. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
+
+Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,831 |
+| Forks | 2,242 |
+| Stars today | 99 |
 
 ---

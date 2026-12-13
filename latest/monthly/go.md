@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-12T14:44:13Z
-**Total Repositories:** 23
-**New Entries:** 2
+**Snapshot Time:** 2026-12-13T13:18:07Z
+**Total Repositories:** 21
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 38,679 |
-| Forks | 13,995 |
-| Stars this month | 35,721 |
+| Stars | 39,812 |
+| Forks | 14,516 |
+| Stars this month | 36,633 |
 
 ---
 
@@ -28,139 +28,139 @@ Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing fr
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,325 |
-| Forks | 4,583 |
-| Stars this month | 3,239 |
+| Stars | 6,381 |
+| Forks | 4,605 |
+| Stars this month | 3,222 |
 
 ---
 
-## 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 59,296 |
-| Forks | 4,691 |
-| Stars this month | 9,750 |
-
----
-
-## 4. [cli/cli](https://github.com/cli/cli)
+## 3. [cli/cli](https://github.com/cli/cli)
 
 GitHub’s official command line tool
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,583 |
-| Forks | 9,498 |
-| Stars this month | 882 |
+| Stars | 47,599 |
+| Forks | 9,504 |
+| Stars this month | 877 |
 
 ---
 
-## 5. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+## 4. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
-why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 126,315 |
-| Forks | 7,384 |
-| Stars this month | 7,662 |
+| Stars | 59,336 |
+| Forks | 4,696 |
+| Stars this month | 9,629 |
 
 ---
 
-## 6. [grafana/grafana](https://github.com/grafana/grafana)
+## 5. [grafana/grafana](https://github.com/grafana/grafana)
 
 The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 78,505 |
-| Forks | 15,091 |
-| Stars this month | 1,049 |
+| Stars | 78,519 |
+| Forks | 15,095 |
+| Stars this month | 1,033 |
 
 ---
 
-## 7. [tailscale/tailscale](https://github.com/tailscale/tailscale)
+## 6. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
 
-The easiest, most secure way to use WireGuard and 2FA.
+why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,712 |
-| Forks | 3,663 |
-| Stars this month | 1,956 |
+| Stars | 126,490 |
+| Forks | 7,395 |
+| Stars this month | 7,570 |
 
 ---
 
-## 8. [multica-ai/multica](https://github.com/multica-ai/multica)
+## 7. [multica-ai/multica](https://github.com/multica-ai/multica)
 
 The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 60,223 |
-| Forks | 7,906 |
-| Stars this month | 4,645 |
+| Stars | 60,283 |
+| Forks | 7,908 |
+| Stars this month | 4,586 |
 
 ---
 
-## 9. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
+## 8. [tailscale/tailscale](https://github.com/tailscale/tailscale)
+
+The easiest, most secure way to use WireGuard and 2FA.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 40,757 |
+| Forks | 3,668 |
+| Stars this month | 1,945 |
+
+---
+
+## 9. [Tencent/LoopForge](https://github.com/Tencent/LoopForge) 🆕
+
+Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 6,674 |
+| Forks | 948 |
+| Stars this month | 6,715 |
+
+---
+
+## 10. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
 
 An (experimental) CLI for the Gemini API
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,130 |
+| Stars | 5,142 |
 | Forks | 364 |
-| Stars this month | 4,643 |
+| Stars this month | 4,667 |
 
 ---
 
-## 10. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
+## 11. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
 
 Modern Docker Management, Designed for Everyone
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,000 |
-| Forks | 530 |
-| Stars this month | 2,748 |
+| Stars | 11,013 |
+| Forks | 531 |
+| Stars this month | 2,740 |
 
 ---
 
-## 11. [agent-substrate/substrate](https://github.com/agent-substrate/substrate)
+## 12. [agent-substrate/substrate](https://github.com/agent-substrate/substrate)
 
 Agent Substrate: the core system
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,989 |
-| Forks | 1,020 |
-| Stars this month | 2,555 |
-
----
-
-## 12. [runkids/skillshare](https://github.com/runkids/skillshare) 🆕
-
-📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,693 |
-| Forks | 304 |
-| Stars this month | 659 |
+| Stars | 9,002 |
+| Forks | 1,025 |
+| Stars this month | 2,497 |
 
 ---
 
@@ -171,74 +171,74 @@ Define and run multi-container applications with Docker
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,195 |
+| Stars | 39,197 |
 | Forks | 6,012 |
-| Stars this month | 1,772 |
+| Stars this month | 1,722 |
 
 ---
 
-## 14. [tailscale/tailcat](https://github.com/tailscale/tailcat)
+## 14. [runkids/skillshare](https://github.com/runkids/skillshare)
 
-like netcat, but over Tailscale's data plane, without Tailscale's control plane
+📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,450 |
-| Forks | 602 |
-| Stars this month | 3,688 |
+| Stars | 3,703 |
+| Forks | 304 |
+| Stars this month | 650 |
 
 ---
 
-## 15. [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
-
-Secure, Fast, and Extensible Sandbox runtime for AI agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 18,391 |
-| Forks | 1,815 |
-| Stars this month | 1,237 |
-
----
-
-## 16. [netdata/netdata](https://github.com/netdata/netdata)
-
-Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 81,877 |
-| Forks | 6,768 |
-| Stars this month | 617 |
-
----
-
-## 17. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
+## 15. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
 
 Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,791 |
-| Forks | 2,216 |
-| Stars this month | 2,065 |
+| Stars | 3,831 |
+| Forks | 2,242 |
+| Stars this month | 2,047 |
 
 ---
 
-## 18. [juanfont/headscale](https://github.com/juanfont/headscale)
+## 16. [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
 
-An open source, self-hosted implementation of the Tailscale control server
+Secure, Fast, and Extensible Sandbox runtime for AI agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 46,796 |
-| Forks | 2,700 |
-| Stars this month | 1,283 |
+| Stars | 18,397 |
+| Forks | 1,825 |
+| Stars this month | 1,202 |
+
+---
+
+## 17. [tailscale/tailcat](https://github.com/tailscale/tailcat)
+
+like netcat, but over Tailscale's data plane, without Tailscale's control plane
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 12,461 |
+| Forks | 602 |
+| Stars this month | 3,519 |
+
+---
+
+## 18. [netdata/netdata](https://github.com/netdata/netdata)
+
+Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 81,888 |
+| Forks | 6,769 |
+| Stars this month | 618 |
 
 ---
 
@@ -249,60 +249,34 @@ Harbor is a CNCF graduated open-source container registry to manage container im
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,166 |
-| Forks | 5,503 |
-| Stars this month | 510 |
+| Stars | 30,173 |
+| Forks | 5,494 |
+| Stars this month | 516 |
 
 ---
 
-## 20. [ollama/ollama](https://github.com/ollama/ollama)
-
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 189,943 |
-| Forks | 19,563 |
-| Stars this month | 4,209 |
-
----
-
-## 21. [avelino/awesome-go](https://github.com/avelino/awesome-go)
+## 20. [avelino/awesome-go](https://github.com/avelino/awesome-go)
 
 A curated list of awesome Go frameworks, libraries and software
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 199,143 |
-| Forks | 13,897 |
-| Stars this month | 6,202 |
+| Stars | 199,330 |
+| Forks | 13,881 |
+| Stars this month | 6,199 |
 
 ---
 
-## 22. [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
+## 21. [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 
 Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,226 |
-| Forks | 1,153 |
-| Stars this month | 336 |
-
----
-
-## 23. [moby/moby](https://github.com/moby/moby) 🆕
-
-The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 72,372 |
-| Forks | 19,302 |
-| Stars this month | 233 |
+| Stars | 18,231 |
+| Forks | 1,155 |
+| Stars this month | 341 |
 
 ---

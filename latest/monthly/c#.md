@@ -1,9 +1,9 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-12T14:44:21Z
-**Total Repositories:** 18
-**New Entries:** 1
+**Snapshot Time:** 2026-12-13T13:18:16Z
+**Total Repositories:** 19
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,233 |
-| Forks | 638 |
-| Stars this month | 2,790 |
+| Stars | 14,259 |
+| Forks | 636 |
+| Stars this month | 2,737 |
 
 ---
 
@@ -28,9 +28,9 @@ rhythm is just a *click* away!
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,681 |
-| Forks | 2,946 |
-| Stars this month | 328 |
+| Stars | 19,683 |
+| Forks | 2,948 |
+| Stars this month | 333 |
 
 ---
 
@@ -41,9 +41,9 @@ A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,214 |
-| Forks | 273 |
-| Stars this month | 1,236 |
+| Stars | 8,242 |
+| Forks | 276 |
+| Stars this month | 1,221 |
 
 ---
 
@@ -54,74 +54,74 @@ UniGetUI: The Graphical Interface for your package managers. Could be terribly d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,709 |
-| Forks | 1,018 |
-| Stars this month | 809 |
+| Stars | 27,729 |
+| Forks | 1,017 |
+| Stars this month | 824 |
 
 ---
 
-## 5. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher)
-
-A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 39,633 |
-| Forks | 4,135 |
-| Stars this month | 507 |
-
----
-
-## 6. [dotnet/skills](https://github.com/dotnet/skills)
-
-Repository for skills to assist AI coding agents with .NET and C#
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,551 |
-| Forks | 530 |
-| Stars this month | 618 |
-
----
-
-## 7. [ShareX/ShareX](https://github.com/ShareX/ShareX)
+## 5. [ShareX/ShareX](https://github.com/ShareX/ShareX)
 
 ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,141 |
-| Forks | 4,158 |
-| Stars this month | 1,288 |
+| Stars | 42,175 |
+| Forks | 4,161 |
+| Stars this month | 1,286 |
 
 ---
 
-## 8. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
+## 6. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
 
 Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,875 |
-| Forks | 4,920 |
-| Stars this month | 152 |
+| Stars | 28,874 |
+| Forks | 4,922 |
+| Stars this month | 153 |
 
 ---
 
-## 9. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
+## 7. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
+
+Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,624 |
+| Forks | 1,083 |
+| Stars this month | 262 |
+
+---
+
+## 8. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
 
 一款面向安卓开发的多功能玩机工具箱
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,436 |
-| Forks | 227 |
-| Stars this month | 1,569 |
+| Stars | 2,481 |
+| Forks | 229 |
+| Stars this month | 1,590 |
+
+---
+
+## 9. [dotnet/skills](https://github.com/dotnet/skills)
+
+Repository for skills to assist AI coding agents with .NET and C#
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 6,558 |
+| Forks | 532 |
+| Stars this month | 584 |
 
 ---
 
@@ -132,9 +132,9 @@ Open-source Windows game resource manager. Suppresses background processes, give
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,008 |
+| Stars | 3,068 |
 | Forks | 128 |
-| Stars this month | 1,872 |
+| Stars this month | 1,850 |
 
 ---
 
@@ -145,48 +145,48 @@ Windows Llama App Companion
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 648 |
+| Stars | 654 |
 | Forks | 88 |
-| Stars this month | 248 |
+| Stars this month | 241 |
 
 ---
 
-## 12. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
-
-Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 9,615 |
-| Forks | 1,080 |
-| Stars this month | 259 |
-
----
-
-## 13. [2dust/v2rayN](https://github.com/2dust/v2rayN)
-
-A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 122,663 |
-| Forks | 16,496 |
-| Stars this month | 2,570 |
-
----
-
-## 14. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
+## 12. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
 
 Telegram for Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,611 |
-| Forks | 736 |
-| Stars this month | 104 |
+| Stars | 5,612 |
+| Forks | 740 |
+| Stars this month | 105 |
+
+---
+
+## 13. [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) 🆕
+
+Open a video. Subtitles follow. Windows player with live dual-language subtitles.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,807 |
+| Forks | 152 |
+| Stars this month | 785 |
+
+---
+
+## 14. [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck) 🆕
+
+A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,399 |
+| Forks | 126 |
+| Stars this month | 790 |
 
 ---
 
@@ -197,47 +197,60 @@ Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 22,986 |
-| Forks | 5,521 |
-| Stars this month | 537 |
+| Stars | 23,005 |
+| Forks | 5,523 |
+| Stars this month | 534 |
 
 ---
 
-## 16. [Zaneris/passenger](https://github.com/Zaneris/passenger) 🆕
+## 16. [2dust/v2rayN](https://github.com/2dust/v2rayN)
+
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 122,712 |
+| Forks | 16,497 |
+| Stars this month | 2,568 |
+
+---
+
+## 17. [bitwarden/server](https://github.com/bitwarden/server) 🆕
+
+Bitwarden infrastructure/backend (API, database, Docker, etc).
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 20,835 |
+| Forks | 1,870 |
+| Stars this month | 269 |
+
+---
+
+## 18. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) 🆕
+
+the subtitle editor :)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 15,313 |
+| Forks | 1,434 |
+| Stars this month | 381 |
+
+---
+
+## 19. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
 An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,102 |
-| Forks | 102 |
-| Stars this month | 571 |
-
----
-
-## 17. [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
-
-🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 28,223 |
-| Forks | 1,791 |
-| Stars this month | 774 |
-
----
-
-## 18. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion)
-
-A Fable 2 & 3 Remake
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 715 |
-| Forks | 36 |
-| Stars this month | 297 |
+| Stars | 1,113 |
+| Forks | 103 |
+| Stars this month | 544 |
 
 ---

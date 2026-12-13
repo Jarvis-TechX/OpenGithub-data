@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-12T14:44:20Z
-**Total Repositories:** 18
-**New Entries:** 5
+**Snapshot Time:** 2026-12-13T13:18:14Z
+**Total Repositories:** 17
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 6,699 |
-| Forks | 250 |
-| Stars this month | 5,032 |
+| Stars | 7,130 |
+| Forks | 258 |
+| Stars this month | 5,315 |
 
 ---
 
-## 2. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
+## 2. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
 
-安卓 TV 红果短剧客户端
+Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,554 |
-| Forks | 375 |
-| Stars this month | 1,617 |
+| Stars | 36,472 |
+| Forks | 3,986 |
+| Stars this month | 2,999 |
 
 ---
 
@@ -41,22 +41,22 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 58,977 |
-| Forks | 8,899 |
-| Stars this month | 2,549 |
+| Stars | 59,012 |
+| Forks | 8,901 |
+| Stars this month | 2,545 |
 
 ---
 
-## 4. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+## 4. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
 
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+安卓 TV 红果短剧客户端
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 36,324 |
-| Forks | 3,968 |
-| Stars this month | 2,926 |
+| Stars | 2,582 |
+| Forks | 382 |
+| Stars this month | 1,651 |
 
 ---
 
@@ -67,9 +67,9 @@ Android GUI proxy utility (Empowered by sing-box)
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,342 |
-| Forks | 103 |
-| Stars this month | 573 |
+| Stars | 1,353 |
+| Forks | 106 |
+| Stars this month | 577 |
 
 ---
 
@@ -80,139 +80,139 @@ Uninstall any Android app without root (with power of Shizuku). Debloat your dev
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,352 |
+| Stars | 8,405 |
 | Forks | 207 |
-| Stars this month | 1,265 |
+| Stars this month | 1,269 |
 
 ---
 
-## 7. [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store)
-
-The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 4,775 |
-| Forks | 173 |
-| Stars this month | 738 |
-
----
-
-## 8. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
+## 7. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
 
 Kernel-based Android Root Solution & KPM
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,777 |
+| Stars | 7,798 |
 | Forks | 1,492 |
-| Stars this month | 774 |
+| Stars this month | 781 |
 
 ---
 
-## 9. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
-
-A cross-platform music app using YouTube Music for backend
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 14,609 |
-| Forks | 864 |
-| Stars this month | 1,473 |
-
----
-
-## 10. [Cyletix/CyIME](https://github.com/Cyletix/CyIME) 🆕
-
-CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,973 |
-| Forks | 163 |
-| Stars this month | 1,911 |
-
----
-
-## 11. [CYQawa/YunX](https://github.com/CYQawa/YunX)
-
-YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 10,672 |
-| Forks | 525 |
-| Stars this month | 3,400 |
-
----
-
-## 12. [JunkFood02/Seal](https://github.com/JunkFood02/Seal) 🆕
-
-🦭 Video/Audio Downloader for Android, based on yt-dlp
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 31,548 |
-| Forks | 1,655 |
-| Stars this month | 1,092 |
-
----
-
-## 13. [Yigder/Prism](https://github.com/Yigder/Prism)
+## 8. [Yigder/Prism](https://github.com/Yigder/Prism)
 
 Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 900 |
-| Forks | 69 |
-| Stars this month | 459 |
+| Stars | 918 |
+| Forks | 71 |
+| Stars this month | 466 |
 
 ---
 
-## 14. [JingMatrix/Vector](https://github.com/JingMatrix/Vector) 🆕
+## 9. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
 
-Modern Xposed Framework
+A Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 13,556 |
-| Forks | 934 |
-| Stars this month | 497 |
+| Stars | 21,902 |
+| Forks | 5,531 |
+| Stars this month | 1,420 |
 
 ---
 
-## 15. [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop)
+## 10. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 
-YunX（云析）的官方 windows 桌面端
+A cross-platform music app using YouTube Music for backend
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,658 |
-| Forks | 729 |
-| Stars this month | 5,068 |
+| Stars | 14,647 |
+| Forks | 865 |
+| Stars this month | 1,464 |
 
 ---
 
-## 16. [NihilDigit/piko](https://github.com/NihilDigit/piko) 🆕
+## 11. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
+
+Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 809 |
+| Forks | 95 |
+| Stars this month | 298 |
+
+---
+
+## 12. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) 🆕
+
+Compose Multiplatform Liquid Glass effect
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 5,080 |
+| Forks | 423 |
+| Stars this month | 484 |
+
+---
+
+## 13. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
+
+The Kotlin Programming Language.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 53,791 |
+| Forks | 6,509 |
+| Stars this month | 391 |
+
+---
+
+## 14. [JunkFood02/Seal](https://github.com/JunkFood02/Seal)
+
+🦭 Video/Audio Downloader for Android, based on yt-dlp
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 31,583 |
+| Forks | 1,659 |
+| Stars this month | 1,093 |
+
+---
+
+## 15. [Cyletix/CyIME](https://github.com/Cyletix/CyIME)
+
+CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,038 |
+| Forks | 169 |
+| Stars this month | 1,908 |
+
+---
+
+## 16. [NihilDigit/piko](https://github.com/NihilDigit/piko)
 
 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,797 |
-| Forks | 90 |
-| Stars this month | 1,119 |
+| Stars | 1,825 |
+| Forks | 91 |
+| Stars this month | 1,120 |
 
 ---
 
@@ -223,21 +223,8 @@ A feature-rich Shizuku fork with improved setup, reliability, UI, and additional
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,610 |
+| Stars | 3,660 |
 | Forks | 130 |
-| Stars this month | 1,895 |
-
----
-
-## 18. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) 🆕
-
-Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 757 |
-| Forks | 92 |
-| Stars this month | 290 |
+| Stars this month | 1,888 |
 
 ---

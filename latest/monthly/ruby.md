@@ -1,8 +1,8 @@
 # GitHub Trending - Ruby
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-12T14:44:10Z
-**Total Repositories:** 20
+**Snapshot Time:** 2026-12-13T13:18:04Z
+**Total Repositories:** 21
 **New Entries:** 1
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ The personal finance app for everyone (by everyone)
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,461 |
-| Forks | 1,728 |
-| Stars this month | 6,610 |
+| Stars | 19,480 |
+| Forks | 1,735 |
+| Stars this month | 5,680 |
 
 ---
 
@@ -28,9 +28,9 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 41,340 |
-| Forks | 10,096 |
-| Stars this month | 1,746 |
+| Stars | 41,372 |
+| Forks | 10,102 |
+| Stars this month | 1,731 |
 
 ---
 
@@ -41,9 +41,9 @@ OpenProject is the leading open source project management software for product, 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,208 |
-| Forks | 3,930 |
-| Stars this month | 931 |
+| Stars | 18,235 |
+| Forks | 3,936 |
+| Stars this month | 930 |
 
 ---
 
@@ -54,9 +54,9 @@ Your self-hosted, globally interconnected microblogging community
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,654 |
-| Forks | 7,566 |
-| Stars this month | 864 |
+| Stars | 50,658 |
+| Forks | 7,567 |
+| Stars this month | 870 |
 
 ---
 
@@ -67,8 +67,8 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,896 |
-| Forks | 5,725 |
+| Stars | 23,900 |
+| Forks | 5,729 |
 | Stars this month | 153 |
 
 ---
@@ -80,9 +80,9 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,725 |
-| Forks | 14,013 |
-| Stars this month | 83 |
+| Stars | 15,728 |
+| Forks | 14,012 |
+| Stars this month | 81 |
 
 ---
 
@@ -93,9 +93,9 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,325 |
-| Forks | 2,016 |
-| Stars this month | 321 |
+| Stars | 19,330 |
+| Forks | 2,017 |
+| Stars this month | 319 |
 
 ---
 
@@ -106,61 +106,61 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,641 |
-| Forks | 6,074 |
-| Stars this month | 285 |
+| Stars | 42,646 |
+| Forks | 6,073 |
+| Stars this month | 293 |
 
 ---
 
-## 9. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-
-🤖 Dependabot's core logic for creating update PRs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,905 |
-| Forks | 1,637 |
-| Stars this month | 72 |
-
----
-
-## 10. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
+## 9. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
 
 API Documentation Browser
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,713 |
-| Forks | 2,664 |
-| Stars this month | 123 |
+| Stars | 39,716 |
+| Forks | 2,665 |
+| Stars this month | 125 |
 
 ---
 
-## 11. [otwcode/otwarchive](https://github.com/otwcode/otwarchive)
+## 10. [otwcode/otwarchive](https://github.com/otwcode/otwarchive)
 
 The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,484 |
-| Forks | 917 |
-| Stars this month | 94 |
+| Stars | 2,488 |
+| Forks | 918 |
+| Stars this month | 96 |
 
 ---
 
-## 12. [rails/rails](https://github.com/rails/rails)
+## 11. [rails/rails](https://github.com/rails/rails)
 
 Ruby on Rails
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 59,062 |
-| Forks | 22,786 |
-| Stars this month | 876 |
+| Stars | 59,067 |
+| Forks | 22,789 |
+| Stars this month | 881 |
+
+---
+
+## 12. [github-linguist/linguist](https://github.com/github-linguist/linguist)
+
+Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 13,853 |
+| Forks | 5,569 |
+| Stars this month | 84 |
 
 ---
 
@@ -171,22 +171,22 @@ Ruby on Rails
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,344 |
-| Forks | 12,273 |
-| Stars this month | 69 |
+| Stars | 22,345 |
+| Forks | 12,265 |
+| Stars this month | 67 |
 
 ---
 
-## 14. [github-linguist/linguist](https://github.com/github-linguist/linguist)
+## 14. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
 
-Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
+🤖 Dependabot's core logic for creating update PRs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 13,848 |
-| Forks | 5,570 |
-| Stars this month | 85 |
+| Stars | 5,908 |
+| Forks | 1,638 |
+| Stars this month | 71 |
 
 ---
 
@@ -197,8 +197,8 @@ Language Savant. If your repository's language is being reported incorrectly, se
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,567 |
-| Forks | 11,477 |
+| Stars | 50,570 |
+| Forks | 11,478 |
 | Stars this month | 350 |
 
 ---
@@ -210,9 +210,9 @@ Metasploit Framework
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,806 |
-| Forks | 15,089 |
-| Stars this month | 309 |
+| Stars | 39,818 |
+| Forks | 15,097 |
+| Stars this month | 292 |
 
 ---
 
@@ -224,8 +224,8 @@ A Ruby/Rack web server built for parallelism
 |--------|-------|
 | Language | Ruby |
 | Stars | 7,939 |
-| Forks | 1,531 |
-| Stars this month | 20 |
+| Forks | 1,530 |
+| Stars this month | 22 |
 
 ---
 
@@ -242,28 +242,41 @@ Datadog's client library for Ruby
 
 ---
 
-## 19. [forem/forem](https://github.com/forem/forem)
+## 19. [postalserver/postal](https://github.com/postalserver/postal) 🆕
+
+📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 17,026 |
+| Forks | 1,339 |
+| Stars this month | 94 |
+
+---
+
+## 20. [forem/forem](https://github.com/forem/forem)
 
 For empowering community 🌱
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,848 |
-| Forks | 4,208 |
-| Stars this month | 48 |
+| Stars | 22,847 |
+| Forks | 4,209 |
+| Stars this month | 50 |
 
 ---
 
-## 20. [zammad/zammad](https://github.com/zammad/zammad) 🆕
+## 21. [zammad/zammad](https://github.com/zammad/zammad)
 
 Zammad is a web based open source helpdesk/customer support system.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 6,199 |
+| Stars | 6,198 |
 | Forks | 1,126 |
-| Stars this month | 105 |
+| Stars this month | 101 |
 
 ---

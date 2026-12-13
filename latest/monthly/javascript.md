@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-12T14:44:08Z
-**Total Repositories:** 14
-**New Entries:** 3
+**Snapshot Time:** 2026-12-13T13:18:01Z
+**Total Repositories:** 13
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A toolbox of film styles made in code for Claude Code: 99 ready to use, and your
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,773 |
-| Forks | 3,823 |
-| Stars this month | 13,685 |
+| Stars | 29,139 |
+| Forks | 3,870 |
+| Stars this month | 13,775 |
 
 ---
 
@@ -28,48 +28,48 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 65,900 |
-| Forks | 9,821 |
-| Stars this month | 6,251 |
+| Stars | 66,048 |
+| Forks | 9,848 |
+| Stars this month | 6,196 |
 
 ---
 
-## 3. [mrdoob/three.js](https://github.com/mrdoob/three.js)
-
-JavaScript 3D Library.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 120,951 |
-| Forks | 37,246 |
-| Stars this month | 2,903 |
-
----
-
-## 4. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 3. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 321,616 |
-| Forks | 47,069 |
-| Stars this month | 21,280 |
+| Stars | 322,149 |
+| Forks | 47,145 |
+| Stars this month | 21,102 |
 
 ---
 
-## 5. [openai/plugins](https://github.com/openai/plugins)
+## 4. [openai/plugins](https://github.com/openai/plugins)
 
 OpenAI Plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 8,647 |
-| Forks | 1,135 |
-| Stars this month | 795 |
+| Stars | 8,703 |
+| Forks | 1,142 |
+| Stars this month | 797 |
+
+---
+
+## 5. [mrdoob/three.js](https://github.com/mrdoob/three.js)
+
+JavaScript 3D Library.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 121,035 |
+| Forks | 37,268 |
+| Stars this month | 2,903 |
 
 ---
 
@@ -80,61 +80,61 @@ Vercel's official collection of agent skills
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 35,841 |
-| Forks | 3,142 |
-| Stars this month | 2,023 |
+| Stars | 35,886 |
+| Forks | 3,143 |
+| Stars this month | 1,998 |
 
 ---
 
-## 7. [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
+## 7. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) 🆕
+
+Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 211,304 |
+| Forks | 12,634 |
+| Stars this month | 21,912 |
+
+---
+
+## 8. [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
 
 Create beautiful slides on the web using a coding agent's frontend skills
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 34,361 |
-| Forks | 2,597 |
-| Stars this month | 2,201 |
+| Stars | 34,405 |
+| Forks | 2,602 |
+| Stars this month | 2,206 |
 
 ---
 
-## 8. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-
-Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 33,223 |
-| Forks | 3,313 |
-| Stars this month | 2,231 |
-
----
-
-## 9. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) 🆕
+## 9. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
 
 The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 27,565 |
-| Forks | 1,547 |
-| Stars this month | 5,057 |
+| Stars | 27,653 |
+| Forks | 1,552 |
+| Stars this month | 5,060 |
 
 ---
 
-## 10. [yuaotian/antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) 🆕
+## 10. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
 
-🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。
+Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 6,891 |
-| Forks | 421 |
-| Stars this month | 2,177 |
+| Stars | 33,276 |
+| Forks | 3,267 |
+| Stars this month | 2,303 |
 
 ---
 
@@ -145,47 +145,34 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,442 |
-| Forks | 1,258 |
-| Stars this month | 5,064 |
+| Stars | 10,496 |
+| Forks | 1,260 |
+| Stars this month | 5,011 |
 
 ---
 
-## 12. [github/awesome-copilot](https://github.com/github/awesome-copilot) 🆕
+## 12. [github/awesome-copilot](https://github.com/github/awesome-copilot)
 
 Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 42,063 |
-| Forks | 5,559 |
-| Stars this month | 1,141 |
+| Stars | 42,090 |
+| Forks | 5,564 |
+| Stars this month | 1,138 |
 
 ---
 
-## 13. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+## 13. [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) 🆕
 
-Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+🚀 Awesome list of open source applications for macOS.https://serhii-londar.github.io/open-source-mac-os-appshttps://t.me/s/opensourcemacosapps
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 128,567 |
-| Forks | 8,718 |
-| Stars this month | 15,342 |
-
----
-
-## 14. [greensock/GSAP](https://github.com/greensock/GSAP)
-
-GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 32,159 |
-| Forks | 2,562 |
-| Stars this month | 1,740 |
+| Stars | 52,300 |
+| Forks | 3,727 |
+| Stars this month | 1,034 |
 
 ---

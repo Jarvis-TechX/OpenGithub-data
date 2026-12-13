@@ -1,49 +1,49 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-12T14:43:57Z
-**Total Repositories:** 13
+**Snapshot Time:** 2026-12-13T13:17:51Z
+**Total Repositories:** 10
 **New Entries:** 2
-**Quality Score:** 96.92/100
+**Quality Score:** 96.00/100
 
 ---
 
-## 1. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi)
+## 1. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
 
-Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
+Open source SDK to build Muse gadgets
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 651 |
-| Forks | 103 |
-| Stars this week | 93 |
+| Stars | 3,197 |
+| Forks | 775 |
+| Stars this week | 168 |
 
 ---
 
-## 2. [bol-van/zapret2](https://github.com/bol-van/zapret2)
-
-anti-dpi software
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 6,770 |
-| Forks | 327 |
-| Stars this week | 194 |
-
----
-
-## 3. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+## 2. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
 Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 142,147 |
-| Forks | 8,779 |
-| Stars this week | 422 |
+| Stars | 142,182 |
+| Forks | 8,784 |
+| Stars this week | 441 |
+
+---
+
+## 3. [openwrt/openwrt](https://github.com/openwrt/openwrt)
+
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 29,631 |
+| Forks | 13,676 |
+| Stars this week | 145 |
 
 ---
 
@@ -54,48 +54,48 @@ MicroPython - a lean and efficient Python implementation for microcontrollers an
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 22,343 |
-| Forks | 9,115 |
-| Stars this week | 101 |
+| Stars | 22,348 |
+| Forks | 9,116 |
+| Stars this week | 104 |
 
 ---
 
-## 5. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
+## 5. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) 🆕
 
-Open source SDK to build Muse gadgets
+Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,175 |
-| Forks | 765 |
-| Stars this week | 143 |
+| Stars | 2,144 |
+| Forks | 193 |
+| Stars this week | 382 |
 
 ---
 
-## 6. [openwrt/openwrt](https://github.com/openwrt/openwrt)
+## 6. [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler) 🆕
 
-This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
+OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,611 |
-| Forks | 13,665 |
-| Stars this week | 133 |
+| Stars | 13,593 |
+| Forks | 645 |
+| Stars this week | 284 |
 
 ---
 
-## 7. [curl/curl](https://github.com/curl/curl)
+## 7. [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd)
 
-A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,805 |
-| Forks | 7,583 |
-| Stars this week | 90 |
+| Stars | 2,795 |
+| Forks | 427 |
+| Stars this week | 383 |
 
 ---
 
@@ -106,71 +106,32 @@ A command line tool and library for transferring data with URL syntax, supportin
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 16,776 |
-| Forks | 2,875 |
-| Stars this week | 231 |
+| Stars | 16,790 |
+| Forks | 2,876 |
+| Stars this week | 235 |
 
 ---
 
-## 9. [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd)
+## 9. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi)
 
-Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
+Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,742 |
-| Forks | 423 |
-| Stars this week | 355 |
+| Stars | 663 |
+| Forks | 103 |
+| Stars this week | 104 |
 
 ---
 
-## 10. [itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) 🆕
-
-A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.
+## 10. [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,019 |
-| Forks | 95 |
-| Stars this week | 69 |
-
----
-
-## 11. [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 2,546 |
-| Forks | 406 |
-| Stars this week | 184 |
-
----
-
-## 12. [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline)
-
-Streamline Integration Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 1,597 |
-| Forks | 197 |
-| Stars this week | 97 |
-
----
-
-## 13. [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) 🆕
-
-C library for prototyping and experimenting with quantum-resistant cryptography
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,239 |
-| Forks | 838 |
-| Stars this week | 61 |
+| Stars | 2,565 |
+| Forks | 412 |
+| Stars this week | 195 |
 
 ---

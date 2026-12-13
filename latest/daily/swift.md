@@ -1,9 +1,9 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-12T14:43:46Z
-**Total Repositories:** 8
-**New Entries:** 6
+**Snapshot Time:** 2026-12-13T13:17:39Z
+**Total Repositories:** 10
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
@@ -15,99 +15,124 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,713 |
-| Forks | 1,246 |
-| Stars today | 512 |
+| Stars | 17,945 |
+| Forks | 1,250 |
+| Stars today | 266 |
 
 ---
 
-## 2. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) 🆕
+## 2. [swiftlang/swift](https://github.com/swiftlang/swift) 🆕
 
-Run a virtual iPhone on an Apple Silicon Mac.
+The Swift Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,400 |
-| Forks | 2,038 |
-| Stars today | 23 |
+| Stars | 70,697 |
+| Forks | 11,046 |
+| Stars today | 7 |
 
 ---
 
-## 3. [coteditor/CotEditor](https://github.com/coteditor/CotEditor)
+## 3. [github/CopilotForXcode](https://github.com/github/CopilotForXcode) 🆕
 
-Lightweight Plain Text Editor for macOS
+AI coding assistant for Xcode
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,778 |
-| Forks | 555 |
-| Stars today | 21 |
+| Stars | 6,436 |
+| Forks | 2,132 |
+| Stars today | 2 |
 
 ---
 
-## 4. [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) 🆕
+## 4. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) 🆕
 
-bluetooth mesh chat, IRC vibes
+ This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,327 |
-| Forks | 5,911 |
-| Stars today | 12 |
+| Stars | 120,877 |
+| Forks | 11,256 |
+| Stars today | 168 |
 
 ---
 
-## 5. [ARahim3/DigUp](https://github.com/ARahim3/DigUp) 🆕
+## 5. [Mak5er/AirCard-iOS](https://github.com/Mak5er/AirCard-iOS) 🆕
 
-Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
+Apple Wallet card skins and lock screen passcode themes on iOS 27.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,860 |
-| Forks | 534 |
-| Stars today | 17 |
+| Stars | 2,179 |
+| Forks | 286 |
+| Stars today | 11 |
 
 ---
 
-## 6. [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts) 🆕
+## 6. [bobsupra/NuvioTVOS](https://github.com/bobsupra/NuvioTVOS) 🆕
 
-Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart.
+Nuvio tvOS client
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 27,959 |
-| Forks | 5,971 |
+| Stars | 528 |
+| Forks | 71 |
 | Stars today | 1 |
 
 ---
 
-## 7. [Saffsanity/sill](https://github.com/Saffsanity/sill) 🆕
+## 7. [HD838A/remote-mic-app](https://github.com/HD838A/remote-mic-app) 🆕
 
-Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.
+无线麦（SayAll.app）：支持小米蓝牙遥控器 2 和 2 Pro，变成 Mac 语音输入设备
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 5,442 |
-| Forks | 360 |
-| Stars today | 22 |
+| Stars | 3,314 |
+| Forks | 367 |
+| Stars today | 12 |
 
 ---
 
-## 8. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) 🆕
+## 8. [steipete/CodexBar](https://github.com/steipete/CodexBar) 🆕
+
+Show usage stats for OpenAI Codex and Claude Code, without having to login.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 23,721 |
+| Forks | 2,322 |
+| Stars today | 18 |
+
+---
+
+## 9. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo)
 
 Free Weather Forecast API for non-commercial use
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,805 |
-| Forks | 506 |
-| Stars today | 7 |
+| Stars | 6,811 |
+| Forks | 507 |
+| Stars today | 5 |
+
+---
+
+## 10. [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) 🆕
+
+Firefox for iOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 13,085 |
+| Forks | 3,325 |
 
 ---

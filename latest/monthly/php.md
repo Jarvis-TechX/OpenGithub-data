@@ -1,7 +1,7 @@
 # GitHub Trending - Php
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-12T14:44:12Z
+**Snapshot Time:** 2026-12-13T13:18:06Z
 **Total Repositories:** 20
 **New Entries:** 2
 **Quality Score:** 100.00/100
@@ -15,8 +15,8 @@
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 37,807 |
-| Forks | 5,476 |
+| Stars | 37,824 |
+| Forks | 5,477 |
 | Stars this month | 426 |
 
 ---
@@ -28,9 +28,9 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 68,215 |
-| Forks | 6,276 |
-| Stars this month | 2,391 |
+| Stars | 68,252 |
+| Forks | 6,282 |
+| Stars this month | 2,380 |
 
 ---
 
@@ -41,9 +41,9 @@ Own the flow: open-source AI platform for your knowledge, models and channels! A
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,728 |
-| Forks | 181 |
-| Stars this month | 1,224 |
+| Stars | 1,797 |
+| Forks | 182 |
+| Stars this month | 1,243 |
 
 ---
 
@@ -54,9 +54,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,415 |
-| Forks | 12,202 |
-| Stars this month | 471 |
+| Stars | 35,412 |
+| Forks | 12,203 |
+| Stars this month | 474 |
 
 ---
 
@@ -67,9 +67,9 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,364 |
-| Forks | 4,116 |
-| Stars this month | 231 |
+| Stars | 15,370 |
+| Forks | 4,117 |
+| Stars this month | 227 |
 
 ---
 
@@ -80,52 +80,65 @@ MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,774 |
-| Forks | 1,705 |
-| Stars this month | 117 |
+| Stars | 6,776 |
+| Forks | 1,707 |
+| Stars this month | 121 |
 
 ---
 
-## 7. [symfony/symfony](https://github.com/symfony/symfony)
-
-The Symfony PHP framework
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 31,462 |
-| Forks | 10,009 |
-| Stars this month | 203 |
-
----
-
-## 8. [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka)
+## 7. [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka)
 
 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,085 |
-| Forks | 1,173 |
-| Stars this month | 190 |
+| Stars | 6,092 |
+| Forks | 1,170 |
+| Stars this month | 206 |
 
 ---
 
-## 9. [glpi-project/glpi](https://github.com/glpi-project/glpi)
+## 8. [symfony/symfony](https://github.com/symfony/symfony)
+
+The Symfony PHP framework
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 31,465 |
+| Forks | 10,000 |
+| Stars this month | 201 |
+
+---
+
+## 9. [monicahq/monica](https://github.com/monicahq/monica)
+
+Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 26,020 |
+| Forks | 2,654 |
+| Stars this month | 303 |
+
+---
+
+## 10. [glpi-project/glpi](https://github.com/glpi-project/glpi)
 
 GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,741 |
-| Forks | 1,938 |
-| Stars this month | 177 |
+| Stars | 6,743 |
+| Forks | 1,939 |
+| Stars this month | 171 |
 
 ---
 
-## 10. [vimeo/psalm](https://github.com/vimeo/psalm)
+## 11. [vimeo/psalm](https://github.com/vimeo/psalm)
 
 A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
 
@@ -133,21 +146,8 @@ A PHP static analysis tool for finding errors and security vulnerabilities in PH
 |--------|-------|
 | Language | PHP |
 | Stars | 5,950 |
-| Forks | 769 |
+| Forks | 773 |
 | Stars this month | 36 |
-
----
-
-## 11. [monicahq/monica](https://github.com/monicahq/monica)
-
-Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 26,009 |
-| Forks | 2,654 |
-| Stars this month | 294 |
 
 ---
 
@@ -158,74 +158,74 @@ An open-source framework for building polished, maintainable business software w
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 32,709 |
-| Forks | 4,269 |
-| Stars this month | 287 |
+| Stars | 32,711 |
+| Forks | 4,268 |
+| Stars this month | 281 |
 
 ---
 
-## 13. [mautic/mautic](https://github.com/mautic/mautic)
-
-Mautic: Open Source Marketing Automation Software.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 11,213 |
-| Forks | 3,603 |
-| Stars this month | 257 |
-
----
-
-## 14. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
-
-A self hostable app that tracks prices and sends you notifications when prices match your preferences
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,816 |
-| Forks | 135 |
-| Stars this month | 320 |
-
----
-
-## 15. [openemr/openemr](https://github.com/openemr/openemr)
+## 13. [openemr/openemr](https://github.com/openemr/openemr)
 
 The most popular open source electronic health records and medical practice management solution.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,689 |
-| Forks | 3,176 |
-| Stars this month | 101 |
+| Stars | 5,693 |
+| Forks | 3,175 |
+| Stars this month | 102 |
 
 ---
 
-## 16. [InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf)
+## 14. [mautic/mautic](https://github.com/mautic/mautic)
 
-Open Source Invoicing Solution for Individuals & Businesses
+Mautic: Open Source Marketing Automation Software.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 2,129 |
-| Forks | 456 |
-| Stars this month | 234 |
+| Stars | 11,214 |
+| Forks | 3,602 |
+| Stars this month | 253 |
 
 ---
 
-## 17. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) 🆕
+## 15. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
 
-Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
+A self hostable app that tracks prices and sends you notifications when prices match your preferences
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,960 |
-| Forks | 3,658 |
-| Stars this month | 117 |
+| Stars | 1,821 |
+| Forks | 137 |
+| Stars this month | 322 |
+
+---
+
+## 16. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) 🆕
+
+SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 75,297 |
+| Forks | 25,211 |
+| Stars this month | 644 |
+
+---
+
+## 17. [danog/MadelineProto](https://github.com/danog/MadelineProto) 🆕
+
+Async PHP client API for the telegram MTProto protocol
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 3,580 |
+| Forks | 950 |
+| Stars this month | 34 |
 
 ---
 
@@ -236,34 +236,34 @@ OPNsense GUI, API and systems backend
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,899 |
-| Forks | 1,053 |
-| Stars this month | 107 |
+| Stars | 4,903 |
+| Forks | 1,055 |
+| Stars this month | 110 |
 
 ---
 
-## 19. [cedar2025/Xboard](https://github.com/cedar2025/Xboard)
+## 19. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
 
-High-performance panel based on V2board secondary development supporting new protocols and new features
+Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,953 |
-| Forks | 1,400 |
-| Stars this month | 112 |
+| Stars | 7,965 |
+| Forks | 3,658 |
+| Stars this month | 115 |
 
 ---
 
-## 20. [krayin/laravel-crm](https://github.com/krayin/laravel-crm) 🆕
+## 20. [InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf)
 
-Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
+Open Source Invoicing Solution for Individuals & Businesses
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 24,339 |
-| Forks | 1,720 |
-| Stars this month | 233 |
+| Stars | 2,133 |
+| Forks | 456 |
+| Stars this month | 188 |
 
 ---
