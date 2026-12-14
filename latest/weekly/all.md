@@ -1,10 +1,10 @@
 # GitHub Trending - All
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-13T13:17:41Z
-**Total Repositories:** 19
-**New Entries:** 4
-**Quality Score:** 96.32/100
+**Snapshot Time:** 2026-12-14T13:56:29Z
+**Total Repositories:** 18
+**New Entries:** 3
+**Quality Score:** 97.78/100
 
 ---
 
@@ -15,239 +15,227 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 18,718 |
-| Forks | 1,564 |
-| Stars this week | 8,325 |
+| Stars | 19,380 |
+| Forks | 1,635 |
+| Stars this week | 8,800 |
 
 ---
 
-## 2. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) 🆕
-
-Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 11,834 |
-| Forks | 1,014 |
-| Stars this week | 6,557 |
-
----
-
-## 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
-
-AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 24,303 |
-| Forks | 2,535 |
-| Stars this week | 4,248 |
-
----
-
-## 4. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+## 2. [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 38,466 |
-| Forks | 2,751 |
-| Stars this week | 2,655 |
+| Stars | 39,953 |
+| Forks | 2,828 |
+| Stars this week | 3,596 |
 
 ---
 
-## 5. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+## 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
-Local inference engine optimized for NVIDIA Blackwell
+AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
 | Metric | Value |
 |--------|-------|
-| Language | C++ |
-| Stars | 6,624 |
-| Forks | 1,123 |
-| Stars this week | 3,362 |
+| Language | Python |
+| Stars | 24,663 |
+| Forks | 2,563 |
+| Stars this week | 4,981 |
 
 ---
 
-## 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## 4. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
+
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 12,196 |
+| Forks | 1,045 |
+| Stars this week | 5,251 |
+
+---
+
+## 5. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,424 |
-| Forks | 1,979 |
-| Stars this week | 3,784 |
+| Stars | 13,114 |
+| Forks | 2,338 |
+| Stars this week | 3,924 |
 
 ---
 
-## 7. [thesysdev/openui](https://github.com/thesysdev/openui)
+## 6. [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
-The Open Standard for Generative UI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 23,295 |
-| Forks | 1,641 |
-| Stars this week | 5,302 |
-
----
-
-## 8. [Niko1221/Strata](https://github.com/Niko1221/Strata)
-
-Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+Local inference engine optimized for NVIDIA Blackwell
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 62,119 |
-| Forks | 7,002 |
-| Stars this week | 9,798 |
+| Stars | 6,994 |
+| Forks | 1,170 |
+| Stars this week | 3,397 |
 
 ---
 
-## 9. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+## 7. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
 Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 93,836 |
-| Forks | 14,843 |
-| Stars this week | 1,817 |
+| Stars | 94,653 |
+| Forks | 15,016 |
+| Stars this week | 2,340 |
 
 ---
 
-## 10. [stablyai/orca](https://github.com/stablyai/orca)
+## 8. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 178,847 |
-| Forks | 11,540 |
-| Stars this week | 19,818 |
+| Stars | 182,053 |
+| Forks | 11,732 |
+| Stars this week | 19,830 |
 
 ---
 
-## 11. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+## 9. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 23,411 |
-| Forks | 3,386 |
-| Stars this week | 2,656 |
+| Language | C++ |
+| Stars | 63,171 |
+| Forks | 7,088 |
+| Stars this week | 9,653 |
 
 ---
 
-## 12. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+## 10. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
 
 The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,357 |
-| Forks | 1,145 |
-| Stars this week | 3,177 |
+| Stars | 8,912 |
+| Forks | 1,208 |
+| Stars this week | 3,362 |
 
 ---
 
-## 13. [Infisical/infisical](https://github.com/Infisical/infisical)
+## 11. [thesysdev/openui](https://github.com/thesysdev/openui)
 
-Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+The Open Standard for Generative UI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,970 |
-| Forks | 2,817 |
-| Stars this week | 2,254 |
+| Stars | 23,594 |
+| Forks | 1,645 |
+| Stars this week | 4,643 |
 
 ---
 
-## 14. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 12. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 83,771 |
-| Forks | 7,922 |
-| Stars this week | 2,659 |
+| Stars | 83,969 |
+| Forks | 7,939 |
+| Stars this week | 2,418 |
 
 ---
 
-## 15. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) 🆕
-
-Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+## 13. [andrewyng/openworker](https://github.com/andrewyng/openworker)
 
 | Metric | Value |
 |--------|-------|
-| Language | JavaScript |
-| Stars | 33,276 |
-| Forks | 3,267 |
-| Stars this week | 1,509 |
+| Language | Python |
+| Stars | 23,534 |
+| Forks | 3,391 |
+| Stars this week | 2,385 |
 
 ---
 
-## 16. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-
-A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-
-| Metric | Value |
-|--------|-------|
-| Stars | 139,929 |
-| Forks | 15,190 |
-| Stars this week | 5,515 |
-
----
-
-## 17. [hindsightai/hindsight](https://github.com/hindsightai/hindsight) 🆕
+## 14. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 
 Hindsight: Agent Memory That Learns
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 72,316 |
-| Forks | 9,061 |
-| Stars this week | 7,402 |
+| Stars | 72,954 |
+| Forks | 9,164 |
+| Stars this week | 7,709 |
 
 ---
 
-## 18. [jundot/omlx](https://github.com/jundot/omlx)
+## 15. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) 🆕
 
-LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 25,626 |
-| Forks | 2,512 |
-| Stars this week | 1,245 |
+| Stars | 1,618 |
+| Forks | 568 |
+| Stars this week | 404 |
 
 ---
 
-## 19. [tt-a1i/archify](https://github.com/tt-a1i/archify) 🆕
+## 16. [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 109,326 |
-| Forks | 7,544 |
-| Stars this week | 5,224 |
+| Stars | 110,047 |
+| Forks | 7,604 |
+| Stars this week | 5,253 |
+
+---
+
+## 17. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) 🆕
+
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 11,112 |
+| Forks | 2,214 |
+| Stars this week | 2,271 |
+
+---
+
+## 18. [xtool-org/xtool](https://github.com/xtool-org/xtool) 🆕
+
+Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 18,144 |
+| Forks | 1,262 |
+| Stars this week | 1,582 |
 
 ---

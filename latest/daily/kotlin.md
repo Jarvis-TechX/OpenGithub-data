@@ -1,178 +1,178 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-13T13:17:37Z
+**Snapshot Time:** 2026-12-14T13:56:25Z
 **Total Repositories:** 13
-**New Entries:** 11
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid)
-
-Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,227 |
-| Forks | 273 |
-| Stars today | 315 |
-
----
-
-## 2. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
-
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 36,472 |
-| Forks | 3,986 |
-| Stars today | 175 |
-
----
-
-## 3. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
+## 1. [tiann/KernelSU](https://github.com/tiann/KernelSU)
 
 A Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 21,902 |
-| Forks | 5,531 |
-| Stars today | 104 |
+| Stars | 21,973 |
+| Forks | 5,546 |
+| Stars today | 74 |
 
 ---
 
-## 4. [Mygod/VPNHotspot](https://github.com/Mygod/VPNHotspot) 🆕
+## 2. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) 🆕
 
-Share your VPN connection over hotspot or repeater! (root required)
+BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 6,875 |
-| Forks | 589 |
-| Stars today | 62 |
+| Stars | 8,614 |
+| Forks | 1,087 |
+| Stars today | 101 |
 
 ---
 
-## 5. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) 🆕
+## 3. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+
+Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 36,597 |
+| Forks | 4,000 |
+| Stars today | 157 |
+
+---
+
+## 4. [agupta07505/SmartIsland](https://github.com/agupta07505/SmartIsland) 🆕
+
+Smart Island is a modern, open-source implementation of Android's Dynamic Island experience. It transforms notifications, media playback, incoming calls, timers, charging status, and other live activities into a beautiful floating island with smooth animations and a premium user experience.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 668 |
+| Forks | 91 |
+| Stars today | 7 |
+
+---
+
+## 5. [samolego/Canta](https://github.com/samolego/Canta) 🆕
+
+Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 8,467 |
+| Forks | 210 |
+| Stars today | 60 |
+
+---
+
+## 6. [Ackites/Nrfr](https://github.com/Ackites/Nrfr) 🆕
+
+🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 10,016 |
+| Forks | 735 |
+| Stars today | 44 |
+
+---
+
+## 7. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) 🆕
+
+Morphe app patcher for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,593 |
+| Forks | 326 |
+| Stars today | 57 |
+
+---
+
+## 8. [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se) 🆕
+
+SD Maid 2/SE is Android's most thorough cleaning tool.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 8,568 |
+| Forks | 858 |
+| Stars today | 58 |
+
+---
+
+## 9. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
 
 Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 809 |
-| Forks | 95 |
-| Stars today | 57 |
+| Stars | 828 |
+| Forks | 97 |
+| Stars today | 52 |
 
 ---
 
-## 6. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) 🆕
+## 10. [Cyletix/CyIME](https://github.com/Cyletix/CyIME) 🆕
 
-Headunit App for displaying Android Auto and Apple CarPlay
+CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,734 |
-| Forks | 384 |
-| Stars today | 21 |
+| Stars | 3,106 |
+| Forks | 173 |
+| Stars today | 71 |
 
 ---
 
-## 7. [jay3-yy/BiliPai](https://github.com/jay3-yy/BiliPai) 🆕
+## 11. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) 🆕
 
-原生、纯净、可扩展 —— 重新定义你的 B 站体验
+Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,711 |
-| Forks | 478 |
-| Stars today | 23 |
+| Stars | 2,142 |
+| Forks | 129 |
+| Stars today | 18 |
 
 ---
 
-## 8. [bmax121/APatch](https://github.com/bmax121/APatch) 🆕
+## 12. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) 🆕
 
-The patching of Android kernel and Android system
+A modern, cool, sleek music player. made with <3
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,343 |
-| Forks | 839 |
-| Stars today | 17 |
+| Stars | 7,513 |
+| Forks | 268 |
+| Stars today | 405 |
 
 ---
 
-## 9. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) 🆕
+## 13. [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 🆕
 
-Compose Multiplatform Liquid Glass effect
+System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,081 |
-| Forks | 423 |
-| Stars today | 16 |
-
----
-
-## 10. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) 🆕
-
-安卓 TV 红果短剧客户端
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,582 |
-| Forks | 382 |
-| Stars today | 41 |
-
----
-
-## 11. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic) 🆕
-
-A cross-platform music app using YouTube Music for backend
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 14,647 |
-| Forks | 865 |
-| Stars today | 54 |
-
----
-
-## 12. [Yigder/Prism](https://github.com/Yigder/Prism) 🆕
-
-Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 918 |
-| Forks | 71 |
-| Stars today | 22 |
-
----
-
-## 13. [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) 🆕
-
-The Magic Mask for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 64,757 |
-| Forks | 19,800 |
-| Stars today | 32 |
+| Stars | 3,620 |
+| Forks | 434 |
+| Stars today | 46 |
 
 ---

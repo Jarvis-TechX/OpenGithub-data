@@ -1,9 +1,9 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-13T13:18:16Z
-**Total Repositories:** 19
-**New Entries:** 4
+**Snapshot Time:** 2026-12-14T13:57:05Z
+**Total Repositories:** 17
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,35 +15,35 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,259 |
+| Stars | 14,295 |
 | Forks | 636 |
-| Stars this month | 2,737 |
+| Stars this month | 2,656 |
 
 ---
 
-## 2. [ppy/osu](https://github.com/ppy/osu)
-
-rhythm is just a *click* away!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 19,683 |
-| Forks | 2,948 |
-| Stars this month | 333 |
-
----
-
-## 3. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
+## 2. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
 
 A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,242 |
-| Forks | 276 |
-| Stars this month | 1,221 |
+| Stars | 8,259 |
+| Forks | 277 |
+| Stars this month | 1,213 |
+
+---
+
+## 3. [ppy/osu](https://github.com/ppy/osu)
+
+rhythm is just a *click* away!
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 19,686 |
+| Forks | 2,948 |
+| Stars this month | 330 |
 
 ---
 
@@ -54,9 +54,9 @@ UniGetUI: The Graphical Interface for your package managers. Could be terribly d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,729 |
+| Stars | 27,744 |
 | Forks | 1,017 |
-| Stars this month | 824 |
+| Stars this month | 820 |
 
 ---
 
@@ -67,35 +67,35 @@ ShareX is a free and open-source application that enables users to capture or re
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,175 |
-| Forks | 4,161 |
-| Stars this month | 1,286 |
+| Stars | 42,223 |
+| Forks | 4,164 |
+| Stars this month | 1,298 |
 
 ---
 
-## 6. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
+## 6. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) 🆕
+
+A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 39,646 |
+| Forks | 4,136 |
+| Stars this month | 478 |
+
+---
+
+## 7. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
 
 Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,874 |
-| Forks | 4,922 |
-| Stars this month | 153 |
-
----
-
-## 7. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
-
-Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 9,624 |
-| Forks | 1,083 |
-| Stars this month | 262 |
+| Stars | 28,880 |
+| Forks | 4,926 |
+| Stars this month | 152 |
 
 ---
 
@@ -106,151 +106,125 @@ Libre Hardware Monitor is free software that can monitor the temperature sensors
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,481 |
-| Forks | 229 |
-| Stars this month | 1,590 |
+| Stars | 2,510 |
+| Forks | 232 |
+| Stars this month | 1,633 |
 
 ---
 
-## 9. [dotnet/skills](https://github.com/dotnet/skills)
-
-Repository for skills to assist AI coding agents with .NET and C#
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,558 |
-| Forks | 532 |
-| Stars this month | 584 |
-
----
-
-## 10. [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game)
-
-Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change after play. No injection, no telemetry. GPL-3.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 3,068 |
-| Forks | 128 |
-| Stars this month | 1,850 |
-
----
-
-## 11. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
-
-Windows Llama App Companion
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 654 |
-| Forks | 88 |
-| Stars this month | 241 |
-
----
-
-## 12. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
+## 9. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
 
 Telegram for Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,612 |
+| Stars | 5,619 |
 | Forks | 740 |
 | Stars this month | 105 |
 
 ---
 
-## 13. [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) 🆕
+## 10. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
 
-Open a video. Subtitles follow. Windows player with live dual-language subtitles.
+Windows Llama App Companion
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,807 |
-| Forks | 152 |
-| Stars this month | 785 |
+| Stars | 664 |
+| Forks | 89 |
+| Stars this month | 242 |
 
 ---
 
-## 14. [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck) 🆕
+## 11. [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck)
 
 A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,399 |
-| Forks | 126 |
-| Stars this month | 790 |
+| Stars | 1,416 |
+| Forks | 128 |
+| Stars this month | 782 |
 
 ---
 
-## 15. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
+## 12. [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game)
+
+Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change after play. No injection, no telemetry. GPL-3.0.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 3,094 |
+| Forks | 128 |
+| Stars this month | 1,619 |
+
+---
+
+## 13. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
 
 Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 23,005 |
-| Forks | 5,523 |
-| Stars this month | 534 |
+| Stars | 23,022 |
+| Forks | 5,524 |
+| Stars this month | 539 |
 
 ---
 
-## 16. [2dust/v2rayN](https://github.com/2dust/v2rayN)
-
-A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 122,712 |
-| Forks | 16,497 |
-| Stars this month | 2,568 |
-
----
-
-## 17. [bitwarden/server](https://github.com/bitwarden/server) 🆕
+## 14. [bitwarden/server](https://github.com/bitwarden/server)
 
 Bitwarden infrastructure/backend (API, database, Docker, etc).
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 20,835 |
-| Forks | 1,870 |
-| Stars this month | 269 |
+| Stars | 20,841 |
+| Forks | 1,872 |
+| Stars this month | 266 |
 
 ---
 
-## 18. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) 🆕
+## 15. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) 🆕
 
-the subtitle editor :)
+A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,313 |
-| Forks | 1,434 |
-| Stars this month | 381 |
+| Stars | 11,088 |
+| Forks | 601 |
+| Stars this month | 2,059 |
 
 ---
 
-## 19. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+## 16. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
 An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,113 |
-| Forks | 103 |
-| Stars this month | 544 |
+| Stars | 1,122 |
+| Forks | 104 |
+| Stars this month | 518 |
+
+---
+
+## 17. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)
+
+the subtitle editor :)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 15,332 |
+| Forks | 1,435 |
+| Stars this month | 382 |
 
 ---

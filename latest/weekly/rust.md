@@ -1,8 +1,8 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-13T13:17:50Z
-**Total Repositories:** 13
+**Snapshot Time:** 2026-12-14T13:56:38Z
+**Total Repositories:** 10
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 18,718 |
-| Forks | 1,564 |
-| Stars this week | 8,325 |
+| Stars | 19,380 |
+| Forks | 1,635 |
+| Stars this week | 8,800 |
 
 ---
 
@@ -28,22 +28,22 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 135,060 |
-| Forks | 22,195 |
-| Stars this week | 1,607 |
+| Stars | 135,300 |
+| Forks | 22,238 |
+| Stars this week | 1,680 |
 
 ---
 
-## 3. [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
+## 3. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) 🆕
 
-Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
+Hundreds of models & providers. One command to find what runs on your hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 46,783 |
-| Forks | 7,335 |
-| Stars this week | 776 |
+| Stars | 40,573 |
+| Forks | 2,855 |
+| Stars this week | 868 |
 
 ---
 
@@ -54,9 +54,9 @@ Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Ru
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,435 |
-| Forks | 397 |
-| Stars this week | 1,406 |
+| Stars | 4,518 |
+| Forks | 404 |
+| Stars this week | 1,139 |
 
 ---
 
@@ -67,9 +67,9 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,273 |
-| Forks | 545 |
-| Stars this week | 2,859 |
+| Stars | 6,594 |
+| Forks | 564 |
+| Stars this week | 3,369 |
 
 ---
 
@@ -80,9 +80,9 @@ Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,380 |
-| Forks | 224 |
-| Stars this week | 542 |
+| Stars | 1,523 |
+| Forks | 240 |
+| Stars this week | 815 |
 
 ---
 
@@ -93,86 +93,47 @@ Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 17,297 |
-| Forks | 566 |
-| Stars this week | 10,857 |
+| Stars | 19,329 |
+| Forks | 641 |
+| Stars this week | 11,030 |
 
 ---
 
-## 8. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
-
-programmatic video rendering framework that is actually fast
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,972 |
-| Forks | 242 |
-| Stars this week | 1,390 |
-
----
-
-## 9. [flectar/mail](https://github.com/flectar/mail) 🆕
+## 8. [flectar/mail](https://github.com/flectar/mail)
 
 Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,274 |
-| Forks | 316 |
-| Stars this week | 2,033 |
+| Stars | 4,543 |
+| Forks | 331 |
+| Stars this week | 1,986 |
 
 ---
 
-## 10. [trycua/cua](https://github.com/trycua/cua)
+## 9. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
 
-Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,610 |
-| Forks | 2,668 |
-| Stars this week | 1,280 |
+| Stars | 7,096 |
+| Forks | 260 |
+| Stars this week | 1,014 |
 
 ---
 
-## 11. [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)
+## 10. [slint-ui/slint](https://github.com/slint-ui/slint) 🆕
 
-reims-vgpu is an experimental virtual GPU for macOS guests
+Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,188 |
-| Forks | 169 |
-| Stars this week | 211 |
-
----
-
-## 12. [laravel/rust-framework](https://github.com/laravel/rust-framework)
-
-Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 1,322 |
-| Forks | 293 |
-| Stars this week | 296 |
-
----
-
-## 13. [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) 🆕
-
-Algorithm powering the For You feed on X
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 34,759 |
-| Forks | 5,574 |
-| Stars this week | 190 |
+| Stars | 24,988 |
+| Forks | 1,104 |
+| Stars this week | 161 |
 
 ---

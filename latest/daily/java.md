@@ -1,243 +1,241 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-13T13:17:36Z
+**Snapshot Time:** 2026-12-14T13:56:24Z
 **Total Repositories:** 18
-**New Entries:** 15
-**Quality Score:** 100.00/100
+**New Entries:** 12
+**Quality Score:** 97.78/100
 
 ---
 
-## 1. [termux/termux-app](https://github.com/termux/termux-app) 🆕
-
-Termux - a terminal emulator application for Android OS extendible by variety of packages.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 66,930 |
-| Forks | 8,695 |
-| Stars today | 101 |
-
----
-
-## 2. [apache/cassandra](https://github.com/apache/cassandra) 🆕
-
-Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 10,178 |
-| Forks | 4,048 |
-| Stars today | 3 |
-
----
-
-## 3. [apache/flink](https://github.com/apache/flink)
-
-Apache Flink
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 26,521 |
-| Forks | 14,139 |
-| Stars today | 2 |
-
----
-
-## 4. [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) 🆕
-
-A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded byhttps://github.com/AngelAuraMC/Amethyst-Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 9,581 |
-| Forks | 2,784 |
-| Stars today | 5 |
-
----
-
-## 5. [MojoLauncher/MojoLauncher](https://github.com/MojoLauncher/MojoLauncher) 🆕
-
-A Minecraft: Java Edition launcher, based on PojavLauncher
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,129 |
-| Forks | 696 |
-| Stars today | 2 |
-
----
-
-## 6. [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) 🆕
-
-GameStream client for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 7,785 |
-| Forks | 1,977 |
-| Stars today | 9 |
-
----
-
-## 7. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram) 🆕
-
-Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,543 |
-| Forks | 109 |
-| Stars today | 8 |
-
----
-
-## 8. [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL) 🆕
-
-A Minecraft Launcher which is multi-functional, cross-platform and popular
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 11,193 |
-| Forks | 1,304 |
-| Stars today | 9 |
-
----
-
-## 9. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) 🆕
-
-No clever tagline needed.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 14,165 |
-| Forks | 1,902 |
-| Stars today | 17 |
-
----
-
-## 10. [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
+## 1. [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
 
 Ghidra is a software reverse engineering (SRE) framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 102,938 |
-| Forks | 11,780 |
-| Stars today | 75 |
+| Stars | 103,024 |
+| Forks | 11,804 |
+| Stars today | 123 |
 
 ---
 
-## 11. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) 🆕
+## 2. [termux/termux-app](https://github.com/termux/termux-app)
 
-The main repository of Telegram X — official alternative Telegram client for Android.
+Termux - a terminal emulator application for Android OS extendible by variety of packages.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,338 |
-| Forks | 1,262 |
-| Stars today | 7 |
+| Stars | 67,014 |
+| Forks | 8,708 |
+| Stars today | 110 |
 
 ---
 
-## 12. [crimera/piko](https://github.com/crimera/piko) 🆕
+## 3. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) 🆕
 
-morphe patches for twitter and instagram
+Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,313 |
-| Forks | 307 |
+| Stars | 504 |
+| Forks | 95 |
+| Stars today | 57 |
+
+---
+
+## 4. [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine) 🆕
+
+OpenRefine is a free, open source power tool for working with messy data and improving it
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 12,215 |
+| Forks | 2,237 |
 | Stars today | 22 |
 
 ---
 
-## 13. [microg/GmsCore](https://github.com/microg/GmsCore)
+## 5. [microg/GmsCore](https://github.com/microg/GmsCore)
 
 Free implementation of Play Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 15,722 |
-| Forks | 3,444 |
-| Stars today | 24 |
+| Stars | 15,741 |
+| Forks | 3,451 |
+| Stars today | 22 |
 
 ---
 
-## 14. [Anuken/Mindustry](https://github.com/Anuken/Mindustry) 🆕
+## 6. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) 🆕
 
-The automation tower defense RTS
+🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,123 |
-| Forks | 3,878 |
-| Stars today | 11 |
+| Stars | 586 |
+| Forks | 35 |
+| Stars today | 19 |
 
 ---
 
-## 15. [PaperMC/Paper](https://github.com/PaperMC/Paper) 🆕
+## 7. [FCL-Team/FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) 🆕
+
+Fold Craft Launcher, an Android Minecraft : Java Edition launcher.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,393 |
+| Forks | 409 |
+| Stars today | 6 |
+
+---
+
+## 8. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube) 🆕
+
+SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,209 |
+| Forks | 85 |
+| Stars today | 10 |
+
+---
+
+## 9. [trinodb/trino](https://github.com/trinodb/trino) 🆕
+
+Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 13,600 |
+| Forks | 4,137 |
+| Stars today | 7 |
+
+---
+
+## 10. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
+
+The main repository of Telegram X — official alternative Telegram client for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,342 |
+| Forks | 1,263 |
+| Stars today | 9 |
+
+---
+
+## 11. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) 🆕
+
+Morphe Patches
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,613 |
+| Forks | 499 |
+| Stars today | 28 |
+
+---
+
+## 12. [Leviidev/Husk](https://github.com/Leviidev/Husk) 🆕
+
+Run Android on iOS. Natively or Emulated.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,775 |
+| Forks | 293 |
+| Stars today | 15 |
+
+---
+
+## 13. [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram) 🆕
+
+Telegram client based on Android sources with new features
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 2,034 |
+| Forks | 620 |
+| Stars today | 17 |
+
+---
+
+## 14. [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) 🆕
+
+Browse media content with your own rules on Android TV
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 37,207 |
+| Forks | 2,433 |
+| Stars today | 36 |
+
+---
+
+## 15. [PaperMC/Paper](https://github.com/PaperMC/Paper)
 
 The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,883 |
-| Forks | 3,578 |
+| Stars | 12,886 |
+| Forks | 3,576 |
+| Stars today | 5 |
+
+---
+
+## 16. [GeyserMC/Geyser](https://github.com/GeyserMC/Geyser) 🆕
+
+A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,006 |
+| Forks | 994 |
+| Stars today | 1 |
+
+---
+
+## 17. [AndreyPavlenko/Fermata](https://github.com/AndreyPavlenko/Fermata) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,619 |
+| Forks | 269 |
 | Stars today | 4 |
 
 ---
 
-## 16. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) 🆕
+## 18. [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)
 
-A libre lightweight streaming front-end for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 41,386 |
-| Forks | 4,104 |
-| Stars today | 35 |
-
----
-
-## 17. [StarRocks/starrocks](https://github.com/StarRocks/starrocks) 🆕
-
-The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.
+A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded byhttps://github.com/AngelAuraMC/Amethyst-Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,346 |
-| Forks | 2,716 |
-| Stars today | 6 |
-
----
-
-## 18. [xwtk/hmg_nemesis](https://github.com/xwtk/hmg_nemesis) 🆕
-
-Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with Gen5W head units.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 889 |
-| Forks | 93 |
-| Stars today | 9 |
+| Stars | 9,582 |
+| Forks | 2,795 |
+| Stars today | 3 |
 
 ---

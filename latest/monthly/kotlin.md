@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-13T13:18:14Z
-**Total Repositories:** 17
-**New Entries:** 3
+**Snapshot Time:** 2026-12-14T13:57:04Z
+**Total Repositories:** 18
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,178 +15,178 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,130 |
-| Forks | 258 |
-| Stars this month | 5,315 |
+| Stars | 7,514 |
+| Forks | 268 |
+| Stars this month | 5,691 |
 
 ---
 
-## 2. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+## 2. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) 🆕
 
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 36,472 |
-| Forks | 3,986 |
-| Stars this month | 2,999 |
+| Stars | 4,105 |
+| Forks | 158 |
+| Stars this month | 4,347 |
 
 ---
 
-## 3. [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang)
-
-翻墙-科学上网
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 59,012 |
-| Forks | 8,901 |
-| Stars this month | 2,545 |
-
----
-
-## 4. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
+## 3. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
 
 安卓 TV 红果短剧客户端
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,582 |
-| Forks | 382 |
-| Stars this month | 1,651 |
+| Stars | 2,627 |
+| Forks | 384 |
+| Stars this month | 1,647 |
 
 ---
 
-## 5. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
+## 4. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+
+Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 36,597 |
+| Forks | 4,000 |
+| Stars this month | 3,083 |
+
+---
+
+## 5. [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang)
+
+翻墙-科学上网
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 59,058 |
+| Forks | 8,902 |
+| Stars this month | 2,564 |
+
+---
+
+## 6. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
 
 Android GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,353 |
-| Forks | 106 |
-| Stars this month | 577 |
+| Stars | 1,366 |
+| Forks | 107 |
+| Stars this month | 578 |
 
 ---
 
-## 6. [samolego/Canta](https://github.com/samolego/Canta)
-
-Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,405 |
-| Forks | 207 |
-| Stars this month | 1,269 |
-
----
-
-## 7. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
-
-Kernel-based Android Root Solution & KPM
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 7,798 |
-| Forks | 1,492 |
-| Stars this month | 781 |
-
----
-
-## 8. [Yigder/Prism](https://github.com/Yigder/Prism)
+## 7. [Yigder/Prism](https://github.com/Yigder/Prism)
 
 Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 918 |
-| Forks | 71 |
-| Stars this month | 466 |
+| Stars | 935 |
+| Forks | 72 |
+| Stars this month | 469 |
 
 ---
 
-## 9. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
-
-A Kernel based root solution for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 21,902 |
-| Forks | 5,531 |
-| Stars this month | 1,420 |
-
----
-
-## 10. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
-
-A cross-platform music app using YouTube Music for backend
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 14,647 |
-| Forks | 865 |
-| Stars this month | 1,464 |
-
----
-
-## 11. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
+## 8. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
 
 Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 809 |
-| Forks | 95 |
-| Stars this month | 298 |
+| Stars | 828 |
+| Forks | 97 |
+| Stars this month | 344 |
 
 ---
 
-## 12. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) 🆕
+## 9. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
+
+A cross-platform music app using YouTube Music for backend
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 14,697 |
+| Forks | 873 |
+| Stars this month | 1,470 |
+
+---
+
+## 10. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)
 
 Compose Multiplatform Liquid Glass effect
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,080 |
-| Forks | 423 |
-| Stars this month | 484 |
+| Stars | 5,102 |
+| Forks | 424 |
+| Stars this month | 487 |
 
 ---
 
-## 13. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
+## 11. [tiann/KernelSU](https://github.com/tiann/KernelSU)
 
-The Kotlin Programming Language.
+A Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 53,791 |
-| Forks | 6,509 |
-| Stars this month | 391 |
+| Stars | 21,973 |
+| Forks | 5,546 |
+| Stars this month | 1,466 |
 
 ---
 
-## 14. [JunkFood02/Seal](https://github.com/JunkFood02/Seal)
+## 12. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
+
+Kernel-based Android Root Solution & KPM
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 7,814 |
+| Forks | 1,494 |
+| Stars this month | 783 |
+
+---
+
+## 13. [JunkFood02/Seal](https://github.com/JunkFood02/Seal)
 
 🦭 Video/Audio Downloader for Android, based on yt-dlp
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 31,583 |
-| Forks | 1,659 |
-| Stars this month | 1,093 |
+| Stars | 31,620 |
+| Forks | 1,662 |
+| Stars this month | 1,101 |
+
+---
+
+## 14. [JetBrains/kotlin](https://github.com/JetBrains/kotlin)
+
+The Kotlin Programming Language.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 53,788 |
+| Forks | 6,507 |
+| Stars this month | 390 |
 
 ---
 
@@ -197,9 +197,9 @@ CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五�
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,038 |
-| Forks | 169 |
-| Stars this month | 1,908 |
+| Stars | 3,106 |
+| Forks | 173 |
+| Stars this month | 1,935 |
 
 ---
 
@@ -210,9 +210,9 @@ CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五�
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,825 |
-| Forks | 91 |
-| Stars this month | 1,120 |
+| Stars | 1,839 |
+| Forks | 93 |
+| Stars this month | 1,138 |
 
 ---
 
@@ -223,8 +223,21 @@ A feature-rich Shizuku fork with improved setup, reliability, UI, and additional
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,660 |
-| Forks | 130 |
-| Stars this month | 1,888 |
+| Stars | 3,715 |
+| Forks | 135 |
+| Stars this month | 1,905 |
+
+---
+
+## 18. [yairm210/Unciv](https://github.com/yairm210/Unciv) 🆕
+
+Open-source Android/Desktop remake of Civ V
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,731 |
+| Forks | 2,105 |
+| Stars this month | 187 |
 
 ---

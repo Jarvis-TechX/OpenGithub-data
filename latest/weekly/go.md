@@ -1,36 +1,36 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-13T13:17:49Z
-**Total Repositories:** 21
-**New Entries:** 4
+**Snapshot Time:** 2026-12-14T13:56:37Z
+**Total Repositories:** 22
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [rancher/rancher](https://github.com/rancher/rancher)
-
-Complete container management platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,441 |
-| Forks | 3,265 |
-| Stars this week | 354 |
-
----
-
-## 2. [fluxcd/flux2](https://github.com/fluxcd/flux2)
+## 1. [fluxcd/flux2](https://github.com/fluxcd/flux2)
 
 Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,796 |
-| Forks | 852 |
+| Stars | 8,800 |
+| Forks | 853 |
 | Stars this week | 242 |
+
+---
+
+## 2. [rancher/rancher](https://github.com/rancher/rancher)
+
+Complete container management platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 26,445 |
+| Forks | 3,265 |
+| Stars this week | 350 |
 
 ---
 
@@ -41,61 +41,61 @@ A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,821 |
-| Forks | 1,968 |
-| Stars this week | 906 |
+| Stars | 29,907 |
+| Forks | 1,971 |
+| Stars this week | 883 |
 
 ---
 
-## 4. [avelino/awesome-go](https://github.com/avelino/awesome-go)
-
-A curated list of awesome Go frameworks, libraries and software
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 199,330 |
-| Forks | 13,881 |
-| Stars this week | 1,625 |
-
----
-
-## 5. [prometheus/prometheus](https://github.com/prometheus/prometheus)
+## 4. [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
 The Prometheus monitoring system and time series database.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 68,423 |
-| Forks | 11,121 |
-| Stars this week | 407 |
+| Stars | 68,451 |
+| Forks | 11,130 |
+| Stars this week | 395 |
 
 ---
 
-## 6. [grafana/loki](https://github.com/grafana/loki)
+## 5. [grafana/loki](https://github.com/grafana/loki)
 
 Like Prometheus, but for logs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,650 |
-| Forks | 4,259 |
-| Stars this week | 319 |
+| Stars | 29,665 |
+| Forks | 4,260 |
+| Stars this week | 314 |
 
 ---
 
-## 7. [istio/istio](https://github.com/istio/istio)
+## 6. [egoist/mygo](https://github.com/egoist/mygo)
 
-Connect, secure, control, and observe services.
+Develop desktop apps with native UI or web frontend in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 38,587 |
-| Forks | 8,483 |
-| Stars this week | 44 |
+| Stars | 8,389 |
+| Forks | 587 |
+| Stars this week | 695 |
+
+---
+
+## 7. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) 🆕
+
+Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 4,667 |
+| Forks | 623 |
+| Stars this week | 1,296 |
 
 ---
 
@@ -106,35 +106,35 @@ The Kubernetes Package Manager
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,833 |
-| Forks | 7,988 |
-| Stars this week | 269 |
+| Stars | 30,840 |
+| Forks | 7,995 |
+| Stars this week | 266 |
 
 ---
 
-## 9. [d2lang/d2](https://github.com/d2lang/d2)
+## 9. [istio/istio](https://github.com/istio/istio)
 
-D2 is a modern diagram scripting language that turns text to diagrams.
+Connect, secure, control, and observe services.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,133 |
-| Forks | 809 |
-| Stars this week | 91 |
+| Stars | 38,588 |
+| Forks | 8,486 |
+| Stars this week | 44 |
 
 ---
 
-## 10. [goharbor/harbor](https://github.com/goharbor/harbor)
+## 10. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)
 
-Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
+The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,173 |
-| Forks | 5,494 |
-| Stars this week | 341 |
+| Stars | 10,928 |
+| Forks | 382 |
+| Stars this week | 286 |
 
 ---
 
@@ -145,74 +145,74 @@ The cross-harness, self-improving memory layer for AI agents. Join our community
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,463 |
-| Forks | 408 |
-| Stars this week | 458 |
+| Stars | 4,478 |
+| Forks | 416 |
+| Stars this week | 405 |
 
 ---
 
-## 12. [ollama/ollama](https://github.com/ollama/ollama)
+## 12. [charmbracelet/crush](https://github.com/charmbracelet/crush)
+
+Glamourous agentic coding for all 💘
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 29,686 |
+| Forks | 2,428 |
+| Stars this week | 397 |
+
+---
+
+## 13. [ollama/ollama](https://github.com/ollama/ollama)
 
 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 190,054 |
-| Forks | 19,586 |
-| Stars this week | 948 |
+| Stars | 190,189 |
+| Forks | 19,599 |
+| Stars this week | 951 |
 
 ---
 
-## 13. [grafana/grafana](https://github.com/grafana/grafana) 🆕
+## 14. [d2lang/d2](https://github.com/d2lang/d2)
 
-The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
+D2 is a modern diagram scripting language that turns text to diagrams.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 78,519 |
-| Forks | 15,095 |
-| Stars this week | 199 |
+| Stars | 26,169 |
+| Forks | 810 |
+| Stars this week | 86 |
 
 ---
 
-## 14. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) 🆕
+## 15. [avelino/awesome-go](https://github.com/avelino/awesome-go)
 
-The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
+A curated list of awesome Go frameworks, libraries and software
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,887 |
-| Forks | 380 |
-| Stars this week | 279 |
+| Stars | 199,535 |
+| Forks | 13,881 |
+| Stars this week | 1,661 |
 
 ---
 
-## 15. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
+## 16. [goharbor/harbor](https://github.com/goharbor/harbor)
 
-Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
+Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,529 |
-| Forks | 686 |
-| Stars this week | 129 |
-
----
-
-## 16. [k3s-io/k3s](https://github.com/k3s-io/k3s)
-
-Lightweight Kubernetes
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 34,753 |
-| Forks | 2,808 |
-| Stars this week | 122 |
+| Stars | 30,184 |
+| Forks | 5,495 |
+| Stars this week | 344 |
 
 ---
 
@@ -223,60 +223,73 @@ Reliable model swapping for any local AI server. Chosen by thousands of users. B
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,473 |
-| Forks | 591 |
-| Stars this week | 77 |
+| Stars | 6,488 |
+| Forks | 596 |
+| Stars this week | 75 |
 
 ---
 
-## 18. [syncthing/syncthing](https://github.com/syncthing/syncthing)
+## 18. [fleetdm/fleet](https://github.com/fleetdm/fleet) 🆕
 
-Open Source Continuous File Synchronization
+Open device management
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 91,656 |
-| Forks | 5,667 |
-| Stars this week | 438 |
+| Stars | 7,362 |
+| Forks | 1,231 |
+| Stars this week | 44 |
 
 ---
 
-## 19. [egoist/mygo](https://github.com/egoist/mygo)
+## 19. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) 🆕
 
-Develop desktop apps with native UI or web frontend in Go
+Information gathering framework for phone numbers
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,298 |
-| Forks | 575 |
-| Stars this week | 670 |
+| Stars | 18,884 |
+| Forks | 6,523 |
+| Stars this week | 123 |
 
 ---
 
-## 20. [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) 🆕
+## 20. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) 🆕
 
-Weighs the soul of incoming HTTP requests to stop AI crawlers
+Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 24,828 |
-| Forks | 860 |
-| Stars this week | 219 |
+| Stars | 10,065 |
+| Forks | 1,487 |
+| Stars this week | 245 |
 
 ---
 
-## 21. [charmbracelet/crush](https://github.com/charmbracelet/crush) 🆕
+## 21. [weave-os/router](https://github.com/weave-os/router) 🆕
 
-Glamourous agentic coding for all 💘
+Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,649 |
-| Forks | 2,421 |
-| Stars this week | 393 |
+| Stars | 6,469 |
+| Forks | 469 |
+| Stars this week | 764 |
+
+---
+
+## 22. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
+
+Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,535 |
+| Forks | 689 |
+| Stars this week | 104 |
 
 ---

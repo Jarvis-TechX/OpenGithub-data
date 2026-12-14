@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-13T13:18:13Z
-**Total Repositories:** 19
-**New Entries:** 1
+**Snapshot Time:** 2026-12-14T13:57:03Z
+**Total Repositories:** 20
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,348 |
-| Forks | 9,338 |
-| Stars this month | 589 |
+| Stars | 38,360 |
+| Forks | 9,343 |
+| Stars this month | 568 |
 
 ---
 
@@ -28,35 +28,35 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,583 |
-| Forks | 495 |
-| Stars this month | 816 |
+| Stars | 5,613 |
+| Forks | 499 |
+| Stars this month | 830 |
 
 ---
 
-## 3. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
-
-Free and Open Source, Distributed, RESTful Search Engine
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 79,491 |
-| Forks | 26,207 |
-| Stars this month | 1,746 |
-
----
-
-## 4. [apache/kafka](https://github.com/apache/kafka)
+## 3. [apache/kafka](https://github.com/apache/kafka)
 
 Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,473 |
-| Forks | 16,808 |
-| Stars this month | 430 |
+| Stars | 34,479 |
+| Forks | 16,907 |
+| Stars this month | 434 |
+
+---
+
+## 4. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
+
+Free and Open Source, Distributed, RESTful Search Engine
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 79,494 |
+| Forks | 26,206 |
+| Stars this month | 1,733 |
 
 ---
 
@@ -67,61 +67,61 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 66,930 |
-| Forks | 8,695 |
-| Stars this month | 2,329 |
+| Stars | 67,014 |
+| Forks | 8,708 |
+| Stars this month | 2,360 |
 
 ---
 
-## 6. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
+## 6. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
+
+The launcher for Minecraft: Bedrock Edition on Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 799 |
+| Forks | 247 |
+| Stars this month | 103 |
+
+---
+
+## 7. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
 
 The main repository of Telegram X — official alternative Telegram client for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,338 |
-| Forks | 1,262 |
-| Stars this month | 164 |
+| Stars | 6,342 |
+| Forks | 1,263 |
+| Stars this month | 170 |
 
 ---
 
-## 7. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
+## 8. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
 
 Telegram for Android source
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,656 |
-| Forks | 11,037 |
-| Stars this month | 440 |
+| Stars | 30,674 |
+| Forks | 11,052 |
+| Stars this month | 452 |
 
 ---
 
-## 8. [termux/termux-api](https://github.com/termux/termux-api)
+## 9. [termux/termux-api](https://github.com/termux/termux-api)
 
 Termux add-on app which exposes device functionality as API to command line programs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,839 |
-| Forks | 1,068 |
+| Stars | 4,847 |
+| Forks | 1,069 |
 | Stars this month | 211 |
-
----
-
-## 9. [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
-
-LSPosed Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,952 |
-| Forks | 3,599 |
-| Stars this month | 571 |
 
 ---
 
@@ -132,22 +132,22 @@ Open source transactional distributed database. Linear scalability and proven fa
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,178 |
-| Forks | 4,048 |
-| Stars this month | 76 |
+| Stars | 10,182 |
+| Forks | 4,050 |
+| Stars this month | 77 |
 
 ---
 
-## 11. [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro)
+## 11. [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
 
-🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！
+LSPosed Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,971 |
-| Forks | 8,769 |
-| Stars this month | 656 |
+| Stars | 25,976 |
+| Forks | 3,600 |
+| Stars this month | 592 |
 
 ---
 
@@ -158,99 +158,112 @@ Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 451 |
-| Forks | 88 |
-| Stars this month | 230 |
+| Stars | 504 |
+| Forks | 95 |
+| Stars this month | 262 |
 
 ---
 
-## 13. [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android)
-
-GameStream client for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 7,785 |
-| Forks | 1,977 |
-| Stars this month | 344 |
-
----
-
-## 14. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 13. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 
 Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,356 |
-| Forks | 39,545 |
-| Stars this month | 133 |
+| Stars | 60,357 |
+| Forks | 39,718 |
+| Stars this month | 134 |
 
 ---
 
-## 15. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
+## 14. [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro)
+
+🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 40,992 |
+| Forks | 8,770 |
+| Stars this month | 654 |
+
+---
+
+## 15. [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android)
+
+GameStream client for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 7,802 |
+| Forks | 1,981 |
+| Stars this month | 343 |
+
+---
+
+## 16. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
 
 The API and the developer guide for Shizuku and Sui.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,929 |
-| Forks | 1,406 |
-| Stars this month | 162 |
+| Stars | 2,935 |
+| Forks | 1,408 |
+| Stars this month | 165 |
 
 ---
 
-## 16. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) 🆕
+## 17. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
 
 A libre lightweight streaming front-end for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,386 |
-| Forks | 4,104 |
-| Stars this month | 858 |
+| Stars | 41,406 |
+| Forks | 4,105 |
+| Stars this month | 841 |
 
 ---
 
-## 17. [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram)
+## 18. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) 🆕
 
-Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
+🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,543 |
-| Forks | 109 |
-| Stars this month | 292 |
+| Stars | 586 |
+| Forks | 35 |
+| Stars this month | 225 |
 
 ---
 
-## 18. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube)
+## 19. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube)
 
 SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,199 |
+| Stars | 1,209 |
 | Forks | 85 |
-| Stars this month | 456 |
+| Stars this month | 443 |
 
 ---
 
-## 19. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
+## 20. [bazelbuild/bazel](https://github.com/bazelbuild/bazel) 🆕
 
-The launcher for Minecraft: Bedrock Edition on Android
+a fast, scalable, multi-language and extensible build system
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 793 |
-| Forks | 242 |
-| Stars this month | 102 |
+| Stars | 26,208 |
+| Forks | 4,745 |
+| Stars this month | 149 |
 
 ---

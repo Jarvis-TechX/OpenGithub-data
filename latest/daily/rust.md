@@ -1,126 +1,113 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-13T13:17:33Z
-**Total Repositories:** 9
-**New Entries:** 5
+**Snapshot Time:** 2026-12-14T13:56:21Z
+**Total Repositories:** 8
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) 🆕
-
-Hundreds of models & providers. One command to find what runs on your hardware.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 40,006 |
-| Forks | 2,656 |
-| Stars today | 193 |
-
----
-
-## 2. [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,273 |
-| Forks | 545 |
-| Stars today | 583 |
-
----
-
-## 3. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) 🆕
-
-Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 1,380 |
-| Forks | 224 |
-| Stars today | 327 |
-
----
-
-## 4. [openai/codex](https://github.com/openai/codex) 🆕
-
-Lightweight coding agent that runs in your terminal
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 138,189 |
-| Forks | 21,870 |
-| Stars today | 153 |
-
----
-
-## 5. [jub0t/Concat](https://github.com/jub0t/Concat)
-
-The open-source CapCut alternative (with MCP).
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 27,103 |
-| Forks | 3,345 |
-| Stars today | 284 |
-
----
-
-## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
-
-现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 17,297 |
-| Forks | 566 |
-| Stars today | 1,458 |
-
----
-
-## 7. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
+## 1. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
 
 Minecraft 26.3 rewritten in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 12,158 |
-| Forks | 2,389 |
-| Stars today | 62 |
+| Stars | 12,348 |
+| Forks | 2,435 |
+| Stars today | 131 |
 
 ---
 
-## 8. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
+## 2. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
-π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+Hundreds of models & providers. One command to find what runs on your hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 107,224 |
-| Forks | 13,964 |
-| Stars today | 116 |
+| Stars | 40,573 |
+| Forks | 2,855 |
+| Stars today | 553 |
 
 ---
 
-## 9. [verus-lang/verus](https://github.com/verus-lang/verus) 🆕
+## 3. [openai/codex](https://github.com/openai/codex)
 
-Verified Rust for low-level systems code
+Lightweight coding agent that runs in your terminal
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,173 |
-| Forks | 280 |
-| Stars today | 22 |
+| Stars | 138,429 |
+| Forks | 21,915 |
+| Stars today | 255 |
+
+---
+
+## 4. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 19,329 |
+| Forks | 641 |
+| Stars today | 2,047 |
+
+---
+
+## 5. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+
+Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,523 |
+| Forks | 240 |
+| Stars today | 152 |
+
+---
+
+## 6. [cube-js/cube](https://github.com/cube-js/cube) 🆕
+
+📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 21,399 |
+| Forks | 2,222 |
+| Stars today | 13 |
+
+---
+
+## 7. [zed-industries/gpui](https://github.com/zed-industries/gpui)
+
+A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,594 |
+| Forks | 564 |
+| Stars today | 310 |
+
+---
+
+## 8. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) 🆕
+
+Production-grade Rust-native trading engine with deterministic event-driven architecture
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 32,314 |
+| Forks | 4,474 |
+| Stars today | 44 |
 
 ---

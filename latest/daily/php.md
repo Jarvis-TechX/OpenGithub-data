@@ -1,261 +1,228 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-13T13:17:30Z
-**Total Repositories:** 20
-**New Entries:** 14
+**Snapshot Time:** 2026-12-14T13:56:18Z
+**Total Repositories:** 17
+**New Entries:** 11
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja)
-
-A source-available invoice, quote, project and time-tracking app built with Laravel
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,696 |
-| Forks | 2,841 |
-| Stars today | 13 |
-
----
-
-## 2. [danog/MadelineProto](https://github.com/danog/MadelineProto) 🆕
-
-Async PHP client API for the telegram MTProto protocol
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 3,580 |
-| Forks | 950 |
-
----
-
-## 3. [vimeo/psalm](https://github.com/vimeo/psalm) 🆕
-
-A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 5,950 |
-| Forks | 773 |
-
----
-
-## 4. [nextcloud/server](https://github.com/nextcloud/server) 🆕
-
-☁️ Nextcloud server, a safe home for all your data
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 37,824 |
-| Forks | 5,477 |
-| Stars today | 18 |
-
----
-
-## 5. [metadist/synaplan](https://github.com/metadist/synaplan) 🆕
-
-Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,797 |
-| Forks | 182 |
-| Stars today | 89 |
-
----
-
-## 6. [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)
-
-A tool to automatically fix PHP Coding Standards issues
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 13,582 |
-| Forks | 1,668 |
-
----
-
-## 7. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) 🆕
-
-Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,016 |
-| Forks | 665 |
-
----
-
-## 8. [pestphp/pest](https://github.com/pestphp/pest) 🆕
-
-The elegant testing framework for PHP developers and AI agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 11,801 |
-| Forks | 571 |
-
----
-
-## 9. [pterodactyl/panel](https://github.com/pterodactyl/panel)
+## 1. [pterodactyl/panel](https://github.com/pterodactyl/panel)
 
 Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,626 |
-| Forks | 2,760 |
-| Stars today | 10 |
+| Stars | 9,652 |
+| Forks | 2,762 |
+| Stars today | 42 |
 
 ---
 
-## 10. [Automattic/jetpack](https://github.com/Automattic/jetpack) 🆕
+## 2. [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja)
 
-Security, performance, marketing, and design tools — Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your traffic.
+A source-available invoice, quote, project and time-tracking app built with Laravel
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,861 |
-| Forks | 923 |
+| Stars | 10,705 |
+| Forks | 2,844 |
+| Stars today | 17 |
 
 ---
 
-## 11. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
+## 3. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) 🆕
 
-A free, self-hostable news aggregator…
+Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 16,773 |
-| Forks | 1,402 |
-| Stars today | 5 |
+| Stars | 7,971 |
+| Forks | 3,660 |
+| Stars today | 4 |
 
 ---
 
-## 12. [opnsense/core](https://github.com/opnsense/core) 🆕
+## 4. [vimeo/psalm](https://github.com/vimeo/psalm)
 
-OPNsense GUI, API and systems backend
+A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,903 |
-| Forks | 1,055 |
-| Stars today | 6 |
+| Stars | 5,949 |
+| Forks | 773 |
 
 ---
 
-## 13. [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge)
+## 5. [wallabag/wallabag](https://github.com/wallabag/wallabag) 🆕
 
-The RSS feed for websites missing it
+wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,408 |
-| Forks | 1,278 |
-| Stars today | 7 |
+| Stars | 13,094 |
+| Forks | 933 |
+| Stars today | 3 |
 
 ---
 
-## 14. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+## 6. [matomo-org/matomo](https://github.com/matomo-org/matomo) 🆕
+
+Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo.org/jobsMatomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 22,098 |
+| Forks | 2,952 |
+| Stars today | 1 |
+
+---
+
+## 7. [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) 🆕
+
+The Roundcube Webmail suite
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 7,337 |
+| Forks | 1,835 |
+| Stars today | 3 |
+
+---
+
+## 8. [librenms/librenms](https://github.com/librenms/librenms) 🆕
+
+Community-based GPL-licensed network monitoring system
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 5,065 |
+| Forks | 2,911 |
+| Stars today | 1 |
+
+---
+
+## 9. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM)
+
+Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 1,021 |
+| Forks | 669 |
+| Stars today | 2 |
+
+---
+
+## 10. [nextcloud/server](https://github.com/nextcloud/server)
+
+☁️ Nextcloud server, a safe home for all your data
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 37,846 |
+| Forks | 5,480 |
+| Stars today | 23 |
+
+---
+
+## 11. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
 
 SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,297 |
-| Forks | 25,211 |
-| Stars today | 25 |
+| Stars | 75,318 |
+| Forks | 25,206 |
+| Stars today | 27 |
 
 ---
 
-## 15. [WordPress/ai](https://github.com/WordPress/ai) 🆕
+## 12. [ellite/Wallos](https://github.com/ellite/Wallos) 🆕
 
-AI features and experiments for WordPress. Modular framework for testing AI capabilities.
+Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 412 |
-| Forks | 244 |
-| Stars today | 1 |
+| Stars | 8,987 |
+| Forks | 481 |
+| Stars today | 4 |
 
 ---
 
-## 16. [composer/composer](https://github.com/composer/composer) 🆕
+## 13. [espocrm/espocrm](https://github.com/espocrm/espocrm) 🆕
 
-Dependency Manager for PHP
+EspoCRM – Open Source CRM Application
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 29,596 |
-| Forks | 4,885 |
-
----
-
-## 17. [bagisto/bagisto](https://github.com/bagisto/bagisto) 🆕
-
-Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 28,535 |
-| Forks | 3,426 |
+| Stars | 3,727 |
+| Forks | 1,083 |
 | Stars today | 5 |
 
 ---
 
-## 18. [chamilo/chamilo-lms](https://github.com/chamilo/chamilo-lms) 🆕
+## 14. [monicahq/monica](https://github.com/monicahq/monica) 🆕
 
-Chamilo is a learning management system focused on ease of use and accessibility
+Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,057 |
-| Forks | 578 |
+| Stars | 26,033 |
+| Forks | 2,655 |
+| Stars today | 17 |
 
 ---
 
-## 19. [openemr/openemr](https://github.com/openemr/openemr) 🆕
+## 15. [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) 🆕
 
-The most popular open source electronic health records and medical practice management solution.
+Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,693 |
-| Forks | 3,175 |
-| Stars today | 3 |
+| Stars | 4,553 |
+| Forks | 2,683 |
+| Stars today | 1 |
 
 ---
 
-## 20. [jez500/pricebuddy](https://github.com/jez500/pricebuddy) 🆕
+## 16. [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one) 🆕
 
-A self hostable app that tracks prices and sends you notifications when prices match your preferences
+📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,821 |
-| Forks | 137 |
-| Stars today | 4 |
+| Stars | 10,965 |
+| Forks | 1,140 |
+| Stars today | 6 |
+
+---
+
+## 17. [CrestApps/laravel-code-generator](https://github.com/CrestApps/laravel-code-generator) 🆕
+
+An efficient Laravel code generator, saving time by automating the creation of resources such as views, controllers, routes, migrations, languages, and form-requests. Highly flexible and customizable, it includes a cross-browser compatible template and client-side validation for application modernization.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 756 |
+| Forks | 152 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-13T13:17:43Z
+**Snapshot Time:** 2026-12-14T13:56:32Z
 **Total Repositories:** 10
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,48 +15,48 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 38,466 |
-| Forks | 2,751 |
-| Stars this week | 2,655 |
+| Stars | 39,953 |
+| Forks | 2,828 |
+| Stars this week | 3,596 |
 
 ---
 
-## 2. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-
-Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 33,276 |
-| Forks | 3,267 |
-| Stars this week | 1,509 |
-
----
-
-## 3. [tt-a1i/archify](https://github.com/tt-a1i/archify)
+## 2. [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 109,326 |
-| Forks | 7,544 |
-| Stars this week | 5,224 |
+| Stars | 110,047 |
+| Forks | 7,604 |
+| Stars this week | 5,253 |
 
 ---
 
-## 4. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) 🆕
+## 3. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 211,303 |
-| Forks | 12,634 |
-| Stars this week | 5,712 |
+| Stars | 212,900 |
+| Forks | 12,865 |
+| Stars this week | 6,037 |
+
+---
+
+## 4. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+
+Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 33,430 |
+| Forks | 3,274 |
+| Stars this week | 1,483 |
 
 ---
 
@@ -67,9 +67,9 @@ Prettier is an opinionated code formatter.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,809 |
+| Stars | 52,808 |
 | Forks | 5,084 |
-| Stars this week | 354 |
+| Stars this week | 350 |
 
 ---
 
@@ -80,9 +80,9 @@ Prettier is an opinionated code formatter.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,300 |
-| Forks | 3,727 |
-| Stars this week | 627 |
+| Stars | 52,325 |
+| Forks | 3,742 |
+| Stars this week | 643 |
 
 ---
 
@@ -93,9 +93,9 @@ Community curated list of templates for the nuclei engine to find security vulne
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 13,547 |
-| Forks | 3,840 |
-| Stars this week | 65 |
+| Stars | 13,554 |
+| Forks | 3,846 |
+| Stars this week | 69 |
 
 ---
 
@@ -106,9 +106,9 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 322,149 |
-| Forks | 47,145 |
-| Stars this week | 5,033 |
+| Stars | 322,720 |
+| Forks | 47,220 |
+| Stars this week | 5,046 |
 
 ---
 
@@ -119,21 +119,21 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 66,048 |
-| Forks | 9,848 |
-| Stars this week | 1,454 |
+| Stars | 66,252 |
+| Forks | 9,878 |
+| Stars this week | 1,411 |
 
 ---
 
-## 10. [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) 🆕
+## 10. [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)
 
 24 Lessons, 12 Weeks, Get Started as a Web Developer
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 97,321 |
-| Forks | 16,247 |
-| Stars this week | 137 |
+| Stars | 97,329 |
+| Forks | 16,246 |
+| Stars this week | 138 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-13T13:17:46Z
-**Total Repositories:** 19
-**New Entries:** 5
+**Snapshot Time:** 2026-12-14T13:56:34Z
+**Total Repositories:** 16
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,345 |
-| Forks | 12,265 |
-| Stars this week | 17 |
+| Stars | 22,348 |
+| Forks | 12,277 |
+| Stars this week | 18 |
 
 ---
 
@@ -29,12 +29,25 @@ The Ruby Programming Language
 |--------|-------|
 | Language | Ruby |
 | Stars | 23,900 |
-| Forks | 5,729 |
-| Stars this week | 22 |
+| Forks | 5,731 |
+| Stars this week | 20 |
 
 ---
 
-## 3. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
+## 3. [opf/openproject](https://github.com/opf/openproject)
+
+OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 18,289 |
+| Forks | 3,941 |
+| Stars this week | 218 |
+
+---
+
+## 4. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
 
 Datadog's client library for Ruby
 
@@ -46,46 +59,59 @@ Datadog's client library for Ruby
 
 ---
 
-## 4. [discourse/discourse](https://github.com/discourse/discourse)
+## 5. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
+
+🤖 Dependabot's core logic for creating update PRs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 5,906 |
+| Forks | 1,639 |
+| Stars this week | 17 |
+
+---
+
+## 6. [discourse/discourse](https://github.com/discourse/discourse)
 
 A platform for community discussion. Free, open, simple.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 48,189 |
-| Forks | 9,063 |
-| Stars this week | 38 |
+| Stars | 48,194 |
+| Forks | 9,065 |
+| Stars this week | 40 |
 
 ---
 
-## 5. [docusealco/docuseal](https://github.com/docusealco/docuseal)
+## 7. [Freika/dawarich](https://github.com/Freika/dawarich)
+
+Your favorite self-hostable alternative to Google Timeline (Google Location History)
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 11,131 |
+| Forks | 438 |
+| Stars this week | 46 |
+
+---
+
+## 8. [docusealco/docuseal](https://github.com/docusealco/docuseal)
 
 Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,330 |
-| Forks | 2,017 |
-| Stars this week | 103 |
+| Stars | 19,335 |
+| Forks | 2,019 |
+| Stars this week | 94 |
 
 ---
 
-## 6. [opf/openproject](https://github.com/opf/openproject)
-
-OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 18,235 |
-| Forks | 3,936 |
-| Stars this week | 210 |
-
----
-
-## 7. [github-linguist/linguist](https://github.com/github-linguist/linguist) 🆕
+## 9. [github-linguist/linguist](https://github.com/github-linguist/linguist)
 
 Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
 
@@ -94,76 +120,24 @@ Language Savant. If your repository's language is being reported incorrectly, se
 | Language | Ruby |
 | Stars | 13,853 |
 | Forks | 5,569 |
-| Stars this week | 26 |
+| Stars this week | 25 |
 
 ---
 
-## 8. [mastodon/mastodon](https://github.com/mastodon/mastodon)
-
-Your self-hosted, globally interconnected microblogging community
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 50,658 |
-| Forks | 7,567 |
-| Stars this week | 94 |
-
----
-
-## 9. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-
-🤖 Dependabot's core logic for creating update PRs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,908 |
-| Forks | 1,638 |
-| Stars this week | 15 |
-
----
-
-## 10. [Freika/dawarich](https://github.com/Freika/dawarich) 🆕
-
-Your favorite self-hostable alternative to Google Timeline (Google Location History)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 11,129 |
-| Forks | 438 |
-| Stars this week | 47 |
-
----
-
-## 11. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) 🆕
+## 10. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
 
 Metasploit Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,818 |
-| Forks | 15,097 |
-| Stars this week | 78 |
+| Stars | 39,825 |
+| Forks | 15,100 |
+| Stars this week | 81 |
 
 ---
 
-## 12. [citation-style-language/styles](https://github.com/citation-style-language/styles)
-
-Official repository for Citation Style Language (CSL) citation styles.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 3,949 |
-| Forks | 4,218 |
-| Stars this week | 6 |
-
----
-
-## 13. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection)
+## 11. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection)
 
 A collection of RBS for gems.
 
@@ -176,33 +150,46 @@ A collection of RBS for gems.
 
 ---
 
-## 14. [forem/forem](https://github.com/forem/forem)
+## 12. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) 🆕
+
+Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 41,435 |
+| Forks | 10,116 |
+| Stars this week | 332 |
+
+---
+
+## 13. [forem/forem](https://github.com/forem/forem)
 
 For empowering community 🌱
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,847 |
-| Forks | 4,209 |
-| Stars this week | 12 |
+| Stars | 22,848 |
+| Forks | 4,210 |
+| Stars this week | 14 |
 
 ---
 
-## 15. [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret)
+## 14. [postalserver/postal](https://github.com/postalserver/postal) 🆕
 
-Read-only mirror ofhttps://gitlab.com/onetimesecret/onetimesecret. Keep passwords and other sensitive information out of your chat logs and inboxes.
+📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 3,009 |
-| Forks | 456 |
-| Stars this week | 6 |
+| Stars | 17,035 |
+| Forks | 1,341 |
+| Stars this week | 28 |
 
 ---
 
-## 16. [DataDog/datadog-api-client-ruby](https://github.com/DataDog/datadog-api-client-ruby)
+## 15. [DataDog/datadog-api-client-ruby](https://github.com/DataDog/datadog-api-client-ruby)
 
 Ruby client for the Datadog API
 
@@ -214,31 +201,7 @@ Ruby client for the Datadog API
 
 ---
 
-## 17. [chromebrew/chromebrew](https://github.com/chromebrew/chromebrew)
-
-Package manager for Chrome OS
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 2,537 |
-| Forks | 424 |
-
----
-
-## 18. [rails-api/active_model_serializers](https://github.com/rails-api/active_model_serializers) 🆕
-
-ActiveModel::Serializer implementation and Rails hooks
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,339 |
-| Forks | 1,360 |
-
----
-
-## 19. [hackclub/hcb](https://github.com/hackclub/hcb) 🆕
+## 16. [hackclub/hcb](https://github.com/hackclub/hcb)
 
 🏦 Open source, transparency-orientated fiscal sponsorship platform for hackers & creatives.
 
