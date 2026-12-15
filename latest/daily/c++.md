@@ -1,165 +1,139 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-14T13:56:23Z
-**Total Repositories:** 12
-**New Entries:** 9
+**Snapshot Time:** 2026-12-15T19:29:24Z
+**Total Repositories:** 10
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
+## 1. [project-chip/connectedhomeip](https://github.com/project-chip/connectedhomeip) 🆕
 
-qBittorrent BitTorrent client
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 42,499 |
-| Forks | 5,104 |
-| Stars today | 40 |
-
----
-
-## 2. [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp)
-
-A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.
+Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 15,258 |
-| Forks | 2,994 |
-| Stars today | 30 |
+| Stars | 9,026 |
+| Forks | 2,513 |
+| Stars today | 4 |
 
 ---
 
-## 3. [RPCS3/rpcs3](https://github.com/RPCS3/rpcs3) 🆕
-
-PlayStation 3 emulator and debugger
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 20,632 |
-| Forks | 2,681 |
-| Stars today | 16 |
-
----
-
-## 4. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 2. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
 ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,574 |
-| Forks | 9,440 |
-| Stars today | 35 |
+| Stars | 51,539 |
+| Forks | 9,452 |
+| Stars today | 39 |
 
 ---
 
-## 5. [AaronFeng753/Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) 🆕
+## 3. [vpinball/vpinball](https://github.com/vpinball/vpinball) 🆕
 
-Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x, Real-ESRGAN, Real-CUGAN, RTX Video Super Resolution VSR, SRMD, RealSR, Anime4K, RIFE, IFRNet, CAIN, DAIN, and ACNet.
+Visual Pinball - An open source pinball table editor and simulator.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,358 |
-| Forks | 1,065 |
-| Stars today | 20 |
+| Stars | 1,151 |
+| Forks | 209 |
+| Stars today | 22 |
 
 ---
 
-## 6. [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) 🆕
+## 4. [MariaDB/server](https://github.com/MariaDB/server) 🆕
 
-A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
+MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,421 |
-| Forks | 1,626 |
-| Stars today | 17 |
+| Stars | 8,771 |
+| Forks | 2,276 |
+| Stars today | 4 |
 
 ---
 
-## 7. [google/or-tools](https://github.com/google/or-tools) 🆕
+## 5. [mw00/project-maya](https://github.com/mw00/project-maya)
 
-Google's Operations Research tools:
+Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 14,657 |
-| Forks | 2,602 |
-| Stars today | 54 |
-
----
-
-## 8. [NuoRan/GameScrcpy](https://github.com/NuoRan/GameScrcpy) 🆕
-
-在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 833 |
-| Forks | 130 |
-| Stars today | 28 |
-
----
-
-## 9. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) 🆕
-
-Self-hosted game stream host for Moonlight.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 44,861 |
-| Forks | 2,573 |
-| Stars today | 61 |
-
----
-
-## 10. [mw00/project-maya](https://github.com/mw00/project-maya) 🆕
-
-Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,970 |
-| Forks | 597 |
+| Stars | 4,047 |
+| Forks | 604 |
 | Stars today | 62 |
 
 ---
 
-## 11. [nyosegawa/speech.cpp](https://github.com/nyosegawa/speech.cpp) 🆕
+## 6. [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) 🆕
 
-Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.
+WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applications.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 763 |
-| Forks | 68 |
-| Stars today | 17 |
+| Stars | 8,705 |
+| Forks | 987 |
+| Stars today | 14 |
 
 ---
 
-## 12. [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) 🆕
+## 7. [MAZHARMIK/Interview_DS_Algo](https://github.com/MAZHARMIK/Interview_DS_Algo) 🆕
 
-An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.
+Super Repository for Coding Interview Preperation
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 50,591 |
-| Forks | 3,002 |
-| Stars today | 23 |
+| Stars | 5,423 |
+| Forks | 2,185 |
+| Stars today | 7 |
+
+---
+
+## 8. [DanielSWolf/rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) 🆕
+
+Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 2,887 |
+| Forks | 353 |
+| Stars today | 9 |
+
+---
+
+## 9. [openxla/xla](https://github.com/openxla/xla) 🆕
+
+A machine learning compiler for GPUs, CPUs, and ML accelerators
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 4,720 |
+| Forks | 1,065 |
+| Stars today | 4 |
+
+---
+
+## 10. [gabime/spdlog](https://github.com/gabime/spdlog) 🆕
+
+Fast C++ logging library.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 29,923 |
+| Forks | 5,305 |
+| Stars today | 10 |
 
 ---

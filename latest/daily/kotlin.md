@@ -1,178 +1,176 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-14T13:56:25Z
+**Snapshot Time:** 2026-12-15T19:29:27Z
 **Total Repositories:** 13
 **New Entries:** 10
-**Quality Score:** 100.00/100
+**Quality Score:** 96.92/100
 
 ---
 
-## 1. [tiann/KernelSU](https://github.com/tiann/KernelSU)
+## 1. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) 🆕
 
-A Kernel based root solution for Android
+Headunit App for displaying Android Auto and Apple CarPlay
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 21,973 |
-| Forks | 5,546 |
-| Stars today | 74 |
+| Stars | 3,794 |
+| Forks | 390 |
+| Stars today | 13 |
 
 ---
 
-## 2. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) 🆕
+## 2. [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure) 🆕
 
-BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
+Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,614 |
-| Forks | 1,087 |
-| Stars today | 101 |
+| Stars | 1,200 |
+| Forks | 152 |
+| Stars today | 16 |
 
 ---
 
-## 3. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+## 3. [android/skills](https://github.com/android/skills) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,021 |
+| Forks | 738 |
+| Stars today | 16 |
+
+---
+
+## 4. [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) 🆕
+
+Painless E2E Automation for Mobile and Web
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 16,737 |
+| Forks | 1,060 |
+| Stars today | 18 |
+
+---
+
+## 5. [AAswordman/Operit](https://github.com/AAswordman/Operit) 🆕
+
+The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 10,220 |
+| Forks | 911 |
+| Stars today | 30 |
+
+---
+
+## 6. [Kunzisoft/KeePassDX](https://github.com/Kunzisoft/KeePassDX) 🆕
+
+Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 7,915 |
+| Forks | 464 |
+| Stars today | 15 |
+
+---
+
+## 7. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
 
 Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 36,597 |
-| Forks | 4,000 |
-| Stars today | 157 |
+| Stars | 36,789 |
+| Forks | 4,018 |
+| Stars today | 161 |
 
 ---
 
-## 4. [agupta07505/SmartIsland](https://github.com/agupta07505/SmartIsland) 🆕
+## 8. [LawnchairLauncher/lawnicons](https://github.com/LawnchairLauncher/lawnicons) 🆕
 
-Smart Island is a modern, open-source implementation of Android's Dynamic Island experience. It transforms notifications, media playback, incoming calls, timers, charging status, and other live activities into a beautiful floating island with smooth animations and a premium user experience.
+Monochrome outlined brand icons for Android launchers.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 668 |
-| Forks | 91 |
+| Stars | 2,197 |
+| Forks | 581 |
+| Stars today | 2 |
+
+---
+
+## 9. [tyron12233/CodeAssist](https://github.com/tyron12233/CodeAssist) 🆕
+
+An IDE for building Android applicatons on Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,325 |
+| Forks | 464 |
+| Stars today | 13 |
+
+---
+
+## 10. [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) 🆕
+
+A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,704 |
+| Forks | 406 |
 | Stars today | 7 |
 
 ---
 
-## 5. [samolego/Canta](https://github.com/samolego/Canta) 🆕
+## 11. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) 🆕
 
-Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,467 |
-| Forks | 210 |
-| Stars today | 60 |
-
----
-
-## 6. [Ackites/Nrfr](https://github.com/Ackites/Nrfr) 🆕
-
-🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制
+The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 10,016 |
-| Forks | 735 |
-| Stars today | 44 |
+| Stars | 7,537 |
+| Forks | 1,181 |
+| Stars today | 20 |
 
 ---
 
-## 7. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) 🆕
+## 12. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)
 
-Morphe app patcher for Android
+BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,593 |
-| Forks | 326 |
-| Stars today | 57 |
+| Stars | 8,693 |
+| Forks | 1,116 |
+| Stars today | 65 |
 
 ---
 
-## 8. [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se) 🆕
-
-SD Maid 2/SE is Android's most thorough cleaning tool.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,568 |
-| Forks | 858 |
-| Stars today | 58 |
-
----
-
-## 9. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
-
-Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 828 |
-| Forks | 97 |
-| Stars today | 52 |
-
----
-
-## 10. [Cyletix/CyIME](https://github.com/Cyletix/CyIME) 🆕
-
-CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,106 |
-| Forks | 173 |
-| Stars today | 71 |
-
----
-
-## 11. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) 🆕
-
-Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,142 |
-| Forks | 129 |
-| Stars today | 18 |
-
----
-
-## 12. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) 🆕
-
-A modern, cool, sleek music player. made with <3
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 7,513 |
-| Forks | 268 |
-| Stars today | 405 |
-
----
-
-## 13. [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 🆕
+## 13. [Mangi-11/Eta](https://github.com/Mangi-11/Eta)
 
 System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,620 |
-| Forks | 434 |
-| Stars today | 46 |
+| Stars | 3,667 |
+| Forks | 438 |
+| Stars today | 36 |
 
 ---

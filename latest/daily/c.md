@@ -1,36 +1,36 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-14T13:56:22Z
+**Snapshot Time:** 2026-12-15T19:29:23Z
 **Total Repositories:** 11
 **New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
+## 1. [espressif/esp-drone](https://github.com/espressif/esp-drone)
 
-Display and control your Android device
+Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 157,518 |
-| Forks | 14,442 |
-| Stars today | 165 |
+| Stars | 2,625 |
+| Forks | 588 |
+| Stars today | 45 |
 
 ---
 
-## 2. [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP)
+## 2. [daijro/camoucat](https://github.com/daijro/camoucat)
 
-FreeRDP is a free remote desktop protocol library and clients
+🐱 Anti-detect browser based on Mozilla's Firefox
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,170 |
-| Forks | 15,848 |
-| Stars today | 32 |
+| Stars | 14,681 |
+| Forks | 1,323 |
+| Stars today | 54 |
 
 ---
 
@@ -41,112 +41,112 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,325 |
-| Forks | 208 |
-| Stars today | 148 |
+| Stars | 2,422 |
+| Forks | 212 |
+| Stars today | 71 |
 
 ---
 
-## 4. [espressif/esp-drone](https://github.com/espressif/esp-drone)
+## 4. [shirudo-dev/shirudo](https://github.com/shirudo-dev/shirudo) 🆕
 
-Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.
+eBPF-based security platform
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,582 |
-| Forks | 581 |
-| Stars today | 69 |
+| Stars | 2,874 |
+| Forks | 331 |
+| Stars today | 31 |
 
 ---
 
-## 5. [iDroid-Project/openiBoot](https://github.com/iDroid-Project/openiBoot) 🆕
+## 5. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
 
-Collaborative development of openiBoot for the iDroid Project
+Display and control your Android device
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 478 |
-| Forks | 158 |
+| Stars | 158,180 |
+| Forks | 14,538 |
+| Stars today | 715 |
+
+---
+
+## 6. [meta/zstd](https://github.com/meta/zstd) 🆕
+
+Zstandard - Fast real-time compression algorithm
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,505 |
+| Forks | 2,768 |
 | Stars today | 10 |
 
 ---
 
-## 6. [daijro/camoucat](https://github.com/daijro/camoucat) 🆕
+## 7. [PureDarwin/PureDarwin](https://github.com/PureDarwin/PureDarwin) 🆕
 
-🐱 Anti-detect browser based on Mozilla's Firefox
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 14,602 |
-| Forks | 1,318 |
-| Stars today | 168 |
-
----
-
-## 7. [henrypp/memreduct](https://github.com/henrypp/memreduct) 🆕
-
-Lightweight real-time memory management application to monitor and clean system memory on your computer.
+Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 11,595 |
-| Forks | 656 |
-| Stars today | 14 |
+| Stars | 3,215 |
+| Forks | 268 |
+| Stars today | 94 |
 
 ---
 
-## 8. [rizinorg/rizin](https://github.com/rizinorg/rizin) 🆕
-
-UNIX-like reverse engineering framework and command-line toolset.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 4,310 |
-| Forks | 782 |
-| Stars today | 7 |
-
----
-
-## 9. [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) 🆕
+## 8. [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5)
 
 Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 273 |
+| Stars | 295 |
 | Forks | 23 |
-| Stars today | 9 |
+| Stars today | 16 |
 
 ---
 
-## 10. [ish-app/ish](https://github.com/ish-app/ish) 🆕
+## 9. [tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass) 🆕
 
-Linux shell for iOS
+Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 20,892 |
-| Forks | 1,674 |
-| Stars today | 8 |
+| Stars | 1,723 |
+| Forks | 429 |
+| Stars today | 16 |
 
 ---
 
-## 11. [brunodev85/winlator](https://github.com/brunodev85/winlator)
+## 10. [Mbed-TLS/mbedtls](https://github.com/Mbed-TLS/mbedtls) 🆕
 
-Android application for running Windows applications with Wine and Box86/Box64
+An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 20,540 |
-| Forks | 2,144 |
-| Stars today | 32 |
+| Stars | 7,128 |
+| Forks | 3,055 |
+| Stars today | 2 |
+
+---
+
+## 11. [libretro/RetroArch](https://github.com/libretro/RetroArch) 🆕
+
+Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 14,850 |
+| Forks | 2,420 |
+| Stars today | 12 |
 
 ---

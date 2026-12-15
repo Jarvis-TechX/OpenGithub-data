@@ -1,241 +1,254 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-14T13:56:24Z
-**Total Repositories:** 18
-**New Entries:** 12
-**Quality Score:** 97.78/100
+**Snapshot Time:** 2026-12-15T19:29:26Z
+**Total Repositories:** 19
+**New Entries:** 17
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
+## 1. [terrakube-io/terrakube](https://github.com/terrakube-io/terrakube) 🆕
 
-Ghidra is a software reverse engineering (SRE) framework
+Open source IaC Automation and Collaboration Software.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 103,024 |
-| Forks | 11,804 |
-| Stars today | 123 |
+| Stars | 1,081 |
+| Forks | 170 |
+| Stars today | 18 |
 
 ---
 
-## 2. [termux/termux-app](https://github.com/termux/termux-app)
+## 2. [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) 🆕
 
-Termux - a terminal emulator application for Android OS extendible by variety of packages.
+Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,014 |
-| Forks | 8,708 |
-| Stars today | 110 |
-
----
-
-## 3. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) 🆕
-
-Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 504 |
-| Forks | 95 |
-| Stars today | 57 |
-
----
-
-## 4. [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine) 🆕
-
-OpenRefine is a free, open source power tool for working with messy data and improving it
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 12,215 |
-| Forks | 2,237 |
-| Stars today | 22 |
-
----
-
-## 5. [microg/GmsCore](https://github.com/microg/GmsCore)
-
-Free implementation of Play Services
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 15,741 |
-| Forks | 3,451 |
-| Stars today | 22 |
-
----
-
-## 6. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) 🆕
-
-🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 586 |
-| Forks | 35 |
-| Stars today | 19 |
-
----
-
-## 7. [FCL-Team/FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) 🆕
-
-Fold Craft Launcher, an Android Minecraft : Java Edition launcher.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,393 |
-| Forks | 409 |
-| Stars today | 6 |
-
----
-
-## 8. [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube) 🆕
-
-SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,209 |
-| Forks | 85 |
-| Stars today | 10 |
-
----
-
-## 9. [trinodb/trino](https://github.com/trinodb/trino) 🆕
-
-Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 13,600 |
-| Forks | 4,137 |
+| Stars | 10,788 |
+| Forks | 1,562 |
 | Stars today | 7 |
 
 ---
 
-## 10. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
+## 3. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) 🆕
 
-The main repository of Telegram X — official alternative Telegram client for Android.
+Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,342 |
-| Forks | 1,263 |
-| Stars today | 9 |
+| Stars | 81,917 |
+| Forks | 42,388 |
+| Stars today | 16 |
 
 ---
 
-## 11. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) 🆕
+## 4. [camunda/camunda](https://github.com/camunda/camunda) 🆕
+
+Agentic Orchestration Platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,385 |
+| Forks | 925 |
+| Stars today | 2 |
+
+---
+
+## 5. [StarRocks/starrocks](https://github.com/StarRocks/starrocks) 🆕
+
+The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 12,350 |
+| Forks | 2,725 |
+| Stars today | 3 |
+
+---
+
+## 6. [comet-ml/opik](https://github.com/comet-ml/opik) 🆕
+
+Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 23,632 |
+| Forks | 2,041 |
+| Stars today | 10 |
+
+---
+
+## 7. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
 
 Morphe Patches
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,613 |
-| Forks | 499 |
-| Stars today | 28 |
+| Stars | 5,637 |
+| Forks | 503 |
+| Stars today | 21 |
 
 ---
 
-## 12. [Leviidev/Husk](https://github.com/Leviidev/Husk) 🆕
+## 8. [apache/doris](https://github.com/apache/doris) 🆕
 
-Run Android on iOS. Natively or Emulated.
+Apache Doris is a real-time analytics and hybrid search database for AI agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 3,775 |
-| Forks | 293 |
+| Stars | 16,319 |
+| Forks | 4,061 |
+| Stars today | 6 |
+
+---
+
+## 9. [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) 🆕
+
+Free universal database tool and SQL client
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 52,711 |
+| Forks | 4,502 |
 | Stars today | 15 |
 
 ---
 
-## 13. [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram) 🆕
+## 10. [ashishps1/awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) 🆕
 
-Telegram client based on Android sources with new features
+Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,034 |
-| Forks | 620 |
-| Stars today | 17 |
+| Stars | 18,192 |
+| Forks | 3,807 |
+| Stars today | 3 |
 
 ---
 
-## 14. [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) 🆕
+## 11. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) 🆕
 
-Browse media content with your own rules on Android TV
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 37,207 |
-| Forks | 2,433 |
-| Stars today | 36 |
-
----
-
-## 15. [PaperMC/Paper](https://github.com/PaperMC/Paper)
-
-The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies
+Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,886 |
-| Forks | 3,576 |
-| Stars today | 5 |
-
----
-
-## 16. [GeyserMC/Geyser](https://github.com/GeyserMC/Geyser) 🆕
-
-A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,006 |
-| Forks | 994 |
-| Stars today | 1 |
-
----
-
-## 17. [AndreyPavlenko/Fermata](https://github.com/AndreyPavlenko/Fermata) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,619 |
-| Forks | 269 |
+| Stars | 60,361 |
+| Forks | 39,821 |
 | Stars today | 4 |
 
 ---
 
-## 18. [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)
+## 12. [SysAdminDoc/HushFacebook](https://github.com/SysAdminDoc/HushFacebook) 🆕
 
-A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded byhttps://github.com/AngelAuraMC/Amethyst-Android
+Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,582 |
-| Forks | 2,795 |
+| Stars | 667 |
+| Forks | 35 |
+| Stars today | 2 |
+
+---
+
+## 13. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+
+Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 525 |
+| Forks | 99 |
+| Stars today | 18 |
+
+---
+
+## 14. [sparrowwallet/sparrow](https://github.com/sparrowwallet/sparrow) 🆕
+
+Desktop Bitcoin Wallet focused on security and privacy. Free and open source.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 2,224 |
+| Forks | 361 |
+| Stars today | 4 |
+
+---
+
+## 15. [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) 🆕
+
+The ZAP by Checkmarx Core project
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 16,485 |
+| Forks | 2,768 |
+| Stars today | 35 |
+
+---
+
+## 16. [debezium/debezium](https://github.com/debezium/debezium) 🆕
+
+Change data capture for a variety of databases. Please log issues athttps://github.com/debezium/dbz/issues.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 13,437 |
+| Forks | 3,159 |
+
+---
+
+## 17. [apache/shenyu](https://github.com/apache/shenyu) 🆕
+
+Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 8,964 |
+| Forks | 3,136 |
+
+---
+
+## 18. [apache/gravitino](https://github.com/apache/gravitino) 🆕
+
+World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,482 |
+| Forks | 1,026 |
 | Stars today | 3 |
+
+---
+
+## 19. [traccar/traccar](https://github.com/traccar/traccar) 🆕
+
+Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 8,339 |
+| Forks | 3,555 |
+| Stars today | 9 |
 
 ---

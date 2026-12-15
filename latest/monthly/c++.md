@@ -1,8 +1,8 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-14T13:57:01Z
-**Total Repositories:** 20
+**Snapshot Time:** 2026-12-15T19:30:11Z
+**Total Repositories:** 21
 **New Entries:** 1
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 139,228 |
-| Forks | 27,171 |
-| Stars this month | 5,727 |
+| Stars | 139,289 |
+| Forks | 27,248 |
+| Stars this month | 5,644 |
 
 ---
 
@@ -28,9 +28,9 @@ Port of OpenAI's Whisper model in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 56,179 |
-| Forks | 6,426 |
-| Stars this month | 1,144 |
+| Stars | 56,136 |
+| Forks | 6,416 |
+| Stars this month | 1,150 |
 
 ---
 
@@ -41,9 +41,9 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,423 |
-| Forks | 39,743 |
-| Stars this month | 1,943 |
+| Stars | 92,444 |
+| Forks | 39,703 |
+| Stars this month | 1,945 |
 
 ---
 
@@ -54,35 +54,35 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,499 |
-| Forks | 798 |
-| Stars this month | 657 |
+| Stars | 9,519 |
+| Forks | 795 |
+| Stars this month | 665 |
 
 ---
 
-## 5. [incoai/splash](https://github.com/incoai/splash)
-
-A local inference engine for Apple silicon, built around the model.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,184 |
-| Forks | 415 |
-| Stars this month | 1,864 |
-
----
-
-## 6. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+## 5. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 
 A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,126 |
-| Forks | 1,151 |
-| Stars this month | 865 |
+| Stars | 13,165 |
+| Forks | 1,139 |
+| Stars this month | 884 |
+
+---
+
+## 6. [incoai/splash](https://github.com/incoai/splash)
+
+A local inference engine for Apple silicon, built around the model.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 4,268 |
+| Forks | 424 |
+| Stars this month | 1,938 |
 
 ---
 
@@ -93,9 +93,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 6,994 |
-| Forks | 1,170 |
-| Stars this month | 5,738 |
+| Stars | 7,354 |
+| Forks | 1,215 |
+| Stars this month | 6,052 |
 
 ---
 
@@ -106,35 +106,35 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,185 |
-| Forks | 548 |
-| Stars this month | 5,750 |
+| Stars | 7,203 |
+| Forks | 551 |
+| Stars this month | 5,350 |
 
 ---
 
-## 9. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
-
-G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,900 |
-| Forks | 3,691 |
-| Stars this month | 458 |
-
----
-
-## 10. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
+## 9. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
 
 Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,956 |
-| Forks | 565 |
-| Stars this month | 707 |
+| Stars | 1,969 |
+| Forks | 566 |
+| Stars this month | 719 |
+
+---
+
+## 10. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
+
+G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 16,911 |
+| Forks | 3,706 |
+| Stars this month | 462 |
 
 ---
 
@@ -145,22 +145,22 @@ Cross-platform GUI proxy utility (Empowered by sing-box)
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,949 |
-| Forks | 628 |
-| Stars this month | 1,117 |
+| Stars | 8,975 |
+| Forks | 635 |
+| Stars this month | 1,139 |
 
 ---
 
-## 12. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) 🆕
+## 12. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) 🆕
 
-Self-hosted game stream host for Moonlight.
+Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 44,861 |
-| Forks | 2,573 |
-| Stars this month | 1,625 |
+| Stars | 1,650 |
+| Forks | 167 |
+| Stars this month | 797 |
 
 ---
 
@@ -171,61 +171,61 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,617 |
-| Forks | 2,009 |
+| Stars | 16,640 |
+| Forks | 2,016 |
 | Stars this month | 713 |
 
 ---
 
-## 14. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
-
-Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,740 |
-| Forks | 593 |
-| Stars this month | 1,724 |
-
----
-
-## 15. [microsoft/BitNet](https://github.com/microsoft/BitNet)
+## 14. [microsoft/BitNet](https://github.com/microsoft/BitNet)
 
 Official inference framework for 1-bit LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,862 |
+| Stars | 42,868 |
 | Forks | 4,067 |
-| Stars this month | 1,360 |
+| Stars this month | 1,365 |
 
 ---
 
-## 16. [google/googletest](https://github.com/google/googletest)
+## 15. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
+
+Self-hosted game stream host for Moonlight.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 44,931 |
+| Forks | 2,576 |
+| Stars this month | 1,630 |
+
+---
+
+## 16. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
+
+Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 8,808 |
+| Forks | 596 |
+| Stars this month | 1,752 |
+
+---
+
+## 17. [google/googletest](https://github.com/google/googletest)
 
 GoogleTest - Google Testing and Mocking Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 39,878 |
+| Stars | 39,880 |
 | Forks | 11,040 |
-| Stars this month | 192 |
-
----
-
-## 17. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
-
-ClickHouse® is a real-time analytics database management system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 51,574 |
-| Forks | 9,440 |
-| Stars this month | 756 |
+| Stars this month | 195 |
 
 ---
 
@@ -236,34 +236,47 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,864 |
-| Forks | 3,970 |
-| Stars this month | 2,761 |
+| Stars | 13,870 |
+| Forks | 3,979 |
+| Stars this month | 2,767 |
 
 ---
 
-## 19. [godotengine/godot](https://github.com/godotengine/godot)
+## 19. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+
+ClickHouse® is a real-time analytics database management system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 51,539 |
+| Forks | 9,452 |
+| Stars this month | 769 |
+
+---
+
+## 20. [godotengine/godot](https://github.com/godotengine/godot)
 
 Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 122,119 |
-| Forks | 27,936 |
-| Stars this month | 2,304 |
+| Stars | 122,197 |
+| Forks | 27,960 |
+| Stars this month | 2,306 |
 
 ---
 
-## 20. [BruceDevices/firmware](https://github.com/BruceDevices/firmware)
+## 21. [BruceDevices/firmware](https://github.com/BruceDevices/firmware)
 
 Predatory ESP32 Firmware
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,661 |
-| Forks | 2,649 |
-| Stars this month | 435 |
+| Stars | 7,674 |
+| Forks | 2,655 |
+| Stars this month | 439 |
 
 ---

@@ -1,10 +1,10 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-14T13:56:48Z
-**Total Repositories:** 16
-**New Entries:** 1
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-15T19:29:54Z
+**Total Repositories:** 17
+**New Entries:** 2
+**Quality Score:** 98.24/100
 
 ---
 
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 41,075 |
-| Forks | 14,981 |
-| Stars this month | 37,476 |
+| Stars | 42,658 |
+| Forks | 15,342 |
+| Stars this month | 38,397 |
 
 ---
 
@@ -28,9 +28,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 38,297 |
-| Forks | 3,574 |
-| Stars this month | 32,751 |
+| Stars | 38,632 |
+| Forks | 3,605 |
+| Stars this month | 32,907 |
 
 ---
 
@@ -41,9 +41,9 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 47,086 |
-| Forks | 9,803 |
-| Stars this month | 6,723 |
+| Stars | 47,267 |
+| Forks | 9,898 |
+| Stars this month | 6,743 |
 
 ---
 
@@ -54,9 +54,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,055 |
-| Forks | 1,828 |
-| Stars this month | 9,345 |
+| Stars | 18,184 |
+| Forks | 1,818 |
+| Stars this month | 9,400 |
 
 ---
 
@@ -67,9 +67,9 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 84,334 |
-| Forks | 7,633 |
-| Stars this month | 16,915 |
+| Stars | 84,722 |
+| Forks | 7,683 |
+| Stars this month | 17,116 |
 
 ---
 
@@ -80,35 +80,35 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 73,431 |
-| Forks | 6,768 |
-| Stars this month | 14,691 |
+| Stars | 73,840 |
+| Forks | 6,799 |
+| Stars this month | 15,006 |
 
 ---
 
-## 7. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+## 7. [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) 🆕
+
+Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 6,322 |
+| Forks | 576 |
+| Stars this month | 4,891 |
+
+---
+
+## 8. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
 The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 100,120 |
-| Forks | 16,872 |
-| Stars this month | 40,460 |
-
----
-
-## 8. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
-
-Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 16,631 |
-| Forks | 1,278 |
-| Stars this month | 11,037 |
+| Stars | 101,662 |
+| Forks | 17,097 |
+| Stars this month | 40,791 |
 
 ---
 
@@ -119,99 +119,111 @@ Cursor plugin specification and official plugins
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 24,487 |
-| Forks | 2,853 |
-| Stars this month | 7,838 |
+| Stars | 25,257 |
+| Forks | 2,927 |
+| Stars this month | 8,361 |
 
 ---
 
-## 10. [anthropics/skills](https://github.com/anthropics/skills)
-
-Public repository for Agent Skills
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 207,945 |
-| Forks | 24,353 |
-| Stars this month | 14,288 |
-
----
-
-## 11. [obra/superpowers](https://github.com/obra/superpowers)
-
-An agentic skills framework & software development methodology that works.
-
-| Metric | Value |
-|--------|-------|
-| Language | Shell |
-| Stars | 337,639 |
-| Forks | 30,149 |
-| Stars this month | 24,211 |
-
----
-
-## 12. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+## 10. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
 
 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,914 |
-| Forks | 10,035 |
-| Stars this month | 11,869 |
+| Stars | 77,085 |
+| Forks | 10,051 |
+| Stars this month | 11,989 |
 
 ---
 
-## 13. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+## 11. [anthropics/skills](https://github.com/anthropics/skills)
 
-Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+Public repository for Agent Skills
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 208,372 |
+| Forks | 24,406 |
+| Stars this month | 14,166 |
+
+---
+
+## 12. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+
+Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 16,959 |
+| Forks | 1,291 |
+| Stars this month | 11,181 |
+
+---
+
+## 13. [obra/superpowers](https://github.com/obra/superpowers)
+
+An agentic skills framework & software development methodology that works.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 58,762 |
-| Forks | 4,089 |
-| Stars this month | 6,484 |
+| Stars | 338,402 |
+| Forks | 30,200 |
+| Stars this month | 24,353 |
 
 ---
 
-## 14. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
-
-94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,678 |
-| Forks | 660 |
-| Stars this month | 4,691 |
-
----
-
-## 15. [stablyai/orca](https://github.com/stablyai/orca) 🆕
+## 14. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 182,054 |
-| Forks | 11,732 |
-| Stars this month | 56,134 |
+| Stars | 185,667 |
+| Forks | 11,943 |
+| Stars this month | 58,260 |
 
 ---
 
-## 16. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
+## 15. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) 🆕
+
+A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+
+| Metric | Value |
+|--------|-------|
+| Stars | 140,875 |
+| Forks | 15,265 |
+| Stars this month | 13,525 |
+
+---
+
+## 16. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
+
+94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 8,066 |
+| Forks | 676 |
+| Stars this month | 4,896 |
+
+---
+
+## 17. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
 
 Truly independent web browser
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 71,674 |
-| Forks | 3,467 |
-| Stars this month | 4,770 |
+| Stars | 71,836 |
+| Forks | 3,470 |
+| Stars this month | 4,881 |
 
 ---

@@ -1,125 +1,125 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-14T13:56:12Z
-**Total Repositories:** 15
-**New Entries:** 7
-**Quality Score:** 97.33/100
+**Snapshot Time:** 2026-12-15T19:29:12Z
+**Total Repositories:** 14
+**New Entries:** 5
+**Quality Score:** 97.14/100
 
 ---
 
-## 1. [openai/skills](https://github.com/openai/skills)
+## 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕
 
-Skills Catalog for Codex
+Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 29,678 |
-| Forks | 2,153 |
-| Stars today | 99 |
+| Stars | 15,562 |
+| Forks | 2,793 |
+| Stars today | 1,689 |
 
 ---
 
-## 2. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) 🆕
-
-Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 79,684 |
-| Forks | 12,375 |
-| Stars today | 500 |
-
----
-
-## 3. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+## 2. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 The agent that grows with you
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 272,043 |
-| Forks | 62,550 |
-| Stars today | 676 |
+| Stars | 272,890 |
+| Forks | 62,539 |
+| Stars today | 671 |
 
 ---
 
-## 4. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+## 3. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
 
 Kronos: A Foundation Model for the Language of Financial Markets
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 49,240 |
-| Forks | 8,259 |
-| Stars today | 352 |
+| Stars | 49,400 |
+| Forks | 8,272 |
+| Stars today | 109 |
 
 ---
 
-## 5. [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) 🆕
+## 4. [microsoft/markitdown](https://github.com/microsoft/markitdown) 🆕
 
-High-Quality Voice Cloning TTS for 600+ Languages
+Python tool for converting files and office documents to Markdown.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 18,387 |
-| Forks | 2,703 |
-| Stars today | 229 |
+| Stars | 202,086 |
+| Forks | 15,487 |
+| Stars today | 299 |
 
 ---
 
-## 6. [google-research/harness2](https://github.com/google-research/harness2) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 28,726 |
-| Forks | 2,863 |
-| Stars today | 304 |
-
----
-
-## 7. [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) 🆕
-
-Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 33,593 |
-| Forks | 3,650 |
-| Stars today | 54 |
-
----
-
-## 8. [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui)
+## 5. [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui)
 
 GUI for a Vocal Remover that uses Deep Neural Networks.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 27,852 |
-| Forks | 2,157 |
-| Stars today | 50 |
+| Stars | 27,982 |
+| Forks | 2,160 |
+| Stars today | 106 |
+
+---
+
+## 6. [google-research/harness2](https://github.com/google-research/harness2)
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 28,994 |
+| Forks | 2,907 |
+| Stars today | 246 |
+
+---
+
+## 7. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 128,421 |
+| Forks | 14,448 |
+| Stars today | 826 |
+
+---
+
+## 8. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
+
+Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 80,423 |
+| Forks | 12,481 |
+| Stars today | 761 |
 
 ---
 
 ## 9. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
 
-Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,465 |
-| Forks | 1,972 |
-| Stars today | 312 |
+| Stars | 10,493 |
+| Forks | 1,892 |
+| Stars today | 23 |
 
 ---
 
@@ -130,73 +130,60 @@ An OSINT tool to search for accounts by username and email in social networks.
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,160 |
-| Forks | 1,726 |
-| Stars today | 604 |
+| Stars | 11,244 |
+| Forks | 1,736 |
+| Stars today | 87 |
 
 ---
 
-## 11. [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) 🆕
+## 11. [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) 🆕
 
-Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
+Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,019 |
-| Forks | 2,661 |
-| Stars today | 179 |
+| Stars | 49,939 |
+| Forks | 5,311 |
+| Stars today | 76 |
 
 ---
 
-## 12. [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) 🆕
+## 12. [openai/skills](https://github.com/openai/skills)
 
-Design physical products with AI
+Skills Catalog for Codex
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 28,739 |
-| Forks | 2,745 |
-| Stars today | 89 |
+| Stars | 30,192 |
+| Forks | 2,249 |
+| Stars today | 509 |
 
 ---
 
-## 13. [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)
+## 13. [oraios/serena](https://github.com/oraios/serena) 🆕
+
+A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 32,271 |
+| Forks | 2,233 |
+| Stars today | 40 |
+
+---
+
+## 14. [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)
 
 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,275 |
-| Forks | 3,539 |
-| Stars today | 245 |
-
----
-
-## 14. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
-
-100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 148,065 |
-| Forks | 21,870 |
-| Stars today | 259 |
-
----
-
-## 15. [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) 🆕
-
-Experience-Driven Black-Box Cost Control for Coding Agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 9,112 |
-| Forks | 662 |
-| Stars today | 93 |
+| Stars | 41,330 |
+| Forks | 3,545 |
+| Stars today | 43 |
 
 ---

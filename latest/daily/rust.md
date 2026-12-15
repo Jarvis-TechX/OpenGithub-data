@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-14T13:56:21Z
-**Total Repositories:** 8
-**New Entries:** 2
+**Snapshot Time:** 2026-12-15T19:29:22Z
+**Total Repositories:** 9
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
@@ -15,99 +15,112 @@ Minecraft 26.3 rewritten in Rust.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 12,348 |
-| Forks | 2,435 |
-| Stars today | 131 |
+| Stars | 13,807 |
+| Forks | 2,546 |
+| Stars today | 1,215 |
 
 ---
 
-## 2. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+## 2. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) 🆕
+
+A fast, native Microsoft Teams chat client.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,703 |
+| Forks | 204 |
+| Stars today | 616 |
+
+---
+
+## 3. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
 Hundreds of models & providers. One command to find what runs on your hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 40,573 |
-| Forks | 2,855 |
-| Stars today | 553 |
+| Stars | 41,118 |
+| Forks | 2,955 |
+| Stars today | 529 |
 
 ---
 
-## 3. [openai/codex](https://github.com/openai/codex)
+## 4. [malisper/pgrust](https://github.com/malisper/pgrust) 🆕
 
-Lightweight coding agent that runs in your terminal
+Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 138,429 |
-| Forks | 21,915 |
-| Stars today | 255 |
+| Stars | 6,681 |
+| Forks | 277 |
+| Stars today | 49 |
 
 ---
 
-## 4. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 5. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) 🆕
 
-现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 19,329 |
-| Forks | 641 |
-| Stars today | 2,047 |
+| Stars | 22,956 |
+| Forks | 1,443 |
+| Stars today | 490 |
 
 ---
 
-## 5. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+## 6. [cjpais/Handy](https://github.com/cjpais/Handy) 🆕
 
-Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
+A free, open source, and extensible speech-to-text application that works completely offline.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,523 |
-| Forks | 240 |
-| Stars today | 152 |
+| Stars | 42,710 |
+| Forks | 4,083 |
+| Stars today | 162 |
 
 ---
 
-## 6. [cube-js/cube](https://github.com/cube-js/cube) 🆕
+## 7. [openai/codex](https://github.com/openai/codex)
 
-📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
+Coding agent that runs in your terminal
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 21,399 |
-| Forks | 2,222 |
-| Stars today | 13 |
+| Stars | 138,649 |
+| Forks | 21,946 |
+| Stars today | 193 |
 
 ---
 
-## 7. [zed-industries/gpui](https://github.com/zed-industries/gpui)
+## 8. [rust-lang/rust](https://github.com/rust-lang/rust) 🆕
 
-A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+Empowering everyone to build reliable and efficient software.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,594 |
-| Forks | 564 |
-| Stars today | 310 |
+| Stars | 121,515 |
+| Forks | 16,534 |
+| Stars today | 67 |
 
 ---
 
-## 8. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) 🆕
+## 9. [NextAgentX/qoder-trae-workbuddy-switch](https://github.com/NextAgentX/qoder-trae-workbuddy-switch) 🆕
 
-Production-grade Rust-native trading engine with deterministic event-driven architecture
+WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 32,314 |
-| Forks | 4,474 |
-| Stars today | 44 |
+| Stars | 625 |
+| Forks | 129 |
+| Stars today | 25 |
 
 ---

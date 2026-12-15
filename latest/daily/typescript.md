@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-14T13:56:15Z
-**Total Repositories:** 19
-**New Entries:** 11
+**Snapshot Time:** 2026-12-15T19:29:15Z
+**Total Repositories:** 14
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 102,901 |
-| Forks | 9,764 |
-| Stars today | 2,731 |
+| Stars | 106,406 |
+| Forks | 10,065 |
+| Stars today | 3,188 |
 
 ---
 
@@ -28,229 +28,164 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,276 |
-| Forks | 1,840 |
-| Stars today | 3,388 |
+| Stars | 17,204 |
+| Forks | 2,012 |
+| Stars today | 2,655 |
 
 ---
 
-## 3. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
-
-Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 53,814 |
-| Forks | 6,556 |
-| Stars today | 672 |
-
----
-
-## 4. [paperclipai/paperclip](https://github.com/paperclipai/paperclip) 🆕
+## 3. [paperclipai/paperclip](https://github.com/paperclipai/paperclip)
 
 The open-source app everyone uses to manage agents at work
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 121,799 |
-| Forks | 20,350 |
-| Stars today | 352 |
-
----
-
-## 5. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
-
-Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 94,653 |
-| Forks | 15,016 |
-| Stars today | 852 |
-
----
-
-## 6. [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)
-
-BookOrbit: Your Reading Space
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,975 |
-| Forks | 593 |
-| Stars today | 256 |
-
----
-
-## 7. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
-
-The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 15,755 |
-| Forks | 2,237 |
+| Stars | 122,139 |
+| Forks | 20,414 |
 | Stars today | 283 |
 
 ---
 
-## 8. [arjun988/blender-skills](https://github.com/arjun988/blender-skills) 🆕
+## 4. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
 
-94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,677 |
-| Forks | 660 |
-| Stars today | 317 |
-
----
-
-## 9. [nexmoe/VidBee](https://github.com/nexmoe/VidBee) 🆕
-
-Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.
+Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 11,327 |
-| Forks | 881 |
-| Stars today | 28 |
+| Stars | 54,408 |
+| Forks | 6,662 |
+| Stars today | 608 |
 
 ---
 
-## 10. [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) 🆕
+## 5. [cursor/plugins](https://github.com/cursor/plugins) 🆕
 
-Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
+Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,984 |
-| Forks | 604 |
-| Stars today | 177 |
+| Stars | 25,257 |
+| Forks | 2,927 |
+| Stars today | 780 |
 
 ---
 
-## 11. [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)
+## 6. [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) 🆕
 
-Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).
+🇨🇭 A React renderer for Three.js
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 1,705 |
-| Forks | 85 |
-| Stars today | 374 |
+| Stars | 34,413 |
+| Forks | 2,198 |
+| Stars today | 44 |
 
 ---
 
-## 12. [callstack/agent-device](https://github.com/callstack/agent-device) 🆕
+## 7. [motiondivision/motion](https://github.com/motiondivision/motion) 🆕
 
-Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.
+A modern animation library for React and JavaScript
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,725 |
-| Forks | 458 |
-| Stars today | 13 |
+| Stars | 36,658 |
+| Forks | 1,738 |
+| Stars today | 157 |
 
 ---
 
-## 13. [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) 🆕
+## 8. [konvajs/konva](https://github.com/konvajs/konva) 🆕
 
-专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.
+Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 14,554 |
-| Forks | 1,542 |
-| Stars today | 59 |
+| Stars | 15,237 |
+| Forks | 1,118 |
+| Stars today | 64 |
 
 ---
 
-## 14. [lobehub/lobehub](https://github.com/lobehub/lobehub) 🆕
+## 9. [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) 🆕
 
-🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+Visualize Your Ideas With Code
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 86,668 |
-| Forks | 16,421 |
-| Stars today | 45 |
+| Stars | 21,110 |
+| Forks | 1,062 |
+| Stars today | 88 |
 
 ---
 
-## 15. [koush/scrypted](https://github.com/koush/scrypted) 🆕
+## 10. [koush/scrypted](https://github.com/koush/scrypted)
 
 Scrypted is a high performance video integration and automation platform
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,212 |
-| Forks | 457 |
-| Stars today | 111 |
+| Stars | 6,275 |
+| Forks | 467 |
+| Stars today | 59 |
 
 ---
 
-## 16. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)
+## 11. [google/brotli](https://github.com/google/brotli) 🆕
 
-10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
+Brotli compression format
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 65,425 |
-| Forks | 9,806 |
-| Stars today | 366 |
+| Stars | 15,240 |
+| Forks | 1,434 |
+| Stars today | 11 |
 
 ---
 
-## 17. [millida/launcher](https://github.com/millida/launcher) 🆕
+## 12. [ocsjs/ocsjs](https://github.com/ocsjs/ocsjs) 🆕
 
-Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic Java, skins, friends. Open source, Tauri 2 + React.
+OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 1,151 |
-| Forks | 39 |
-| Stars today | 16 |
+| Stars | 6,074 |
+| Forks | 409 |
+| Stars today | 136 |
 
 ---
 
-## 18. [immich-app/immich](https://github.com/immich-app/immich) 🆕
+## 13. [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) 🆕
 
-High performance self-hosted photo and video management solution.
+Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 121,402 |
-| Forks | 7,866 |
-| Stars today | 84 |
+| Stars | 4,580 |
+| Forks | 565 |
+| Stars today | 182 |
 
 ---
 
-## 19. [franciscoBSalgueiro/en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) 🆕
+## 14. [openclaw/openclaw](https://github.com/openclaw/openclaw) 🆕
 
-The Ultimate Chess Toolkit
+The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 2,128 |
-| Forks | 401 |
-| Stars today | 7 |
+| Stars | 396,250 |
+| Forks | 83,206 |
+| Stars today | 128 |
 
 ---
