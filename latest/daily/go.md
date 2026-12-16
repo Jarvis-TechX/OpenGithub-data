@@ -1,282 +1,294 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-15T19:29:21Z
-**Total Repositories:** 21
-**New Entries:** 14
+**Snapshot Time:** 2026-12-16T11:42:47Z
+**Total Repositories:** 22
+**New Entries:** 18
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
-
-Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 5,297 |
-| Forks | 719 |
-| Stars today | 702 |
-
----
-
-## 2. [gofiber/fiber](https://github.com/gofiber/fiber) 🆕
-
-⚡️ Express inspired web framework written in Go
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 40,440 |
-| Forks | 2,279 |
-| Stars today | 28 |
-
----
-
-## 3. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) 🆕
+## 1. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
 
 Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,266 |
-| Forks | 1,045 |
+| Stars | 40,297 |
+| Forks | 1,049 |
 | Stars today | 48 |
 
 ---
 
-## 4. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+## 2. [gofiber/fiber](https://github.com/gofiber/fiber)
+
+⚡️ Express inspired web framework written in Go
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 40,459 |
+| Forks | 2,288 |
+| Stars today | 27 |
+
+---
+
+## 3. [grafana/grafana](https://github.com/grafana/grafana) 🆕
+
+The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 78,567 |
+| Forks | 15,097 |
+| Stars today | 19 |
+
+---
+
+## 4. [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) 🆕
+
+CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 32,675 |
+| Forks | 4,191 |
+| Stars today | 4 |
+
+---
+
+## 5. [moby/moby](https://github.com/moby/moby) 🆕
+
+The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 72,389 |
+| Forks | 19,285 |
+| Stars today | 8 |
+
+---
+
+## 6. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 
 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 42,658 |
-| Forks | 15,342 |
-| Stars today | 1,296 |
+| Stars | 43,455 |
+| Forks | 15,636 |
+| Stars today | 1,303 |
 
 ---
 
-## 5. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) 🆕
+## 7. [sirupsen/logrus](https://github.com/sirupsen/logrus) 🆕
 
-Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+Structured, pluggable logging for Go.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,520 |
-| Forks | 4,672 |
-| Stars today | 56 |
+| Stars | 25,774 |
+| Forks | 2,389 |
 
 ---
 
-## 6. [d2lang/d2](https://github.com/d2lang/d2)
+## 8. [docker/compose](https://github.com/docker/compose) 🆕
 
-D2 is a modern diagram scripting language that turns text to diagrams.
+Define and run multi-container applications with Docker
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,195 |
-| Forks | 814 |
-| Stars today | 21 |
+| Stars | 39,270 |
+| Forks | 6,011 |
+| Stars today | 29 |
 
 ---
 
-## 7. [razeencheng/iosbackup](https://github.com/razeencheng/iosbackup) 🆕
+## 9. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) 🆕
 
-A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。
+Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 563 |
-| Forks | 58 |
-| Stars today | 67 |
+| Stars | 2,689 |
+| Forks | 363 |
+| Stars today | 80 |
 
 ---
 
-## 8. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
+## 10. [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) 🆕
 
-Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.
+把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,909 |
-| Forks | 262 |
-| Stars today | 42 |
+| Stars | 1,967 |
+| Forks | 483 |
+| Stars today | 40 |
 
 ---
 
-## 9. [mikefarah/yq](https://github.com/mikefarah/yq)
+## 11. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) 🆕
 
-yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor
+Information gathering framework for phone numbers
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 16,466 |
-| Forks | 1,818 |
-| Stars today | 15 |
+| Stars | 18,932 |
+| Forks | 6,554 |
+| Stars today | 39 |
 
 ---
 
-## 10. [gotify/server](https://github.com/gotify/server)
+## 12. [yreidev/workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel) 🆕
 
-A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)
+把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 16,521 |
-| Forks | 922 |
-| Stars today | 101 |
+| Stars | 318 |
+| Forks | 73 |
+| Stars today | 5 |
 
 ---
 
-## 11. [safing/portmaster](https://github.com/safing/portmaster) 🆕
+## 13. [kyverno/kyverno](https://github.com/kyverno/kyverno) 🆕
 
-🏔 Love Freedom - ❌ Block Mass Surveillance
+Unified Policy as Code
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 14,460 |
-| Forks | 646 |
-| Stars today | 66 |
+| Stars | 8,451 |
+| Forks | 1,826 |
+| Stars today | 4 |
 
 ---
 
-## 12. [google/ax](https://github.com/google/ax) 🆕
+## 14. [go-gorm/gorm](https://github.com/go-gorm/gorm) 🆕
 
-Agent Executor (AX) is Google's open agentic orchestration runtime
+The fantastic ORM library for Golang, aims to be developer friendly
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 15,342 |
-| Forks | 863 |
-| Stars today | 25 |
+| Stars | 40,029 |
+| Forks | 4,260 |
+| Stars today | 5 |
 
 ---
 
-## 13. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) 🆕
+## 15. [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) 🆕
+
+Contrib repository for the OpenTelemetry Collector
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,104 |
+| Forks | 4,233 |
+| Stars today | 1 |
+
+---
+
+## 16. [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) 🆕
+
+Find secrets with Gitleaks 🔑
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 31,849 |
+| Forks | 2,481 |
+| Stars today | 31 |
+
+---
+
+## 17. [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) 🆕
+
+Progressive Delivery for Kubernetes
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,653 |
+| Forks | 1,292 |
+| Stars today | 1 |
+
+---
+
+## 18. [rclone/rclone](https://github.com/rclone/rclone) 🆕
+
+"rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 61,726 |
+| Forks | 5,867 |
+| Stars today | 29 |
+
+---
+
+## 19. [yetone/magpie](https://github.com/yetone/magpie) 🆕
+
+Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 49,393 |
+| Forks | 4,639 |
+| Stars today | 404 |
+
+---
+
+## 20. [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) 🆕
+
+OpenTelemetry Collector
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 7,879 |
+| Forks | 2,421 |
+| Stars today | 5 |
+
+---
+
+## 21. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)
 
 Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,516 |
-| Forks | 10,350 |
+| Stars | 47,591 |
+| Forks | 10,367 |
 | Stars today | 79 |
 
 ---
 
-## 14. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) 🆕
+## 22. [grafana/gcx](https://github.com/grafana/gcx) 🆕
 
-Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 36,265 |
-| Forks | 5,977 |
-| Stars today | 72 |
-
----
-
-## 15. [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) 🆕
-
-ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes
+A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,961 |
-| Forks | 834 |
-| Stars today | 26 |
-
----
-
-## 16. [restic/restic](https://github.com/restic/restic)
-
-Fast, secure, efficient backup program
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 37,884 |
-| Forks | 2,050 |
-| Stars today | 31 |
-
----
-
-## 17. [rasonyang/ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter) 🆕
-
-Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 977 |
-| Forks | 213 |
-| Stars today | 16 |
-
----
-
-## 18. [agent-substrate/substrate](https://github.com/agent-substrate/substrate) 🆕
-
-Agent Substrate: the core system
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 9,067 |
-| Forks | 1,035 |
-| Stars today | 33 |
-
----
-
-## 19. [keploy/keploy](https://github.com/keploy/keploy) 🆕
-
-Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 20,240 |
-| Forks | 2,512 |
-| Stars today | 22 |
-
----
-
-## 20. [milvus-io/milvus](https://github.com/milvus-io/milvus) 🆕
-
-Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 46,880 |
-| Forks | 4,376 |
-| Stars today | 12 |
-
----
-
-## 21. [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) 🆕
-
-simple terminal UI for git commands
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 84,452 |
-| Forks | 3,264 |
-| Stars today | 28 |
+| Stars | 869 |
+| Forks | 82 |
+| Stars today | 1 |
 
 ---

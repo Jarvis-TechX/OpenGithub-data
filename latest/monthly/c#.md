@@ -1,7 +1,7 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-15T19:30:16Z
+**Snapshot Time:** 2026-12-16T11:43:45Z
 **Total Repositories:** 17
 **New Entries:** 3
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,335 |
-| Forks | 635 |
-| Stars this month | 2,667 |
+| Stars | 14,370 |
+| Forks | 636 |
+| Stars this month | 2,664 |
 
 ---
 
@@ -28,61 +28,61 @@ A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,279 |
+| Stars | 8,287 |
 | Forks | 279 |
-| Stars this month | 1,201 |
+| Stars this month | 1,172 |
 
 ---
 
-## 3. [ppy/osu](https://github.com/ppy/osu)
-
-rhythm is just a *click* away!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 19,688 |
-| Forks | 2,949 |
-| Stars this month | 330 |
-
----
-
-## 4. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
+## 3. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
 
 UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,779 |
+| Stars | 27,790 |
 | Forks | 1,020 |
-| Stars this month | 831 |
+| Stars this month | 838 |
 
 ---
 
-## 5. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 🆕
+## 4. [ppy/osu](https://github.com/ppy/osu)
 
-Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
+rhythm is just a *click* away!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 9,657 |
-| Forks | 1,084 |
-| Stars this month | 275 |
+| Stars | 19,695 |
+| Forks | 2,950 |
+| Stars this month | 306 |
 
 ---
 
-## 6. [ShareX/ShareX](https://github.com/ShareX/ShareX)
+## 5. [ShareX/ShareX](https://github.com/ShareX/ShareX)
 
 ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,284 |
-| Forks | 4,165 |
-| Stars this month | 1,331 |
+| Stars | 42,309 |
+| Forks | 4,163 |
+| Stars this month | 1,355 |
+
+---
+
+## 6. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) 🆕
+
+A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 39,683 |
+| Forks | 4,140 |
+| Stars this month | 480 |
 
 ---
 
@@ -93,9 +93,9 @@ ShareX is a free and open-source application that enables users to capture or re
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,553 |
-| Forks | 236 |
-| Stars this month | 1,638 |
+| Stars | 2,570 |
+| Forks | 237 |
+| Stars this month | 1,668 |
 
 ---
 
@@ -106,98 +106,98 @@ Integrate cutting-edge LLM technology quickly and easily into your apps
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,880 |
-| Forks | 4,927 |
-| Stars this month | 153 |
+| Stars | 28,883 |
+| Forks | 4,930 |
+| Stars this month | 150 |
 
 ---
 
-## 9. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
-
-Windows Llama App Companion
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 672 |
-| Forks | 91 |
-| Stars this month | 235 |
-
----
-
-## 10. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+## 9. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
 
 A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,199 |
-| Forks | 605 |
-| Stars this month | 2,083 |
+| Stars | 11,266 |
+| Forks | 609 |
+| Stars this month | 2,128 |
 
 ---
 
-## 11. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
+## 10. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
+
+Windows Llama App Companion
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 677 |
+| Forks | 91 |
+| Stars this month | 235 |
+
+---
+
+## 11. [Zaneris/passenger](https://github.com/Zaneris/passenger) 🆕
+
+An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,659 |
+| Forks | 119 |
+| Stars this month | 976 |
+
+---
+
+## 12. [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram)
 
 Telegram for Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,626 |
-| Forks | 739 |
-| Stars this month | 109 |
+| Stars | 5,629 |
+| Forks | 738 |
+| Stars this month | 110 |
 
 ---
 
-## 12. [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck)
+## 13. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
 
-A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.
+The Free Software Media System - Server Backend & API
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,436 |
-| Forks | 130 |
-| Stars this month | 739 |
+| Stars | 60,575 |
+| Forks | 6,002 |
+| Stars this month | 1,264 |
 
 ---
 
-## 13. [bitwarden/server](https://github.com/bitwarden/server)
+## 14. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
 
-Bitwarden infrastructure/backend (API, database, Docker, etc).
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 20,852 |
-| Forks | 1,874 |
-| Stars this month | 265 |
+| Stars | 23,051 |
+| Forks | 5,528 |
+| Stars this month | 543 |
 
 ---
 
-## 14. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) 🆕
-
-A Fable 2 & 3 Remake
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 722 |
-| Forks | 37 |
-| Stars this month | 301 |
-
----
-
-## 15. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) 🆕
+## 15. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
 
 Bring macOS “Quick Look” feature to Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 26,313 |
+| Stars | 26,333 |
 | Forks | 1,400 |
 | Stars this month | 616 |
 
@@ -210,21 +210,21 @@ the subtitle editor :)
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,349 |
-| Forks | 1,438 |
+| Stars | 15,356 |
+| Forks | 1,440 |
 | Stars this month | 387 |
 
 ---
 
-## 17. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
+## 17. [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck)
 
-Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
+A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 23,041 |
-| Forks | 5,525 |
-| Stars this month | 546 |
+| Stars | 1,442 |
+| Forks | 130 |
+| Stars this month | 730 |
 
 ---

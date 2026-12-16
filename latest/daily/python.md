@@ -1,189 +1,163 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-15T19:29:12Z
-**Total Repositories:** 14
-**New Entries:** 5
-**Quality Score:** 97.14/100
+**Snapshot Time:** 2026-12-16T11:42:40Z
+**Total Repositories:** 12
+**New Entries:** 11
+**Quality Score:** 96.67/100
 
 ---
 
-## 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕
+## 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,562 |
-| Forks | 2,793 |
-| Stars today | 1,689 |
+| Stars | 17,157 |
+| Forks | 3,043 |
+| Stars today | 2,615 |
 
 ---
 
-## 2. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-The agent that grows with you
+## 2. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 272,890 |
-| Forks | 62,539 |
-| Stars today | 671 |
+| Stars | 10,684 |
+| Forks | 2,332 |
+| Stars today | 170 |
 
 ---
 
-## 3. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+## 3. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) 🆕
 
-Kronos: A Foundation Model for the Language of Financial Markets
+Community maintained hardware plugin for vLLM on Huawei Ascend
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 49,400 |
-| Forks | 8,272 |
-| Stars today | 109 |
+| Stars | 3,291 |
+| Forks | 3,045 |
+| Stars today | 6 |
 
 ---
 
-## 4. [microsoft/markitdown](https://github.com/microsoft/markitdown) 🆕
+## 4. [beenuar/AiSOC](https://github.com/beenuar/AiSOC) 🆕
 
-Python tool for converting files and office documents to Markdown.
+Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 202,086 |
-| Forks | 15,487 |
-| Stars today | 299 |
+| Stars | 9,024 |
+| Forks | 1,000 |
+| Stars today | 153 |
 
 ---
 
-## 5. [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui)
+## 5. [wshobson/agents](https://github.com/wshobson/agents) 🆕
 
-GUI for a Vocal Remover that uses Deep Neural Networks.
+Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 27,982 |
-| Forks | 2,160 |
-| Stars today | 106 |
+| Stars | 43,795 |
+| Forks | 4,636 |
+| Stars today | 203 |
 
 ---
 
-## 6. [google-research/harness2](https://github.com/google-research/harness2)
+## 6. [wagtail/wagtail](https://github.com/wagtail/wagtail) 🆕
+
+A Django content management system focused on flexibility and user experience
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 28,994 |
-| Forks | 2,907 |
-| Stars today | 246 |
+| Stars | 20,754 |
+| Forks | 4,765 |
+| Stars today | 14 |
 
 ---
 
-## 7. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
+## 7. [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) 🆕
 
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 128,421 |
-| Forks | 14,448 |
-| Stars today | 826 |
+| Stars | 38,262 |
+| Forks | 4,316 |
+| Stars today | 181 |
 
 ---
 
-## 8. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
+## 8. [google-research/timesfm](https://github.com/google-research/timesfm) 🆕
 
-Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 80,423 |
-| Forks | 12,481 |
-| Stars today | 761 |
+| Stars | 36,442 |
+| Forks | 3,610 |
+| Stars today | 56 |
 
 ---
 
-## 9. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
+## 9. [commaai/openpilot](https://github.com/commaai/openpilot) 🆕
 
-Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.
+openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,493 |
-| Forks | 1,892 |
-| Stars today | 23 |
+| Stars | 64,714 |
+| Forks | 11,526 |
+| Stars today | 314 |
 
 ---
 
-## 10. [antoniaci/blackbird](https://github.com/antoniaci/blackbird)
+## 10. [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows) 🆕
 
-An OSINT tool to search for accounts by username and email in social networks.
+all of the workflows of n8n i could find (also from the site itself)
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,244 |
-| Forks | 1,736 |
-| Stars today | 87 |
+| Stars | 57,550 |
+| Forks | 7,741 |
+| Stars today | 26 |
 
 ---
 
-## 11. [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) 🆕
+## 11. [apache/superset](https://github.com/apache/superset) 🆕
 
-Official, Anthropic-managed directory of high quality Claude Code Plugins.
+Apache Superset is a Data Visualization and Data Exploration Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 49,939 |
-| Forks | 5,311 |
-| Stars today | 76 |
+| Stars | 75,964 |
+| Forks | 18,707 |
+| Stars today | 35 |
 
 ---
 
-## 12. [openai/skills](https://github.com/openai/skills)
+## 12. [odoo/odoo](https://github.com/odoo/odoo) 🆕
 
-Skills Catalog for Codex
+Odoo. Open Source Apps To Grow Your Business.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,192 |
-| Forks | 2,249 |
-| Stars today | 509 |
-
----
-
-## 13. [oraios/serena](https://github.com/oraios/serena) 🆕
-
-A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 32,271 |
-| Forks | 2,233 |
-| Stars today | 40 |
-
----
-
-## 14. [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)
-
-📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 41,330 |
-| Forks | 3,545 |
-| Stars today | 43 |
+| Stars | 56,521 |
+| Forks | 34,576 |
+| Stars today | 22 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-15T19:30:06Z
+**Snapshot Time:** 2026-12-16T11:43:36Z
 **Total Repositories:** 12
-**New Entries:** 5
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 71,836 |
-| Forks | 3,470 |
-| Stars this month | 4,881 |
+| Stars | 71,939 |
+| Forks | 3,473 |
+| Stars this month | 4,997 |
 
 ---
 
@@ -28,9 +28,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 135,568 |
-| Forks | 22,311 |
-| Stars this month | 6,227 |
+| Stars | 135,727 |
+| Forks | 22,354 |
+| Stars this month | 6,349 |
 
 ---
 
@@ -41,9 +41,9 @@ Local voice dictation for mac, windows and linux
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,752 |
-| Forks | 827 |
-| Stars this month | 4,011 |
+| Stars | 10,824 |
+| Forks | 833 |
+| Stars this month | 3,985 |
 
 ---
 
@@ -54,9 +54,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 20,366 |
-| Forks | 1,680 |
-| Stars this month | 11,632 |
+| Stars | 20,865 |
+| Forks | 1,725 |
+| Stars this month | 12,537 |
 
 ---
 
@@ -67,22 +67,22 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 21,112 |
-| Forks | 714 |
-| Stars this month | 17,644 |
+| Stars | 22,282 |
+| Forks | 754 |
+| Stars this month | 19,406 |
 
 ---
 
-## 6. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) 🆕
+## 6. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
 
 Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,789 |
+| Stars | 4,939 |
 | Forks | 290 |
-| Stars this month | 3,798 |
+| Stars this month | 3,861 |
 
 ---
 
@@ -93,73 +93,73 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,622 |
+| Stars | 35,654 |
 | Forks | 3,703 |
-| Stars this month | 2,653 |
+| Stars this month | 2,672 |
 
 ---
 
-## 8. [longbridge/nsh](https://github.com/longbridge/nsh) 🆕
+## 8. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein) 🆕
+
+Tiny, Performant & 100% Native client for Discord made in Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 2,373 |
+| Forks | 276 |
+| Stars this month | 1,068 |
+
+---
+
+## 9. [longbridge/nsh](https://github.com/longbridge/nsh)
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,655 |
-| Forks | 396 |
-| Stars this month | 1,771 |
+| Stars | 4,735 |
+| Forks | 403 |
+| Stars this month | 1,832 |
 
 ---
 
-## 9. [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API)
+## 10. [CapSoftware/Cap](https://github.com/CapSoftware/Cap) 🆕
 
-Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理
+Open source Loom alternative. Beautiful, shareable screen recordings.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,773 |
-| Forks | 1,028 |
-| Stars this month | 1,489 |
+| Stars | 26,645 |
+| Forks | 2,618 |
+| Stars this month | 1,609 |
 
 ---
 
-## 10. [malisper/pgrust](https://github.com/malisper/pgrust) 🆕
-
-Postgres rewritten in Rust, now faster than Postgres and Clickhouse
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,681 |
-| Forks | 277 |
-| Stars this month | 886 |
-
----
-
-## 11. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) 🆕
+## 11. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
 
 programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,149 |
-| Forks | 262 |
-| Stars this month | 4,294 |
+| Stars | 7,186 |
+| Forks | 267 |
+| Stars this month | 4,298 |
 
 ---
 
-## 12. [serde-rs/serde](https://github.com/serde-rs/serde) 🆕
+## 12. [malisper/pgrust](https://github.com/malisper/pgrust)
 
-Serialization framework for Rust
+Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 11,143 |
-| Forks | 1,161 |
-| Stars this month | 294 |
+| Stars | 6,708 |
+| Forks | 277 |
+| Stars this month | 893 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-15T19:29:44Z
-**Total Repositories:** 12
-**New Entries:** 5
+**Snapshot Time:** 2026-12-16T11:43:12Z
+**Total Repositories:** 11
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 20,366 |
-| Forks | 1,680 |
-| Stars this week | 8,440 |
+| Stars | 20,865 |
+| Forks | 1,725 |
+| Stars this week | 7,804 |
 
 ---
 
@@ -28,9 +28,9 @@ Built from the ground up for speed. Flectar Mail delivers native performance, in
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,748 |
-| Forks | 324 |
-| Stars this week | 1,889 |
+| Stars | 4,927 |
+| Forks | 335 |
+| Stars this week | 1,251 |
 
 ---
 
@@ -41,74 +41,74 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 41,118 |
-| Forks | 2,955 |
-| Stars this week | 1,000 |
+| Stars | 41,237 |
+| Forks | 2,965 |
+| Stars this week | 1,461 |
 
 ---
 
-## 4. [juspay/hyperswitch](https://github.com/juspay/hyperswitch) 🆕
-
-Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 46,906 |
-| Forks | 7,432 |
-| Stars this week | 957 |
-
----
-
-## 5. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs)
-
-Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 4,623 |
-| Forks | 415 |
-| Stars this week | 1,034 |
-
----
-
-## 6. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) 🆕
+## 4. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 22,956 |
-| Forks | 1,443 |
-| Stars this week | 806 |
+| Stars | 23,040 |
+| Forks | 1,444 |
+| Stars this week | 845 |
 
 ---
 
-## 7. [longbridge/nsh](https://github.com/longbridge/nsh) 🆕
+## 5. [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)
 
-Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
+reims-vgpu is an experimental virtual GPU for macOS guests
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,655 |
-| Forks | 396 |
-| Stars this week | 546 |
+| Stars | 1,259 |
+| Forks | 178 |
+| Stars this week | 227 |
 
 ---
 
-## 8. [zed-industries/gpui](https://github.com/zed-industries/gpui)
+## 6. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) 🆕
+
+An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 135,727 |
+| Forks | 22,354 |
+| Stars this week | 1,647 |
+
+---
+
+## 7. [zed-industries/gpui](https://github.com/zed-industries/gpui)
 
 A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,974 |
-| Forks | 317 |
-| Stars this week | 3,679 |
+| Stars | 7,162 |
+| Forks | 335 |
+| Stars this week | 3,963 |
+
+---
+
+## 8. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 22,280 |
+| Forks | 753 |
+| Stars this week | 11,684 |
 
 ---
 
@@ -119,47 +119,34 @@ Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,693 |
-| Forks | 268 |
-| Stars this week | 919 |
+| Stars | 1,754 |
+| Forks | 281 |
+| Stars this week | 1,011 |
 
 ---
 
-## 10. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 10. [longbridge/nsh](https://github.com/longbridge/nsh)
 
-现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 21,110 |
-| Forks | 714 |
-| Stars this week | 11,576 |
+| Stars | 4,734 |
+| Forks | 403 |
+| Stars this week | 480 |
 
 ---
 
-## 11. [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu) 🆕
+## 11. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
 
-reims-vgpu is an experimental virtual GPU for macOS guests
+π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,244 |
-| Forks | 177 |
-| Stars this week | 228 |
-
----
-
-## 12. [crmne/spotifast](https://github.com/crmne/spotifast) 🆕
-
-Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 11,991 |
-| Forks | 768 |
-| Stars this week | 472 |
+| Stars | 107,522 |
+| Forks | 14,002 |
+| Stars this week | 991 |
 
 ---

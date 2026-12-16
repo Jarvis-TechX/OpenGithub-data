@@ -1,118 +1,182 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-15T19:29:29Z
-**Total Repositories:** 11
-**New Entries:** 10
+**Snapshot Time:** 2026-12-16T11:42:58Z
+**Total Repositories:** 14
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [exelban/stats](https://github.com/exelban/stats) 🆕
+## 1. [consolelabs/hidden](https://github.com/consolelabs/hidden) 🆕
 
-macOS system monitor in your menu bar
+An ultra-light MacOS utility that helps hide menu bar icons
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 44,046 |
-| Forks | 1,700 |
-| Stars today | 34 |
+| Stars | 15,855 |
+| Forks | 561 |
+| Stars today | 26 |
 
 ---
 
-## 2. [tisfeng/Easydict](https://github.com/tisfeng/Easydict) 🆕
+## 2. [apple/container](https://github.com/apple/container) 🆕
 
-一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.
+A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,643 |
-| Forks | 848 |
-| Stars today | 20 |
+| Stars | 52,391 |
+| Forks | 1,821 |
+| Stars today | 45 |
 
 ---
 
-## 3. [steipete/CodexBar](https://github.com/steipete/CodexBar) 🆕
+## 3. [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) 🆕
 
-Show usage stats for OpenAI Codex and Claude Code, without having to login.
+Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 23,754 |
-| Forks | 2,327 |
-| Stars today | 17 |
+| Stars | 5,629 |
+| Forks | 432 |
+| Stars today | 9 |
 
 ---
 
-## 4. [fayazara/Screendrop](https://github.com/fayazara/Screendrop) 🆕
+## 4. [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) 🆕
 
-A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,643 |
-| Forks | 173 |
-| Stars today | 11 |
-
----
-
-## 5. [gnachman/iTerm2](https://github.com/gnachman/iTerm2) 🆕
-
-iTerm2 is a terminal emulator for Mac OS X that does amazing things.
+A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 18,373 |
-| Forks | 1,598 |
+| Stars | 15,044 |
+| Forks | 1,691 |
 | Stars today | 1 |
 
 ---
 
-## 6. [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app) 🆕
+## 5. [groue/GRDB.swift](https://github.com/groue/GRDB.swift) 🆕
 
-Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,206 |
-| Forks | 118 |
-| Stars today | 28 |
-
----
-
-## 7. [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser)
-
-A Gecko-based web browser for iOS 13+.
+A toolkit for SQLite databases, with a focus on application development
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,127 |
-| Forks | 200 |
-| Stars today | 12 |
+| Stars | 8,786 |
+| Forks | 1,139 |
+| Stars today | 3 |
 
 ---
 
-## 8. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) 🆕
+## 6. [scosman/Biscotti](https://github.com/scosman/Biscotti) 🆕
 
-Telegram-iOS
+Free private meeting transcription app for macOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,649 |
-| Forks | 3,620 |
-| Stars today | 8 |
+| Stars | 628 |
+| Forks | 65 |
+| Stars today | 20 |
 
 ---
 
-## 9. [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts) 🆕
+## 7. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)
+
+Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 6,631 |
+| Forks | 185 |
+| Stars today | 43 |
+
+---
+
+## 8. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) 🆕
+
+Agent S: the state-of-the-art open source computer use agents
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 13,215 |
+| Forks | 1,548 |
+| Stars today | 26 |
+
+---
+
+## 9. [ARahim3/DigUp](https://github.com/ARahim3/DigUp) 🆕
+
+Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 6,983 |
+| Forks | 541 |
+| Stars today | 46 |
+
+---
+
+## 10. [farzaa/clicky](https://github.com/farzaa/clicky) 🆕
+
+The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,157 |
+| Forks | 1,633 |
+| Stars today | 27 |
+
+---
+
+## 11. [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) 🆕
+
+Free and open-source macOS menu bar toolkit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 38,958 |
+| Forks | 2,145 |
+| Stars today | 111 |
+
+---
+
+## 12. [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa) 🆕
+
+The official Sentry SDK for iOS, tvOS, macOS, watchOS, iPadOS and visionOS.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 1,147 |
+| Forks | 439 |
+
+---
+
+## 13. [openai/tart](https://github.com/openai/tart) 🆕
+
+macOS and Linux VMs on Apple Silicon to use in CI and other automations
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,317 |
+| Forks | 470 |
+| Stars today | 15 |
+
+---
+
+## 14. [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts)
 
 Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart.
 
@@ -121,31 +185,5 @@ Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroid
 | Language | Swift |
 | Stars | 27,957 |
 | Forks | 5,966 |
-
----
-
-## 10. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) 🆕
-
-Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 6,612 |
-| Forks | 185 |
-| Stars today | 40 |
-
----
-
-## 11. [lingyired/status-trio](https://github.com/lingyired/status-trio) 🆕
-
-Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,420 |
-| Forks | 129 |
-| Stars today | 18 |
 
 ---

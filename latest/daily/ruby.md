@@ -1,91 +1,40 @@
 # GitHub Trending - Ruby
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-15T19:29:17Z
-**Total Repositories:** 21
-**New Entries:** 11
+**Snapshot Time:** 2026-12-16T11:42:44Z
+**Total Repositories:** 19
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [postalserver/postal](https://github.com/postalserver/postal) 🆕
+## 1. [rails/rails](https://github.com/rails/rails)
 
-📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 17,039 |
-| Forks | 1,343 |
-| Stars today | 3 |
-
----
-
-## 2. [CMSgov/price-transparency-guide](https://github.com/CMSgov/price-transparency-guide) 🆕
-
-The technical implementation guide for the tri-departmental price transparency rule.
+Ruby on Rails
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 469 |
-| Forks | 142 |
+| Stars | 59,076 |
+| Forks | 22,793 |
+| Stars today | 17 |
 
 ---
 
-## 3. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) 🆕
+## 2. [ruby/ruby](https://github.com/ruby/ruby)
 
-Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
+The Ruby Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 41,505 |
-| Forks | 10,133 |
-| Stars today | 60 |
+| Stars | 23,903 |
+| Forks | 5,732 |
+| Stars today | 8 |
 
 ---
 
-## 4. [dependabot/demo](https://github.com/dependabot/demo) 🆕
-
-🤖 Fork me to try out Dependabot
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 357 |
-| Forks | 5,209 |
-| Stars today | 1 |
-
----
-
-## 5. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
-
-🍻 Default casks (upstream binary packages) for the package manager for everywhere
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 22,350 |
-| Forks | 12,280 |
-| Stars today | 2 |
-
----
-
-## 6. [Homebrew/brew](https://github.com/Homebrew/brew) 🆕
-
-🍺 The Package Manager for Everywhere
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 50,591 |
-| Forks | 11,481 |
-| Stars today | 18 |
-
----
-
-## 7. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
+## 3. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
 
 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
@@ -98,136 +47,124 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ---
 
-## 8. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+## 4. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
 
-🚀 The easiest way to automate building and releasing your iOS and Android apps
+🍻 Default casks (upstream binary packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,657 |
-| Forks | 6,075 |
-| Stars today | 9 |
+| Stars | 22,350 |
+| Forks | 12,285 |
+| Stars today | 4 |
 
 ---
 
-## 9. [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date)
+## 5. [postalserver/postal](https://github.com/postalserver/postal)
 
-Informative site with EoL dates of everything
+📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 3,483 |
-| Forks | 1,382 |
+| Stars | 17,042 |
+| Forks | 1,346 |
 | Stars today | 3 |
 
 ---
 
-## 10. [ruby/ruby](https://github.com/ruby/ruby)
+## 6. [CMSgov/price-transparency-guide](https://github.com/CMSgov/price-transparency-guide)
 
-The Ruby Programming Language
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 23,906 |
-| Forks | 5,734 |
-| Stars today | 8 |
-
----
-
-## 11. [rails/rails](https://github.com/rails/rails)
-
-Ruby on Rails
+The technical implementation guide for the tri-departmental price transparency rule.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 59,073 |
-| Forks | 22,795 |
-| Stars today | 20 |
-
----
-
-## 12. [opf/openproject](https://github.com/opf/openproject)
-
-OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 18,336 |
-| Forks | 3,946 |
-| Stars today | 45 |
-
----
-
-## 13. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
-
-Metasploit Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 39,834 |
-| Forks | 15,101 |
-| Stars today | 12 |
-
----
-
-## 14. [rack/rack](https://github.com/rack/rack)
-
-A modular Ruby web server interface.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,137 |
-| Forks | 1,749 |
+| Stars | 470 |
+| Forks | 142 |
 | Stars today | 1 |
 
 ---
 
-## 15. [docusealco/docuseal](https://github.com/docusealco/docuseal) 🆕
+## 7. [spree/spree](https://github.com/spree/spree) 🆕
 
-Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 19,346 |
-| Forks | 2,022 |
-| Stars today | 12 |
-
----
-
-## 16. [mastodon/mastodon](https://github.com/mastodon/mastodon) 🆕
-
-Your self-hosted, globally interconnected microblogging community
+Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,673 |
-| Forks | 7,568 |
-| Stars today | 16 |
+| Stars | 15,900 |
+| Forks | 5,333 |
+| Stars today | 5 |
 
 ---
 
-## 17. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection) 🆕
+## 8. [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) 🆕
 
-A collection of RBS for gems.
+The Rails application that powers OpenStreetMap
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 303 |
-| Forks | 144 |
+| Stars | 2,921 |
+| Forks | 1,139 |
+| Stars today | 1 |
 
 ---
 
-## 18. [openSUSE/open-build-service](https://github.com/openSUSE/open-build-service)
+## 9. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
+
+Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 41,540 |
+| Forks | 10,149 |
+| Stars today | 63 |
+
+---
+
+## 10. [jekyll/jekyll](https://github.com/jekyll/jekyll) 🆕
+
+🌐 Jekyll is a blog-aware static site generator in Ruby
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 51,832 |
+| Forks | 10,308 |
+| Stars today | 5 |
+
+---
+
+## 11. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) 🆕
+
+🤖 Dependabot's core logic for creating update PRs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 5,909 |
+| Forks | 1,641 |
+| Stars today | 3 |
+
+---
+
+## 12. [wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) 🆕
+
+WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 9,900 |
+| Forks | 1,351 |
+| Stars today | 6 |
+
+---
+
+## 13. [openSUSE/open-build-service](https://github.com/openSUSE/open-build-service)
 
 Build and distribute Linux packages from sources in an automatic, consistent and reproducible way #obs
 
@@ -240,40 +177,75 @@ Build and distribute Linux packages from sources in an automatic, consistent and
 
 ---
 
-## 19. [demarche-numerique/demarche.numerique.gouv.fr](https://github.com/demarche-numerique/demarche.numerique.gouv.fr) 🆕
+## 14. [ManageIQ/manageiq-ui-classic](https://github.com/ManageIQ/manageiq-ui-classic) 🆕
 
-Dématérialiser et simplifier les démarches administratives
+Classic UI of ManageIQ
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 280 |
-| Forks | 107 |
-| Stars today | 2 |
+| Stars | 54 |
+| Forks | 379 |
 
 ---
 
-## 20. [bblimke/webmock](https://github.com/bblimke/webmock) 🆕
+## 15. [elanthia-online/dr-scripts](https://github.com/elanthia-online/dr-scripts) 🆕
 
-Library for stubbing and setting expectations on HTTP requests in Ruby.
+A series of lich scripts for use with DragonRealms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 4,045 |
-| Forks | 589 |
+| Stars | 58 |
+| Forks | 199 |
 
 ---
 
-## 21. [rubocop/rubocop](https://github.com/rubocop/rubocop) 🆕
+## 16. [GSA-TTS/identity-idp](https://github.com/GSA-TTS/identity-idp) 🆕
 
-A Ruby static code analyzer and formatter, based on the community Ruby style guide.
+Login.gov Core App: Identity Provider (IdP)
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 12,931 |
-| Forks | 3,177 |
-| Stars today | 1 |
+| Stars | 605 |
+| Forks | 172 |
+
+---
+
+## 17. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
+
+Metasploit Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,836 |
+| Forks | 15,102 |
+| Stars today | 11 |
+
+---
+
+## 18. [thewca/worldcubeassociation.org](https://github.com/thewca/worldcubeassociation.org) 🆕
+
+All of the code that runs on worldcubeassociation.org
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 418 |
+| Forks | 225 |
+
+---
+
+## 19. [publiclab/plots2](https://github.com/publiclab/plots2) 🆕
+
+a collaborative knowledge-exchange platform in Rails; we welcome first-time contributors! 🎈
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 1,023 |
+| Forks | 1,865 |
 
 ---

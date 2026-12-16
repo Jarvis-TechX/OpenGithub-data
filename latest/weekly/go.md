@@ -1,218 +1,216 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-15T19:29:42Z
-**Total Repositories:** 20
-**New Entries:** 4
-**Quality Score:** 98.00/100
+**Snapshot Time:** 2026-12-16T11:43:10Z
+**Total Repositories:** 21
+**New Entries:** 5
+**Quality Score:** 98.10/100
 
 ---
 
-## 1. [d2lang/d2](https://github.com/d2lang/d2)
-
-D2 is a modern diagram scripting language that turns text to diagrams.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,195 |
-| Forks | 814 |
-| Stars this week | 109 |
-
----
-
-## 2. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
-
-A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,980 |
-| Forks | 1,972 |
-| Stars this week | 816 |
-
----
-
-## 3. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
-
-Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 5,297 |
-| Forks | 719 |
-| Stars this week | 1,475 |
-
----
-
-## 4. [charmbracelet/crush](https://github.com/charmbracelet/crush)
-
-Glamourous agentic coding for all 💘
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,719 |
-| Forks | 2,428 |
-| Stars this week | 428 |
-
----
-
-## 5. [fluxcd/flux2](https://github.com/fluxcd/flux2)
-
-Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,803 |
-| Forks | 855 |
-| Stars this week | 241 |
-
----
-
-## 6. [rancher/rancher](https://github.com/rancher/rancher)
-
-Complete container management platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,453 |
-| Forks | 3,265 |
-| Stars this week | 353 |
-
----
-
-## 7. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)
-
-The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 10,964 |
-| Forks | 382 |
-| Stars this week | 314 |
-
----
-
-## 8. [egoist/mygo](https://github.com/egoist/mygo)
-
-Develop desktop apps with native UI or web frontend in Go
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,448 |
-| Forks | 592 |
-| Stars this week | 644 |
-
----
-
-## 9. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
+## 1. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 
 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 42,658 |
-| Forks | 15,342 |
-| Stars this week | 7,763 |
+| Stars | 43,455 |
+| Forks | 15,636 |
+| Stars this week | 7,894 |
 
 ---
 
-## 10. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)
+## 2. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
+
+Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,340 |
+| Forks | 720 |
+| Stars this week | 2,031 |
+
+---
+
+## 3. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)
 
 Information gathering framework for phone numbers
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,898 |
-| Forks | 6,538 |
-| Stars this week | 119 |
+| Stars | 18,933 |
+| Forks | 6,555 |
+| Stars this week | 122 |
 
 ---
 
-## 11. [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
+## 4. [d2lang/d2](https://github.com/d2lang/d2)
 
-The cross-harness, self-improving memory layer for AI agents. Join our community:https://discord.com/invite/zdNChS2fBu
+D2 is a modern diagram scripting language that turns text to diagrams.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,498 |
-| Forks | 420 |
-| Stars this week | 344 |
+| Stars | 26,222 |
+| Forks | 816 |
+| Stars this week | 117 |
 
 ---
 
-## 12. [prometheus/prometheus](https://github.com/prometheus/prometheus)
+## 5. [siderolabs/talos](https://github.com/siderolabs/talos) 🆕
 
-The Prometheus monitoring system and time series database.
+Talos Linux is a modern Linux distribution built for Kubernetes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 68,380 |
-| Forks | 11,136 |
-| Stars this week | 366 |
+| Stars | 11,702 |
+| Forks | 988 |
+| Stars this week | 54 |
 
 ---
 
-## 13. [fleetdm/fleet](https://github.com/fleetdm/fleet)
+## 6. [bex-co/bex](https://github.com/bex-co/bex) 🆕
 
-Open device management
+The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 7,372 |
-| Forks | 1,236 |
-| Stars this week | 45 |
+| Stars | 1,958 |
+| Forks | 220 |
+| Stars this week | 152 |
 
 ---
 
-## 14. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) 🆕
+## 7. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry)
 
-Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.
+Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,909 |
-| Forks | 262 |
-| Stars this week | 142 |
+| Stars | 2,689 |
+| Forks | 363 |
+| Stars this week | 275 |
 
 ---
 
-## 15. [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap)
+## 8. [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap)
 
 Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,502 |
+| Stars | 6,511 |
 | Forks | 598 |
-| Stars this week | 78 |
+| Stars this week | 82 |
 
 ---
 
-## 16. [grafana/loki](https://github.com/grafana/loki)
+## 9. [superplanehq/superplane](https://github.com/superplanehq/superplane) 🆕
 
-Like Prometheus, but for logs.
+Open Source workflow engine for building your own software factory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,604 |
-| Forks | 4,262 |
-| Stars this week | 310 |
+| Stars | 10,559 |
+| Forks | 756 |
+| Stars this week | 252 |
+
+---
+
+## 10. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
+
+Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 1,926 |
+| Forks | 270 |
+| Stars this week | 147 |
+
+---
+
+## 11. [charmbracelet/crush](https://github.com/charmbracelet/crush)
+
+Glamourous agentic coding for all 💘
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 29,729 |
+| Forks | 2,430 |
+| Stars this week | 446 |
+
+---
+
+## 12. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)
+
+The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 10,985 |
+| Forks | 383 |
+| Stars this week | 329 |
+
+---
+
+## 13. [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion)
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 2,218 |
+| Forks | 326 |
+| Stars this week | 44 |
+
+---
+
+## 14. [garethgeorge/backrest](https://github.com/garethgeorge/backrest) 🆕
+
+Backrest is a web UI and orchestrator for restic backup.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,168 |
+| Forks | 277 |
+| Stars this week | 94 |
+
+---
+
+## 15. [ollama/ollama](https://github.com/ollama/ollama)
+
+Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 190,347 |
+| Forks | 19,643 |
+| Stars this week | 947 |
+
+---
+
+## 16. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
+
+A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,022 |
+| Forks | 1,976 |
+| Stars this week | 727 |
 
 ---
 
@@ -223,45 +221,60 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,481 |
-| Forks | 334 |
-| Stars this week | 770 |
+| Stars | 6,488 |
+| Forks | 335 |
+| Stars this week | 775 |
 
 ---
 
-## 18. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) 🆕
+## 18. [fluxcd/flux2](https://github.com/fluxcd/flux2)
 
-Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,649 |
-| Forks | 358 |
-| Stars this week | 256 |
+| Stars | 8,803 |
+| Forks | 855 |
+| Stars this week | 198 |
 
 ---
 
-## 19. [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion) 🆕
+## 19. [egoist/mygo](https://github.com/egoist/mygo)
+
+Develop desktop apps with native UI or web frontend in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,214 |
-| Forks | 326 |
-| Stars this week | 43 |
+| Stars | 8,474 |
+| Forks | 594 |
+| Stars this week | 572 |
 
 ---
 
-## 20. [ollama/ollama](https://github.com/ollama/ollama)
+## 20. [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+The Prometheus monitoring system and time series database.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 190,270 |
-| Forks | 19,628 |
-| Stars this week | 946 |
+| Stars | 68,391 |
+| Forks | 11,141 |
+| Stars this week | 306 |
+
+---
+
+## 21. [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) 🆕
+
+An open, programmable decision layer for models and compute.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 6,725 |
+| Forks | 1,239 |
+| Stars this week | 61 |
 
 ---

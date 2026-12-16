@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-15T19:29:39Z
-**Total Repositories:** 18
-**New Entries:** 7
+**Snapshot Time:** 2026-12-16T11:43:07Z
+**Total Repositories:** 20
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
@@ -16,38 +16,25 @@
 |--------|-------|
 | Language | Ruby |
 | Stars | 22,350 |
-| Forks | 12,280 |
-| Stars this week | 16 |
+| Forks | 12,285 |
+| Stars this week | 17 |
 
 ---
 
-## 2. [opf/openproject](https://github.com/opf/openproject)
-
-OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 18,336 |
-| Forks | 3,946 |
-| Stars this week | 240 |
-
----
-
-## 3. [postalserver/postal](https://github.com/postalserver/postal)
+## 2. [postalserver/postal](https://github.com/postalserver/postal)
 
 📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 17,039 |
-| Forks | 1,343 |
-| Stars this week | 29 |
+| Stars | 17,042 |
+| Forks | 1,346 |
+| Stars this week | 31 |
 
 ---
 
-## 4. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
+## 3. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
 
 Datadog's client library for Ruby
 
@@ -59,46 +46,20 @@ Datadog's client library for Ruby
 
 ---
 
-## 5. [discourse/discourse](https://github.com/discourse/discourse)
+## 4. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) 🆕
 
-A platform for community discussion. Free, open, simple.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 48,199 |
-| Forks | 9,065 |
-| Stars this week | 41 |
-
----
-
-## 6. [fastlane/fastlane](https://github.com/fastlane/fastlane) 🆕
-
-🚀 The easiest way to automate building and releasing your iOS and Android apps
+🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,657 |
-| Forks | 6,075 |
-| Stars this week | 62 |
+| Stars | 15,733 |
+| Forks | 14,017 |
+| Stars this week | 16 |
 
 ---
 
-## 7. [github-linguist/linguist](https://github.com/github-linguist/linguist)
-
-Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 13,854 |
-| Forks | 5,569 |
-| Stars this week | 22 |
-
----
-
-## 8. [dependabot/demo](https://github.com/dependabot/demo) 🆕
+## 5. [dependabot/demo](https://github.com/dependabot/demo)
 
 🤖 Fork me to try out Dependabot
 
@@ -106,51 +67,129 @@ Language Savant. If your repository's language is being reported incorrectly, se
 |--------|-------|
 | Language | Ruby |
 | Stars | 357 |
-| Forks | 5,209 |
+| Forks | 5,214 |
 | Stars this week | 2 |
 
 ---
 
-## 9. [Freika/dawarich](https://github.com/Freika/dawarich)
+## 6. [opf/openproject](https://github.com/opf/openproject)
 
-Your favorite self-hostable alternative to Google Timeline (Google Location History)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 11,142 |
-| Forks | 439 |
-| Stars this week | 47 |
-
----
-
-## 10. [puma/puma](https://github.com/puma/puma) 🆕
-
-A Ruby/Rack web server built for parallelism
+OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 7,939 |
-| Forks | 1,529 |
-| Stars this week | 4 |
+| Stars | 18,362 |
+| Forks | 3,951 |
+| Stars this week | 248 |
 
 ---
 
-## 11. [ruby/ruby](https://github.com/ruby/ruby)
+## 7. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+
+🚀 The easiest way to automate building and releasing your iOS and Android apps
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 42,658 |
+| Forks | 6,076 |
+| Stars this week | 61 |
+
+---
+
+## 8. [ruby/ruby](https://github.com/ruby/ruby)
 
 The Ruby Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,906 |
-| Forks | 5,734 |
-| Stars this week | 18 |
+| Stars | 23,903 |
+| Forks | 5,732 |
+| Stars this week | 22 |
 
 ---
 
-## 12. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection)
+## 9. [ruby/rubygems](https://github.com/ruby/rubygems) 🆕
+
+Library packaging and distribution for Ruby.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 3,997 |
+| Forks | 1,986 |
+| Stars this week | 5 |
+
+---
+
+## 10. [github-linguist/linguist](https://github.com/github-linguist/linguist)
+
+Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 13,855 |
+| Forks | 5,572 |
+| Stars this week | 21 |
+
+---
+
+## 11. [discourse/discourse](https://github.com/discourse/discourse)
+
+A platform for community discussion. Free, open, simple.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 48,198 |
+| Forks | 9,064 |
+| Stars this week | 33 |
+
+---
+
+## 12. [Freika/dawarich](https://github.com/Freika/dawarich)
+
+Your favorite self-hostable alternative to Google Timeline (Google Location History)
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 11,147 |
+| Forks | 439 |
+| Stars this week | 45 |
+
+---
+
+## 13. [puma/puma](https://github.com/puma/puma)
+
+A Ruby/Rack web server built for parallelism
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 7,940 |
+| Forks | 1,529 |
+| Stars this week | 4 |
+
+---
+
+## 14. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) 🆕
+
+Metasploit Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,836 |
+| Forks | 15,102 |
+| Stars this week | 75 |
+
+---
+
+## 15. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection)
 
 A collection of RBS for gems.
 
@@ -163,46 +202,46 @@ A collection of RBS for gems.
 
 ---
 
-## 13. [rubygems/rubygems.org](https://github.com/rubygems/rubygems.org) 🆕
+## 16. [mastodon/mastodon](https://github.com/mastodon/mastodon) 🆕
 
-The Ruby community's gem hosting service.
+Your self-hosted, globally interconnected microblogging community
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 2,446 |
-| Forks | 1,034 |
-| Stars this week | 3 |
+| Stars | 50,679 |
+| Forks | 7,566 |
+| Stars this week | 70 |
 
 ---
 
-## 14. [antiwork/gumroad](https://github.com/antiwork/gumroad) 🆕
+## 17. [rails/rails](https://github.com/rails/rails) 🆕
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,076 |
+| Forks | 22,793 |
+| Stars this week | 46 |
+
+---
+
+## 18. [antiwork/gumroad](https://github.com/antiwork/gumroad)
 
 See what sticks
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 10,307 |
-| Forks | 2,148 |
-| Stars this week | 30 |
+| Stars | 10,309 |
+| Forks | 2,149 |
+| Stars this week | 33 |
 
 ---
 
-## 15. [citation-style-language/styles](https://github.com/citation-style-language/styles) 🆕
-
-Official repository for Citation Style Language (CSL) citation styles.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 3,949 |
-| Forks | 4,220 |
-| Stars this week | 6 |
-
----
-
-## 16. [DataDog/datadog-api-client-ruby](https://github.com/DataDog/datadog-api-client-ruby)
+## 19. [DataDog/datadog-api-client-ruby](https://github.com/DataDog/datadog-api-client-ruby)
 
 Ruby client for the Datadog API
 
@@ -214,28 +253,14 @@ Ruby client for the Datadog API
 
 ---
 
-## 17. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
+## 20. [teamcapybara/capybara](https://github.com/teamcapybara/capybara) 🆕
 
-Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 41,505 |
-| Forks | 10,133 |
-| Stars this week | 335 |
-
----
-
-## 18. [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) 🆕
-
-🌇 A collection of links for free stock photography, video and Illustration websites
+Acceptance test framework for web applications
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 14,938 |
-| Forks | 856 |
-| Stars this week | 24 |
+| Stars | 10,174 |
+| Forks | 1,480 |
 
 ---

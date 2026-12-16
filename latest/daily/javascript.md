@@ -1,152 +1,97 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-15T19:29:13Z
-**Total Repositories:** 11
+**Snapshot Time:** 2026-12-16T11:42:41Z
+**Total Repositories:** 7
 **New Entries:** 5
-**Quality Score:** 100.00/100
+**Quality Score:** 94.29/100
 
 ---
 
-## 1. [mksglu/context-mode](https://github.com/mksglu/context-mode)
-
-Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 41,050 |
-| Forks | 2,718 |
-| Stars today | 970 |
-
----
-
-## 2. [openai/plugins](https://github.com/openai/plugins)
+## 1. [openai/plugins](https://github.com/openai/plugins)
 
 OpenAI Plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 9,073 |
-| Forks | 1,181 |
-| Stars today | 232 |
+| Stars | 9,481 |
+| Forks | 1,220 |
+| Stars today | 621 |
 
 ---
 
-## 3. [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) 🆕
+## 2. [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
-Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.
+Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,876 |
-| Forks | 226 |
-| Stars today | 60 |
+| Stars | 41,557 |
+| Forks | 2,762 |
+| Stars today | 794 |
 
 ---
 
-## 4. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+## 3. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🆕
 
-Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+Production-grade engineering skills for AI coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 213,804 |
-| Forks | 12,685 |
-| Stars today | 752 |
+| Stars | 125,174 |
+| Forks | 13,048 |
+| Stars today | 348 |
 
 ---
 
-## 5. [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) 🆕
+## 4. [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) 🆕
 
-江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes
+GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,714 |
-| Forks | 1,287 |
-| Stars today | 107 |
+| Stars | 41,005 |
+| Forks | 2,244 |
+| Stars today | 136 |
 
 ---
 
-## 6. [airbnb/lottie-web](https://github.com/airbnb/lottie-web) 🆕
+## 5. [jonobr1/two.js](https://github.com/jonobr1/two.js) 🆕
 
-Render After Effects animations natively on Web, Android and iOS, and React Native.http://airbnb.io/lottie/
+A renderer agnostic two-dimensional drawing api for the web
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,022 |
-| Forks | 3,039 |
-| Stars today | 75 |
+| Stars | 8,990 |
+| Forks | 508 |
+| Stars today | 54 |
 
 ---
 
-## 7. [juliangarnier/anime](https://github.com/juliangarnier/anime) 🆕
+## 6. [mattdesl/gifenc](https://github.com/mattdesl/gifenc) 🆕
 
-JavaScript animation engine
+fast GIF encoding
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 75,887 |
-| Forks | 5,183 |
-| Stars today | 110 |
+| Stars | 567 |
+| Forks | 53 |
+| Stars today | 47 |
 
 ---
 
-## 8. [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
-
-A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
+## 7. [DefiLlama/DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 6,365 |
-| Forks | 251 |
-| Stars today | 41 |
-
----
-
-## 9. [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) 🆕
-
-Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 2,805 |
-| Forks | 273 |
-| Stars today | 37 |
-
----
-
-## 10. [openwrt/luci](https://github.com/openwrt/luci)
-
-LuCI - OpenWrt Configuration Interface
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 8,069 |
-| Forks | 3,092 |
-| Stars today | 2 |
-
----
-
-## 11. [S4YN3X/F_ckCensor](https://github.com/S4YN3X/F_ckCensor)
-
-Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 548 |
-| Forks | 12 |
-| Stars today | 45 |
+| Stars | 1,282 |
+| Forks | 8,136 |
 
 ---

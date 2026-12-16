@@ -1,176 +1,188 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-15T19:29:27Z
-**Total Repositories:** 13
-**New Entries:** 10
-**Quality Score:** 96.92/100
+**Snapshot Time:** 2026-12-16T11:42:55Z
+**Total Repositories:** 14
+**New Entries:** 9
+**Quality Score:** 97.14/100
 
 ---
 
-## 1. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) 🆕
+## 1. [justshivv/Opentune](https://github.com/justshivv/Opentune) 🆕
 
-Headunit App for displaying Android Auto and Apple CarPlay
+A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,794 |
-| Forks | 390 |
-| Stars today | 13 |
+| Stars | 1,316 |
+| Forks | 121 |
+| Stars today | 165 |
 
 ---
 
-## 2. [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure) 🆕
+## 2. [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) 🆕
+
+A free, open-source YouTube Music client for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,277 |
+| Forks | 352 |
+| Stars today | 34 |
+
+---
+
+## 3. [CluvexStudio/ZedSecure](https://github.com/CluvexStudio/ZedSecure)
 
 Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,200 |
+| Stars | 1,205 |
 | Forks | 152 |
-| Stars today | 16 |
+| Stars today | 19 |
 
 ---
 
-## 3. [android/skills](https://github.com/android/skills) 🆕
+## 4. [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) 🆕
+
+A private messenger for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,021 |
+| Stars | 29,803 |
+| Forks | 6,977 |
+| Stars today | 3 |
+
+---
+
+## 5. [android/skills](https://github.com/android/skills)
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,033 |
 | Forks | 738 |
-| Stars today | 16 |
-
----
-
-## 4. [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) 🆕
-
-Painless E2E Automation for Mobile and Web
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 16,737 |
-| Forks | 1,060 |
 | Stars today | 18 |
 
 ---
 
-## 5. [AAswordman/Operit](https://github.com/AAswordman/Operit) 🆕
+## 6. [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) 🆕
+
+Auto-battle app for F/GO Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,500 |
+| Forks | 388 |
+| Stars today | 6 |
+
+---
+
+## 7. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
+
+The Kotlin Programming Language.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 53,803 |
+| Forks | 6,510 |
+| Stars today | 11 |
+
+---
+
+## 8. [AAswordman/Operit](https://github.com/AAswordman/Operit)
 
 The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 10,220 |
-| Forks | 911 |
-| Stars today | 30 |
+| Stars | 10,228 |
+| Forks | 912 |
+| Stars today | 23 |
 
 ---
 
-## 6. [Kunzisoft/KeePassDX](https://github.com/Kunzisoft/KeePassDX) 🆕
+## 9. [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro)
 
-Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.
+Painless E2E Automation for Mobile and Web
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,915 |
-| Forks | 464 |
-| Stars today | 15 |
+| Stars | 16,744 |
+| Forks | 1,062 |
+| Stars today | 19 |
 
 ---
 
-## 7. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+## 10. [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway) 🆕
 
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 36,789 |
-| Forks | 4,018 |
-| Stars today | 161 |
+| Stars | 6,129 |
+| Forks | 1,110 |
+| Stars today | 4 |
 
 ---
 
-## 8. [LawnchairLauncher/lawnicons](https://github.com/LawnchairLauncher/lawnicons) 🆕
+## 11. [DataDog/dd-sdk-android](https://github.com/DataDog/dd-sdk-android) 🆕
 
-Monochrome outlined brand icons for Android launchers.
+Datadog SDK for Android (Compatible with Kotlin and Java)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,197 |
-| Forks | 581 |
-| Stars today | 2 |
+| Stars | 230 |
+| Forks | 95 |
 
 ---
 
-## 9. [tyron12233/CodeAssist](https://github.com/tyron12233/CodeAssist) 🆕
+## 12. [yairm210/Unciv](https://github.com/yairm210/Unciv) 🆕
 
-An IDE for building Android applicatons on Android.
+Open-source Android/Desktop remake of Civ V
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,325 |
-| Forks | 464 |
-| Stars today | 13 |
-
----
-
-## 10. [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) 🆕
-
-A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,704 |
-| Forks | 406 |
+| Stars | 11,741 |
+| Forks | 2,108 |
 | Stars today | 7 |
 
 ---
 
-## 11. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) 🆕
+## 13. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app)
 
 The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,537 |
+| Stars | 7,552 |
 | Forks | 1,181 |
-| Stars today | 20 |
+| Stars today | 19 |
 
 ---
 
-## 12. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)
+## 14. [android/compose-samples](https://github.com/android/compose-samples) 🆕
 
-BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
+Official Jetpack Compose samples.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,693 |
-| Forks | 1,116 |
-| Stars today | 65 |
-
----
-
-## 13. [Mangi-11/Eta](https://github.com/Mangi-11/Eta)
-
-System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,667 |
-| Forks | 438 |
-| Stars today | 36 |
+| Stars | 23,610 |
+| Forks | 5,505 |
+| Stars today | 2 |
 
 ---
