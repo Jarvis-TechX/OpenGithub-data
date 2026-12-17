@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:10Z
+**Snapshot Time:** 2026-12-17T05:44:00Z
 **Total Repositories:** 21
-**New Entries:** 5
+**New Entries:** 0
 **Quality Score:** 98.10/100
 
 ---
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 43,455 |
-| Forks | 15,636 |
-| Stars this week | 7,894 |
+| Stars | 44,277 |
+| Forks | 15,890 |
+| Stars this week | 8,335 |
 
 ---
 
@@ -28,9 +28,9 @@ Open-source, self-hosted customer support desk in a single binary. A lightweight
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,340 |
-| Forks | 720 |
-| Stars this week | 2,031 |
+| Stars | 5,386 |
+| Forks | 500 |
+| Stars this week | 2,099 |
 
 ---
 
@@ -41,9 +41,9 @@ Information gathering framework for phone numbers
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,933 |
-| Forks | 6,555 |
-| Stars this week | 122 |
+| Stars | 18,968 |
+| Forks | 6,569 |
+| Stars this week | 146 |
 
 ---
 
@@ -54,35 +54,35 @@ D2 is a modern diagram scripting language that turns text to diagrams.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,222 |
-| Forks | 816 |
-| Stars this week | 117 |
+| Stars | 26,234 |
+| Forks | 817 |
+| Stars this week | 149 |
 
 ---
 
-## 5. [siderolabs/talos](https://github.com/siderolabs/talos) 🆕
+## 5. [siderolabs/talos](https://github.com/siderolabs/talos)
 
 Talos Linux is a modern Linux distribution built for Kubernetes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,702 |
-| Forks | 988 |
-| Stars this week | 54 |
+| Stars | 11,703 |
+| Forks | 992 |
+| Stars this week | 52 |
 
 ---
 
-## 6. [bex-co/bex](https://github.com/bex-co/bex) 🆕
+## 6. [bex-co/bex](https://github.com/bex-co/bex)
 
 The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,958 |
+| Stars | 1,960 |
 | Forks | 220 |
-| Stars this week | 152 |
+| Stars this week | 95 |
 
 ---
 
@@ -93,9 +93,9 @@ Connect your company's data, let an agent draft an ontology over it, and load it
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,689 |
-| Forks | 363 |
-| Stars this week | 275 |
+| Stars | 2,702 |
+| Forks | 364 |
+| Stars this week | 335 |
 
 ---
 
@@ -106,35 +106,35 @@ Reliable model swapping for any local AI server. Chosen by thousands of users. B
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,511 |
-| Forks | 598 |
-| Stars this week | 82 |
+| Stars | 6,520 |
+| Forks | 599 |
+| Stars this week | 84 |
 
 ---
 
-## 9. [superplanehq/superplane](https://github.com/superplanehq/superplane) 🆕
+## 9. [superplanehq/superplane](https://github.com/superplanehq/superplane)
 
 Open Source workflow engine for building your own software factory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,559 |
-| Forks | 756 |
-| Stars this week | 252 |
+| Stars | 10,567 |
+| Forks | 759 |
+| Stars this week | 239 |
 
 ---
 
 ## 10. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
 
-Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.
+Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,926 |
-| Forks | 270 |
-| Stars this week | 147 |
+| Stars | 1,932 |
+| Forks | 272 |
+| Stars this week | 155 |
 
 ---
 
@@ -145,9 +145,9 @@ Glamourous agentic coding for all 💘
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,729 |
-| Forks | 2,430 |
-| Stars this week | 446 |
+| Stars | 29,741 |
+| Forks | 2,429 |
+| Stars this week | 449 |
 
 ---
 
@@ -158,9 +158,9 @@ The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that l
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,985 |
-| Forks | 383 |
-| Stars this week | 329 |
+| Stars | 11,019 |
+| Forks | 385 |
+| Stars this week | 347 |
 
 ---
 
@@ -169,22 +169,22 @@ The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that l
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,218 |
+| Stars | 2,220 |
 | Forks | 326 |
-| Stars this week | 44 |
+| Stars this week | 46 |
 
 ---
 
-## 14. [garethgeorge/backrest](https://github.com/garethgeorge/backrest) 🆕
+## 14. [garethgeorge/backrest](https://github.com/garethgeorge/backrest)
 
 Backrest is a web UI and orchestrator for restic backup.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,168 |
+| Stars | 8,184 |
 | Forks | 277 |
-| Stars this week | 94 |
+| Stars this week | 98 |
 
 ---
 
@@ -195,9 +195,9 @@ Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 190,347 |
-| Forks | 19,643 |
-| Stars this week | 947 |
+| Stars | 190,425 |
+| Forks | 19,657 |
+| Stars this week | 944 |
 
 ---
 
@@ -208,9 +208,9 @@ A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,022 |
+| Stars | 30,056 |
 | Forks | 1,976 |
-| Stars this week | 727 |
+| Stars this week | 588 |
 
 ---
 
@@ -221,9 +221,9 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,488 |
-| Forks | 335 |
-| Stars this week | 775 |
+| Stars | 6,501 |
+| Forks | 336 |
+| Stars this week | 762 |
 
 ---
 
@@ -234,9 +234,9 @@ Open and extensible continuous delivery solution for Kubernetes. Powered by GitO
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,803 |
-| Forks | 855 |
-| Stars this week | 198 |
+| Stars | 8,808 |
+| Forks | 850 |
+| Stars this week | 39 |
 
 ---
 
@@ -247,9 +247,9 @@ Develop desktop apps with native UI or web frontend in Go
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,474 |
-| Forks | 594 |
-| Stars this week | 572 |
+| Stars | 8,504 |
+| Forks | 600 |
+| Stars this week | 485 |
 
 ---
 
@@ -260,21 +260,21 @@ The Prometheus monitoring system and time series database.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 68,391 |
-| Forks | 11,141 |
-| Stars this week | 306 |
+| Stars | 68,400 |
+| Forks | 11,142 |
+| Stars this week | 157 |
 
 ---
 
-## 21. [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) 🆕
+## 21. [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router)
 
 An open, programmable decision layer for models and compute.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,725 |
-| Forks | 1,239 |
-| Stars this week | 61 |
+| Stars | 6,729 |
+| Forks | 1,242 |
+| Stars this week | 58 |
 
 ---

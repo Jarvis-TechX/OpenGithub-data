@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:03Z
+**Snapshot Time:** 2026-12-17T05:43:54Z
 **Total Repositories:** 11
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,557 |
-| Forks | 2,762 |
-| Stars this week | 5,826 |
+| Stars | 41,850 |
+| Forks | 2,761 |
+| Stars this week | 6,499 |
 
 ---
 
@@ -28,22 +28,22 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 214,333 |
-| Forks | 12,731 |
-| Stars this week | 6,805 |
+| Stars | 214,876 |
+| Forks | 12,581 |
+| Stars this week | 7,014 |
 
 ---
 
-## 3. [openai/plugins](https://github.com/openai/plugins) 🆕
+## 3. [openai/plugins](https://github.com/openai/plugins)
 
 OpenAI Plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 9,481 |
-| Forks | 1,220 |
-| Stars this week | 876 |
+| Stars | 10,382 |
+| Forks | 1,274 |
+| Stars this week | 907 |
 
 ---
 
@@ -54,9 +54,9 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 111,256 |
-| Forks | 7,639 |
-| Stars this week | 4,680 |
+| Stars | 111,561 |
+| Forks | 7,626 |
+| Stars this week | 4,780 |
 
 ---
 
@@ -67,9 +67,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 88,154 |
-| Forks | 6,258 |
-| Stars this week | 4,728 |
+| Stars | 88,358 |
+| Forks | 6,066 |
+| Stars this week | 4,808 |
 
 ---
 
@@ -80,9 +80,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,369 |
-| Forks | 3,781 |
-| Stars this week | 660 |
+| Stars | 52,380 |
+| Forks | 3,794 |
+| Stars this week | 664 |
 
 ---
 
@@ -93,9 +93,9 @@ Grab your own sweet-looking '.is-a.dev' subdomain.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,158 |
-| Forks | 38,655 |
-| Stars this week | 151 |
+| Stars | 12,163 |
+| Forks | 38,737 |
+| Stars this week | 149 |
 
 ---
 
@@ -106,9 +106,9 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,531 |
-| Forks | 3,273 |
-| Stars this week | 803 |
+| Stars | 33,555 |
+| Forks | 3,258 |
+| Stars this week | 567 |
 
 ---
 
@@ -119,9 +119,9 @@ Community curated list of templates for the nuclei engine to find security vulne
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 13,573 |
-| Forks | 3,851 |
-| Stars this week | 79 |
+| Stars | 13,574 |
+| Forks | 3,852 |
+| Stars this week | 78 |
 
 ---
 
@@ -132,9 +132,9 @@ All your computers and your phone/iPhone, working as one desk. Screens, apps, fi
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 6,568 |
-| Forks | 578 |
-| Stars this week | 527 |
+| Stars | 6,637 |
+| Forks | 584 |
+| Stars this week | 556 |
 
 ---
 
@@ -145,8 +145,8 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,183 |
-| Forks | 1,588 |
-| Stars this week | 1,273 |
+| Stars | 28,289 |
+| Forks | 1,592 |
+| Stars this week | 1,256 |
 
 ---

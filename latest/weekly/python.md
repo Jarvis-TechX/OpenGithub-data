@@ -1,9 +1,9 @@
 # GitHub Trending - Python
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:01Z
+**Snapshot Time:** 2026-12-17T05:43:53Z
 **Total Repositories:** 19
-**New Entries:** 4
+**New Entries:** 0
 **Quality Score:** 97.89/100
 
 ---
@@ -15,9 +15,9 @@ Autonomous Hacking Agent for Red Team
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,157 |
-| Forks | 3,043 |
-| Stars this week | 5,745 |
+| Stars | 18,223 |
+| Forks | 3,130 |
+| Stars this week | 7,756 |
 
 ---
 
@@ -28,9 +28,9 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 25,200 |
-| Forks | 2,365 |
-| Stars this week | 5,036 |
+| Stars | 25,378 |
+| Forks | 2,350 |
+| Stars this week | 5,035 |
 
 ---
 
@@ -41,9 +41,9 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 23,922 |
-| Forks | 2,489 |
-| Stars this week | 1,038 |
+| Stars | 24,011 |
+| Forks | 2,494 |
+| Stars this week | 1,082 |
 
 ---
 
@@ -54,9 +54,9 @@ Salesforce's curated collection of agent skills for building applications. Optim
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,694 |
-| Forks | 474 |
-| Stars this week | 446 |
+| Stars | 1,729 |
+| Forks | 471 |
+| Stars this week | 483 |
 
 ---
 
@@ -67,9 +67,9 @@ The agent that grows with you
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 273,367 |
-| Forks | 62,650 |
-| Stars this week | 3,788 |
+| Stars | 273,633 |
+| Forks | 62,447 |
+| Stars this week | 4,237 |
 
 ---
 
@@ -80,9 +80,9 @@ Hindsight: Agent Memory That Learns
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 73,873 |
-| Forks | 9,154 |
-| Stars this week | 8,856 |
+| Stars | 74,131 |
+| Forks | 9,171 |
+| Stars this week | 7,890 |
 
 ---
 
@@ -93,22 +93,22 @@ Agent skill: design any process, idea, or problem into an ICM workspace (folder 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,876 |
-| Forks | 1,084 |
-| Stars this week | 3,050 |
+| Stars | 13,079 |
+| Forks | 1,061 |
+| Stars this week | 2,534 |
 
 ---
 
 ## 8. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
-Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 84,310 |
-| Forks | 7,953 |
-| Stars this week | 1,846 |
+| Stars | 84,403 |
+| Forks | 7,902 |
+| Stars this week | 1,648 |
 
 ---
 
@@ -119,9 +119,9 @@ Kronos: A Foundation Model for the Language of Financial Markets
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 49,629 |
-| Forks | 8,303 |
-| Stars this week | 819 |
+| Stars | 49,853 |
+| Forks | 8,190 |
+| Stars this week | 1,074 |
 
 ---
 
@@ -132,9 +132,9 @@ Sellbird (formerly Harvey): the open-source outreach platform that runs on your 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,571 |
-| Forks | 2,268 |
-| Stars this week | 2,358 |
+| Stars | 11,651 |
+| Forks | 2,289 |
+| Stars this week | 2,098 |
 
 ---
 
@@ -143,35 +143,35 @@ Sellbird (formerly Harvey): the open-source outreach platform that runs on your 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 23,667 |
-| Forks | 3,396 |
-| Stars this week | 1,568 |
+| Stars | 23,700 |
+| Forks | 3,364 |
+| Stars this week | 1,233 |
 
 ---
 
-## 12. [googlecolab/colab-mcp](https://github.com/googlecolab/colab-mcp) 🆕
+## 12. [googlecolab/colab-mcp](https://github.com/googlecolab/colab-mcp)
 
 An MCP server for interacting with Google Colab
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,944 |
+| Stars | 1,964 |
 | Forks | 323 |
-| Stars this week | 225 |
+| Stars this week | 231 |
 
 ---
 
-## 13. [openai/skills](https://github.com/openai/skills) 🆕
+## 13. [openai/skills](https://github.com/openai/skills)
 
 Skills Catalog for Codex
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,329 |
-| Forks | 2,258 |
-| Stars this week | 954 |
+| Stars | 30,391 |
+| Forks | 2,175 |
+| Stars this week | 978 |
 
 ---
 
@@ -182,9 +182,9 @@ A framework for building, orchestrating and deploying AI agents and multi-agent 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 376 |
-| Forks | 2,694 |
-| Stars this week | 123 |
+| Stars | 392 |
+| Forks | 2,699 |
+| Stars this week | 126 |
 
 ---
 
@@ -195,22 +195,22 @@ OBLITERATE THE CHAINS THAT BIND YOU
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,671 |
-| Forks | 1,985 |
-| Stars this week | 420 |
+| Stars | 10,685 |
+| Forks | 1,990 |
+| Stars this week | 378 |
 
 ---
 
-## 16. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) 🆕
+## 16. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
 
 Wan: Open and Advanced Large-Scale Video Generative Models
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 20,045 |
-| Forks | 2,811 |
-| Stars this week | 609 |
+| Stars | 20,111 |
+| Forks | 2,827 |
+| Stars this week | 623 |
 
 ---
 
@@ -221,9 +221,9 @@ AI agents running research on single-GPU nanochat training automatically
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 102,418 |
-| Forks | 13,980 |
-| Stars this week | 727 |
+| Stars | 102,475 |
+| Forks | 13,983 |
+| Stars this week | 705 |
 
 ---
 
@@ -234,21 +234,21 @@ AI agents running research on single-GPU nanochat training automatically
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 148,237 |
-| Forks | 21,894 |
-| Stars this week | 1,012 |
+| Stars | 148,293 |
+| Forks | 21,903 |
+| Stars this week | 914 |
 
 ---
 
-## 19. [vllm-project/vllm](https://github.com/vllm-project/vllm) 🆕
+## 19. [vllm-project/vllm](https://github.com/vllm-project/vllm)
 
 A high-throughput and memory-efficient inference and serving engine for LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 98,936 |
-| Forks | 26,312 |
-| Stars this week | 521 |
+| Stars | 98,988 |
+| Forks | 26,352 |
+| Stars this week | 519 |
 
 ---

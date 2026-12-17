@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:05Z
+**Snapshot Time:** 2026-12-17T05:43:56Z
 **Total Repositories:** 20
-**New Entries:** 3
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,269 |
-| Forks | 2,148 |
-| Stars this week | 11,968 |
+| Stars | 18,752 |
+| Forks | 1,914 |
+| Stars this week | 12,710 |
 
 ---
 
@@ -28,9 +28,9 @@ MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,649 |
-| Forks | 440 |
-| Stars this week | 1,218 |
+| Stars | 3,706 |
+| Forks | 439 |
+| Stars this week | 1,071 |
 
 ---
 
@@ -41,9 +41,9 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 95,127 |
-| Forks | 14,785 |
-| Stars this week | 3,337 |
+| Stars | 95,268 |
+| Forks | 14,603 |
+| Stars this week | 3,507 |
 
 ---
 
@@ -54,9 +54,9 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 9,514 |
-| Forks | 1,219 |
-| Stars this week | 3,996 |
+| Stars | 9,677 |
+| Forks | 1,239 |
+| Stars this week | 3,813 |
 
 ---
 
@@ -67,9 +67,9 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 187,742 |
-| Forks | 12,099 |
-| Stars this week | 19,879 |
+| Stars | 189,668 |
+| Forks | 12,233 |
+| Stars this week | 19,863 |
 
 ---
 
@@ -80,9 +80,9 @@ Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeli
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,865 |
-| Forks | 8,046 |
-| Stars this week | 923 |
+| Stars | 4,930 |
+| Forks | 8,061 |
+| Stars this week | 906 |
 
 ---
 
@@ -93,9 +93,9 @@ Cursor plugin specification and official plugins
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 25,491 |
-| Forks | 2,955 |
-| Stars this week | 2,753 |
+| Stars | 25,738 |
+| Forks | 2,947 |
+| Stars this week | 2,878 |
 
 ---
 
@@ -106,9 +106,9 @@ BookOrbit: Your Reading Space
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,105 |
-| Forks | 613 |
-| Stars this week | 934 |
+| Stars | 8,203 |
+| Forks | 616 |
+| Stars this week | 821 |
 
 ---
 
@@ -119,9 +119,9 @@ Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,048 |
-| Forks | 2,013 |
-| Stars this week | 1,475 |
+| Stars | 15,175 |
+| Forks | 2,023 |
+| Stars this week | 1,361 |
 
 ---
 
@@ -132,9 +132,9 @@ Shannon is an AI pentester for web applications and APIs. It analyzes your sourc
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 54,542 |
-| Forks | 6,671 |
-| Stars this week | 1,664 |
+| Stars | 54,667 |
+| Forks | 6,432 |
+| Stars this week | 1,798 |
 
 ---
 
@@ -145,9 +145,9 @@ Ship agent-written code you can trust: review, QA, a destructive-command guard a
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 144,293 |
-| Forks | 21,422 |
-| Stars this week | 1,378 |
+| Stars | 144,465 |
+| Forks | 21,439 |
+| Stars this week | 1,437 |
 
 ---
 
@@ -158,9 +158,9 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 47,566 |
-| Forks | 7,301 |
-| Stars this week | 1,287 |
+| Stars | 47,660 |
+| Forks | 7,312 |
+| Stars this week | 1,165 |
 
 ---
 
@@ -171,9 +171,9 @@ Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,023 |
-| Forks | 608 |
-| Stars this week | 561 |
+| Stars | 6,327 |
+| Forks | 575 |
+| Stars this week | 536 |
 
 ---
 
@@ -184,34 +184,34 @@ Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,256 |
-| Forks | 689 |
-| Stars this week | 1,688 |
+| Stars | 8,344 |
+| Forks | 699 |
+| Stars this week | 1,808 |
 
 ---
 
-## 15. [openclaw/openclaw](https://github.com/openclaw/openclaw) 🆕
+## 15. [openclaw/openclaw](https://github.com/openclaw/openclaw)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 396,290 |
-| Forks | 83,220 |
-| Stars this week | 801 |
+| Stars | 396,329 |
+| Forks | 83,231 |
+| Stars this week | 798 |
 
 ---
 
-## 16. [honojs/hono](https://github.com/honojs/hono) 🆕
+## 16. [honojs/hono](https://github.com/honojs/hono)
 
 Web framework built on Web Standards
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,391 |
-| Forks | 1,596 |
+| Stars | 33,405 |
+| Forks | 1,600 |
 | Stars this week | 135 |
 
 ---
@@ -223,9 +223,9 @@ A free and open source instant messaging and VoIP chat app built for friends, gr
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 11,714 |
-| Forks | 940 |
-| Stars this week | 272 |
+| Stars | 11,720 |
+| Forks | 942 |
+| Stars this week | 238 |
 
 ---
 
@@ -236,9 +236,9 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 107,778 |
-| Forks | 10,152 |
-| Stars this week | 9,046 |
+| Stars | 108,935 |
+| Forks | 10,153 |
+| Stars this week | 10,291 |
 
 ---
 
@@ -249,21 +249,21 @@ Visualize any GitHub codebase: free interactive architecture diagrams and one-mi
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 20,153 |
-| Forks | 1,522 |
-| Stars this week | 809 |
+| Stars | 20,211 |
+| Forks | 1,528 |
+| Stars this week | 679 |
 
 ---
 
-## 20. [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) 🆕
+## 20. [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
 
 Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,752 |
-| Forks | 1,071 |
-| Stars this week | 500 |
+| Stars | 6,765 |
+| Forks | 1,072 |
+| Stars this week | 504 |
 
 ---

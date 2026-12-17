@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:15Z
+**Snapshot Time:** 2026-12-17T05:44:04Z
 **Total Repositories:** 16
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,553 |
-| Forks | 1,244 |
-| Stars this week | 2,937 |
+| Stars | 7,785 |
+| Forks | 1,250 |
+| Stars this week | 2,714 |
 
 ---
 
@@ -28,9 +28,9 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 64,589 |
-| Forks | 7,210 |
-| Stars this week | 6,857 |
+| Stars | 65,028 |
+| Forks | 7,211 |
+| Stars this week | 6,262 |
 
 ---
 
@@ -41,9 +41,9 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,294 |
-| Forks | 432 |
-| Stars this week | 639 |
+| Stars | 4,334 |
+| Forks | 436 |
+| Stars this week | 594 |
 
 ---
 
@@ -54,9 +54,9 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,191 |
-| Forks | 1,148 |
-| Stars this week | 317 |
+| Stars | 13,204 |
+| Forks | 1,141 |
+| Stars this week | 281 |
 
 ---
 
@@ -67,9 +67,9 @@ Private, fast, and honest web browser
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 23,881 |
-| Forks | 768 |
-| Stars this week | 410 |
+| Stars | 23,914 |
+| Forks | 774 |
+| Stars this week | 427 |
 
 ---
 
@@ -80,9 +80,9 @@ A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 15,301 |
-| Forks | 2,971 |
-| Stars this week | 215 |
+| Stars | 15,309 |
+| Forks | 2,878 |
+| Stars this week | 230 |
 
 ---
 
@@ -93,9 +93,9 @@ llama.cpp fork with additional SOTA quants and improved performance
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,600 |
-| Forks | 564 |
-| Stars this week | 106 |
+| Stars | 3,604 |
+| Forks | 565 |
+| Stars this week | 100 |
 
 ---
 
@@ -106,9 +106,9 @@ Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 24,879 |
-| Forks | 1,392 |
-| Stars this week | 185 |
+| Stars | 24,889 |
+| Forks | 1,393 |
+| Stars this week | 169 |
 
 ---
 
@@ -119,9 +119,9 @@ Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation o
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 384 |
+| Stars | 392 |
 | Forks | 34 |
-| Stars this week | 65 |
+| Stars this week | 64 |
 
 ---
 
@@ -132,9 +132,9 @@ A high performance, editable terrain system for Godot 4.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,331 |
-| Forks | 461 |
-| Stars this week | 218 |
+| Stars | 5,346 |
+| Forks | 464 |
+| Stars this week | 196 |
 
 ---
 
@@ -145,9 +145,9 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,530 |
-| Forks | 799 |
-| Stars this week | 268 |
+| Stars | 9,531 |
+| Forks | 796 |
+| Stars this week | 132 |
 
 ---
 
@@ -158,22 +158,22 @@ Speech synthesis, speech recognition and voice activity detection for voice conv
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 781 |
-| Forks | 71 |
-| Stars this week | 110 |
+| Stars | 799 |
+| Forks | 72 |
+| Stars this week | 91 |
 
 ---
 
-## 13. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) 🆕
+## 13. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
 ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,554 |
-| Forks | 9,453 |
-| Stars this week | 190 |
+| Stars | 51,567 |
+| Forks | 9,464 |
+| Stars this week | 187 |
 
 ---
 
@@ -184,22 +184,22 @@ A Wayland compositor designed for daily use, with scrolling, dwindle, master, an
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,434 |
-| Forks | 202 |
-| Stars this week | 263 |
+| Stars | 2,448 |
+| Forks | 207 |
+| Stars this week | 231 |
 
 ---
 
-## 15. [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) 🆕
+## 15. [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)
 
 Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 20,574 |
-| Forks | 1,543 |
-| Stars this week | 73 |
+| Stars | 20,579 |
+| Forks | 1,545 |
+| Stars this week | 77 |
 
 ---
 
@@ -210,8 +210,8 @@ Industry-standard navigation-mesh toolset for games
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,771 |
-| Forks | 1,932 |
-| Stars this week | 218 |
+| Stars | 8,782 |
+| Forks | 1,936 |
+| Stars this week | 193 |
 
 ---

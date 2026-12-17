@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:42Z
-**Total Repositories:** 18
-**New Entries:** 2
+**Snapshot Time:** 2026-12-17T05:44:25Z
+**Total Repositories:** 17
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,400 |
-| Forks | 9,356 |
-| Stars this month | 583 |
+| Stars | 38,412 |
+| Forks | 9,366 |
+| Stars this month | 589 |
 
 ---
 
@@ -28,9 +28,9 @@ Apache Kafka - A distributed event streaming platform
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,491 |
-| Forks | 16,920 |
-| Stars this month | 449 |
+| Stars | 34,493 |
+| Forks | 16,923 |
+| Stars this month | 450 |
 
 ---
 
@@ -41,9 +41,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,645 |
-| Forks | 508 |
-| Stars this month | 830 |
+| Stars | 5,656 |
+| Forks | 512 |
+| Stars this month | 798 |
 
 ---
 
@@ -54,9 +54,9 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,174 |
-| Forks | 8,735 |
-| Stars this month | 2,371 |
+| Stars | 67,224 |
+| Forks | 8,741 |
+| Stars this month | 2,374 |
 
 ---
 
@@ -67,8 +67,8 @@ Termux add-on app which exposes device functionality as API to command line prog
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,864 |
-| Forks | 1,074 |
+| Stars | 4,869 |
+| Forks | 1,073 |
 | Stars this month | 223 |
 
 ---
@@ -80,9 +80,9 @@ The launcher for Minecraft: Bedrock Edition on Android
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 808 |
-| Forks | 252 |
-| Stars this month | 101 |
+| Stars | 809 |
+| Forks | 250 |
+| Stars this month | 95 |
 
 ---
 
@@ -93,9 +93,9 @@ Telegram for Android source
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,700 |
-| Forks | 11,072 |
-| Stars this month | 460 |
+| Stars | 30,710 |
+| Forks | 11,080 |
+| Stars this month | 467 |
 
 ---
 
@@ -106,39 +106,26 @@ The main repository of Telegram X — official alternative Telegram client for A
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,349 |
-| Forks | 1,264 |
-| Stars this month | 167 |
+| Stars | 6,350 |
+| Forks | 1,265 |
+| Stars this month | 169 |
 
 ---
 
-## 9. [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
-
-LSPosed Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 26,012 |
-| Forks | 3,602 |
-| Stars this month | 602 |
-
----
-
-## 10. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 🆕
+## 9. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)
 
 HyperOS enhancement module - Make HyperOS Great Again!
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,982 |
+| Stars | 5,984 |
 | Forks | 509 |
-| Stars this month | 253 |
+| Stars this month | 250 |
 
 ---
 
-## 11. [apache/cassandra](https://github.com/apache/cassandra)
+## 10. [apache/cassandra](https://github.com/apache/cassandra)
 
 Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
@@ -146,25 +133,25 @@ Open source transactional distributed database. Linear scalability and proven fa
 |--------|-------|
 | Language | Java |
 | Stars | 10,180 |
-| Forks | 4,027 |
-| Stars this month | 79 |
+| Forks | 4,020 |
+| Stars this month | 80 |
 
 ---
 
-## 12. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
+## 11. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
 
 The API and the developer guide for Shizuku and Sui.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,945 |
-| Forks | 1,410 |
-| Stars this month | 172 |
+| Stars | 2,949 |
+| Forks | 1,409 |
+| Stars this month | 169 |
 
 ---
 
-## 13. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) 🆕
+## 12. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
 
 A libre lightweight streaming front-end for Android.
 
@@ -172,72 +159,72 @@ A libre lightweight streaming front-end for Android.
 |--------|-------|
 | Language | Java |
 | Stars | 41,459 |
-| Forks | 4,110 |
-| Stars this month | 816 |
+| Forks | 4,114 |
+| Stars this month | 813 |
 
 ---
 
-## 14. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
+## 13. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
 
 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 664 |
+| Stars | 678 |
 | Forks | 40 |
-| Stars this month | 228 |
+| Stars this month | 295 |
 
 ---
 
-## 15. [traccar/traccar](https://github.com/traccar/traccar)
+## 14. [traccar/traccar](https://github.com/traccar/traccar)
 
 Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,344 |
-| Forks | 3,558 |
-| Stars this month | 220 |
+| Stars | 8,353 |
+| Forks | 3,559 |
+| Stars this month | 229 |
 
 ---
 
-## 16. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+## 15. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
 
 Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 531 |
-| Forks | 99 |
-| Stars this month | 283 |
+| Stars | 540 |
+| Forks | 100 |
+| Stars this month | 274 |
 
 ---
 
-## 17. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 16. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 
 Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,360 |
-| Forks | 39,825 |
-| Stars this month | 137 |
+| Stars | 60,361 |
+| Forks | 39,822 |
+| Stars this month | 138 |
 
 ---
 
-## 18. [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android)
+## 17. [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android)
 
 GameStream client for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 7,824 |
-| Forks | 1,991 |
-| Stars this month | 347 |
+| Stars | 7,831 |
+| Forks | 1,996 |
+| Stars this month | 356 |
 
 ---

@@ -1,35 +1,35 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-16T11:42:56Z
+**Snapshot Time:** 2026-12-17T05:43:49Z
 **Total Repositories:** 17
-**New Entries:** 11
+**New Entries:** 0
 **Quality Score:** 95.29/100
 
 ---
 
-## 1. [Zaneris/passenger](https://github.com/Zaneris/passenger) 🆕
+## 1. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
 An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,658 |
-| Forks | 119 |
-| Stars today | 521 |
+| Stars | 1,958 |
+| Forks | 142 |
+| Stars today | 523 |
 
 ---
 
-## 2. [dotnet/runtime](https://github.com/dotnet/runtime) 🆕
+## 2. [dotnet/runtime](https://github.com/dotnet/runtime)
 
 .NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,501 |
-| Forks | 5,836 |
+| Stars | 18,508 |
+| Forks | 5,838 |
 | Stars today | 7 |
 
 ---
@@ -41,9 +41,9 @@ Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 291 |
-| Forks | 60 |
-| Stars today | 19 |
+| Stars | 324 |
+| Forks | 64 |
+| Stars today | 75 |
 
 ---
 
@@ -54,9 +54,9 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,583 |
-| Forks | 11,286 |
-| Stars today | 11 |
+| Stars | 38,586 |
+| Forks | 10,902 |
+| Stars today | 7 |
 
 ---
 
@@ -67,9 +67,9 @@ Free, open-source file converter. Convert 300+ formats offline by drag & drop �
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 36,896 |
-| Forks | 2,085 |
-| Stars today | 385 |
+| Stars | 37,079 |
+| Forks | 2,093 |
+| Stars today | 454 |
 
 ---
 
@@ -78,20 +78,20 @@ Free, open-source file converter. Convert 300+ formats offline by drag & drop �
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 244 |
-| Forks | 17 |
-| Stars today | 57 |
+| Stars | 254 |
+| Forks | 20 |
+| Stars today | 13 |
 
 ---
 
-## 7. [Facepunch/sbox-mounts](https://github.com/Facepunch/sbox-mounts) 🆕
+## 7. [Facepunch/sbox-mounts](https://github.com/Facepunch/sbox-mounts)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 66 |
-| Forks | 36 |
-| Stars today | 12 |
+| Stars | 75 |
+| Forks | 42 |
+| Stars today | 17 |
 
 ---
 
@@ -102,48 +102,48 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,730 |
-| Forks | 1,700 |
-| Stars today | 28 |
+| Stars | 16,758 |
+| Forks | 1,703 |
+| Stars today | 43 |
 
 ---
 
-## 9. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public) 🆕
+## 9. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
 
 s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,699 |
-| Forks | 742 |
-| Stars today | 23 |
+| Stars | 6,716 |
+| Forks | 743 |
+| Stars today | 25 |
 
 ---
 
-## 10. [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) 🆕
+## 10. [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia)
 
 Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 31,943 |
-| Forks | 2,940 |
-| Stars today | 6 |
+| Stars | 31,948 |
+| Forks | 2,942 |
+| Stars today | 8 |
 
 ---
 
-## 11. [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14) 🆕
+## 11. [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14)
 
 A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,927 |
-| Forks | 5,953 |
-| Stars today | 1 |
+| Stars | 3,932 |
+| Forks | 5,959 |
+| Stars today | 3 |
 
 ---
 
@@ -154,72 +154,71 @@ Repository for skills to assist AI coding agents with .NET and C#
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,569 |
+| Stars | 6,574 |
 | Forks | 535 |
-| Stars today | 6 |
+| Stars today | 5 |
 
 ---
 
-## 13. [git-ecosystem/git-credential-manager](https://github.com/git-ecosystem/git-credential-manager) 🆕
+## 13. [git-ecosystem/git-credential-manager](https://github.com/git-ecosystem/git-credential-manager)
 
 Secure, cross-platform Git credential storage with authentication to GitHub, Azure Repos, and other popular Git hosting services.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 9,534 |
+| Stars | 9,533 |
 | Forks | 3,012 |
-| Stars today | 2 |
 
 ---
 
-## 14. [microsoft/aspire](https://github.com/microsoft/aspire) 🆕
+## 14. [microsoft/aspire](https://github.com/microsoft/aspire)
 
 Aspire is the tool for code-first, extensible, observable dev and deploy.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,493 |
+| Stars | 6,494 |
 | Forks | 1,063 |
-| Stars today | 3 |
+| Stars today | 2 |
 
 ---
 
-## 15. [gitextensions/gitextensions](https://github.com/gitextensions/gitextensions) 🆕
+## 15. [gitextensions/gitextensions](https://github.com/gitextensions/gitextensions)
 
 Git Extensions is a standalone UI tool for managing git repositories. It also integrates with Windows Explorer and Microsoft Visual Studio (2015/2017/2019).
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,656 |
+| Stars | 8,657 |
 | Forks | 2,243 |
 
 ---
 
-## 16. [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet) 🆕
+## 16. [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet)
 
 EarTrumpet - Volume Control for Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,708 |
-| Forks | 632 |
+| Stars | 11,716 |
+| Forks | 633 |
 | Stars today | 20 |
 
 ---
 
-## 17. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
+## 17. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
 
 The Free Software Media System - Server Backend & API
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 60,575 |
-| Forks | 6,002 |
-| Stars today | 40 |
+| Stars | 60,592 |
+| Forks | 6,010 |
+| Stars today | 43 |
 
 ---

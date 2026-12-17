@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:12Z
+**Snapshot Time:** 2026-12-17T05:44:01Z
 **Total Repositories:** 11
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 20,865 |
-| Forks | 1,725 |
-| Stars this week | 7,804 |
+| Stars | 21,339 |
+| Forks | 1,747 |
+| Stars this week | 6,972 |
 
 ---
 
@@ -28,9 +28,9 @@ Built from the ground up for speed. Flectar Mail delivers native performance, in
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,927 |
-| Forks | 335 |
-| Stars this week | 1,251 |
+| Stars | 4,982 |
+| Forks | 316 |
+| Stars this week | 1,275 |
 
 ---
 
@@ -41,9 +41,9 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 41,237 |
-| Forks | 2,965 |
-| Stars this week | 1,461 |
+| Stars | 41,381 |
+| Forks | 2,723 |
+| Stars this week | 1,623 |
 
 ---
 
@@ -54,9 +54,9 @@ Rust GUI components for building fantastic cross-platform desktop application by
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 23,040 |
-| Forks | 1,444 |
-| Stars this week | 845 |
+| Stars | 23,148 |
+| Forks | 1,448 |
+| Stars this week | 933 |
 
 ---
 
@@ -67,21 +67,21 @@ reims-vgpu is an experimental virtual GPU for macOS guests
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,259 |
-| Forks | 178 |
-| Stars this week | 227 |
+| Stars | 1,286 |
+| Forks | 183 |
+| Stars this week | 231 |
 
 ---
 
-## 6. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) 🆕
+## 6. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 135,727 |
-| Forks | 22,354 |
+| Stars | 135,868 |
+| Forks | 22,406 |
 | Stars this week | 1,647 |
 
 ---
@@ -93,9 +93,9 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,162 |
-| Forks | 335 |
-| Stars this week | 3,963 |
+| Stars | 7,334 |
+| Forks | 313 |
+| Stars this week | 4,181 |
 
 ---
 
@@ -106,9 +106,9 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 22,280 |
-| Forks | 753 |
-| Stars this week | 11,684 |
+| Stars | 23,349 |
+| Forks | 791 |
+| Stars this week | 12,194 |
 
 ---
 
@@ -119,9 +119,9 @@ Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,754 |
-| Forks | 281 |
-| Stars this week | 1,011 |
+| Stars | 1,800 |
+| Forks | 289 |
+| Stars this week | 1,025 |
 
 ---
 
@@ -132,21 +132,21 @@ Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,734 |
-| Forks | 403 |
-| Stars this week | 480 |
+| Stars | 4,843 |
+| Forks | 411 |
+| Stars this week | 509 |
 
 ---
 
-## 11. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
+## 11. [ruvnet/RuView](https://github.com/ruvnet/RuView)
 
 π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 107,522 |
-| Forks | 14,002 |
-| Stars this week | 991 |
+| Stars | 107,596 |
+| Forks | 14,014 |
+| Stars this week | 999 |
 
 ---

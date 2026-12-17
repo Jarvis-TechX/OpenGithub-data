@@ -1,9 +1,9 @@
 # GitHub Trending - Php
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:33Z
+**Snapshot Time:** 2026-12-17T05:44:18Z
 **Total Repositories:** 21
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,421 |
-| Forks | 12,213 |
-| Stars this month | 479 |
+| Stars | 35,424 |
+| Forks | 12,203 |
+| Stars this month | 483 |
 
 ---
 
@@ -28,9 +28,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 37,873 |
-| Forks | 5,483 |
-| Stars this month | 442 |
+| Stars | 37,878 |
+| Forks | 5,487 |
+| Stars this month | 444 |
 
 ---
 
@@ -41,9 +41,9 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 68,368 |
+| Stars | 68,390 |
 | Forks | 6,299 |
-| Stars this month | 2,390 |
+| Stars this month | 2,407 |
 
 ---
 
@@ -54,9 +54,9 @@ Own the flow: open-source AI platform for your knowledge, models and channels! A
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,440 |
-| Forks | 180 |
-| Stars this month | 1,137 |
+| Stars | 1,450 |
+| Forks | 181 |
+| Stars this month | 1,127 |
 
 ---
 
@@ -67,9 +67,9 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,389 |
-| Forks | 4,124 |
-| Stars this month | 229 |
+| Stars | 15,395 |
+| Forks | 4,125 |
+| Stars this month | 233 |
 
 ---
 
@@ -80,9 +80,9 @@ MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,788 |
+| Stars | 6,789 |
 | Forks | 1,710 |
-| Stars this month | 123 |
+| Stars this month | 126 |
 
 ---
 
@@ -93,9 +93,9 @@ Personal CRM and backend for your agents. Remember everything about your friends
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 26,070 |
-| Forks | 2,657 |
-| Stars this month | 339 |
+| Stars | 26,083 |
+| Forks | 2,658 |
+| Stars this month | 344 |
 
 ---
 
@@ -106,9 +106,9 @@ The Symfony PHP framework
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,471 |
-| Forks | 10,000 |
-| Stars this month | 205 |
+| Stars | 31,472 |
+| Forks | 9,997 |
+| Stars this month | 204 |
 
 ---
 
@@ -119,9 +119,9 @@ The Symfony PHP framework
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,120 |
+| Stars | 6,123 |
 | Forks | 1,171 |
-| Stars this month | 223 |
+| Stars this month | 228 |
 
 ---
 
@@ -145,9 +145,9 @@ Mautic: Open Source Marketing Automation Software.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 11,231 |
-| Forks | 3,607 |
-| Stars this month | 254 |
+| Stars | 11,235 |
+| Forks | 3,611 |
+| Stars this month | 255 |
 
 ---
 
@@ -158,9 +158,9 @@ A self hostable app that tracks prices and sends you notifications when prices m
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,831 |
-| Forks | 139 |
-| Stars this month | 326 |
+| Stars | 1,833 |
+| Forks | 141 |
+| Stars this month | 329 |
 
 ---
 
@@ -171,9 +171,9 @@ The most popular open source electronic health records and medical practice mana
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,700 |
-| Forks | 3,177 |
-| Stars this month | 104 |
+| Stars | 5,702 |
+| Forks | 3,178 |
+| Stars this month | 106 |
 
 ---
 
@@ -184,13 +184,13 @@ An open-source framework for building polished, maintainable business software w
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 32,735 |
-| Forks | 4,269 |
+| Stars | 32,736 |
+| Forks | 4,272 |
 | Stars this month | 285 |
 
 ---
 
-## 15. [wallabag/wallabag](https://github.com/wallabag/wallabag) 🆕
+## 15. [wallabag/wallabag](https://github.com/wallabag/wallabag)
 
 wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 
@@ -198,8 +198,8 @@ wallabag is a self hostable application for saving web pages: Save and classify 
 |--------|-------|
 | Language | PHP |
 | Stars | 13,099 |
-| Forks | 932 |
-| Stars this month | 75 |
+| Forks | 933 |
+| Stars this month | 76 |
 
 ---
 
@@ -210,9 +210,9 @@ Async PHP client API for the telegram MTProto protocol
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,580 |
+| Stars | 3,581 |
 | Forks | 953 |
-| Stars this month | 36 |
+| Stars this month | 35 |
 
 ---
 
@@ -223,9 +223,9 @@ Dolibarr ERP CRM is a modern software package to manage your company or foundati
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,978 |
-| Forks | 3,665 |
-| Stars this month | 114 |
+| Stars | 7,983 |
+| Forks | 3,667 |
+| Stars this month | 119 |
 
 ---
 
@@ -236,9 +236,9 @@ Firefly III: a personal finances manager
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 25,508 |
-| Forks | 2,429 |
-| Stars this month | 310 |
+| Stars | 25,512 |
+| Forks | 2,426 |
+| Stars this month | 318 |
 
 ---
 
@@ -249,7 +249,7 @@ OPNsense GUI, API and systems backend
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,912 |
+| Stars | 4,913 |
 | Forks | 1,054 |
 | Stars this month | 116 |
 
@@ -262,21 +262,21 @@ High-performance panel based on V2board secondary development supporting new pro
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,957 |
-| Forks | 1,396 |
-| Stars this month | 113 |
+| Stars | 4,955 |
+| Forks | 1,397 |
+| Stars this month | 110 |
 
 ---
 
-## 21. [bagisto/bagisto](https://github.com/bagisto/bagisto) 🆕
+## 21. [bagisto/bagisto](https://github.com/bagisto/bagisto)
 
 Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 28,555 |
+| Stars | 28,558 |
 | Forks | 3,431 |
-| Stars this month | 216 |
+| Stars this month | 219 |
 
 ---

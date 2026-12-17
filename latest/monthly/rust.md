@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:36Z
-**Total Repositories:** 12
-**New Entries:** 2
+**Snapshot Time:** 2026-12-17T05:44:21Z
+**Total Repositories:** 13
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 71,939 |
-| Forks | 3,473 |
-| Stars this month | 4,997 |
+| Stars | 72,006 |
+| Forks | 3,483 |
+| Stars this month | 5,135 |
 
 ---
 
@@ -28,9 +28,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 135,727 |
-| Forks | 22,354 |
-| Stars this month | 6,349 |
+| Stars | 135,868 |
+| Forks | 22,406 |
+| Stars this month | 6,443 |
 
 ---
 
@@ -41,125 +41,138 @@ Local voice dictation for mac, windows and linux
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,824 |
-| Forks | 833 |
-| Stars this month | 3,985 |
+| Stars | 10,891 |
+| Forks | 836 |
+| Stars this month | 3,851 |
 
 ---
 
-## 4. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 4. [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) 🆕
+
+herdr-core: terminals for coding agents
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,257 |
+| Forks | 382 |
+| Stars this month | 512 |
+
+---
+
+## 5. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 20,865 |
-| Forks | 1,725 |
-| Stars this month | 12,537 |
+| Stars | 21,339 |
+| Forks | 1,747 |
+| Stars this month | 13,212 |
 
 ---
 
-## 5. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 22,282 |
-| Forks | 754 |
-| Stars this month | 19,406 |
+| Stars | 23,349 |
+| Forks | 791 |
+| Stars this month | 20,969 |
 
 ---
 
-## 6. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
+## 7. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
 
 Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,939 |
-| Forks | 290 |
-| Stars this month | 3,861 |
+| Stars | 5,196 |
+| Forks | 301 |
+| Stars this month | 4,127 |
 
 ---
 
-## 7. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
+## 8. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
 
 Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,654 |
-| Forks | 3,703 |
-| Stars this month | 2,672 |
+| Stars | 35,680 |
+| Forks | 3,707 |
+| Stars this month | 2,673 |
 
 ---
 
-## 8. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein) 🆕
+## 9. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein)
 
 Tiny, Performant & 100% Native client for Discord made in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 2,373 |
-| Forks | 276 |
-| Stars this month | 1,068 |
+| Stars | 2,403 |
+| Forks | 279 |
+| Stars this month | 1,070 |
 
 ---
 
-## 9. [longbridge/nsh](https://github.com/longbridge/nsh)
+## 10. [longbridge/nsh](https://github.com/longbridge/nsh)
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,735 |
-| Forks | 403 |
-| Stars this month | 1,832 |
+| Stars | 4,843 |
+| Forks | 411 |
+| Stars this month | 1,895 |
 
 ---
 
-## 10. [CapSoftware/Cap](https://github.com/CapSoftware/Cap) 🆕
+## 11. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
 
 Open source Loom alternative. Beautiful, shareable screen recordings.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 26,645 |
-| Forks | 2,618 |
-| Stars this month | 1,609 |
+| Stars | 26,698 |
+| Forks | 2,629 |
+| Stars this month | 1,606 |
 
 ---
 
-## 11. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
+## 12. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
 
 programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,186 |
-| Forks | 267 |
-| Stars this month | 4,298 |
+| Stars | 7,255 |
+| Forks | 275 |
+| Stars this month | 4,348 |
 
 ---
 
-## 12. [malisper/pgrust](https://github.com/malisper/pgrust)
+## 13. [malisper/pgrust](https://github.com/malisper/pgrust)
 
 Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,708 |
-| Forks | 277 |
-| Stars this month | 893 |
+| Stars | 6,733 |
+| Forks | 282 |
+| Stars this month | 926 |
 
 ---

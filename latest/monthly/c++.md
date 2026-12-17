@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:40Z
+**Snapshot Time:** 2026-12-17T05:44:23Z
 **Total Repositories:** 22
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,458 |
-| Forks | 39,703 |
-| Stars this month | 1,961 |
+| Stars | 92,472 |
+| Forks | 39,649 |
+| Stars this month | 1,971 |
 
 ---
 
@@ -28,9 +28,9 @@ Port of OpenAI's Whisper model in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 56,156 |
-| Forks | 6,419 |
-| Stars this month | 1,150 |
+| Stars | 56,184 |
+| Forks | 6,410 |
+| Stars this month | 1,161 |
 
 ---
 
@@ -41,9 +41,9 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,530 |
-| Forks | 799 |
-| Stars this month | 673 |
+| Stars | 9,531 |
+| Forks | 796 |
+| Stars this month | 679 |
 
 ---
 
@@ -54,9 +54,9 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,191 |
-| Forks | 1,148 |
-| Stars this month | 906 |
+| Stars | 13,204 |
+| Forks | 1,141 |
+| Stars this month | 936 |
 
 ---
 
@@ -67,9 +67,9 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,294 |
-| Forks | 432 |
-| Stars this month | 1,985 |
+| Stars | 4,334 |
+| Forks | 436 |
+| Stars this month | 2,015 |
 
 ---
 
@@ -80,9 +80,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,553 |
-| Forks | 1,244 |
-| Stars this month | 6,333 |
+| Stars | 7,785 |
+| Forks | 1,250 |
+| Stars this month | 6,547 |
 
 ---
 
@@ -93,9 +93,9 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,211 |
-| Forks | 550 |
-| Stars this month | 4,590 |
+| Stars | 7,229 |
+| Forks | 551 |
+| Stars this month | 4,309 |
 
 ---
 
@@ -106,9 +106,9 @@ Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, B
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,974 |
-| Forks | 567 |
-| Stars this month | 715 |
+| Stars | 1,978 |
+| Forks | 570 |
+| Stars this month | 714 |
 
 ---
 
@@ -119,9 +119,9 @@ Self-hosted game stream host for Moonlight.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 44,964 |
-| Forks | 2,578 |
-| Stars this month | 1,639 |
+| Stars | 44,987 |
+| Forks | 2,583 |
+| Stars this month | 1,655 |
 
 ---
 
@@ -132,9 +132,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 139,372 |
-| Forks | 27,272 |
-| Stars this month | 5,604 |
+| Stars | 139,469 |
+| Forks | 27,312 |
+| Stars this month | 5,526 |
 
 ---
 
@@ -145,9 +145,9 @@ G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,924 |
-| Forks | 3,711 |
-| Stars this month | 453 |
+| Stars | 16,936 |
+| Forks | 3,718 |
+| Stars this month | 448 |
 
 ---
 
@@ -158,8 +158,8 @@ Cross-platform GUI proxy utility (Empowered by sing-box)
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,989 |
-| Forks | 637 |
+| Stars | 9,007 |
+| Forks | 638 |
 | Stars this month | 1,140 |
 
 ---
@@ -171,9 +171,9 @@ Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,657 |
-| Forks | 167 |
-| Stars this month | 795 |
+| Stars | 1,666 |
+| Forks | 168 |
+| Stars this month | 708 |
 
 ---
 
@@ -184,22 +184,22 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,660 |
-| Forks | 2,019 |
-| Stars this month | 712 |
+| Stars | 16,672 |
+| Forks | 2,025 |
+| Stars this month | 715 |
 
 ---
 
-## 15. [Niko1221/Strata](https://github.com/Niko1221/Strata) 🆕
+## 15. [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
 Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 64,589 |
-| Forks | 7,210 |
-| Stars this month | 20,290 |
+| Stars | 65,028 |
+| Forks | 7,211 |
+| Stars this month | 20,331 |
 
 ---
 
@@ -210,9 +210,9 @@ Snow Shot is free, open-source screenshot software and a screen recording tool f
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,843 |
-| Forks | 597 |
-| Stars this month | 1,769 |
+| Stars | 8,879 |
+| Forks | 600 |
+| Stars this month | 1,759 |
 
 ---
 
@@ -223,9 +223,9 @@ Official inference framework for 1-bit LLMs
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 42,878 |
-| Forks | 4,065 |
-| Stars this month | 1,366 |
+| Stars | 42,889 |
+| Forks | 4,067 |
+| Stars this month | 1,374 |
 
 ---
 
@@ -236,9 +236,9 @@ Godot Engine – Multi-platform 2D and 3D game engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 122,258 |
-| Forks | 27,973 |
-| Stars this month | 2,289 |
+| Stars | 122,301 |
+| Forks | 27,992 |
+| Stars this month | 2,312 |
 
 ---
 
@@ -249,21 +249,21 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,873 |
-| Forks | 3,984 |
-| Stars this month | 2,765 |
+| Stars | 13,879 |
+| Forks | 3,978 |
+| Stars this month | 2,763 |
 
 ---
 
-## 20. [nlohmann/json](https://github.com/nlohmann/json) 🆕
+## 20. [nlohmann/json](https://github.com/nlohmann/json)
 
 JSON for Modern C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,125 |
-| Forks | 7,625 |
+| Stars | 51,126 |
+| Forks | 7,626 |
 | Stars this month | 471 |
 
 ---
@@ -275,9 +275,9 @@ ClickHouse® is a real-time analytics database management system
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,554 |
-| Forks | 9,453 |
-| Stars this month | 792 |
+| Stars | 51,567 |
+| Forks | 9,464 |
+| Stars this month | 788 |
 
 ---
 
@@ -288,8 +288,8 @@ GoogleTest - Google Testing and Mocking Framework
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 39,884 |
+| Stars | 39,885 |
 | Forks | 11,041 |
-| Stars this month | 191 |
+| Stars this month | 193 |
 
 ---

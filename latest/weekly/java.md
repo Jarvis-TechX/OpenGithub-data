@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:17Z
+**Snapshot Time:** 2026-12-17T05:44:05Z
 **Total Repositories:** 17
-**New Entries:** 5
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Free and Open Source, Distributed, RESTful Search Engine
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 79,534 |
-| Forks | 26,149 |
-| Stars this week | 613 |
+| Stars | 79,542 |
+| Forks | 26,129 |
+| Stars this week | 379 |
 
 ---
 
@@ -28,9 +28,9 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,173 |
-| Forks | 8,735 |
-| Stars this week | 586 |
+| Stars | 67,224 |
+| Forks | 8,741 |
+| Stars this week | 599 |
 
 ---
 
@@ -41,9 +41,9 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 664 |
+| Stars | 678 |
 | Forks | 40 |
-| Stars this week | 73 |
+| Stars this week | 133 |
 
 ---
 
@@ -54,9 +54,9 @@ Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 531 |
-| Forks | 99 |
-| Stars this week | 111 |
+| Stars | 540 |
+| Forks | 100 |
+| Stars this week | 113 |
 
 ---
 
@@ -67,7 +67,7 @@ The most widely used, high performance Minecraft server that aims to fix gamepla
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,901 |
+| Stars | 12,904 |
 | Forks | 3,581 |
 | Stars this week | 44 |
 
@@ -80,9 +80,9 @@ The launcher for Minecraft: Bedrock Edition on Android
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 808 |
-| Forks | 252 |
-| Stars this week | 35 |
+| Stars | 809 |
+| Forks | 250 |
+| Stars this week | 34 |
 
 ---
 
@@ -93,35 +93,35 @@ Free implementation of Play Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 15,772 |
-| Forks | 3,458 |
-| Stars this week | 129 |
+| Stars | 15,776 |
+| Forks | 3,460 |
+| Stars this week | 124 |
 
 ---
 
-## 8. [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp) 🆕
+## 8. [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp)
 
 Magic tool for pentest from your android device!
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,389 |
-| Forks | 359 |
-| Stars this week | 146 |
+| Stars | 2,416 |
+| Forks | 362 |
+| Stars this week | 151 |
 
 ---
 
-## 9. [traccar/traccar](https://github.com/traccar/traccar) 🆕
+## 9. [traccar/traccar](https://github.com/traccar/traccar)
 
 Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,344 |
-| Forks | 3,558 |
-| Stars this week | 59 |
+| Stars | 8,353 |
+| Forks | 3,559 |
+| Stars this week | 65 |
 
 ---
 
@@ -133,21 +133,21 @@ Agentic Orchestration Platform
 |--------|-------|
 | Language | Java |
 | Stars | 4,386 |
-| Forks | 925 |
-| Stars this week | 11 |
+| Forks | 867 |
+| Stars this week | 14 |
 
 ---
 
-## 11. [keycloak/keycloak](https://github.com/keycloak/keycloak) 🆕
+## 11. [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 Open Source Identity and Access Management For Modern Applications and Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,400 |
-| Forks | 9,356 |
-| Stars this week | 121 |
+| Stars | 38,412 |
+| Forks | 9,366 |
+| Stars this week | 123 |
 
 ---
 
@@ -158,9 +158,9 @@ A browser automation framework and ecosystem.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,659 |
-| Forks | 8,750 |
-| Stars this week | 52 |
+| Stars | 34,661 |
+| Forks | 8,747 |
+| Stars this week | 44 |
 
 ---
 
@@ -171,35 +171,35 @@ Durable workflow and agent orchestration. Open-source durable execution for work
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 32,587 |
-| Forks | 1,115 |
-| Stars this week | 62 |
+| Stars | 32,589 |
+| Forks | 1,116 |
+| Stars this week | 51 |
 
 ---
 
-## 14. [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine) 🆕
+## 14. [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine)
 
 OpenRefine is a free, open source power tool for working with messy data and improving it
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,233 |
+| Stars | 12,234 |
 | Forks | 2,237 |
 | Stars this week | 66 |
 
 ---
 
-## 15. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) 🆕
+## 15. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
 
 Telegram for Android source
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,700 |
-| Forks | 11,072 |
-| Stars this week | 111 |
+| Stars | 30,710 |
+| Forks | 11,080 |
+| Stars this week | 114 |
 
 ---
 
@@ -210,9 +210,9 @@ Halo 是一款强大易用的开源建站工具，从个人博客、知识库，
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,704 |
-| Forks | 10,307 |
-| Stars this week | 154 |
+| Stars | 40,709 |
+| Forks | 10,305 |
+| Stars this week | 142 |
 
 ---
 
@@ -223,8 +223,8 @@ Apache Iceberg
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,504 |
-| Forks | 3,768 |
-| Stars this week | 34 |
+| Stars | 9,507 |
+| Forks | 3,772 |
+| Stars this week | 31 |
 
 ---

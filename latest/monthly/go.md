@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:35Z
+**Snapshot Time:** 2026-12-17T05:44:19Z
 **Total Repositories:** 20
-**New Entries:** 6
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 43,456 |
-| Forks | 15,636 |
-| Stars this month | 39,085 |
+| Stars | 44,277 |
+| Forks | 15,890 |
+| Stars this month | 39,545 |
 
 ---
 
@@ -28,9 +28,9 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,727 |
-| Forks | 962 |
-| Stars this month | 6,191 |
+| Stars | 6,803 |
+| Forks | 968 |
+| Stars this month | 5,349 |
 
 ---
 
@@ -41,9 +41,9 @@ The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, a
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 60,648 |
-| Forks | 7,973 |
-| Stars this month | 4,587 |
+| Stars | 60,715 |
+| Forks | 7,988 |
+| Stars this month | 4,558 |
 
 ---
 
@@ -54,9 +54,9 @@ GitHub’s official command line tool
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,575 |
-| Forks | 9,525 |
-| Stars this month | 881 |
+| Stars | 47,588 |
+| Forks | 9,529 |
+| Stars this month | 886 |
 
 ---
 
@@ -67,9 +67,9 @@ The open and composable observability and data visualization platform. Visualize
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 78,567 |
-| Forks | 15,097 |
-| Stars this month | 1,019 |
+| Stars | 78,573 |
+| Forks | 15,090 |
+| Stars this month | 1,003 |
 
 ---
 
@@ -80,9 +80,9 @@ The easiest, most secure way to use WireGuard and 2FA.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,908 |
+| Stars | 40,952 |
 | Forks | 3,667 |
-| Stars this month | 1,986 |
+| Stars this month | 2,042 |
 
 ---
 
@@ -93,9 +93,9 @@ Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing fr
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,544 |
-| Forks | 4,681 |
-| Stars this month | 3,120 |
+| Stars | 6,581 |
+| Forks | 4,700 |
+| Stars this month | 3,010 |
 
 ---
 
@@ -106,9 +106,9 @@ why use many token when few token do trick. Skill + local proxy for coding agent
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 126,998 |
-| Forks | 7,435 |
-| Stars this month | 7,079 |
+| Stars | 127,124 |
+| Forks | 7,444 |
+| Stars this month | 6,936 |
 
 ---
 
@@ -119,35 +119,35 @@ An (experimental) CLI for the Gemini API
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,197 |
-| Forks | 368 |
-| Stars this month | 4,720 |
+| Stars | 5,234 |
+| Forks | 369 |
+| Stars this month | 4,737 |
 
 ---
 
-## 10. [traefik/traefik](https://github.com/traefik/traefik) 🆕
+## 10. [traefik/traefik](https://github.com/traefik/traefik)
 
 The Cloud Native Application Proxy
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 65,977 |
-| Forks | 6,370 |
-| Stars this month | 709 |
+| Stars | 65,989 |
+| Forks | 6,374 |
+| Stars this month | 714 |
 
 ---
 
-## 11. [ollama/ollama](https://github.com/ollama/ollama) 🆕
+## 11. [ollama/ollama](https://github.com/ollama/ollama)
 
 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 190,347 |
-| Forks | 19,643 |
-| Stars this month | 4,217 |
+| Stars | 190,425 |
+| Forks | 19,657 |
+| Stars this month | 4,201 |
 
 ---
 
@@ -158,9 +158,9 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,520 |
+| Stars | 12,535 |
 | Forks | 600 |
-| Stars this month | 2,644 |
+| Stars this month | 2,588 |
 
 ---
 
@@ -171,20 +171,20 @@ A curated list of awesome Go frameworks, libraries and software
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 199,862 |
-| Forks | 13,873 |
-| Stars this month | 6,225 |
+| Stars | 199,988 |
+| Forks | 13,862 |
+| Stars this month | 6,231 |
 
 ---
 
-## 14. [goharbor/harbor](https://github.com/goharbor/harbor) 🆕
+## 14. [goharbor/harbor](https://github.com/goharbor/harbor)
 
 Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,206 |
+| Stars | 30,209 |
 | Forks | 5,499 |
 | Stars this month | 535 |
 
@@ -197,9 +197,9 @@ Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and com
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,241 |
-| Forks | 1,157 |
-| Stars this month | 348 |
+| Stars | 18,245 |
+| Forks | 1,159 |
+| Stars this month | 347 |
 
 ---
 
@@ -210,22 +210,22 @@ Full-stack observability · Metrics · Logs · Traces · Flows · Topology · In
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 81,928 |
-| Forks | 6,772 |
-| Stars this month | 619 |
+| Stars | 81,936 |
+| Forks | 6,771 |
+| Stars this month | 622 |
 
 ---
 
-## 17. [juanfont/headscale](https://github.com/juanfont/headscale) 🆕
+## 17. [juanfont/headscale](https://github.com/juanfont/headscale)
 
 An open source, self-hosted implementation of the Tailscale control server
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 46,924 |
-| Forks | 2,696 |
-| Stars this month | 1,267 |
+| Stars | 46,950 |
+| Forks | 2,691 |
+| Stars this month | 1,255 |
 
 ---
 
@@ -236,34 +236,34 @@ Modern Docker Management, Designed for Everyone
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,072 |
-| Forks | 534 |
-| Stars this month | 2,726 |
+| Stars | 11,086 |
+| Forks | 538 |
+| Stars this month | 2,601 |
 
 ---
 
-## 19. [moby/moby](https://github.com/moby/moby) 🆕
+## 19. [moby/moby](https://github.com/moby/moby)
 
 The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 72,389 |
-| Forks | 19,285 |
-| Stars this month | 239 |
+| Stars | 72,391 |
+| Forks | 19,278 |
+| Stars this month | 240 |
 
 ---
 
-## 20. [charmbracelet/crush](https://github.com/charmbracelet/crush) 🆕
+## 20. [charmbracelet/crush](https://github.com/charmbracelet/crush)
 
 Glamourous agentic coding for all 💘
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,729 |
-| Forks | 2,430 |
-| Stars this month | 746 |
+| Stars | 29,741 |
+| Forks | 2,429 |
+| Stars this month | 749 |
 
 ---

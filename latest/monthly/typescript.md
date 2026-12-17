@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:29Z
+**Snapshot Time:** 2026-12-17T05:44:15Z
 **Total Repositories:** 18
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,241 |
-| Forks | 1,822 |
-| Stars this month | 9,279 |
+| Stars | 18,290 |
+| Forks | 1,802 |
+| Stars this month | 8,828 |
 
 ---
 
@@ -28,9 +28,9 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 102,381 |
-| Forks | 17,207 |
-| Stars this month | 41,116 |
+| Stars | 103,163 |
+| Forks | 17,324 |
+| Stars this month | 41,063 |
 
 ---
 
@@ -41,9 +41,9 @@ Cursor plugin specification and official plugins
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 25,491 |
-| Forks | 2,955 |
-| Stars this month | 8,931 |
+| Stars | 25,738 |
+| Forks | 2,947 |
+| Stars this month | 9,125 |
 
 ---
 
@@ -54,9 +54,9 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 187,744 |
-| Forks | 12,099 |
-| Stars this month | 60,391 |
+| Stars | 189,670 |
+| Forks | 12,234 |
+| Stars this month | 62,548 |
 
 ---
 
@@ -67,9 +67,9 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 220,922 |
-| Forks | 11,637 |
-| Stars this month | 19,557 |
+| Stars | 221,171 |
+| Forks | 11,633 |
+| Stars this month | 19,601 |
 
 ---
 
@@ -80,9 +80,9 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,256 |
-| Forks | 689 |
-| Stars this month | 4,544 |
+| Stars | 8,344 |
+| Forks | 699 |
+| Stars this month | 4,447 |
 
 ---
 
@@ -93,9 +93,9 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 107,778 |
-| Forks | 10,152 |
-| Stars this month | 22,354 |
+| Stars | 108,937 |
+| Forks | 10,153 |
+| Stars this month | 23,478 |
 
 ---
 
@@ -106,9 +106,9 @@ The Open Standard for Generative UI
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 24,075 |
-| Forks | 1,659 |
-| Stars this month | 8,799 |
+| Stars | 24,230 |
+| Forks | 1,607 |
+| Stars this month | 8,971 |
 
 ---
 
@@ -119,9 +119,9 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,453 |
-| Forks | 1,413 |
-| Stars this month | 5,754 |
+| Stars | 17,486 |
+| Forks | 1,409 |
+| Stars this month | 5,271 |
 
 ---
 
@@ -132,9 +132,9 @@ Playwright is a framework for Web Testing and Automation. It allows testing Chro
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 102,633 |
-| Forks | 7,199 |
-| Stars this month | 2,549 |
+| Stars | 102,703 |
+| Forks | 7,212 |
+| Stars this month | 2,550 |
 
 ---
 
@@ -145,9 +145,9 @@ Open Multi-Agent Interactive Classroom â€” Get an immersive, multi-agent learnin
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 47,566 |
-| Forks | 7,301 |
-| Stars this month | 4,001 |
+| Stars | 47,660 |
+| Forks | 7,312 |
+| Stars this month | 4,012 |
 
 ---
 
@@ -158,9 +158,9 @@ The open agent skills tool - npx skills
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 43,878 |
-| Forks | 3,942 |
-| Stars this month | 4,445 |
+| Stars | 43,967 |
+| Forks | 3,953 |
+| Stars this month | 4,411 |
 
 ---
 
@@ -171,9 +171,9 @@ Orchestrate multiple coding agents from desktop and mobile
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 28,209 |
-| Forks | 3,509 |
-| Stars this month | 4,235 |
+| Stars | 28,270 |
+| Forks | 3,520 |
+| Stars this month | 4,253 |
 
 ---
 
@@ -184,9 +184,9 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server â€
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 95,127 |
-| Forks | 14,785 |
-| Stars this month | 4,533 |
+| Stars | 95,268 |
+| Forks | 14,603 |
+| Stars this month | 4,658 |
 
 ---
 
@@ -197,21 +197,21 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server â€
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 66,012 |
-| Forks | 9,922 |
-| Stars this month | 13,412 |
+| Stars | 66,260 |
+| Forks | 9,975 |
+| Stars this month | 13,226 |
 
 ---
 
-## 16. [upstash/context7](https://github.com/upstash/context7) ðŸ†•
+## 16. [upstash/context7](https://github.com/upstash/context7)
 
 Context7 Platform -- Up-to-date docs for AI agents
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 66,494 |
-| Forks | 3,380 |
+| Stars | 66,524 |
+| Forks | 3,385 |
 | Stars this month | 1,759 |
 
 ---
@@ -223,21 +223,21 @@ Multiplayer agent harness for teams
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,646 |
+| Stars | 16,657 |
 | Forks | 2,063 |
-| Stars this month | 973 |
+| Stars this month | 978 |
 
 ---
 
-## 18. [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) ðŸ†•
+## 18. [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
 
 Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 19,824 |
-| Forks | 1,581 |
-| Stars this month | 2,400 |
+| Stars | 19,848 |
+| Forks | 1,583 |
+| Stars this month | 2,394 |
 
 ---

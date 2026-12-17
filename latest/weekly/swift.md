@@ -1,9 +1,9 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:21Z
+**Snapshot Time:** 2026-12-17T05:44:08Z
 **Total Repositories:** 11
-**New Entries:** 3
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 18,513 |
-| Forks | 1,270 |
-| Stars this week | 1,943 |
+| Stars | 18,648 |
+| Forks | 1,278 |
+| Stars this week | 2,042 |
 
 ---
 
@@ -28,9 +28,9 @@ Telegram-iOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,652 |
-| Forks | 3,621 |
-| Stars this week | 53 |
+| Stars | 9,651 |
+| Forks | 3,562 |
+| Stars this week | 46 |
 
 ---
 
@@ -41,9 +41,9 @@ Search your computer by what's in your files: photos, PDFs, documents, recording
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,983 |
+| Stars | 7,003 |
 | Forks | 541 |
-| Stars this week | 210 |
+| Stars this week | 203 |
 
 ---
 
@@ -54,9 +54,9 @@ Let your agent use your real iPhone: errands across your apps, automations, even
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 571 |
-| Forks | 64 |
-| Stars this week | 66 |
+| Stars | 580 |
+| Forks | 66 |
+| Stars this week | 82 |
 
 ---
 
@@ -67,9 +67,9 @@ Let your agent use your real iPhone: errands across your apps, automations, even
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,079 |
-| Forks | 11,384 |
-| Stars this week | 621 |
+| Stars | 121,128 |
+| Forks | 11,420 |
+| Stars this week | 620 |
 
 ---
 
@@ -80,9 +80,9 @@ Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, vo
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,417 |
-| Forks | 566 |
-| Stars this week | 41 |
+| Stars | 3,420 |
+| Forks | 570 |
+| Stars this week | 36 |
 
 ---
 
@@ -93,9 +93,9 @@ Native iPhone app for your Hermes agent
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,273 |
-| Forks | 301 |
-| Stars this week | 146 |
+| Stars | 2,282 |
+| Forks | 302 |
+| Stars this week | 148 |
 
 ---
 
@@ -106,26 +106,26 @@ Run a virtual iPhone on an Apple Silicon Mac.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,464 |
-| Forks | 2,048 |
-| Stars this week | 150 |
+| Stars | 17,473 |
+| Forks | 2,050 |
+| Stars this week | 148 |
 
 ---
 
-## 9. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) 🆕
+## 9. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
 
 Agent S: the state-of-the-art open source computer use agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 13,216 |
-| Forks | 1,548 |
-| Stars this week | 81 |
+| Stars | 13,227 |
+| Forks | 1,547 |
+| Stars this week | 83 |
 
 ---
 
-## 10. [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) 🆕
+## 10. [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios)
 
 Firefox for iOS
 
@@ -134,19 +134,19 @@ Firefox for iOS
 | Language | Swift |
 | Stars | 13,086 |
 | Forks | 3,324 |
-| Stars this week | 8 |
+| Stars this week | 7 |
 
 ---
 
-## 11. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) 🆕
+## 11. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo)
 
 Free Weather Forecast API for non-commercial use
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,826 |
-| Forks | 509 |
-| Stars this week | 41 |
+| Stars | 6,830 |
+| Forks | 510 |
+| Stars this week | 44 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - All
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:00Z
+**Snapshot Time:** 2026-12-17T05:43:52Z
 **Total Repositories:** 18
-**New Entries:** 5
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,557 |
-| Forks | 2,762 |
-| Stars this week | 5,826 |
+| Stars | 41,850 |
+| Forks | 2,761 |
+| Stars this week | 6,499 |
 
 ---
 
@@ -28,22 +28,22 @@ Autonomous Hacking Agent for Red Team
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,157 |
-| Forks | 3,043 |
-| Stars this week | 5,745 |
+| Stars | 18,223 |
+| Forks | 3,130 |
+| Stars this week | 7,756 |
 
 ---
 
-## 3. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) 🆕
+## 3. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,269 |
-| Forks | 2,148 |
-| Stars this week | 11,968 |
+| Stars | 18,752 |
+| Forks | 1,914 |
+| Stars this week | 12,710 |
 
 ---
 
@@ -54,22 +54,22 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 25,200 |
-| Forks | 2,365 |
-| Stars this week | 5,036 |
+| Stars | 25,378 |
+| Forks | 2,350 |
+| Stars this week | 5,035 |
 
 ---
 
-## 5. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) 🆕
+## 5. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
 
 MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,649 |
-| Forks | 440 |
-| Stars this week | 1,218 |
+| Stars | 3,706 |
+| Forks | 439 |
+| Stars this week | 1,071 |
 
 ---
 
@@ -80,9 +80,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 20,865 |
-| Forks | 1,725 |
-| Stars this week | 7,804 |
+| Stars | 21,339 |
+| Forks | 1,747 |
+| Stars this week | 6,972 |
 
 ---
 
@@ -93,9 +93,9 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 95,127 |
-| Forks | 14,785 |
-| Stars this week | 3,337 |
+| Stars | 95,268 |
+| Forks | 14,603 |
+| Stars this week | 3,507 |
 
 ---
 
@@ -106,9 +106,9 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 9,514 |
-| Forks | 1,219 |
-| Stars this week | 3,996 |
+| Stars | 9,677 |
+| Forks | 1,239 |
+| Stars this week | 3,813 |
 
 ---
 
@@ -119,22 +119,22 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,553 |
-| Forks | 1,244 |
-| Stars this week | 2,937 |
+| Stars | 7,785 |
+| Forks | 1,250 |
+| Stars this week | 2,714 |
 
 ---
 
-## 10. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) 🆕
+## 10. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
 
 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 23,922 |
-| Forks | 2,489 |
-| Stars this week | 1,038 |
+| Stars | 24,011 |
+| Forks | 2,494 |
+| Stars this week | 1,082 |
 
 ---
 
@@ -145,9 +145,9 @@ Salesforce's curated collection of agent skills for building applications. Optim
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,694 |
-| Forks | 474 |
-| Stars this week | 446 |
+| Stars | 1,729 |
+| Forks | 471 |
+| Stars this week | 483 |
 
 ---
 
@@ -158,9 +158,9 @@ The agent that grows with you
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 273,367 |
-| Forks | 62,650 |
-| Stars this week | 3,788 |
+| Stars | 273,633 |
+| Forks | 62,447 |
+| Stars this week | 4,237 |
 
 ---
 
@@ -171,9 +171,9 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 187,742 |
-| Forks | 12,099 |
-| Stars this week | 19,879 |
+| Stars | 189,667 |
+| Forks | 12,233 |
+| Stars this week | 19,863 |
 
 ---
 
@@ -184,9 +184,9 @@ Hindsight: Agent Memory That Learns
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 73,873 |
-| Forks | 9,154 |
-| Stars this week | 8,856 |
+| Stars | 74,131 |
+| Forks | 9,171 |
+| Stars this week | 7,890 |
 
 ---
 
@@ -197,9 +197,9 @@ Agent skill: design any process, idea, or problem into an ICM workspace (folder 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,876 |
-| Forks | 1,084 |
-| Stars this week | 3,050 |
+| Stars | 13,079 |
+| Forks | 1,061 |
+| Stars this week | 2,534 |
 
 ---
 
@@ -210,34 +210,34 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 214,333 |
-| Forks | 12,731 |
-| Stars this week | 6,805 |
+| Stars | 214,876 |
+| Forks | 12,581 |
+| Stars this week | 7,014 |
 
 ---
 
-## 17. [openai/plugins](https://github.com/openai/plugins) 🆕
+## 17. [openai/plugins](https://github.com/openai/plugins)
 
 OpenAI Plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 9,481 |
-| Forks | 1,220 |
-| Stars this week | 876 |
+| Stars | 10,382 |
+| Forks | 1,274 |
+| Stars this week | 907 |
 
 ---
 
-## 18. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) 🆕
+## 18. [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
 
 Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,865 |
-| Forks | 8,046 |
-| Stars this week | 923 |
+| Stars | 4,930 |
+| Forks | 8,061 |
+| Stars this week | 906 |
 
 ---

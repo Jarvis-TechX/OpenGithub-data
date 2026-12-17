@@ -1,9 +1,9 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:38Z
+**Snapshot Time:** 2026-12-17T05:44:22Z
 **Total Repositories:** 14
-**New Entries:** 2
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,8 +15,8 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,511 |
-| Forks | 8,556 |
+| Stars | 34,512 |
+| Forks | 8,533 |
 | Stars this month | 2,513 |
 
 ---
@@ -28,9 +28,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 158,262 |
-| Forks | 14,550 |
-| Stars this month | 3,545 |
+| Stars | 158,337 |
+| Forks | 14,477 |
+| Stars this month | 3,591 |
 
 ---
 
@@ -41,9 +41,9 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,445 |
-| Forks | 215 |
-| Stars this month | 1,235 |
+| Stars | 2,487 |
+| Forks | 219 |
+| Stars this month | 1,252 |
 
 ---
 
@@ -54,9 +54,9 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 142,390 |
-| Forks | 8,776 |
-| Stars this month | 1,658 |
+| Stars | 142,435 |
+| Forks | 8,770 |
+| Stars this month | 1,702 |
 
 ---
 
@@ -67,9 +67,9 @@ General purpose TLS and crypto library
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 31,734 |
-| Forks | 11,724 |
-| Stars this month | 324 |
+| Stars | 31,736 |
+| Forks | 11,727 |
+| Stars this month | 322 |
 
 ---
 
@@ -80,8 +80,8 @@ Simple DirectMedia Layer
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,214 |
-| Forks | 3,239 |
+| Stars | 17,217 |
+| Forks | 3,244 |
 | Stars this month | 252 |
 
 ---
@@ -93,9 +93,9 @@ Zstandard - Fast real-time compression algorithm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,508 |
-| Forks | 2,773 |
-| Stars this month | 385 |
+| Stars | 28,513 |
+| Forks | 2,775 |
+| Stars this month | 387 |
 
 ---
 
@@ -106,9 +106,9 @@ A flexible distributed key-value database that is optimized for caching and othe
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,071 |
+| Stars | 28,072 |
 | Forks | 1,567 |
-| Stars this month | 492 |
+| Stars this month | 493 |
 
 ---
 
@@ -119,9 +119,9 @@ This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is f
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,683 |
-| Forks | 13,698 |
-| Stars this month | 502 |
+| Stars | 29,692 |
+| Forks | 13,705 |
+| Stars this month | 508 |
 
 ---
 
@@ -132,9 +132,9 @@ A massively spiffy yet delicately unobtrusive compression library.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,403 |
-| Forks | 2,950 |
-| Stars this month | 181 |
+| Stars | 7,408 |
+| Forks | 2,952 |
+| Stars this month | 186 |
 
 ---
 
@@ -145,9 +145,9 @@ Nmap - the Network Mapper. Github mirror of official SVN repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,290 |
+| Stars | 14,298 |
 | Forks | 3,043 |
-| Stars this month | 321 |
+| Stars this month | 319 |
 
 ---
 
@@ -158,34 +158,34 @@ Flipper Zero firmware source code
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,193 |
-| Forks | 3,597 |
-| Stars this month | 313 |
+| Stars | 17,198 |
+| Forks | 3,599 |
+| Stars this month | 317 |
 
 ---
 
-## 13. [pgvector/pgvector](https://github.com/pgvector/pgvector) 🆕
+## 13. [pgvector/pgvector](https://github.com/pgvector/pgvector)
 
 Open-source vector similarity search for Postgres
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 24,041 |
-| Forks | 1,439 |
+| Stars | 24,046 |
+| Forks | 1,441 |
 | Stars this month | 378 |
 
 ---
 
-## 14. [curl/curl](https://github.com/curl/curl) 🆕
+## 14. [curl/curl](https://github.com/curl/curl)
 
 A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,835 |
-| Forks | 7,586 |
+| Stars | 43,840 |
+| Forks | 7,582 |
 | Stars this month | 612 |
 
 ---

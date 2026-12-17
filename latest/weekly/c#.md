@@ -1,9 +1,9 @@
 # GitHub Trending - C#
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:20Z
+**Snapshot Time:** 2026-12-17T05:44:07Z
 **Total Repositories:** 18
-**New Entries:** 4
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ s&box is a modern game engine, built on Valve's Source 2 and the latest .NET tec
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,699 |
-| Forks | 742 |
-| Stars this week | 93 |
+| Stars | 6,716 |
+| Forks | 743 |
+| Stars this week | 106 |
 
 ---
 
@@ -28,9 +28,9 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,730 |
-| Forks | 1,700 |
-| Stars this week | 197 |
+| Stars | 16,758 |
+| Forks | 1,703 |
+| Stars this week | 199 |
 
 ---
 
@@ -41,22 +41,22 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,501 |
-| Forks | 5,836 |
-| Stars this week | 37 |
+| Stars | 18,508 |
+| Forks | 5,838 |
+| Stars this week | 35 |
 
 ---
 
-## 4. [Zaneris/passenger](https://github.com/Zaneris/passenger) 🆕
+## 4. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
 An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,658 |
-| Forks | 119 |
-| Stars this week | 577 |
+| Stars | 1,958 |
+| Forks | 142 |
+| Stars this week | 784 |
 
 ---
 
@@ -67,9 +67,9 @@ A free, open-source Windows desktop organizer with native-feeling WinUI 3 widget
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,266 |
+| Stars | 11,329 |
 | Forks | 609 |
-| Stars this week | 614 |
+| Stars this week | 673 |
 
 ---
 
@@ -80,9 +80,9 @@ A modern file manager that helps users organize their files and folders.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 47,294 |
-| Forks | 3,083 |
-| Stars this week | 260 |
+| Stars | 47,305 |
+| Forks | 3,086 |
+| Stars this week | 239 |
 
 ---
 
@@ -93,9 +93,9 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,583 |
-| Forks | 11,286 |
-| Stars this week | 33 |
+| Stars | 38,586 |
+| Forks | 10,902 |
+| Stars this week | 36 |
 
 ---
 
@@ -106,20 +106,20 @@ ShareX is a free and open-source application that enables users to capture or re
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,309 |
-| Forks | 4,163 |
-| Stars this week | 455 |
+| Stars | 42,337 |
+| Forks | 4,172 |
+| Stars this week | 352 |
 
 ---
 
-## 9. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 🆕
+## 9. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
 
 Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 9,661 |
+| Stars | 9,667 |
 | Forks | 1,085 |
 | Stars this week | 78 |
 
@@ -132,9 +132,9 @@ UniGetUI: The Graphical Interface for your package managers. Could be terribly d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,790 |
-| Forks | 1,020 |
-| Stars this week | 225 |
+| Stars | 27,803 |
+| Forks | 1,019 |
+| Stars this week | 210 |
 
 ---
 
@@ -145,22 +145,22 @@ The finest Windows Optimizer
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,748 |
+| Stars | 18,778 |
 | Forks | 1,248 |
-| Stars this week | 205 |
+| Stars this week | 224 |
 
 ---
 
-## 12. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient) 🆕
+## 12. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
 
 Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 291 |
-| Forks | 60 |
-| Stars this week | 87 |
+| Stars | 324 |
+| Forks | 64 |
+| Stars this week | 113 |
 
 ---
 
@@ -171,9 +171,9 @@ Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,325 |
+| Stars | 16,329 |
 | Forks | 716 |
-| Stars this week | 126 |
+| Stars this week | 123 |
 
 ---
 
@@ -190,15 +190,15 @@ This repository is for active development of the Azure SDK for .NET. For consume
 
 ---
 
-## 15. [duplicati/duplicati](https://github.com/duplicati/duplicati) 🆕
+## 15. [duplicati/duplicati](https://github.com/duplicati/duplicati)
 
 Store securely encrypted backups in the cloud!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,347 |
-| Forks | 1,108 |
+| Stars | 15,348 |
+| Forks | 1,109 |
 | Stars this week | 99 |
 
 ---
@@ -210,8 +210,8 @@ The Roslyn .NET compiler provides C# and Visual Basic languages with rich code a
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 20,812 |
-| Forks | 4,412 |
+| Stars | 20,810 |
+| Forks | 4,413 |
 | Stars this week | 15 |
 
 ---
@@ -223,8 +223,8 @@ An alternative bootstrapper for Roblox with a bunch of extra features (formerly 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,298 |
-| Forks | 1,146 |
+| Stars | 3,300 |
+| Forks | 1,148 |
 | Stars this week | 25 |
 
 ---
@@ -236,8 +236,8 @@ Dafny is a verification-aware programming language
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,735 |
-| Forks | 347 |
+| Stars | 3,738 |
+| Forks | 349 |
 | Stars this week | 57 |
 
 ---

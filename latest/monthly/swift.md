@@ -1,9 +1,9 @@
 # GitHub Trending - Swift
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:46Z
+**Snapshot Time:** 2026-12-17T05:44:29Z
 **Total Repositories:** 15
-**New Entries:** 1
+**New Entries:** 0
 **Quality Score:** 97.33/100
 
 ---
@@ -15,9 +15,9 @@ The Swift Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 70,714 |
-| Forks | 11,049 |
-| Stars this month | 248 |
+| Stars | 70,716 |
+| Forks | 11,046 |
+| Stars this month | 255 |
 
 ---
 
@@ -28,9 +28,9 @@ An an app that installs Sidestore on iOS 27, fully on-device
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,927 |
-| Forks | 231 |
-| Stars this month | 1,505 |
+| Stars | 2,955 |
+| Forks | 233 |
+| Stars this month | 1,506 |
 
 ---
 
@@ -41,9 +41,9 @@ An an app that installs Sidestore on iOS 27, fully on-device
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,079 |
-| Forks | 11,384 |
-| Stars this month | 2,702 |
+| Stars | 121,128 |
+| Forks | 11,420 |
+| Stars this month | 2,708 |
 
 ---
 
@@ -53,8 +53,8 @@ An an app that installs Sidestore on iOS 27, fully on-device
 |--------|-------|
 | Language | Swift |
 | Stars | 233 |
-| Forks | 156 |
-| Stars this month | 125 |
+| Forks | 160 |
+| Stars this month | 126 |
 
 ---
 
@@ -65,9 +65,9 @@ A small, fast WebKit browser for macOS, by Office Commun.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,762 |
-| Forks | 599 |
-| Stars this month | 1,815 |
+| Stars | 4,791 |
+| Forks | 603 |
+| Stars this month | 1,810 |
 
 ---
 
@@ -78,9 +78,9 @@ Run iOS apps without actually installing them!
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,553 |
-| Forks | 1,465 |
-| Stars this month | 1,343 |
+| Stars | 15,573 |
+| Forks | 1,468 |
+| Stars this month | 1,330 |
 
 ---
 
@@ -91,8 +91,8 @@ Telegram-iOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,652 |
-| Forks | 3,621 |
+| Stars | 9,651 |
+| Forks | 3,562 |
 | Stars this month | 238 |
 
 ---
@@ -104,22 +104,22 @@ macOS system monitor in your menu bar
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 44,064 |
-| Forks | 1,702 |
-| Stars this month | 726 |
+| Stars | 44,074 |
+| Forks | 1,703 |
+| Stars this month | 717 |
 
 ---
 
-## 9. [jo32/tvbox-silicon](https://github.com/jo32/tvbox-silicon) 🆕
+## 9. [jo32/tvbox-silicon](https://github.com/jo32/tvbox-silicon)
 
 Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 810 |
-| Forks | 214 |
-| Stars this month | 313 |
+| Stars | 812 |
+| Forks | 215 |
+| Stars this month | 310 |
 
 ---
 
@@ -132,7 +132,7 @@ Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth d
 | Language | Swift |
 | Stars | 14,385 |
 | Forks | 723 |
-| Stars this month | 385 |
+| Stars this month | 384 |
 
 ---
 
@@ -143,9 +143,9 @@ Own your AI. The open-source agent harness for macOS. Run local or cloud models 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,306 |
-| Forks | 507 |
-| Stars this month | 182 |
+| Stars | 8,309 |
+| Forks | 508 |
+| Stars this month | 180 |
 
 ---
 
@@ -156,9 +156,9 @@ Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the sub
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 25,094 |
+| Stars | 25,100 |
 | Forks | 2,173 |
-| Stars this month | 525 |
+| Stars this month | 527 |
 
 ---
 
@@ -169,9 +169,9 @@ An ultra-light MacOS utility that helps hide menu bar icons
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,855 |
-| Forks | 561 |
-| Stars this month | 471 |
+| Stars | 15,866 |
+| Forks | 562 |
+| Stars this month | 475 |
 
 ---
 
@@ -182,9 +182,9 @@ A Gecko-based web browser for iOS 13+.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,129 |
-| Forks | 200 |
-| Stars this month | 186 |
+| Stars | 2,136 |
+| Forks | 202 |
+| Stars this month | 188 |
 
 ---
 
@@ -195,8 +195,8 @@ Free on-device iOS/iPadOS application manager/installer, using certificates part
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 5,402 |
-| Forks | 525 |
-| Stars this month | 311 |
+| Stars | 5,405 |
+| Forks | 527 |
+| Stars this month | 303 |
 
 ---

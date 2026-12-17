@@ -1,9 +1,9 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-16T11:43:45Z
+**Snapshot Time:** 2026-12-17T05:44:27Z
 **Total Repositories:** 17
-**New Entries:** 3
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,370 |
-| Forks | 636 |
-| Stars this month | 2,664 |
+| Stars | 14,395 |
+| Forks | 637 |
+| Stars this month | 2,595 |
 
 ---
 
@@ -28,9 +28,9 @@ A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,287 |
-| Forks | 279 |
-| Stars this month | 1,172 |
+| Stars | 8,301 |
+| Forks | 280 |
+| Stars this month | 1,165 |
 
 ---
 
@@ -41,9 +41,9 @@ UniGetUI: The Graphical Interface for your package managers. Could be terribly d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,790 |
-| Forks | 1,020 |
-| Stars this month | 838 |
+| Stars | 27,803 |
+| Forks | 1,019 |
+| Stars this month | 842 |
 
 ---
 
@@ -54,9 +54,9 @@ rhythm is just a *click* away!
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,695 |
-| Forks | 2,950 |
-| Stars this month | 306 |
+| Stars | 19,702 |
+| Forks | 2,951 |
+| Stars this month | 291 |
 
 ---
 
@@ -67,22 +67,22 @@ ShareX is a free and open-source application that enables users to capture or re
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,309 |
-| Forks | 4,163 |
-| Stars this month | 1,355 |
+| Stars | 42,337 |
+| Forks | 4,172 |
+| Stars this month | 1,380 |
 
 ---
 
-## 6. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) 🆕
+## 6. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher)
 
 A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,683 |
+| Stars | 39,695 |
 | Forks | 4,140 |
-| Stars this month | 480 |
+| Stars this month | 484 |
 
 ---
 
@@ -93,9 +93,9 @@ A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经�
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,570 |
-| Forks | 237 |
-| Stars this month | 1,668 |
+| Stars | 2,586 |
+| Forks | 239 |
+| Stars this month | 1,687 |
 
 ---
 
@@ -106,9 +106,9 @@ Integrate cutting-edge LLM technology quickly and easily into your apps
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,883 |
-| Forks | 4,930 |
-| Stars this month | 150 |
+| Stars | 28,886 |
+| Forks | 4,929 |
+| Stars this month | 143 |
 
 ---
 
@@ -119,9 +119,9 @@ A free, open-source Windows desktop organizer with native-feeling WinUI 3 widget
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,266 |
+| Stars | 11,329 |
 | Forks | 609 |
-| Stars this month | 2,128 |
+| Stars this month | 2,178 |
 
 ---
 
@@ -132,22 +132,22 @@ Windows Llama App Companion
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 677 |
-| Forks | 91 |
-| Stars this month | 235 |
+| Stars | 684 |
+| Forks | 95 |
+| Stars this month | 233 |
 
 ---
 
-## 11. [Zaneris/passenger](https://github.com/Zaneris/passenger) 🆕
+## 11. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
 An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,659 |
-| Forks | 119 |
-| Stars this month | 976 |
+| Stars | 1,958 |
+| Forks | 142 |
+| Stars this month | 1,178 |
 
 ---
 
@@ -158,22 +158,22 @@ Telegram for Windows
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,629 |
-| Forks | 738 |
-| Stars this month | 110 |
+| Stars | 5,631 |
+| Forks | 739 |
+| Stars this month | 111 |
 
 ---
 
-## 13. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
+## 13. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
 
 The Free Software Media System - Server Backend & API
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 60,575 |
-| Forks | 6,002 |
-| Stars this month | 1,264 |
+| Stars | 60,592 |
+| Forks | 6,010 |
+| Stars this month | 1,263 |
 
 ---
 
@@ -184,9 +184,9 @@ Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 23,051 |
-| Forks | 5,528 |
-| Stars this month | 543 |
+| Stars | 23,059 |
+| Forks | 5,531 |
+| Stars this month | 547 |
 
 ---
 
@@ -197,9 +197,9 @@ Bring macOS “Quick Look” feature to Windows
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 26,333 |
-| Forks | 1,400 |
-| Stars this month | 616 |
+| Stars | 26,345 |
+| Forks | 1,401 |
+| Stars this month | 633 |
 
 ---
 
@@ -210,9 +210,9 @@ the subtitle editor :)
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,356 |
-| Forks | 1,440 |
-| Stars this month | 387 |
+| Stars | 15,363 |
+| Forks | 1,441 |
+| Stars this month | 388 |
 
 ---
 
@@ -223,8 +223,8 @@ A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, musi
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,442 |
-| Forks | 130 |
-| Stars this month | 730 |
+| Stars | 1,454 |
+| Forks | 129 |
+| Stars this month | 699 |
 
 ---

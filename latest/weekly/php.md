@@ -1,9 +1,9 @@
 # GitHub Trending - Php
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-16T11:43:09Z
+**Snapshot Time:** 2026-12-17T05:43:59Z
 **Total Repositories:** 24
-**New Entries:** 8
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Personal CRM and backend for your agents. Remember everything about your friends
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 26,070 |
-| Forks | 2,657 |
-| Stars this week | 112 |
+| Stars | 26,083 |
+| Forks | 2,658 |
+| Stars this week | 105 |
 
 ---
 
@@ -27,10 +27,10 @@ Pterodactyl® is a free, open-source game server management panel built with PHP
 
 | Metric | Value |
 |--------|-------|
-| Language | PHP |
-| Stars | 9,672 |
-| Forks | 2,763 |
-| Stars this week | 97 |
+| Language | TypeScript |
+| Stars | 9,676 |
+| Forks | 2,764 |
+| Stars this week | 100 |
 
 ---
 
@@ -41,9 +41,9 @@ Pterodactyl® is a free, open-source game server management panel built with PHP
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,120 |
+| Stars | 6,123 |
 | Forks | 1,171 |
-| Stars this week | 89 |
+| Stars this week | 83 |
 
 ---
 
@@ -54,9 +54,9 @@ A source-available invoice, quote, project and time-tracking app built with Lara
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,721 |
-| Forks | 2,844 |
-| Stars this week | 65 |
+| Stars | 10,729 |
+| Forks | 2,851 |
+| Stars this week | 73 |
 
 ---
 
@@ -80,22 +80,22 @@ SecLists is the security tester's companion. It's a collection of multiple types
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,354 |
-| Forks | 25,206 |
-| Stars this week | 164 |
+| Stars | 75,369 |
+| Forks | 25,208 |
+| Stars this week | 172 |
 
 ---
 
-## 7. [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) 🆕
+## 7. [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM)
 
 SuiteCRM - Open source CRM for the world
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,919 |
+| Stars | 5,922 |
 | Forks | 2,457 |
-| Stars this week | 19 |
+| Stars this week | 20 |
 
 ---
 
@@ -107,7 +107,7 @@ WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, incl
 |--------|-------|
 | Language | PHP |
 | Stars | 3,532 |
-| Forks | 3,830 |
+| Forks | 3,833 |
 | Stars this week | 8 |
 
 ---
@@ -119,9 +119,9 @@ WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, incl
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 37,873 |
-| Forks | 5,483 |
-| Stars this week | 129 |
+| Stars | 37,878 |
+| Forks | 5,487 |
+| Stars this week | 125 |
 
 ---
 
@@ -145,9 +145,9 @@ Free, open-source church management software for people, families, groups, event
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,020 |
-| Forks | 677 |
-| Stars this week | 6 |
+| Stars | 1,022 |
+| Forks | 682 |
+| Stars this week | 7 |
 
 ---
 
@@ -160,7 +160,7 @@ AI features and experiments for WordPress. Modular framework for testing AI capa
 | Language | PHP |
 | Stars | 413 |
 | Forks | 247 |
-| Stars this week | 6 |
+| Stars this week | 5 |
 
 ---
 
@@ -171,13 +171,13 @@ A tool to automatically fix PHP Coding Standards issues
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 13,584 |
-| Forks | 1,670 |
-| Stars this week | 10 |
+| Stars | 13,583 |
+| Forks | 1,669 |
+| Stars this week | 8 |
 
 ---
 
-## 14. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop) 🆕
+## 14. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop)
 
 PrestaShop is the universal open-source software platform to build your e-commerce solution.
 
@@ -185,7 +185,7 @@ PrestaShop is the universal open-source software platform to build your e-commer
 |--------|-------|
 | Language | PHP |
 | Stars | 9,284 |
-| Forks | 5,065 |
+| Forks | 5,066 |
 | Stars this week | 7 |
 
 ---
@@ -197,35 +197,35 @@ An open-source framework for building polished, maintainable business software w
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 32,735 |
-| Forks | 4,269 |
-| Stars this week | 70 |
+| Stars | 32,736 |
+| Forks | 4,272 |
+| Stars this week | 65 |
 
 ---
 
-## 16. [kanboard/kanboard](https://github.com/kanboard/kanboard) 🆕
+## 16. [kanboard/kanboard](https://github.com/kanboard/kanboard)
 
 Kanban project management software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,014 |
+| Stars | 10,017 |
 | Forks | 2,039 |
-| Stars this week | 18 |
+| Stars this week | 19 |
 
 ---
 
-## 17. [pelican/panel](https://github.com/pelican/panel) 🆕
+## 17. [pelican/panel](https://github.com/pelican/panel)
 
 Free, open source game server management panel built on Laravel and Docker.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 2,493 |
+| Stars | 2,498 |
 | Forks | 336 |
-| Stars this week | 21 |
+| Stars this week | 24 |
 
 ---
 
@@ -236,47 +236,47 @@ Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 28,555 |
+| Stars | 28,558 |
 | Forks | 3,431 |
-| Stars this week | 59 |
+| Stars this week | 55 |
 
 ---
 
-## 19. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) 🆕
+## 19. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
 
 Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,978 |
-| Forks | 3,665 |
-| Stars this week | 32 |
+| Stars | 7,983 |
+| Forks | 3,667 |
+| Stars this week | 33 |
 
 ---
 
-## 20. [solidtime-io/solidtime](https://github.com/solidtime-io/solidtime) 🆕
+## 20. [solidtime-io/solidtime](https://github.com/solidtime-io/solidtime)
 
 Modern open-source time-tracking app
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,182 |
-| Forks | 556 |
+| Stars | 9,183 |
+| Forks | 555 |
 | Stars this week | 17 |
 
 ---
 
-## 21. [shopware/shopware](https://github.com/shopware/shopware) 🆕
+## 21. [shopware/shopware](https://github.com/shopware/shopware)
 
 Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,487 |
-| Forks | 1,230 |
+| Stars | 3,490 |
+| Forks | 1,231 |
 | Stars this week | 2 |
 
 ---
@@ -288,9 +288,9 @@ MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,788 |
+| Stars | 6,789 |
 | Forks | 1,710 |
-| Stars this week | 29 |
+| Stars this week | 30 |
 
 ---
 
@@ -301,13 +301,13 @@ FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,719 |
-| Forks | 780 |
+| Stars | 4,722 |
+| Forks | 778 |
 | Stars this week | 22 |
 
 ---
 
-## 24. [symfony/symfony-docs](https://github.com/symfony/symfony-docs) 🆕
+## 24. [symfony/symfony-docs](https://github.com/symfony/symfony-docs)
 
 The Symfony documentation
 
@@ -315,7 +315,7 @@ The Symfony documentation
 |--------|-------|
 | Language | PHP |
 | Stars | 2,320 |
-| Forks | 5,336 |
+| Forks | 5,337 |
 | Stars this week | 1 |
 
 ---

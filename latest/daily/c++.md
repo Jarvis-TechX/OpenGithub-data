@@ -1,36 +1,36 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-16T11:42:52Z
+**Snapshot Time:** 2026-12-17T05:43:45Z
 **Total Repositories:** 11
-**New Entries:** 8
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [microsoft/WSL](https://github.com/microsoft/WSL) 🆕
+## 1. [microsoft/WSL](https://github.com/microsoft/WSL)
 
 Windows Subsystem for Linux
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,638 |
-| Forks | 1,917 |
-| Stars today | 11 |
+| Stars | 34,641 |
+| Forks | 1,919 |
+| Stars today | 12 |
 
 ---
 
-## 2. [envoyproxy/envoy](https://github.com/envoyproxy/envoy) 🆕
+## 2. [envoyproxy/envoy](https://github.com/envoyproxy/envoy)
 
 Cloud-native high-performance edge/middle/service proxy
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 29,391 |
-| Forks | 5,792 |
-| Stars today | 13 |
+| Stars | 29,394 |
+| Forks | 5,795 |
+| Stars today | 10 |
 
 ---
 
@@ -42,60 +42,60 @@ MariaDB server is a community developed fork of MySQL server. Started by core me
 |--------|-------|
 | Language | C++ |
 | Stars | 8,777 |
-| Forks | 2,279 |
-| Stars today | 5 |
+| Forks | 2,281 |
+| Stars today | 9 |
 
 ---
 
-## 4. [react/react-native](https://github.com/react/react-native) 🆕
+## 4. [react/react-native](https://github.com/react/react-native)
 
 A framework for building native applications using React
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 127,138 |
-| Forks | 25,501 |
-| Stars today | 13 |
+| Stars | 127,142 |
+| Forks | 25,503 |
+| Stars today | 14 |
 
 ---
 
-## 5. [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel) 🆕
+## 5. [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel)
 
 Voxel module for Godot Engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,419 |
-| Forks | 431 |
-| Stars today | 17 |
+| Stars | 4,424 |
+| Forks | 432 |
+| Stars today | 16 |
 
 ---
 
-## 6. [ERGO-Code/HiGHS](https://github.com/ERGO-Code/HiGHS) 🆕
+## 6. [ERGO-Code/HiGHS](https://github.com/ERGO-Code/HiGHS)
 
 Linear optimization software
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,002 |
-| Forks | 456 |
-| Stars today | 5 |
+| Stars | 2,009 |
+| Forks | 415 |
+| Stars today | 4 |
 
 ---
 
-## 7. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
+## 7. [duckdb/duckdb](https://github.com/duckdb/duckdb)
 
 DuckDB is a high-performance analytical database system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 44,016 |
-| Forks | 4,338 |
-| Stars today | 49 |
+| Stars | 44,039 |
+| Forks | 4,345 |
+| Stars today | 43 |
 
 ---
 
@@ -106,22 +106,22 @@ Visual Pinball - An open source pinball table editor and simulator.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,160 |
-| Forks | 209 |
-| Stars today | 19 |
+| Stars | 1,168 |
+| Forks | 211 |
+| Stars today | 12 |
 
 ---
 
-## 9. [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) 🆕
+## 9. [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation)
 
 Open source c++ skeletal animation library and toolset
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,409 |
-| Forks | 396 |
-| Stars today | 12 |
+| Stars | 3,412 |
+| Forks | 397 |
+| Stars today | 9 |
 
 ---
 
@@ -132,21 +132,21 @@ Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), Min
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,092 |
-| Forks | 611 |
-| Stars today | 60 |
+| Stars | 4,136 |
+| Forks | 617 |
+| Stars today | 66 |
 
 ---
 
-## 11. [google/googletest](https://github.com/google/googletest) 🆕
+## 11. [google/googletest](https://github.com/google/googletest)
 
 GoogleTest - Google Testing and Mocking Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 39,884 |
+| Stars | 39,885 |
 | Forks | 11,041 |
-| Stars today | 4 |
+| Stars today | 6 |
 
 ---

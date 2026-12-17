@@ -1,9 +1,9 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-16T11:42:38Z
+**Snapshot Time:** 2026-12-17T05:43:34Z
 **Total Repositories:** 12
-**New Entries:** 6
+**New Entries:** 0
 **Quality Score:** 96.67/100
 
 ---
@@ -15,9 +15,9 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 9,479 |
-| Forks | 1,220 |
-| Stars today | 621 |
+| Stars | 10,382 |
+| Forks | 1,274 |
+| Stars today | 620 |
 
 ---
 
@@ -28,9 +28,9 @@ A fast, native Microsoft Teams chat client.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 2,226 |
-| Forks | 260 |
-| Stars today | 830 |
+| Stars | 2,718 |
+| Forks | 293 |
+| Stars today | 825 |
 
 ---
 
@@ -41,22 +41,22 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 107,775 |
-| Forks | 10,152 |
-| Stars today | 2,126 |
+| Stars | 108,934 |
+| Forks | 10,153 |
+| Stars today | 2,118 |
 
 ---
 
-## 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) 🆕
+## 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
 from vibe coding to agentic engineering - practice makes claude perfect
 
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 70,660 |
-| Forks | 6,988 |
-| Stars today | 160 |
+| Stars | 71,580 |
+| Forks | 7,043 |
+| Stars today | 753 |
 
 ---
 
@@ -67,8 +67,8 @@ Skills for Real Engineers. Straight from my .agents directory.
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 348,960 |
-| Forks | 29,641 |
+| Stars | 349,908 |
+| Forks | 29,677 |
 | Stars today | 1,313 |
 
 ---
@@ -80,22 +80,22 @@ Autonomous Hacking Agent for Red Team
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,157 |
-| Forks | 3,042 |
-| Stars today | 2,615 |
+| Stars | 18,223 |
+| Forks | 3,130 |
+| Stars today | 2,614 |
 
 ---
 
-## 7. [Zaneris/passenger](https://github.com/Zaneris/passenger) 🆕
+## 7. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
 An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,658 |
-| Forks | 119 |
-| Stars today | 521 |
+| Stars | 1,958 |
+| Forks | 142 |
+| Stars today | 523 |
 
 ---
 
@@ -106,58 +106,58 @@ Minecraft 26.3 rewritten in Rust.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,460 |
-| Forks | 2,583 |
+| Stars | 14,939 |
+| Forks | 2,517 |
 | Stars today | 1,040 |
 
 ---
 
-## 9. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) 🆕
+## 9. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,683 |
-| Forks | 2,332 |
-| Stars today | 170 |
+| Stars | 11,008 |
+| Forks | 2,362 |
+| Stars today | 173 |
 
 ---
 
-## 10. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) 🆕
+## 10. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
 
 Community maintained hardware plugin for vLLM on Huawei Ascend
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,291 |
-| Forks | 3,045 |
+| Stars | 3,407 |
+| Forks | 3,053 |
 | Stars today | 6 |
 
 ---
 
-## 11. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) 🆕
+## 11. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
 
 Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,297 |
-| Forks | 1,049 |
+| Stars | 40,570 |
+| Forks | 1,070 |
 | Stars today | 48 |
 
 ---
 
-## 12. [gofiber/fiber](https://github.com/gofiber/fiber) 🆕
+## 12. [gofiber/fiber](https://github.com/gofiber/fiber)
 
 ⚡️ Express inspired web framework written in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,458 |
-| Forks | 2,288 |
-| Stars today | 27 |
+| Stars | 40,761 |
+| Forks | 2,239 |
+| Stars today | 33 |
 
 ---
