@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:44:04Z
-**Total Repositories:** 16
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:47Z
+**Total Repositories:** 14
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,785 |
-| Forks | 1,250 |
-| Stars this week | 2,714 |
+| Stars | 8,086 |
+| Forks | 1,296 |
+| Stars this week | 2,461 |
 
 ---
 
-## 2. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+## 2. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 
-Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 65,028 |
-| Forks | 7,211 |
-| Stars this week | 6,262 |
+| Stars | 13,239 |
+| Forks | 1,148 |
+| Stars this week | 263 |
 
 ---
 
@@ -41,35 +41,35 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,334 |
-| Forks | 436 |
-| Stars this week | 594 |
+| Stars | 4,405 |
+| Forks | 439 |
+| Stars this week | 536 |
 
 ---
 
-## 4. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
-
-A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,204 |
-| Forks | 1,141 |
-| Stars this week | 281 |
-
----
-
-## 5. [imputnet/helium](https://github.com/imputnet/helium)
+## 4. [imputnet/helium](https://github.com/imputnet/helium)
 
 Private, fast, and honest web browser
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 23,914 |
-| Forks | 774 |
-| Stars this week | 427 |
+| Stars | 23,960 |
+| Forks | 775 |
+| Stars this week | 399 |
+
+---
+
+## 5. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 65,511 |
+| Forks | 7,256 |
+| Stars this week | 5,827 |
 
 ---
 
@@ -80,9 +80,9 @@ A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 15,309 |
-| Forks | 2,878 |
-| Stars this week | 230 |
+| Stars | 15,312 |
+| Forks | 2,880 |
+| Stars this week | 198 |
 
 ---
 
@@ -93,125 +93,99 @@ llama.cpp fork with additional SOTA quants and improved performance
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,604 |
-| Forks | 565 |
-| Stars this week | 100 |
+| Stars | 3,610 |
+| Forks | 570 |
+| Stars this week | 104 |
 
 ---
 
-## 8. [simdjson/simdjson](https://github.com/simdjson/simdjson)
-
-Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 24,889 |
-| Forks | 1,393 |
-| Stars this week | 169 |
-
----
-
-## 9. [phforner0/Xendroid-Plus](https://github.com/phforner0/Xendroid-Plus)
-
-Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It expands on the original project with a focus on better performance, broader game compatibility, improved graphics and audio, and a more polished user experience.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 392 |
-| Forks | 34 |
-| Stars this week | 64 |
-
----
-
-## 10. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)
+## 8. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)
 
 A high performance, editable terrain system for Godot 4.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,346 |
-| Forks | 464 |
+| Stars | 5,367 |
+| Forks | 469 |
 | Stars this week | 196 |
 
 ---
 
-## 11. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+## 9. [simdjson/simdjson](https://github.com/simdjson/simdjson)
 
-Mesh optimization library that makes meshes smaller and faster to render
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 9,531 |
-| Forks | 796 |
-| Stars this week | 132 |
-
----
-
-## 12. [nyosegawa/speech.cpp](https://github.com/nyosegawa/speech.cpp)
-
-Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.
+Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 799 |
-| Forks | 72 |
-| Stars this week | 91 |
+| Stars | 24,895 |
+| Forks | 1,393 |
+| Stars this week | 140 |
 
 ---
 
-## 13. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 10. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) 🆕
 
-ClickHouse® is a real-time analytics database management system
+qBittorrent BitTorrent client
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,567 |
-| Forks | 9,464 |
-| Stars this week | 187 |
+| Stars | 42,812 |
+| Forks | 5,096 |
+| Stars this week | 487 |
 
 ---
 
-## 14. [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel)
+## 11. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) 🆕
 
-A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
+An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,448 |
-| Forks | 207 |
-| Stars this week | 231 |
+| Stars | 4,881 |
+| Forks | 644 |
+| Stars this week | 160 |
 
 ---
 
-## 15. [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)
-
-Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 20,579 |
-| Forks | 1,545 |
-| Stars this week | 77 |
-
----
-
-## 16. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
+## 12. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
 
 Industry-standard navigation-mesh toolset for games
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,782 |
-| Forks | 1,936 |
-| Stars this week | 193 |
+| Stars | 8,796 |
+| Forks | 1,941 |
+| Stars this week | 182 |
+
+---
+
+## 13. [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)
+
+Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 20,591 |
+| Forks | 1,546 |
+| Stars this week | 77 |
+
+---
+
+## 14. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+
+ClickHouse® is a real-time analytics database management system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 51,586 |
+| Forks | 9,474 |
+| Stars this week | 197 |
 
 ---

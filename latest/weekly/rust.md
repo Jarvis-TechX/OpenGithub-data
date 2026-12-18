@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:44:01Z
+**Snapshot Time:** 2026-12-18T05:11:45Z
 **Total Repositories:** 11
-**New Entries:** 0
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 21,339 |
-| Forks | 1,747 |
-| Stars this week | 6,972 |
+| Stars | 21,868 |
+| Forks | 1,799 |
+| Stars this week | 5,835 |
 
 ---
 
@@ -28,9 +28,9 @@ Built from the ground up for speed. Flectar Mail delivers native performance, in
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,982 |
-| Forks | 316 |
-| Stars this week | 1,275 |
+| Stars | 5,033 |
+| Forks | 319 |
+| Stars this week | 1,178 |
 
 ---
 
@@ -41,48 +41,48 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 41,381 |
-| Forks | 2,723 |
-| Stars this week | 1,623 |
+| Stars | 41,487 |
+| Forks | 2,730 |
+| Stars this week | 1,757 |
 
 ---
 
-## 4. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
+## 4. [openai/codex](https://github.com/openai/codex) 🆕
+
+Coding agent that runs in your terminal
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 138,973 |
+| Forks | 21,981 |
+| Stars this week | 1,223 |
+
+---
+
+## 5. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 23,148 |
-| Forks | 1,448 |
-| Stars this week | 933 |
+| Stars | 23,352 |
+| Forks | 1,458 |
+| Stars this week | 1,068 |
 
 ---
 
-## 5. [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)
+## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
-reims-vgpu is an experimental virtual GPU for macOS guests
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,286 |
-| Forks | 183 |
-| Stars this week | 231 |
-
----
-
-## 6. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
-
-An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 135,868 |
-| Forks | 22,406 |
-| Stars this week | 1,647 |
+| Stars | 24,777 |
+| Forks | 840 |
+| Stars this week | 11,560 |
 
 ---
 
@@ -93,35 +93,35 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,334 |
-| Forks | 313 |
-| Stars this week | 4,181 |
+| Stars | 7,580 |
+| Forks | 328 |
+| Stars this week | 3,244 |
 
 ---
 
-## 8. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
-
-现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,349 |
-| Forks | 791 |
-| Stars this week | 12,194 |
-
----
-
-## 9. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+## 8. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
 
 Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,800 |
-| Forks | 289 |
-| Stars this week | 1,025 |
+| Stars | 1,839 |
+| Forks | 301 |
+| Stars this week | 949 |
+
+---
+
+## 9. [horizon-rust/horizon](https://github.com/horizon-rust/horizon) 🆕
+
+Minecraft 26.3 rewritten in Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 15,159 |
+| Forks | 2,533 |
+| Stars this week | 3,221 |
 
 ---
 
@@ -132,9 +132,9 @@ Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,843 |
-| Forks | 411 |
-| Stars this week | 509 |
+| Stars | 4,943 |
+| Forks | 426 |
+| Stars this week | 563 |
 
 ---
 
@@ -145,8 +145,8 @@ Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 107,596 |
-| Forks | 14,014 |
-| Stars this week | 999 |
+| Stars | 107,674 |
+| Forks | 14,024 |
+| Stars this week | 884 |
 
 ---

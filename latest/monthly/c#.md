@@ -1,62 +1,62 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-17T05:44:27Z
-**Total Repositories:** 17
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:12:12Z
+**Total Repositories:** 18
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
-
-Free, open-source Windows optimization tool for performance, privacy, and simplicity.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 14,395 |
-| Forks | 637 |
-| Stars this month | 2,595 |
-
----
-
-## 2. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
+## 1. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
 
 A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,301 |
-| Forks | 280 |
-| Stars this month | 1,165 |
+| Stars | 8,316 |
+| Forks | 281 |
+| Stars this month | 1,150 |
 
 ---
 
-## 3. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
+## 2. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
 
-UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
+Free, open-source Windows optimization tool for performance, privacy, and simplicity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,803 |
-| Forks | 1,019 |
-| Stars this month | 842 |
+| Stars | 14,428 |
+| Forks | 639 |
+| Stars this month | 2,173 |
 
 ---
 
-## 4. [ppy/osu](https://github.com/ppy/osu)
+## 3. [ppy/osu](https://github.com/ppy/osu)
 
 rhythm is just a *click* away!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,702 |
-| Forks | 2,951 |
-| Stars this month | 291 |
+| Stars | 19,709 |
+| Forks | 2,953 |
+| Stars this month | 282 |
+
+---
+
+## 4. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
+
+UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 27,828 |
+| Forks | 1,022 |
+| Stars this month | 848 |
 
 ---
 
@@ -67,35 +67,35 @@ ShareX is a free and open-source application that enables users to capture or re
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,337 |
-| Forks | 4,172 |
-| Stars this month | 1,380 |
+| Stars | 42,362 |
+| Forks | 4,176 |
+| Stars this month | 1,372 |
 
 ---
 
-## 6. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher)
+## 6. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 🆕
 
-A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
+Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,695 |
-| Forks | 4,140 |
-| Stars this month | 484 |
+| Stars | 9,680 |
+| Forks | 1,086 |
+| Stars this month | 283 |
 
 ---
 
-## 7. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
+## 7. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
 
-一款面向安卓开发的多功能玩机工具箱
+A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,586 |
-| Forks | 239 |
-| Stars this month | 1,687 |
+| Stars | 11,397 |
+| Forks | 612 |
+| Stars this month | 2,188 |
 
 ---
 
@@ -106,48 +106,48 @@ Integrate cutting-edge LLM technology quickly and easily into your apps
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,886 |
-| Forks | 4,929 |
+| Stars | 28,890 |
+| Forks | 4,930 |
 | Stars this month | 143 |
 
 ---
 
-## 9. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+## 9. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
 
-A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
+一款面向安卓开发的多功能玩机工具箱
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,329 |
-| Forks | 609 |
-| Stars this month | 2,178 |
+| Stars | 2,611 |
+| Forks | 242 |
+| Stars this month | 1,710 |
 
 ---
 
-## 10. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
+## 10. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
-Windows Llama App Companion
+A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 684 |
-| Forks | 95 |
-| Stars this month | 233 |
+| Stars | 2,199 |
+| Forks | 155 |
+| Stars this month | 1,405 |
 
 ---
 
-## 11. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+## 11. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) 🆕
 
-An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+A Fable 2 & 3 Remake
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,958 |
-| Forks | 142 |
-| Stars this month | 1,178 |
+| Stars | 731 |
+| Forks | 37 |
+| Stars this month | 308 |
 
 ---
 
@@ -158,73 +158,86 @@ Telegram for Windows
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,631 |
-| Forks | 739 |
-| Stars this month | 111 |
+| Stars | 5,632 |
+| Forks | 740 |
+| Stars this month | 108 |
 
 ---
 
-## 13. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+## 13. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows)
 
-The Free Software Media System - Server Backend & API
+Windows Llama App Companion
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 60,592 |
-| Forks | 6,010 |
-| Stars this month | 1,263 |
+| Stars | 694 |
+| Forks | 96 |
+| Stars this month | 236 |
 
 ---
 
-## 14. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
-
-Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 23,059 |
-| Forks | 5,531 |
-| Stars this month | 547 |
-
----
-
-## 15. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
-
-Bring macOS “Quick Look” feature to Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 26,345 |
-| Forks | 1,401 |
-| Stars this month | 633 |
-
----
-
-## 16. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)
+## 14. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)
 
 the subtitle editor :)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,363 |
+| Stars | 15,368 |
 | Forks | 1,441 |
-| Stars this month | 388 |
+| Stars this month | 385 |
 
 ---
 
-## 17. [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck)
+## 15. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public) 🆕
 
-A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.
+s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,454 |
-| Forks | 129 |
-| Stars this month | 699 |
+| Stars | 6,726 |
+| Forks | 748 |
+| Stars this month | 210 |
+
+---
+
+## 16. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
+
+Bring macOS “Quick Look” feature to Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 26,364 |
+| Forks | 1,400 |
+| Stars this month | 635 |
+
+---
+
+## 17. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+
+The Free Software Media System - Server Backend & API
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 60,627 |
+| Forks | 6,011 |
+| Stars this month | 1,267 |
+
+---
+
+## 18. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
+
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 23,062 |
+| Forks | 5,533 |
+| Stars this month | 539 |
 
 ---

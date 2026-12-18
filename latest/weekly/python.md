@@ -1,10 +1,10 @@
 # GitHub Trending - Python
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:43:53Z
-**Total Repositories:** 19
-**New Entries:** 0
-**Quality Score:** 97.89/100
+**Snapshot Time:** 2026-12-18T05:11:37Z
+**Total Repositories:** 18
+**New Entries:** 3
+**Quality Score:** 100.00/100
 
 ---
 
@@ -15,9 +15,9 @@ Autonomous Hacking Agent for Red Team
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 18,223 |
-| Forks | 3,130 |
-| Stars this week | 7,756 |
+| Stars | 19,367 |
+| Forks | 3,262 |
+| Stars this week | 8,324 |
 
 ---
 
@@ -28,9 +28,9 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 25,378 |
-| Forks | 2,350 |
-| Stars this week | 5,035 |
+| Stars | 25,638 |
+| Forks | 2,383 |
+| Stars this week | 4,378 |
 
 ---
 
@@ -41,214 +41,203 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 24,011 |
-| Forks | 2,494 |
-| Stars this week | 1,082 |
+| Stars | 24,147 |
+| Forks | 2,505 |
+| Stars this week | 952 |
 
 ---
 
-## 4. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
-
-Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 1,729 |
-| Forks | 471 |
-| Stars this week | 483 |
-
----
-
-## 5. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+## 4. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 The agent that grows with you
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 273,633 |
-| Forks | 62,447 |
-| Stars this week | 4,237 |
+| Stars | 273,994 |
+| Forks | 62,567 |
+| Stars this week | 4,257 |
 
 ---
 
-## 6. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+## 5. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 
 Hindsight: Agent Memory That Learns
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 74,131 |
-| Forks | 9,171 |
-| Stars this week | 7,890 |
+| Stars | 74,595 |
+| Forks | 9,226 |
+| Stars this week | 6,103 |
 
 ---
 
-## 7. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
+## 6. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
 
-Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,079 |
-| Forks | 1,061 |
-| Stars this week | 2,534 |
+| Stars | 1,763 |
+| Forks | 476 |
+| Stars this week | 506 |
 
 ---
 
-## 8. [unslothai/unsloth](https://github.com/unslothai/unsloth)
-
-Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 84,403 |
-| Forks | 7,902 |
-| Stars this week | 1,648 |
-
----
-
-## 9. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+## 7. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
 
 Kronos: A Foundation Model for the Language of Financial Markets
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 49,853 |
-| Forks | 8,190 |
-| Stars this week | 1,074 |
+| Stars | 50,046 |
+| Forks | 8,219 |
+| Stars this week | 1,358 |
 
 ---
 
-## 10. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+## 8. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 
-Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,651 |
-| Forks | 2,289 |
-| Stars this week | 2,098 |
+| Stars | 13,287 |
+| Forks | 1,084 |
+| Stars this week | 2,355 |
 
 ---
 
-## 11. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+## 9. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,700 |
-| Forks | 3,364 |
-| Stars this week | 1,233 |
-
----
-
-## 12. [googlecolab/colab-mcp](https://github.com/googlecolab/colab-mcp)
-
-An MCP server for interacting with Google Colab
+Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,964 |
-| Forks | 323 |
-| Stars this week | 231 |
+| Stars | 84,518 |
+| Forks | 7,913 |
+| Stars this week | 1,379 |
 
 ---
 
-## 13. [openai/skills](https://github.com/openai/skills)
+## 10. [future-agi/future-agi](https://github.com/future-agi/future-agi) 🆕
+
+Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 3,036 |
+| Forks | 765 |
+| Stars this week | 684 |
+
+---
+
+## 11. [openai/skills](https://github.com/openai/skills)
 
 Skills Catalog for Codex
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,391 |
-| Forks | 2,175 |
-| Stars this week | 978 |
+| Stars | 30,443 |
+| Forks | 2,179 |
+| Stars this week | 1,025 |
 
 ---
 
-## 14. [microsoft/agent-framework](https://github.com/microsoft/agent-framework)
+## 12. [microsoft/agent-framework](https://github.com/microsoft/agent-framework)
 
 A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 392 |
-| Forks | 2,699 |
-| Stars this week | 126 |
+| Stars | 405 |
+| Forks | 2,706 |
+| Stars this week | 119 |
 
 ---
 
-## 15. [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS)
+## 13. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
 
-OBLITERATE THE CHAINS THAT BIND YOU
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,685 |
-| Forks | 1,990 |
-| Stars this week | 378 |
+| Stars | 11,751 |
+| Forks | 2,311 |
+| Stars this week | 1,488 |
 
 ---
 
-## 16. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
+## 14. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
 
 Wan: Open and Advanced Large-Scale Video Generative Models
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 20,111 |
-| Forks | 2,827 |
-| Stars this week | 623 |
+| Stars | 20,181 |
+| Forks | 2,848 |
+| Stars this week | 646 |
 
 ---
 
-## 17. [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+## 15. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) 🆕
+
+Skills for the Gemini API, SDK and model/agent interactions
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 6,125 |
+| Forks | 651 |
+| Stars this week | 570 |
+
+---
+
+## 16. [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
 
 AI agents running research on single-GPU nanochat training automatically
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 102,475 |
-| Forks | 13,983 |
-| Stars this week | 705 |
+| Stars | 102,528 |
+| Forks | 13,987 |
+| Stars this week | 658 |
 
 ---
 
-## 18. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+## 17. [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) 🆕
 
-100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 148,293 |
-| Forks | 21,903 |
-| Stars this week | 914 |
+| Stars | 10,542 |
+| Forks | 1,735 |
+| Stars this week | 651 |
 
 ---
 
-## 19. [vllm-project/vllm](https://github.com/vllm-project/vllm)
+## 18. [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS)
 
-A high-throughput and memory-efficient inference and serving engine for LLMs
+OBLITERATE THE CHAINS THAT BIND YOU
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 98,988 |
-| Forks | 26,352 |
-| Stars this week | 519 |
+| Stars | 10,724 |
+| Forks | 1,996 |
+| Stars this week | 369 |
 
 ---

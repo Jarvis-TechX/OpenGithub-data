@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:43:56Z
-**Total Repositories:** 20
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:39Z
+**Total Repositories:** 19
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,35 +15,35 @@
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,752 |
-| Forks | 1,914 |
-| Stars this week | 12,710 |
+| Stars | 19,427 |
+| Forks | 1,986 |
+| Stars this week | 13,305 |
 
 ---
 
-## 2. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
-
-MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 3,706 |
-| Forks | 439 |
-| Stars this week | 1,071 |
-
----
-
-## 3. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+## 2. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
 Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 95,268 |
-| Forks | 14,603 |
-| Stars this week | 3,507 |
+| Stars | 95,462 |
+| Forks | 14,625 |
+| Stars this week | 3,418 |
+
+---
+
+## 3. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
+
+MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,785 |
+| Forks | 442 |
+| Stars this week | 940 |
 
 ---
 
@@ -54,9 +54,9 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 9,677 |
-| Forks | 1,239 |
-| Stars this week | 3,813 |
+| Stars | 9,791 |
+| Forks | 1,252 |
+| Stars this week | 2,708 |
 
 ---
 
@@ -67,9 +67,9 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 189,668 |
-| Forks | 12,233 |
-| Stars this week | 19,863 |
+| Stars | 192,551 |
+| Forks | 12,441 |
+| Stars this week | 19,640 |
 
 ---
 
@@ -80,48 +80,48 @@ Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeli
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,930 |
-| Forks | 8,061 |
-| Stars this week | 906 |
+| Stars | 4,968 |
+| Forks | 8,085 |
+| Stars this week | 692 |
 
 ---
 
-## 7. [cursor/plugins](https://github.com/cursor/plugins)
+## 7. [monid-ai/monid](https://github.com/monid-ai/monid) 🆕
 
-Cursor plugin specification and official plugins
+Monid - OpenRouter for agent tools. Join our community athttps://discord.gg/rQzztcgJV8
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 25,738 |
-| Forks | 2,947 |
-| Stars this week | 2,878 |
+| Stars | 6,184 |
+| Forks | 840 |
+| Stars this week | 605 |
 
 ---
 
-## 8. [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)
+## 8. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 🆕
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,094 |
+| Forks | 219 |
+| Stars this week | 1,093 |
+
+---
+
+## 9. [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)
 
 BookOrbit: Your Reading Space
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,203 |
-| Forks | 616 |
-| Stars this week | 821 |
-
----
-
-## 9. [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
-
-Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 15,175 |
-| Forks | 2,023 |
-| Stars this week | 1,361 |
+| Stars | 8,306 |
+| Forks | 622 |
+| Stars this week | 808 |
 
 ---
 
@@ -132,35 +132,35 @@ Shannon is an AI pentester for web applications and APIs. It analyzes your sourc
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 54,667 |
-| Forks | 6,432 |
-| Stars this week | 1,798 |
+| Stars | 54,764 |
+| Forks | 6,440 |
+| Stars this week | 1,898 |
 
 ---
 
-## 11. [garrytan/gstack](https://github.com/garrytan/gstack)
+## 11. [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
+
+Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 15,293 |
+| Forks | 2,038 |
+| Stars this week | 1,221 |
+
+---
+
+## 12. [garrytan/gstack](https://github.com/garrytan/gstack)
 
 Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 144,465 |
-| Forks | 21,439 |
-| Stars this week | 1,437 |
-
----
-
-## 12. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
-
-Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 47,660 |
-| Forks | 7,312 |
-| Stars this week | 1,165 |
+| Stars | 144,698 |
+| Forks | 21,461 |
+| Stars this week | 1,392 |
 
 ---
 
@@ -171,99 +171,86 @@ Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,327 |
-| Forks | 575 |
-| Stars this week | 536 |
+| Stars | 6,347 |
+| Forks | 578 |
+| Stars this week | 498 |
 
 ---
 
-## 14. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
-
-94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 8,344 |
-| Forks | 699 |
-| Stars this week | 1,808 |
-
----
-
-## 15. [openclaw/openclaw](https://github.com/openclaw/openclaw)
-
-The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 396,329 |
-| Forks | 83,231 |
-| Stars this week | 798 |
-
----
-
-## 16. [honojs/hono](https://github.com/honojs/hono)
-
-Web framework built on Web Standards
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 33,405 |
-| Forks | 1,600 |
-| Stars this week | 135 |
-
----
-
-## 17. [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer)
-
-A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 11,720 |
-| Forks | 942 |
-| Stars this week | 238 |
-
----
-
-## 18. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 108,935 |
-| Forks | 10,153 |
-| Stars this week | 10,291 |
-
----
-
-## 19. [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)
+## 14. [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)
 
 Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 20,211 |
-| Forks | 1,528 |
-| Stars this week | 679 |
+| Stars | 20,265 |
+| Forks | 1,532 |
+| Stars this week | 547 |
 
 ---
 
-## 20. [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
+## 15. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+
+Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 109,734 |
+| Forks | 10,219 |
+| Stars this week | 11,441 |
+
+---
+
+## 16. [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
 
 Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,765 |
+| Stars | 6,782 |
 | Forks | 1,072 |
-| Stars this week | 504 |
+| Stars this week | 332 |
+
+---
+
+## 17. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 47,765 |
+| Forks | 7,332 |
+| Stars this week | 1,092 |
+
+---
+
+## 18. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
+
+94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 8,456 |
+| Forks | 711 |
+| Stars this week | 1,821 |
+
+---
+
+## 19. [openclaw/openclaw](https://github.com/openclaw/openclaw)
+
+The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 396,377 |
+| Forks | 83,240 |
+| Stars this week | 813 |
 
 ---

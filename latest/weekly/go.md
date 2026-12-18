@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:44:00Z
+**Snapshot Time:** 2026-12-18T05:11:44Z
 **Total Repositories:** 21
-**New Entries:** 0
+**New Entries:** 7
 **Quality Score:** 98.10/100
 
 ---
@@ -15,266 +15,266 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 44,277 |
-| Forks | 15,890 |
-| Stars this week | 8,335 |
+| Stars | 45,312 |
+| Forks | 16,289 |
+| Stars this week | 8,634 |
 
 ---
 
-## 2. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
-
-Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 5,386 |
-| Forks | 500 |
-| Stars this week | 2,099 |
-
----
-
-## 3. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)
-
-Information gathering framework for phone numbers
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 18,968 |
-| Forks | 6,569 |
-| Stars this week | 146 |
-
----
-
-## 4. [d2lang/d2](https://github.com/d2lang/d2)
-
-D2 is a modern diagram scripting language that turns text to diagrams.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,234 |
-| Forks | 817 |
-| Stars this week | 149 |
-
----
-
-## 5. [siderolabs/talos](https://github.com/siderolabs/talos)
-
-Talos Linux is a modern Linux distribution built for Kubernetes.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 11,703 |
-| Forks | 992 |
-| Stars this week | 52 |
-
----
-
-## 6. [bex-co/bex](https://github.com/bex-co/bex)
-
-The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,960 |
-| Forks | 220 |
-| Stars this week | 95 |
-
----
-
-## 7. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry)
+## 2. [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry)
 
 Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,702 |
-| Forks | 364 |
-| Stars this week | 335 |
+| Stars | 2,710 |
+| Forks | 367 |
+| Stars this week | 324 |
 
 ---
 
-## 8. [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap)
+## 3. [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)
 
-Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.
+Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,520 |
-| Forks | 599 |
-| Stars this week | 84 |
+| Stars | 5,422 |
+| Forks | 503 |
+| Stars this week | 2,122 |
 
 ---
 
-## 9. [superplanehq/superplane](https://github.com/superplanehq/superplane)
+## 4. [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)
 
-Open Source workflow engine for building your own software factory.
+Information gathering framework for phone numbers
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,567 |
-| Forks | 759 |
-| Stars this week | 239 |
+| Stars | 18,998 |
+| Forks | 6,583 |
+| Stars this week | 182 |
 
 ---
 
-## 10. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
+## 5. [gofiber/fiber](https://github.com/gofiber/fiber) 🆕
 
-Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
+⚡️ Express inspired web framework written in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,932 |
-| Forks | 272 |
-| Stars this week | 155 |
+| Stars | 41,021 |
+| Forks | 2,251 |
+| Stars this week | 535 |
 
 ---
 
-## 11. [charmbracelet/crush](https://github.com/charmbracelet/crush)
+## 6. [siderolabs/talos](https://github.com/siderolabs/talos)
 
-Glamourous agentic coding for all 💘
+Talos Linux is a modern Linux distribution built for Kubernetes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,741 |
-| Forks | 2,429 |
-| Stars this week | 449 |
+| Stars | 11,714 |
+| Forks | 992 |
+| Stars this week | 56 |
 
 ---
 
-## 12. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)
+## 7. [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)
 
 The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,019 |
-| Forks | 385 |
-| Stars this week | 347 |
+| Stars | 11,056 |
+| Forks | 387 |
+| Stars this week | 396 |
 
 ---
 
-## 13. [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion)
+## 8. [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion)
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,220 |
-| Forks | 326 |
-| Stars this week | 46 |
+| Stars | 2,226 |
+| Forks | 325 |
+| Stars this week | 45 |
 
 ---
 
-## 14. [garethgeorge/backrest](https://github.com/garethgeorge/backrest)
+## 9. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
 
-Backrest is a web UI and orchestrator for restic backup.
+Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,184 |
+| Stars | 1,940 |
 | Forks | 277 |
-| Stars this week | 98 |
+| Stars this week | 164 |
 
 ---
 
-## 15. [ollama/ollama](https://github.com/ollama/ollama)
+## 10. [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap)
 
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 190,425 |
-| Forks | 19,657 |
-| Stars this week | 944 |
+| Stars | 6,528 |
+| Forks | 602 |
+| Stars this week | 88 |
 
 ---
 
-## 16. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
+## 11. [d2lang/d2](https://github.com/d2lang/d2)
 
-A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+D2 is a modern diagram scripting language that turns text to diagrams.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,056 |
-| Forks | 1,976 |
-| Stars this week | 588 |
+| Stars | 26,249 |
+| Forks | 817 |
+| Stars this week | 160 |
 
 ---
 
-## 17. [weave-os/router](https://github.com/weave-os/router)
+## 12. [weave-os/router](https://github.com/weave-os/router)
 
 Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,501 |
+| Stars | 6,510 |
 | Forks | 336 |
-| Stars this week | 762 |
+| Stars this week | 710 |
 
 ---
 
-## 18. [fluxcd/flux2](https://github.com/fluxcd/flux2)
+## 13. [superplanehq/superplane](https://github.com/superplanehq/superplane)
 
-Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+Open Source workflow engine for building your own software factory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,808 |
-| Forks | 850 |
-| Stars this week | 39 |
+| Stars | 10,589 |
+| Forks | 760 |
+| Stars this week | 239 |
 
 ---
 
-## 19. [egoist/mygo](https://github.com/egoist/mygo)
+## 14. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) 🆕
 
-Develop desktop apps with native UI or web frontend in Go
+Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,504 |
-| Forks | 600 |
-| Stars this week | 485 |
+| Stars | 4,061 |
+| Forks | 2,335 |
+| Stars this week | 475 |
 
 ---
 
-## 20. [prometheus/prometheus](https://github.com/prometheus/prometheus)
+## 15. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) 🆕
 
-The Prometheus monitoring system and time series database.
+Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 68,400 |
-| Forks | 11,142 |
-| Stars this week | 157 |
+| Stars | 40,878 |
+| Forks | 1,083 |
+| Stars this week | 603 |
 
 ---
 
-## 21. [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router)
+## 16. [charmbracelet/crush](https://github.com/charmbracelet/crush)
 
-An open, programmable decision layer for models and compute.
+Glamourous agentic coding for all 💘
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,729 |
-| Forks | 1,242 |
-| Stars this week | 58 |
+| Stars | 29,752 |
+| Forks | 2,429 |
+| Stars this week | 450 |
+
+---
+
+## 17. [garethgeorge/backrest](https://github.com/garethgeorge/backrest)
+
+Backrest is a web UI and orchestrator for restic backup.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,195 |
+| Forks | 277 |
+| Stars this week | 104 |
+
+---
+
+## 18. [grafana/alloy](https://github.com/grafana/alloy) 🆕
+
+OpenTelemetry Collector distribution with programmable pipelines
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,775 |
+| Forks | 817 |
+| Stars this week | 31 |
+
+---
+
+## 19. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) 🆕
+
+Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 47,694 |
+| Forks | 10,398 |
+| Stars this week | 489 |
+
+---
+
+## 20. [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) 🆕
+
+A community driven registry service for Model Context Protocol (MCP) servers.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 7,581 |
+| Forks | 1,085 |
+| Stars this week | 31 |
+
+---
+
+## 21. [aldinokemal/go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) 🆕
+
+GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,228 |
+| Forks | 1,289 |
+| Stars this week | 48 |
 
 ---

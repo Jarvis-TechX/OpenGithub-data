@@ -1,9 +1,9 @@
 # GitHub Trending - Python
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-17T05:44:12Z
+**Snapshot Time:** 2026-12-18T05:11:56Z
 **Total Repositories:** 20
-**New Entries:** 0
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A Claude Code skill bundle for bug hunting and external red-team work - 87 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 39,044 |
-| Forks | 3,621 |
-| Stars this month | 32,234 |
+| Stars | 39,278 |
+| Forks | 3,629 |
+| Stars this month | 31,430 |
 
 ---
 
@@ -28,9 +28,9 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 85,162 |
-| Forks | 7,702 |
-| Stars this month | 17,534 |
+| Stars | 85,438 |
+| Forks | 7,732 |
+| Stars this month | 17,109 |
 
 ---
 
@@ -41,9 +41,9 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 74,211 |
-| Forks | 6,812 |
-| Stars this month | 15,566 |
+| Stars | 74,460 |
+| Forks | 6,831 |
+| Stars this month | 15,649 |
 
 ---
 
@@ -54,35 +54,35 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 47,435 |
-| Forks | 10,010 |
-| Stars this month | 6,845 |
+| Stars | 47,618 |
+| Forks | 10,110 |
+| Stars this month | 6,440 |
 
 ---
 
-## 5. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
-
-🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 77,248 |
-| Forks | 10,052 |
-| Stars this month | 12,011 |
-
----
-
-## 6. [anthropics/skills](https://github.com/anthropics/skills)
+## 5. [anthropics/skills](https://github.com/anthropics/skills)
 
 Public repository for Agent Skills
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 208,814 |
-| Forks | 24,451 |
-| Stars this month | 13,539 |
+| Stars | 209,149 |
+| Forks | 24,479 |
+| Stars this month | 13,113 |
+
+---
+
+## 6. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+
+🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 77,365 |
+| Forks | 10,065 |
+| Stars this month | 11,949 |
 
 ---
 
@@ -93,100 +93,100 @@ Local video editor for coding agents: 41 FFmpeg tools with a machine-readable co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,302 |
-| Forks | 1,318 |
-| Stars this month | 11,066 |
+| Stars | 17,526 |
+| Forks | 1,334 |
+| Stars this month | 9,967 |
 
 ---
 
-## 8. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
-
-Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 11,651 |
-| Forks | 2,289 |
-| Stars this month | 5,924 |
-
----
-
-## 9. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 8. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 84,403 |
-| Forks | 7,902 |
-| Stars this month | 4,979 |
+| Stars | 84,518 |
+| Forks | 7,913 |
+| Stars this month | 5,009 |
 
 ---
 
-## 10. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 164,669 |
-| Forks | 17,280 |
-| Stars this month | 14,748 |
-
----
-
-## 11. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
-
-Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 23,792 |
-| Forks | 2,615 |
-| Stars this month | 2,851 |
-
----
-
-## 12. [openai/skills](https://github.com/openai/skills)
-
-Skills Catalog for Codex
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 30,391 |
-| Forks | 2,175 |
-| Stars this month | 1,695 |
-
----
-
-## 13. [blader/humanizer](https://github.com/blader/humanizer)
-
-Agent skill that removes signs of AI-generated writing from text
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 81,571 |
-| Forks | 6,488 |
-| Stars this month | 11,927 |
-
----
-
-## 14. [jundot/omlx](https://github.com/jundot/omlx)
+## 9. [jundot/omlx](https://github.com/jundot/omlx)
 
 LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 25,881 |
-| Forks | 2,479 |
-| Stars this month | 2,276 |
+| Stars | 25,924 |
+| Forks | 2,478 |
+| Stars this month | 2,306 |
+
+---
+
+## 10. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 11,751 |
+| Forks | 2,311 |
+| Stars this month | 5,587 |
+
+---
+
+## 11. [openai/skills](https://github.com/openai/skills)
+
+Skills Catalog for Codex
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 30,443 |
+| Forks | 2,179 |
+| Stars this month | 1,744 |
+
+---
+
+## 12. [blader/humanizer](https://github.com/blader/humanizer)
+
+Agent skill that removes signs of AI-generated writing from text
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 81,907 |
+| Forks | 6,516 |
+| Stars this month | 11,858 |
+
+---
+
+## 13. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
+
+Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 23,851 |
+| Forks | 2,626 |
+| Stars this month | 2,799 |
+
+---
+
+## 14. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 165,060 |
+| Forks | 17,305 |
+| Stars this month | 14,702 |
 
 ---
 
@@ -197,9 +197,9 @@ Salesforce's curated collection of agent skills for building applications. Optim
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,729 |
-| Forks | 471 |
-| Stars this month | 548 |
+| Stars | 1,763 |
+| Forks | 476 |
+| Stars this month | 588 |
 
 ---
 
@@ -210,9 +210,9 @@ Community plugin to control Blender 3D with any LLM of your choice. Not affiliat
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 39,521 |
-| Forks | 3,691 |
-| Stars this month | 4,941 |
+| Stars | 39,742 |
+| Forks | 3,719 |
+| Stars this month | 4,995 |
 
 ---
 
@@ -223,9 +223,9 @@ Claude Code skills for equity investors and traders — market analysis, technic
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,025 |
-| Forks | 1,610 |
-| Stars this month | 5,004 |
+| Stars | 11,053 |
+| Forks | 1,617 |
+| Stars this month | 4,314 |
 
 ---
 
@@ -236,34 +236,34 @@ Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook f
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,542 |
-| Forks | 2,155 |
-| Stars this month | 6,831 |
+| Stars | 13,647 |
+| Forks | 2,172 |
+| Stars this month | 6,734 |
 
 ---
 
-## 19. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
+## 19. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) 🆕
+
+The agent that grows with you
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 273,994 |
+| Forks | 62,567 |
+| Stars this month | 10,985 |
+
+---
+
+## 20. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 A feature-rich command-line audio/video downloader
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 216,106 |
-| Forks | 19,186 |
-| Stars this month | 8,285 |
-
----
-
-## 20. [microsoft/markitdown](https://github.com/microsoft/markitdown)
-
-Python tool for converting files and office documents to Markdown.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 202,375 |
-| Forks | 15,518 |
-| Stars this month | 7,097 |
+| Stars | 216,343 |
+| Forks | 19,211 |
+| Stars this month | 8,219 |
 
 ---

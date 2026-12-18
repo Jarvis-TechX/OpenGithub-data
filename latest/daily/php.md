@@ -1,246 +1,196 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-17T05:43:40Z
-**Total Repositories:** 22
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:25Z
+**Total Repositories:** 18
+**New Entries:** 11
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [grokability/snipe-it](https://github.com/grokability/snipe-it)
-
-A free open source IT asset/license management system
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 15,395 |
-| Forks | 4,125 |
-| Stars today | 8 |
-
----
-
-## 2. [joomla/joomla-cms](https://github.com/joomla/joomla-cms)
-
-Home of the Joomla! Content Management System
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 5,180 |
-| Forks | 3,913 |
-
----
-
-## 3. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout)
-
-FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 4,722 |
-| Forks | 778 |
-| Stars today | 3 |
-
----
-
-## 4. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop)
-
-PrestaShop is the universal open-source software platform to build your e-commerce solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 9,284 |
-| Forks | 5,066 |
-| Stars today | 1 |
-
----
-
-## 5. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
-
-Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,983 |
-| Forks | 3,667 |
-| Stars today | 7 |
-
----
-
-## 6. [opencart/opencart](https://github.com/opencart/opencart)
-
-A free shopping cart system. OpenCart is an open source PHP-based online e-commerce solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 8,250 |
-| Forks | 5,071 |
-| Stars today | 1 |
-
----
-
-## 7. [librenms/librenms](https://github.com/librenms/librenms)
-
-Community-based GPL-licensed network monitoring system
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 5,070 |
-| Forks | 2,917 |
-| Stars today | 2 |
-
----
-
-## 8. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM)
-
-Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,022 |
-| Forks | 682 |
-| Stars today | 1 |
-
----
-
-## 9. [mautic/mautic](https://github.com/mautic/mautic)
-
-Mautic: Open Source Marketing Automation Software.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 11,235 |
-| Forks | 3,611 |
-| Stars today | 6 |
-
----
-
-## 10. [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop)
-
-WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket onhttps://core.trac.wordpress.org/with every pull request.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 3,532 |
-| Forks | 3,833 |
-| Stars today | 1 |
-
----
-
-## 11. [predis/predis](https://github.com/predis/predis)
-
-A flexible and feature-complete Redis/Valkey client for PHP.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,778 |
-| Forks | 1,004 |
-
----
-
-## 12. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
-
-A free, self-hostable news aggregator…
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 16,798 |
-| Forks | 1,405 |
-| Stars today | 8 |
-
----
-
-## 13. [symfony/symfony](https://github.com/symfony/symfony)
+## 1. [symfony/symfony](https://github.com/symfony/symfony)
 
 The Symfony PHP framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,472 |
-| Forks | 9,997 |
-| Stars today | 7 |
-
----
-
-## 14. [Sylius/Sylius](https://github.com/Sylius/Sylius)
-
-Headless open-source eCommerce platform on top of PHP/Symfony/API Platform
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 8,583 |
-| Forks | 2,174 |
-| Stars today | 2 |
-
----
-
-## 15. [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet)
-
-A pure PHP library for reading and writing spreadsheet files
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 14,010 |
-| Forks | 3,654 |
+| Stars | 31,470 |
+| Forks | 9,995 |
 | Stars today | 1 |
 
 ---
 
-## 16. [laravel/ai](https://github.com/laravel/ai)
+## 2. [ellite/Wallos](https://github.com/ellite/Wallos) 🆕
 
-The Laravel AI SDK provides a unified, expressive API for interacting with AI providers such as OpenAI, Anthropic, Gemini, and more.
+Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,308 |
-| Forks | 410 |
+| Stars | 9,010 |
+| Forks | 487 |
+| Stars today | 11 |
+
+---
+
+## 3. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) 🆕
+
+A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 10,640 |
+| Forks | 10,675 |
 | Stars today | 1 |
 
 ---
 
-## 17. [opnsense/plugins](https://github.com/opnsense/plugins)
+## 4. [Submitty/Submitty](https://github.com/Submitty/Submitty) 🆕
 
-OPNsense plugin collection
+Homework Submission, Automated Grading, and TA grading system.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,226 |
-| Forks | 948 |
+| Stars | 823 |
+| Forks | 1,173 |
 | Stars today | 2 |
 
 ---
 
-## 18. [pestphp/pest](https://github.com/pestphp/pest)
+## 5. [grokability/snipe-it](https://github.com/grokability/snipe-it)
 
-The elegant testing framework for PHP developers and AI agents.
+A free open source IT asset/license management system
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 11,805 |
-| Forks | 576 |
-| Stars today | 3 |
+| Stars | 15,404 |
+| Forks | 4,131 |
+| Stars today | 10 |
 
 ---
 
-## 19. [shopware/shopware](https://github.com/shopware/shopware)
+## 6. [mautic/mautic](https://github.com/mautic/mautic)
+
+Mautic: Open Source Marketing Automation Software.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 11,243 |
+| Forks | 3,613 |
+| Stars today | 9 |
+
+---
+
+## 7. [opencart/opencart](https://github.com/opencart/opencart)
+
+A free shopping cart system. OpenCart is an open source PHP-based online e-commerce solution.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 8,251 |
+| Forks | 5,070 |
+| Stars today | 1 |
+
+---
+
+## 8. [MISP/MISP](https://github.com/MISP/MISP) 🆕
+
+MISP (core software) - Open Source Threat Intelligence and Sharing Platform
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 6,793 |
+| Forks | 1,714 |
+| Stars today | 2 |
+
+---
+
+## 9. [laravel/framework](https://github.com/laravel/framework) 🆕
+
+Laravel is a web application framework with expressive, elegant syntax.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 35,426 |
+| Forks | 12,202 |
+| Stars today | 2 |
+
+---
+
+## 10. [koel/koel](https://github.com/koel/koel) 🆕
+
+Music streaming solution that works.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 17,386 |
+| Forks | 2,130 |
+| Stars today | 1 |
+
+---
+
+## 11. [coollabsio/coolify](https://github.com/coollabsio/coolify) 🆕
+
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 68,426 |
+| Forks | 6,306 |
+| Stars today | 33 |
+
+---
+
+## 12. [glpi-project/glpi](https://github.com/glpi-project/glpi) 🆕
+
+GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 6,762 |
+| Forks | 1,943 |
+| Stars today | 2 |
+
+---
+
+## 13. [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) 🆕
+
+A source-available invoice, quote, project and time-tracking app built with Laravel
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 10,740 |
+| Forks | 2,864 |
+| Stars today | 10 |
+
+---
+
+## 14. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop)
+
+PrestaShop is the universal open-source software platform to build your e-commerce solution.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 9,282 |
+| Forks | 5,067 |
+| Stars today | 1 |
+
+---
+
+## 15. [shopware/shopware](https://github.com/shopware/shopware)
 
 Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
 
@@ -249,44 +199,45 @@ Shopware 6 is an open commerce platform based on Symfony Framework and Vue and s
 | Language | PHP |
 | Stars | 3,490 |
 | Forks | 1,231 |
+| Stars today | 2 |
 
 ---
 
-## 20. [monicahq/monica](https://github.com/monicahq/monica)
+## 16. [yiisoft/yii2](https://github.com/yiisoft/yii2) 🆕
 
-Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
+Yii 2: The Fast, Secure and Professional PHP Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 26,083 |
-| Forks | 2,658 |
-| Stars today | 6 |
-
----
-
-## 21. [magento/magento2](https://github.com/magento/magento2)
-
-Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at:https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and subsidiaries (collectively “Adobe”) are subject to the terms of the Adobe Contributor License Agreement.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 12,250 |
-| Forks | 9,350 |
+| Stars | 14,275 |
+| Forks | 6,735 |
 | Stars today | 1 |
 
 ---
 
-## 22. [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos)
+## 17. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) 🆕
 
-Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project.
+Free and Open Source ERP software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,557 |
-| Forks | 2,684 |
-| Stars today | 2 |
+| Stars | 12,467 |
+| Forks | 668 |
+| Stars today | 7 |
+
+---
+
+## 18. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
+
+Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 7,987 |
+| Forks | 3,671 |
+| Stars today | 7 |
 
 ---

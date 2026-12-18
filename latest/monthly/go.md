@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-17T05:44:19Z
+**Snapshot Time:** 2026-12-18T05:12:04Z
 **Total Repositories:** 20
-**New Entries:** 0
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 44,277 |
-| Forks | 15,890 |
-| Stars this month | 39,545 |
+| Stars | 45,312 |
+| Forks | 16,289 |
+| Stars this month | 39,703 |
 
 ---
 
@@ -28,9 +28,9 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 6,803 |
-| Forks | 968 |
-| Stars this month | 5,349 |
+| Stars | 6,882 |
+| Forks | 978 |
+| Stars this month | 4,644 |
 
 ---
 
@@ -41,35 +41,35 @@ The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, a
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 60,715 |
-| Forks | 7,988 |
-| Stars this month | 4,558 |
+| Stars | 60,823 |
+| Forks | 8,006 |
+| Stars this month | 4,537 |
 
 ---
 
-## 4. [cli/cli](https://github.com/cli/cli)
-
-GitHub’s official command line tool
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 47,588 |
-| Forks | 9,529 |
-| Stars this month | 886 |
-
----
-
-## 5. [grafana/grafana](https://github.com/grafana/grafana)
+## 4. [grafana/grafana](https://github.com/grafana/grafana)
 
 The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 78,573 |
-| Forks | 15,090 |
-| Stars this month | 1,003 |
+| Stars | 78,596 |
+| Forks | 15,095 |
+| Stars this month | 1,005 |
+
+---
+
+## 5. [cli/cli](https://github.com/cli/cli)
+
+GitHub’s official command line tool
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 47,605 |
+| Forks | 9,529 |
+| Stars this month | 887 |
 
 ---
 
@@ -80,74 +80,74 @@ The easiest, most secure way to use WireGuard and 2FA.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,952 |
-| Forks | 3,667 |
-| Stars this month | 2,042 |
+| Stars | 41,040 |
+| Forks | 3,679 |
+| Stars this month | 2,074 |
 
 ---
 
-## 7. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)
-
-Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 6,581 |
-| Forks | 4,700 |
-| Stars this month | 3,010 |
-
----
-
-## 8. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+## 7. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
 
 why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 127,124 |
-| Forks | 7,444 |
-| Stars this month | 6,936 |
+| Stars | 127,324 |
+| Forks | 7,458 |
+| Stars this month | 6,829 |
 
 ---
 
-## 9. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
+## 8. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
 
 An (experimental) CLI for the Gemini API
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,234 |
-| Forks | 369 |
-| Stars this month | 4,737 |
+| Stars | 5,271 |
+| Forks | 373 |
+| Stars this month | 4,785 |
 
 ---
 
-## 10. [traefik/traefik](https://github.com/traefik/traefik)
+## 9. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) 🆕
 
-The Cloud Native Application Proxy
+A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 65,989 |
-| Forks | 6,374 |
-| Stars this month | 714 |
+| Stars | 30,105 |
+| Forks | 1,977 |
+| Stars this month | 2,448 |
 
 ---
 
-## 11. [ollama/ollama](https://github.com/ollama/ollama)
+## 10. [avelino/awesome-go](https://github.com/avelino/awesome-go)
 
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+A curated list of awesome Go frameworks, libraries and software
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 190,425 |
-| Forks | 19,657 |
-| Stars this month | 4,201 |
+| Stars | 200,173 |
+| Forks | 13,866 |
+| Stars this month | 6,213 |
+
+---
+
+## 11. [goharbor/harbor](https://github.com/goharbor/harbor)
+
+Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,221 |
+| Forks | 5,503 |
+| Stars this month | 534 |
 
 ---
 
@@ -158,48 +158,48 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,535 |
-| Forks | 600 |
-| Stars this month | 2,588 |
+| Stars | 12,545 |
+| Forks | 599 |
+| Stars this month | 2,545 |
 
 ---
 
-## 13. [avelino/awesome-go](https://github.com/avelino/awesome-go)
+## 13. [juanfont/headscale](https://github.com/juanfont/headscale)
 
-A curated list of awesome Go frameworks, libraries and software
+An open source, self-hosted implementation of the Tailscale control server
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 199,988 |
-| Forks | 13,862 |
-| Stars this month | 6,231 |
+| Stars | 46,992 |
+| Forks | 2,695 |
+| Stars this month | 1,265 |
 
 ---
 
-## 14. [goharbor/harbor](https://github.com/goharbor/harbor)
-
-Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 30,209 |
-| Forks | 5,499 |
-| Stars this month | 535 |
-
----
-
-## 15. [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
+## 14. [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 
 Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,245 |
-| Forks | 1,159 |
-| Stars this month | 347 |
+| Stars | 18,248 |
+| Forks | 1,161 |
+| Stars this month | 350 |
+
+---
+
+## 15. [fluxcd/flux2](https://github.com/fluxcd/flux2) 🆕
+
+Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,811 |
+| Forks | 850 |
+| Stars this month | 335 |
 
 ---
 
@@ -210,60 +210,60 @@ Full-stack observability · Metrics · Logs · Traces · Flows · Topology · In
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 81,936 |
-| Forks | 6,771 |
+| Stars | 81,947 |
+| Forks | 6,772 |
 | Stars this month | 622 |
 
 ---
 
-## 17. [juanfont/headscale](https://github.com/juanfont/headscale)
+## 17. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)
 
-An open source, self-hosted implementation of the Tailscale control server
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 46,950 |
-| Forks | 2,691 |
-| Stars this month | 1,255 |
-
----
-
-## 18. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
-
-Modern Docker Management, Designed for Everyone
+Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,086 |
-| Forks | 538 |
-| Stars this month | 2,601 |
+| Stars | 6,619 |
+| Forks | 4,726 |
+| Stars this month | 2,913 |
 
 ---
 
-## 19. [moby/moby](https://github.com/moby/moby)
+## 18. [aquasecurity/trivy](https://github.com/aquasecurity/trivy) 🆕
 
-The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
+Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 72,391 |
-| Forks | 19,278 |
-| Stars this month | 240 |
+| Stars | 40,878 |
+| Forks | 1,083 |
+| Stars this month | 1,290 |
 
 ---
 
-## 20. [charmbracelet/crush](https://github.com/charmbracelet/crush)
+## 19. [charmbracelet/crush](https://github.com/charmbracelet/crush)
 
 Glamourous agentic coding for all 💘
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 29,741 |
+| Stars | 29,752 |
 | Forks | 2,429 |
-| Stars this month | 749 |
+| Stars this month | 748 |
+
+---
+
+## 20. [syncthing/syncthing](https://github.com/syncthing/syncthing) 🆕
+
+Open Source Continuous File Synchronization
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 91,804 |
+| Forks | 5,684 |
+| Stars this month | 1,641 |
 
 ---

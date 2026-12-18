@@ -1,62 +1,60 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-17T05:43:49Z
-**Total Repositories:** 17
-**New Entries:** 0
-**Quality Score:** 95.29/100
+**Snapshot Time:** 2026-12-18T05:11:33Z
+**Total Repositories:** 16
+**New Entries:** 8
+**Quality Score:** 97.50/100
 
 ---
 
 ## 1. [Zaneris/passenger](https://github.com/Zaneris/passenger)
 
-An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,958 |
-| Forks | 142 |
-| Stars today | 523 |
+| Stars | 2,198 |
+| Forks | 155 |
+| Stars today | 386 |
 
 ---
 
-## 2. [dotnet/runtime](https://github.com/dotnet/runtime)
-
-.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
+## 2. [Facepunch/sbox-mounts](https://github.com/Facepunch/sbox-mounts)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,508 |
-| Forks | 5,838 |
+| Stars | 82 |
+| Forks | 50 |
 | Stars today | 7 |
 
 ---
 
-## 3. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
+## 3. [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact) 🆕
 
-Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
+📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 324 |
-| Forks | 64 |
-| Stars today | 75 |
+| Stars | 18,880 |
+| Forks | 1,432 |
+| Stars today | 42 |
 
 ---
 
-## 4. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
+## 4. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) 🆕
 
-ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
+PowerShell for every system!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,586 |
-| Forks | 10,902 |
-| Stars today | 7 |
+| Stars | 56,579 |
+| Forks | 8,600 |
+| Stars today | 12 |
 
 ---
 
@@ -67,158 +65,151 @@ Free, open-source file converter. Convert 300+ formats offline by drag & drop �
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 37,079 |
-| Forks | 2,093 |
-| Stars today | 454 |
+| Stars | 37,332 |
+| Forks | 2,107 |
+| Stars today | 278 |
 
 ---
 
-## 6. [MrJackSpade/SuperMetroidDecomp](https://github.com/MrJackSpade/SuperMetroidDecomp)
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 254 |
-| Forks | 20 |
-| Stars today | 13 |
-
----
-
-## 7. [Facepunch/sbox-mounts](https://github.com/Facepunch/sbox-mounts)
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 75 |
-| Forks | 42 |
-| Stars today | 17 |
-
----
-
-## 8. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
+## 6. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
 
 Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,758 |
-| Forks | 1,703 |
-| Stars today | 43 |
+| Stars | 16,781 |
+| Forks | 1,707 |
+| Stars today | 34 |
 
 ---
 
-## 9. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
+## 7. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
 
 s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,716 |
-| Forks | 743 |
-| Stars today | 25 |
+| Stars | 6,726 |
+| Forks | 748 |
+| Stars today | 19 |
 
 ---
 
-## 10. [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia)
+## 8. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
 
-Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI
+Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 31,948 |
-| Forks | 2,942 |
-| Stars today | 8 |
+| Stars | 357 |
+| Forks | 65 |
+| Stars today | 40 |
 
 ---
 
-## 11. [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14)
-
-A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 3,932 |
-| Forks | 5,959 |
-| Stars today | 3 |
-
----
-
-## 12. [dotnet/skills](https://github.com/dotnet/skills)
+## 9. [dotnet/skills](https://github.com/dotnet/skills)
 
 Repository for skills to assist AI coding agents with .NET and C#
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,574 |
+| Stars | 6,584 |
 | Forks | 535 |
-| Stars today | 5 |
+| Stars today | 7 |
 
 ---
 
-## 13. [git-ecosystem/git-credential-manager](https://github.com/git-ecosystem/git-credential-manager)
+## 10. [2dust/v2rayN](https://github.com/2dust/v2rayN) 🆕
 
-Secure, cross-platform Git credential storage with authentication to GitHub, Azure Repos, and other popular Git hosting services.
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 9,533 |
-| Forks | 3,012 |
+| Stars | 123,093 |
+| Forks | 16,530 |
+| Stars today | 103 |
 
 ---
 
-## 14. [microsoft/aspire](https://github.com/microsoft/aspire)
+## 11. [hellzerg/optimizer](https://github.com/hellzerg/optimizer) 🆕
 
-Aspire is the tool for code-first, extensible, observable dev and deploy.
+The finest Windows Optimizer
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,494 |
-| Forks | 1,063 |
-| Stars today | 2 |
+| Stars | 18,816 |
+| Forks | 1,249 |
+| Stars today | 44 |
 
 ---
 
-## 15. [gitextensions/gitextensions](https://github.com/gitextensions/gitextensions)
+## 12. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
 
-Git Extensions is a standalone UI tool for managing git repositories. It also integrates with Windows Explorer and Microsoft Visual Studio (2015/2017/2019).
+ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,657 |
-| Forks | 2,243 |
+| Stars | 38,585 |
+| Forks | 10,902 |
+| Stars today | 7 |
 
 ---
 
-## 16. [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet)
+## 13. [microsoft/microsoft-ui-reactor](https://github.com/microsoft/microsoft-ui-reactor) 🆕
 
-EarTrumpet - Volume Control for Windows
+Reactor is an experimental set of extensions to WinUI
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,716 |
-| Forks | 633 |
-| Stars today | 20 |
+| Stars | 986 |
+| Forks | 78 |
+| Stars today | 1 |
 
 ---
 
-## 17. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+## 14. [ppy/osu](https://github.com/ppy/osu) 🆕
 
-The Free Software Media System - Server Backend & API
+rhythm is just a *click* away!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 60,592 |
-| Forks | 6,010 |
-| Stars today | 43 |
+| Stars | 19,709 |
+| Forks | 2,953 |
+| Stars today | 9 |
+
+---
+
+## 15. [srwi/EverythingToolbar](https://github.com/srwi/EverythingToolbar) 🆕
+
+Everything integration for the Windows taskbar.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 15,261 |
+| Forks | 582 |
+| Stars today | 6 |
+
+---
+
+## 16. [1Remote/1Remote](https://github.com/1Remote/1Remote) 🆕
+
+One Remote Access Manager to Rule Them All
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 6,235 |
+| Forks | 516 |
+| Stars today | 13 |
 
 ---

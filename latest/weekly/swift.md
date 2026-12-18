@@ -1,9 +1,9 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:44:08Z
-**Total Repositories:** 11
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:52Z
+**Total Repositories:** 12
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,87 +15,87 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 18,648 |
-| Forks | 1,278 |
-| Stars this week | 2,042 |
+| Stars | 18,800 |
+| Forks | 1,292 |
+| Stars this week | 1,875 |
 
 ---
 
-## 2. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
-
-Telegram-iOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 9,651 |
-| Forks | 3,562 |
-| Stars this week | 46 |
-
----
-
-## 3. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
-
-Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 7,003 |
-| Forks | 541 |
-| Stars this week | 203 |
-
----
-
-## 4. [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp)
+## 2. [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp)
 
 Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 580 |
+| Stars | 590 |
 | Forks | 66 |
+| Stars this week | 65 |
+
+---
+
+## 3. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
+
+Agent S: the state-of-the-art open source computer use agents
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 13,234 |
+| Forks | 1,550 |
 | Stars this week | 82 |
 
 ---
 
-## 5. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
+## 4. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 
  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,128 |
-| Forks | 11,420 |
-| Stars this week | 620 |
+| Stars | 121,197 |
+| Forks | 11,453 |
+| Stars this week | 629 |
 
 ---
 
-## 6. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
+## 5. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
 
-Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+Telegram-iOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,420 |
-| Forks | 570 |
-| Stars this week | 36 |
+| Stars | 9,657 |
+| Forks | 3,572 |
+| Stars this week | 47 |
 
 ---
 
-## 7. [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex)
+## 6. [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex)
 
 Native iPhone app for your Hermes agent
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,282 |
-| Forks | 302 |
-| Stars this week | 148 |
+| Stars | 2,293 |
+| Forks | 303 |
+| Stars this week | 136 |
+
+---
+
+## 7. [duongductrong/Snapzy](https://github.com/duongductrong/Snapzy) 🆕
+
+An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 3,763 |
+| Forks | 225 |
+| Stars this week | 51 |
 
 ---
 
@@ -106,47 +106,60 @@ Run a virtual iPhone on an Apple Silicon Mac.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,473 |
-| Forks | 2,050 |
-| Stars this week | 148 |
+| Stars | 17,492 |
+| Forks | 2,052 |
+| Stars this week | 149 |
 
 ---
 
-## 9. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
+## 9. [farzaa/clicky](https://github.com/farzaa/clicky) 🆕
 
-Agent S: the state-of-the-art open source computer use agents
+The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 13,227 |
-| Forks | 1,547 |
-| Stars this week | 83 |
+| Stars | 8,179 |
+| Forks | 1,637 |
+| Stars this week | 66 |
 
 ---
 
-## 10. [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios)
+## 10. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
 
-Firefox for iOS
+Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 13,086 |
-| Forks | 3,324 |
-| Stars this week | 7 |
+| Stars | 3,426 |
+| Forks | 572 |
+| Stars this week | 35 |
 
 ---
 
-## 11. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo)
+## 11. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) 🆕
 
-Free Weather Forecast API for non-commercial use
+Run iOS apps without actually installing them!
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,830 |
-| Forks | 510 |
-| Stars this week | 44 |
+| Stars | 15,601 |
+| Forks | 1,471 |
+| Stars this week | 293 |
+
+---
+
+## 12. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
+
+Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 7,028 |
+| Forks | 546 |
+| Stars this week | 214 |
 
 ---

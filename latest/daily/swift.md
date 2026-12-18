@@ -1,189 +1,230 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-17T05:43:50Z
-**Total Repositories:** 14
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:34Z
+**Total Repositories:** 17
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [consolelabs/hidden](https://github.com/consolelabs/hidden)
-
-An ultra-light MacOS utility that helps hide menu bar icons
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,866 |
-| Forks | 562 |
-| Stars today | 26 |
-
----
-
-## 2. [apple/container](https://github.com/apple/container)
-
-A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 52,409 |
-| Forks | 1,816 |
-| Stars today | 45 |
-
----
-
-## 3. [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo)
-
-Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 5,635 |
-| Forks | 432 |
-| Stars today | 9 |
-
----
-
-## 4. [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture)
-
-A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,045 |
-| Forks | 1,691 |
-| Stars today | 1 |
-
----
-
-## 5. [groue/GRDB.swift](https://github.com/groue/GRDB.swift)
-
-A toolkit for SQLite databases, with a focus on application development
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 8,787 |
-| Forks | 1,140 |
-| Stars today | 3 |
-
----
-
-## 6. [scosman/Biscotti](https://github.com/scosman/Biscotti)
-
-Free private meeting transcription app for macOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 634 |
-| Forks | 65 |
-| Stars today | 20 |
-
----
-
-## 7. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)
-
-Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 6,643 |
-| Forks | 186 |
-| Stars today | 30 |
-
----
-
-## 8. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
-
-Agent S: the state-of-the-art open source computer use agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 13,227 |
-| Forks | 1,547 |
-| Stars today | 26 |
-
----
-
-## 9. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
-
-Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 7,003 |
-| Forks | 541 |
-| Stars today | 46 |
-
----
-
-## 10. [farzaa/clicky](https://github.com/farzaa/clicky)
+## 1. [farzaa/clicky](https://github.com/farzaa/clicky)
 
 The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,170 |
-| Forks | 1,636 |
-| Stars today | 27 |
+| Stars | 8,179 |
+| Forks | 1,637 |
+| Stars today | 6 |
 
 ---
 
-## 11. [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)
+## 2. [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) 🆕
 
-Free and open-source macOS menu bar toolkit.
+Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Followhttps://x.com/fluidvoiceappfor more
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 39,032 |
-| Forks | 2,154 |
-| Stars today | 110 |
+| Stars | 13,659 |
+| Forks | 1,051 |
+| Stars today | 40 |
 
 ---
 
-## 12. [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa)
+## 3. [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp) 🆕
 
-The official Sentry SDK for iOS, tvOS, macOS, watchOS, iPadOS and visionOS.
+Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,145 |
-| Forks | 439 |
+| Stars | 590 |
+| Forks | 66 |
+| Stars today | 13 |
 
 ---
 
-## 13. [openai/tart](https://github.com/openai/tart)
+## 4. [consolelabs/hidden](https://github.com/consolelabs/hidden)
 
-macOS and Linux VMs on Apple Silicon to use in CI and other automations
+An ultra-light MacOS utility that helps hide menu bar icons
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,329 |
-| Forks | 473 |
+| Stars | 15,877 |
+| Forks | 560 |
+| Stars today | 21 |
+
+---
+
+## 5. [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) 🆕
+
+Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 29,236 |
+| Forks | 2,763 |
+| Stars today | 32 |
+
+---
+
+## 6. [lucaisgrowing/muse-switcher](https://github.com/lucaisgrowing/muse-switcher) 🆕
+
+Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobile sync, group chat & SKILL/MCP management
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 129 |
+| Forks | 39 |
+| Stars today | 17 |
+
+---
+
+## 7. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
+
+Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 7,028 |
+| Forks | 546 |
+| Stars today | 31 |
+
+---
+
+## 8. [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) 🆕
+
+An iOS library to natively render After Effects vector animations
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 26,978 |
+| Forks | 3,845 |
+| Stars today | 5 |
+
+---
+
+## 9. [Alamofire/Alamofire](https://github.com/Alamofire/Alamofire) 🆕
+
+Elegant HTTP Networking in Swift
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 42,395 |
+| Forks | 7,632 |
+| Stars today | 1 |
+
+---
+
+## 10. [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios) 🆕
+
+Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 982 |
+| Forks | 430 |
+| Stars today | 1 |
+
+---
+
+## 11. [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture)
+
+A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 15,048 |
+| Forks | 1,692 |
+| Stars today | 5 |
+
+---
+
+## 12. [apple/container](https://github.com/apple/container)
+
+A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 52,425 |
+| Forks | 1,819 |
+| Stars today | 25 |
+
+---
+
+## 13. [jordanbaird/Ice](https://github.com/jordanbaird/Ice) 🆕
+
+Powerful menu bar manager for macOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 30,253 |
+| Forks | 1,087 |
 | Stars today | 14 |
 
 ---
 
-## 14. [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts)
+## 14. [realm/SwiftLint](https://github.com/realm/SwiftLint) 🆕
 
-Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart.
+A tool to enforce Swift style and conventions.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 27,957 |
-| Forks | 5,966 |
+| Stars | 19,823 |
+| Forks | 2,360 |
+| Stars today | 2 |
+
+---
+
+## 15. [frs0n/GestaltEdit](https://github.com/frs0n/GestaltEdit) 🆕
+
+iOS 27 MobileGestalt editor
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 1,429 |
+| Forks | 111 |
+| Stars today | 17 |
+
+---
+
+## 16. [l984-451/Rivulet](https://github.com/l984-451/Rivulet) 🆕
+
+A native Apple TV app for Plex, Jellyfin, and Live TV
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 437 |
+| Forks | 85 |
+| Stars today | 7 |
+
+---
+
+## 17. [driceroland/Search](https://github.com/driceroland/Search) 🆕
+
+A small, fast WebKit browser for macOS, by Office Commun.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 4,804 |
+| Forks | 605 |
+| Stars today | 26 |
 
 ---

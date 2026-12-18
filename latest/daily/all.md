@@ -1,10 +1,10 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-17T05:43:34Z
-**Total Repositories:** 12
-**New Entries:** 0
-**Quality Score:** 96.67/100
+**Snapshot Time:** 2026-12-18T05:11:18Z
+**Total Repositories:** 11
+**New Entries:** 3
+**Quality Score:** 100.00/100
 
 ---
 
@@ -15,149 +15,138 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,382 |
-| Forks | 1,274 |
-| Stars today | 620 |
+| Stars | 11,468 |
+| Forks | 1,349 |
+| Stars today | 1,248 |
 
 ---
 
-## 2. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
-
-A fast, native Microsoft Teams chat client.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 2,718 |
-| Forks | 293 |
-| Stars today | 825 |
-
----
-
-## 3. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 108,934 |
-| Forks | 10,153 |
-| Stars today | 2,118 |
-
----
-
-## 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-
-from vibe coding to agentic engineering - practice makes claude perfect
-
-| Metric | Value |
-|--------|-------|
-| Language | HTML |
-| Stars | 71,580 |
-| Forks | 7,043 |
-| Stars today | 753 |
-
----
-
-## 5. [mattpocock/skills](https://github.com/mattpocock/skills)
+## 2. [mattpocock/skills](https://github.com/mattpocock/skills)
 
 Skills for Real Engineers. Straight from my .agents directory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 349,908 |
-| Forks | 29,677 |
-| Stars today | 1,313 |
+| Stars | 351,098 |
+| Forks | 29,767 |
+| Stars today | 1,347 |
 
 ---
 
-## 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## 3. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
-Autonomous Hacking Agent for Red Team
+from vibe coding to agentic engineering - practice makes claude perfect
+
+| Metric | Value |
+|--------|-------|
+| Language | HTML |
+| Stars | 72,743 |
+| Forks | 7,109 |
+| Stars today | 1,265 |
+
+---
+
+## 4. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) 🆕
+
+Skills for the Gemini API, SDK and model/agent interactions
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 18,223 |
-| Forks | 3,130 |
-| Stars today | 2,614 |
+| Stars | 6,125 |
+| Forks | 651 |
+| Stars today | 265 |
 
 ---
 
-## 7. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+## 5. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
 
-An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 1,958 |
-| Forks | 142 |
-| Stars today | 523 |
-
----
-
-## 8. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
-
-Minecraft 26.3 rewritten in Rust.
+A fast, native Microsoft Teams chat client.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,939 |
-| Forks | 2,517 |
-| Stars today | 1,040 |
+| Stars | 3,106 |
+| Forks | 331 |
+| Stars today | 670 |
 
 ---
 
-## 9. [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 11,008 |
-| Forks | 2,362 |
-| Stars today | 173 |
-
----
-
-## 10. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
-
-Community maintained hardware plugin for vLLM on Huawei Ascend
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,407 |
-| Forks | 3,053 |
-| Stars today | 6 |
-
----
-
-## 11. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
-
-Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 40,570 |
-| Forks | 1,070 |
-| Stars today | 48 |
-
----
-
-## 12. [gofiber/fiber](https://github.com/gofiber/fiber)
+## 6. [gofiber/fiber](https://github.com/gofiber/fiber)
 
 ⚡️ Express inspired web framework written in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,761 |
-| Forks | 2,239 |
-| Stars today | 33 |
+| Stars | 41,021 |
+| Forks | 2,251 |
+| Stars today | 385 |
+
+---
+
+## 7. [commaai/openpilot](https://github.com/commaai/openpilot) 🆕
+
+openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 65,463 |
+| Forks | 11,588 |
+| Stars today | 218 |
+
+---
+
+## 8. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+
+Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 40,876 |
+| Forks | 1,083 |
+| Stars today | 369 |
+
+---
+
+## 9. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+
+A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 2,197 |
+| Forks | 155 |
+| Stars today | 386 |
+
+---
+
+## 10. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+Autonomous Hacking Agent for Red Team
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 19,364 |
+| Forks | 3,262 |
+| Stars today | 1,419 |
+
+---
+
+## 11. [obra/superpowers](https://github.com/obra/superpowers) 🆕
+
+An agentic skills framework & software development methodology that works.
+
+| Metric | Value |
+|--------|-------|
+| Language | Shell |
+| Stars | 339,911 |
+| Forks | 30,263 |
+| Stars today | 571 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:43:54Z
-**Total Repositories:** 11
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:38Z
+**Total Repositories:** 12
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,35 +15,35 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,850 |
-| Forks | 2,761 |
-| Stars this week | 6,499 |
+| Stars | 42,208 |
+| Forks | 2,782 |
+| Stars this week | 6,461 |
 
 ---
 
-## 2. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-
-Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 214,876 |
-| Forks | 12,581 |
-| Stars this week | 7,014 |
-
----
-
-## 3. [openai/plugins](https://github.com/openai/plugins)
+## 2. [openai/plugins](https://github.com/openai/plugins)
 
 OpenAI Plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,382 |
-| Forks | 1,274 |
-| Stars this week | 907 |
+| Stars | 11,471 |
+| Forks | 1,351 |
+| Stars this week | 2,209 |
+
+---
+
+## 3. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+
+Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 215,546 |
+| Forks | 12,640 |
+| Stars this week | 7,133 |
 
 ---
 
@@ -54,9 +54,9 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 111,561 |
-| Forks | 7,626 |
-| Stars this week | 4,780 |
+| Stars | 111,946 |
+| Forks | 7,663 |
+| Stars this week | 4,605 |
 
 ---
 
@@ -67,9 +67,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 88,358 |
-| Forks | 6,066 |
-| Stars this week | 4,808 |
+| Stars | 88,620 |
+| Forks | 6,089 |
+| Stars this week | 4,492 |
 
 ---
 
@@ -80,9 +80,9 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,380 |
-| Forks | 3,794 |
-| Stars this week | 664 |
+| Stars | 52,400 |
+| Forks | 3,807 |
+| Stars this week | 436 |
 
 ---
 
@@ -93,48 +93,48 @@ Grab your own sweet-looking '.is-a.dev' subdomain.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,163 |
-| Forks | 38,737 |
-| Stars this week | 149 |
+| Stars | 12,168 |
+| Forks | 38,870 |
+| Stars this week | 143 |
 
 ---
 
-## 8. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+## 8. [juliangarnier/anime](https://github.com/juliangarnier/anime) 🆕
 
-Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+JavaScript animation engine
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,555 |
-| Forks | 3,258 |
-| Stars this week | 567 |
+| Stars | 76,060 |
+| Forks | 5,193 |
+| Stars this week | 429 |
 
 ---
 
-## 9. [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates)
-
-Community curated list of templates for the nuclei engine to find security vulnerabilities.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 13,574 |
-| Forks | 3,852 |
-| Stars this week | 78 |
-
----
-
-## 10. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk)
+## 9. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk)
 
 All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 6,637 |
-| Forks | 584 |
-| Stars this week | 556 |
+| Stars | 6,695 |
+| Forks | 586 |
+| Stars this week | 530 |
+
+---
+
+## 10. [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) 🆕
+
+The official repository of Mozilla's Firefox web browser.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 14,171 |
+| Forks | 1,941 |
+| Stars this week | 91 |
 
 ---
 
@@ -145,8 +145,21 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,289 |
-| Forks | 1,592 |
-| Stars this week | 1,256 |
+| Stars | 28,436 |
+| Forks | 1,600 |
+| Stars this week | 1,156 |
+
+---
+
+## 12. [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates)
+
+Community curated list of templates for the nuclei engine to find security vulnerabilities.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 13,577 |
+| Forks | 3,855 |
+| Stars this week | 55 |
 
 ---

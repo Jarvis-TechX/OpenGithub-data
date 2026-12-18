@@ -1,293 +1,268 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-17T05:43:46Z
-**Total Repositories:** 22
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:30Z
+**Total Repositories:** 20
+**New Entries:** 15
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [keycloak/keycloak](https://github.com/keycloak/keycloak)
+## 1. [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) 🆕
+
+The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 16,099 |
+| Forks | 2,577 |
+| Stars today | 30 |
+
+---
+
+## 2. [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 Open Source Identity and Access Management For Modern Applications and Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,412 |
-| Forks | 9,366 |
-| Stars today | 23 |
+| Stars | 38,430 |
+| Forks | 9,370 |
+| Stars today | 20 |
 
 ---
 
-## 2. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
+## 3. [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) 🆕
+
+Design patterns implemented in Java
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 94,981 |
+| Forks | 27,277 |
+| Stars today | 32 |
+
+---
+
+## 4. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) 🆕
+
+All Algorithms implemented in Java
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 67,549 |
+| Forks | 21,563 |
+| Stars today | 28 |
+
+---
+
+## 5. [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) 🆕
+
+Learn System Design concepts and prepare for interviews using free resources.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 43,972 |
+| Forks | 9,023 |
+| Stars today | 25 |
+
+---
+
+## 6. [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) 🆕
+
+OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 26,915 |
+| Forks | 7,811 |
+| Stars today | 4 |
+
+---
+
+## 7. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
 
 Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 81,942 |
-| Forks | 41,981 |
-| Stars today | 23 |
+| Stars | 81,975 |
+| Forks | 41,986 |
+| Stars today | 28 |
 
 ---
 
-## 3. [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp)
+## 8. [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) 🆕
 
-Magic tool for pentest from your android device!
+LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,416 |
-| Forks | 362 |
-| Stars today | 41 |
+| Stars | 13,525 |
+| Forks | 2,763 |
+| Stars today | 5 |
 
 ---
 
-## 4. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
+## 9. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) 🆕
 
-🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
+Dual pane Android file manager with focus on APKs
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 678 |
-| Forks | 40 |
-| Stars today | 61 |
+| Stars | 1,004 |
+| Forks | 132 |
+| Stars today | 82 |
 
 ---
 
-## 5. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 10. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) 🆕
 
-Spring Framework
+Morphe Patches
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,361 |
-| Forks | 39,822 |
-| Stars today | 2 |
+| Stars | 5,676 |
+| Forks | 518 |
+| Stars today | 17 |
 
 ---
 
-## 6. [StarRocks/starrocks](https://github.com/StarRocks/starrocks)
+## 11. [comet-ml/opik](https://github.com/comet-ml/opik) 🆕
 
-The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.
+Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,351 |
-| Forks | 2,726 |
-| Stars today | 4 |
+| Stars | 23,656 |
+| Forks | 2,050 |
+| Stars today | 9 |
 
 ---
 
-## 7. [WebGoat/WebGoat](https://github.com/WebGoat/WebGoat)
-
-WebGoat is a deliberately insecure application
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 9,538 |
-| Forks | 8,282 |
-| Stars today | 3 |
-
----
-
-## 8. [terrakube-io/terrakube](https://github.com/terrakube-io/terrakube)
+## 12. [terrakube-io/terrakube](https://github.com/terrakube-io/terrakube)
 
 Open source IaC Automation and Collaboration Software.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,105 |
-| Forks | 174 |
-| Stars today | 14 |
+| Stars | 1,119 |
+| Forks | 175 |
+| Stars today | 17 |
 
 ---
 
-## 9. [apache/tomcat](https://github.com/apache/tomcat)
+## 13. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
 
-Apache Tomcat
+🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,297 |
-| Forks | 6,285 |
+| Stars | 696 |
+| Forks | 41 |
+| Stars today | 18 |
+
+---
+
+## 14. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) 🆕
+
+Open, Multi-modal Catalog for Data & AI
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,774 |
+| Forks | 739 |
+| Stars today | 137 |
+
+---
+
+## 15. [netty/netty](https://github.com/netty/netty) 🆕
+
+Netty project - an event-driven asynchronous network application framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 35,077 |
+| Forks | 16,803 |
 | Stars today | 1 |
 
 ---
 
-## 10. [quarkusio/quarkus](https://github.com/quarkusio/quarkus)
-
-Quarkus: Supersonic Subatomic Java.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 16,035 |
-| Forks | 3,434 |
-| Stars today | 2 |
-
----
-
-## 11. [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy)
-
-The ZAP by Checkmarx Core project
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 16,498 |
-| Forks | 2,768 |
-| Stars today | 11 |
-
----
-
-## 12. [neo4j/neo4j](https://github.com/neo4j/neo4j)
-
-Graphs for Everyone
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 17,558 |
-| Forks | 2,767 |
-| Stars today | 2 |
-
----
-
-## 13. [floci-io/floci](https://github.com/floci-io/floci)
-
-Light, fluffy, and always free - The AWS Local Emulator alternative
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 32,580 |
-| Forks | 3,662 |
-| Stars today | 26 |
-
----
-
-## 14. [kestra-io/kestra](https://github.com/kestra-io/kestra)
-
-Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 30,538 |
-| Forks | 3,559 |
-| Stars today | 11 |
-
----
-
-## 15. [apache/hertzbeat](https://github.com/apache/hertzbeat)
-
-An AI-powered next-generation open source real-time observability system.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 7,501 |
-| Forks | 1,385 |
-| Stars today | 2 |
-
----
-
-## 16. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
-
-Telegram for Android source
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 30,710 |
-| Forks | 11,080 |
-| Stars today | 12 |
-
----
-
-## 17. [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk)
-
-Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 10,791 |
-| Forks | 1,564 |
-| Stars today | 3 |
-
----
-
-## 18. [apache/fineract](https://github.com/apache/fineract)
-
-Apache Fineract
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 2,732 |
-| Forks | 3,112 |
-| Stars today | 1 |
-
----
-
-## 19. [hiero-ledger/hiero-consensus-node](https://github.com/hiero-ledger/hiero-consensus-node)
+## 16. [hiero-ledger/hiero-consensus-node](https://github.com/hiero-ledger/hiero-consensus-node)
 
 Crypto, token, consensus, file, and smart contract services for a Hiero based network
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 409 |
-| Forks | 233 |
+| Stars | 410 |
+| Forks | 232 |
 
 ---
 
-## 20. [OpenFeign/feign](https://github.com/OpenFeign/feign)
+## 17. [open-telemetry/opentelemetry-java-instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) 🆕
 
-Feign makes writing java http clients easier
+OpenTelemetry auto-instrumentation and instrumentation libraries for Java
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,792 |
-| Forks | 1,956 |
-
----
-
-## 21. [apache/pulsar](https://github.com/apache/pulsar)
-
-Apache Pulsar - distributed pub-sub messaging system
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 15,391 |
-| Forks | 3,819 |
+| Stars | 2,678 |
+| Forks | 1,211 |
 | Stars today | 1 |
 
 ---
 
-## 22. [xD3I/PZ_Optimization](https://github.com/xD3I/PZ_Optimization)
+## 18. [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) 🆕
 
-Project Zomboid Build 42 performance work: class overrides, harness, findings
+Jetbrains Claude Code and Codex GUI Plugin
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 290 |
-| Forks | 32 |
+| Stars | 8,045 |
+| Forks | 720 |
+| Stars today | 12 |
+
+---
+
+## 19. [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) 🆕
+
+All-in-one IoT Platform - Device management, data collection, processing and visualization.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 22,804 |
+| Forks | 6,585 |
+| Stars today | 4 |
+
+---
+
+## 20. [apache/seatunnel](https://github.com/apache/seatunnel) 🆕
+
+SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 9,887 |
+| Forks | 2,508 |
 | Stars today | 3 |
 
 ---

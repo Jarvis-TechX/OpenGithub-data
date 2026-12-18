@@ -1,23 +1,23 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-17T05:44:05Z
+**Snapshot Time:** 2026-12-18T05:11:48Z
 **Total Repositories:** 17
-**New Entries:** 0
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
+## 1. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
 
-Free and Open Source, Distributed, RESTful Search Engine
+🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 79,542 |
-| Forks | 26,129 |
-| Stars this week | 379 |
+| Stars | 697 |
+| Forks | 41 |
+| Stars this week | 145 |
 
 ---
 
@@ -28,35 +28,35 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,224 |
-| Forks | 8,741 |
-| Stars this week | 599 |
+| Stars | 67,292 |
+| Forks | 8,754 |
+| Stars this week | 606 |
 
 ---
 
-## 3. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
+## 3. [microg/GmsCore](https://github.com/microg/GmsCore)
 
-🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
+Free implementation of Play Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 678 |
-| Forks | 40 |
-| Stars this week | 133 |
+| Stars | 15,794 |
+| Forks | 3,465 |
+| Stars this week | 129 |
 
 ---
 
-## 4. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+## 4. [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp)
 
-Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
+Magic tool for pentest from your android device!
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 540 |
-| Forks | 100 |
-| Stars this week | 113 |
+| Stars | 2,441 |
+| Forks | 363 |
+| Stars this week | 172 |
 
 ---
 
@@ -67,164 +67,164 @@ The most widely used, high performance Minecraft server that aims to fix gamepla
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,904 |
-| Forks | 3,581 |
-| Stars this week | 44 |
+| Stars | 12,906 |
+| Forks | 3,582 |
+| Stars this week | 38 |
 
 ---
 
-## 6. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
+## 6. [elastic/elasticsearch](https://github.com/elastic/elasticsearch)
 
-The launcher for Minecraft: Bedrock Edition on Android
+Free and Open Source, Distributed, RESTful Search Engine
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 809 |
-| Forks | 250 |
-| Stars this week | 34 |
+| Stars | 79,563 |
+| Forks | 26,137 |
+| Stars this week | 221 |
 
 ---
 
-## 7. [microg/GmsCore](https://github.com/microg/GmsCore)
-
-Free implementation of Play Services
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 15,776 |
-| Forks | 3,460 |
-| Stars this week | 124 |
-
----
-
-## 8. [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp)
-
-Magic tool for pentest from your android device!
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 2,416 |
-| Forks | 362 |
-| Stars this week | 151 |
-
----
-
-## 9. [traccar/traccar](https://github.com/traccar/traccar)
-
-Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 8,353 |
-| Forks | 3,559 |
-| Stars this week | 65 |
-
----
-
-## 10. [camunda/camunda](https://github.com/camunda/camunda)
-
-Agentic Orchestration Platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 4,386 |
-| Forks | 867 |
-| Stars this week | 14 |
-
----
-
-## 11. [keycloak/keycloak](https://github.com/keycloak/keycloak)
+## 7. [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 Open Source Identity and Access Management For Modern Applications and Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,412 |
-| Forks | 9,366 |
-| Stars this week | 123 |
+| Stars | 38,430 |
+| Forks | 9,370 |
+| Stars this week | 116 |
 
 ---
 
-## 12. [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium)
+## 8. [GeyserMC/Geyser](https://github.com/GeyserMC/Geyser) 🆕
 
-A browser automation framework and ecosystem.
+A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,661 |
-| Forks | 8,747 |
-| Stars this week | 44 |
+| Stars | 6,013 |
+| Forks | 1,000 |
+| Stars this week | 21 |
 
 ---
 
-## 13. [conductor-oss/conductor](https://github.com/conductor-oss/conductor)
+## 9. [camunda/camunda](https://github.com/camunda/camunda)
 
-Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.
+Agentic Orchestration Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 32,589 |
-| Forks | 1,116 |
-| Stars this week | 51 |
+| Stars | 4,388 |
+| Forks | 870 |
+| Stars this week | 13 |
 
 ---
 
-## 14. [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine)
+## 10. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
+
+The launcher for Minecraft: Bedrock Edition on Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 812 |
+| Forks | 252 |
+| Stars this week | 33 |
+
+---
+
+## 11. [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine)
 
 OpenRefine is a free, open source power tool for working with messy data and improving it
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 12,234 |
-| Forks | 2,237 |
+| Stars | 12,238 |
+| Forks | 2,241 |
 | Stars this week | 66 |
 
 ---
 
-## 15. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
+## 12. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
 
-Telegram for Android source
+Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,710 |
-| Forks | 11,080 |
-| Stars this week | 114 |
+| Stars | 552 |
+| Forks | 100 |
+| Stars this week | 115 |
 
 ---
 
-## 16. [halo-dev/halo](https://github.com/halo-dev/halo)
+## 13. [Apicurio/apicurio-registry](https://github.com/Apicurio/apicurio-registry) 🆕
 
-Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。
+An API/Schema registry - stores APIs and Schemas.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,709 |
-| Forks | 10,305 |
-| Stars this week | 142 |
+| Stars | 975 |
+| Forks | 702 |
+| Stars this week | 7 |
 
 ---
 
-## 17. [apache/iceberg](https://github.com/apache/iceberg)
+## 14. [Keeperorowner/NagramXF](https://github.com/Keeperorowner/NagramXF) 🆕
 
-Apache Iceberg
+A fork of NagramX with additional features.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,507 |
-| Forks | 3,772 |
-| Stars this week | 31 |
+| Stars | 1,299 |
+| Forks | 104 |
+| Stars this week | 53 |
+
+---
+
+## 15. [comet-ml/opik](https://github.com/comet-ml/opik) 🆕
+
+Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 23,656 |
+| Forks | 2,050 |
+| Stars this week | 64 |
+
+---
+
+## 16. [micrometer-metrics/micrometer](https://github.com/micrometer-metrics/micrometer) 🆕
+
+An application observability facade for the most popular observability tools. Think SLF4J, but for observability.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,915 |
+| Forks | 1,198 |
+| Stars this week | 5 |
+
+---
+
+## 17. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) 🆕
+
+No clever tagline needed.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 14,208 |
+| Forks | 1,920 |
+| Stars this week | 95 |
 
 ---

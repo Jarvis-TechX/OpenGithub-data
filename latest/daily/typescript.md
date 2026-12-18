@@ -1,178 +1,204 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-17T05:43:37Z
-**Total Repositories:** 13
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:22Z
+**Total Repositories:** 15
+**New Entries:** 14
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+## 1. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) 🆕
+
+A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 165,512 |
+| Forks | 11,848 |
+| Stars today | 322 |
+
+---
+
+## 2. [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) 🆕
+
+Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 91,566 |
+| Forks | 9,633 |
+| Stars today | 43 |
+
+---
+
+## 3. [yikart/AiToEarn](https://github.com/yikart/AiToEarn) 🆕
+
+Let's use AI to Earn!
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 30,030 |
+| Forks | 5,112 |
+| Stars today | 321 |
+
+---
+
+## 4. [morluto/rea](https://github.com/morluto/rea) 🆕
+
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:https://discord.gg/reatools
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 503,128 |
+| Forks | 120,427 |
+| Stars today | 1,215 |
+
+---
+
+## 5. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 🆕
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,094 |
+| Forks | 219 |
+| Stars today | 812 |
+
+---
+
+## 6. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
 Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 108,934 |
-| Forks | 10,153 |
-| Stars today | 2,118 |
+| Stars | 109,734 |
+| Forks | 10,219 |
+| Stars today | 1,463 |
 
 ---
 
-## 2. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+## 7. [Expensify/App](https://github.com/Expensify/App) 🆕
 
-跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,751 |
-| Forks | 1,914 |
-| Stars today | 1,859 |
+| Stars | 5,141 |
+| Forks | 4,191 |
+| Stars today | 5 |
 
 ---
 
-## 3. [motiondivision/motion](https://github.com/motiondivision/motion)
+## 8. [CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) 🆕
 
-A modern animation library for React and JavaScript
+SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 36,789 |
-| Forks | 1,752 |
-| Stars today | 120 |
+| Stars | 7,431 |
+| Forks | 545 |
+| Stars today | 151 |
 
 ---
 
-## 4. [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet)
+## 9. [sun168567/cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) 🆕
 
-Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
+在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,440 |
-| Forks | 8,203 |
-| Stars today | 14 |
+| Stars | 1,794 |
+| Forks | 302 |
+| Stars today | 28 |
 
 ---
 
-## 5. [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework)
+## 10. [mastra-ai/mastra](https://github.com/mastra-ai/mastra) 🆕
 
-A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.
+Mastra is the modern TypeScript framework for AI-powered applications and agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 52,816 |
-| Forks | 13,296 |
-| Stars today | 6 |
+| Stars | 30,259 |
+| Forks | 3,231 |
+| Stars today | 24 |
 
 ---
 
-## 6. [sqfcyily/deva](https://github.com/sqfcyily/deva)
+## 11. [emilkowalski/sonner](https://github.com/emilkowalski/sonner) 🆕
 
-对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。
+An opinionated toast component for React.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 2,379 |
-| Forks | 557 |
-| Stars today | 82 |
+| Stars | 13,537 |
+| Forks | 516 |
+| Stars today | 24 |
 
 ---
 
-## 7. [elastic/kibana](https://github.com/elastic/kibana)
+## 12. [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) 🆕
 
-Your window into all of your data
+autonomous red teaming platform; multi-agent offensive-security meta-harness
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,432 |
-| Forks | 8,673 |
-| Stars today | 4 |
+| Stars | 7,396 |
+| Forks | 1,571 |
+| Stars today | 92 |
 
 ---
 
-## 8. [konvajs/konva](https://github.com/konvajs/konva)
+## 13. [ui-layouts/uilayouts](https://github.com/ui-layouts/uilayouts) 🆕
 
-Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.
+UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to build modern interfaces, faster.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,311 |
-| Forks | 1,122 |
-| Stars today | 59 |
+| Stars | 3,958 |
+| Forks | 250 |
+| Stars today | 12 |
 
 ---
 
-## 9. [koush/scrypted](https://github.com/koush/scrypted)
+## 14. [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) 🆕
 
-Scrypted is a high performance video integration and automation platform
+Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,314 |
-| Forks | 475 |
-| Stars today | 32 |
+| Stars | 12,091 |
+| Forks | 1,520 |
+| Stars today | 68 |
 
 ---
 
-## 10. [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)
+## 15. [truefoundry/trueforge](https://github.com/truefoundry/trueforge) 🆕
 
-Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.
+The open-source agent harness - the runtime layer that turns an LLM into a working agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 28,527 |
-| Forks | 3,058 |
-| Stars today | 52 |
-
----
-
-## 11. [ant-design/ant-design](https://github.com/ant-design/ant-design)
-
-An enterprise-class UI design language and React UI library
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 100,617 |
-| Forks | 54,599 |
-| Stars today | 16 |
-
----
-
-## 12. [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas)
-
-Visualize Your Ideas With Code
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 21,251 |
-| Forks | 1,071 |
-| Stars today | 105 |
-
----
-
-## 13. [nuxt/nuxt](https://github.com/nuxt/nuxt)
-
-The full-stack Vue framework.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 61,133 |
-| Forks | 5,855 |
-| Stars today | 4 |
+| Stars | 7,239 |
+| Forks | 623 |
+| Stars today | 279 |
 
 ---

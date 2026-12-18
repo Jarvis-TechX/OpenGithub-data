@@ -1,229 +1,190 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-17T05:43:44Z
-**Total Repositories:** 17
-**New Entries:** 0
+**Snapshot Time:** 2026-12-18T05:11:28Z
+**Total Repositories:** 14
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
+## 1. [VirtualBox/virtualbox](https://github.com/VirtualBox/virtualbox) 🆕
 
-Display and control your Android device
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 158,337 |
-| Forks | 14,477 |
-| Stars today | 141 |
-
----
-
-## 2. [PureDarwin/PureDarwin](https://github.com/PureDarwin/PureDarwin)
-
-Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
+Source code for Oracle VirtualBox
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,281 |
-| Forks | 271 |
-| Stars today | 57 |
+| Stars | 1,644 |
+| Forks | 324 |
+| Stars today | 23 |
 
 ---
 
-## 3. [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5)
+## 2. [meta/zstd](https://github.com/meta/zstd) 🆕
 
-Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5
+Zstandard - Fast real-time compression algorithm
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 309 |
-| Forks | 25 |
-| Stars today | 25 |
+| Stars | 28,517 |
+| Forks | 2,776 |
+| Stars today | 7 |
 
 ---
 
-## 4. [karpathy/llama2.c](https://github.com/karpathy/llama2.c)
-
-Inference Llama 2 in one file of pure C
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 20,569 |
-| Forks | 2,708 |
-| Stars today | 4 |
-
----
-
-## 5. [JustVugg/colibri](https://github.com/JustVugg/colibri)
+## 3. [JustVugg/colibri](https://github.com/JustVugg/colibri)
 
 A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 56,859 |
-| Forks | 6,862 |
-| Stars today | 269 |
+| Stars | 57,015 |
+| Forks | 6,883 |
+| Stars today | 191 |
 
 ---
 
-## 6. [apache/nuttx](https://github.com/apache/nuttx)
+## 4. [tianocore/edk2](https://github.com/tianocore/edk2) 🆕
 
-Apache NuttX is a mature, real-time embedded operating system (RTOS)
+EDK II
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,169 |
-| Forks | 1,823 |
+| Stars | 6,488 |
+| Forks | 3,418 |
 | Stars today | 3 |
 
 ---
 
-## 7. [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick)
+## 5. [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) 🆕
 
-ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 18,103 |
-| Forks | 1,737 |
-| Stars today | 9 |
-
----
-
-## 8. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
-
-Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
+WebAssembly Micro Runtime (WAMR)
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,370 |
-| Forks | 10,749 |
-| Stars today | 14 |
+| Stars | 6,262 |
+| Forks | 906 |
+| Stars today | 2 |
 
 ---
 
-## 9. [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede)
-
-Lean's LEDE source
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 31,618 |
-| Forks | 18,923 |
-| Stars today | 6 |
-
----
-
-## 10. [php/php-src](https://github.com/php/php-src)
+## 6. [php/php-src](https://github.com/php/php-src)
 
 The PHP Interpreter
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 41,910 |
-| Forks | 8,556 |
-| Stars today | 6 |
+| Stars | 41,928 |
+| Forks | 8,562 |
+| Stars today | 17 |
 
 ---
 
-## 11. [Mbed-TLS/mbedtls](https://github.com/Mbed-TLS/mbedtls)
+## 7. [libuv/libuv](https://github.com/libuv/libuv) 🆕
+
+Cross-platform asynchronous I/O
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 27,389 |
+| Forks | 4,042 |
+| Stars today | 4 |
+
+---
+
+## 8. [Mbed-TLS/mbedtls](https://github.com/Mbed-TLS/mbedtls)
 
 An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,124 |
-| Forks | 3,058 |
-| Stars today | 1 |
+| Stars | 7,125 |
+| Forks | 3,061 |
 
 ---
 
-## 12. [openucx/ucx](https://github.com/openucx/ucx)
+## 9. [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) 🆕
 
-Unified Communication X (mailing list -https://elist.ornl.gov/mailman/listinfo/ucx-group)
+Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,762 |
-| Forks | 661 |
+| Stars | 6,071 |
+| Forks | 352 |
+| Stars today | 49 |
 
 ---
 
-## 13. [systemd/systemd](https://github.com/systemd/systemd)
+## 10. [eclipse-mosquitto/mosquitto](https://github.com/eclipse-mosquitto/mosquitto) 🆕
 
-The systemd System and Service Manager
+Eclipse Mosquitto - An open source MQTT broker
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,130 |
-| Forks | 4,926 |
-| Stars today | 6 |
+| Stars | 11,583 |
+| Forks | 2,689 |
+| Stars today | 9 |
 
 ---
 
-## 14. [nothings/stb](https://github.com/nothings/stb)
+## 11. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
 
-stb single-file public domain libraries for C/C++
+Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 35,237 |
-| Forks | 8,131 |
-| Stars today | 11 |
+| Stars | 17,378 |
+| Forks | 10,756 |
+| Stars today | 8 |
 
 ---
 
-## 15. [ventoy/Ventoy](https://github.com/ventoy/Ventoy)
+## 12. [radareorg/radare2](https://github.com/radareorg/radare2) 🆕
 
-A new bootable USB solution.
+UNIX-like reverse engineering framework and command-line toolset
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 82,017 |
-| Forks | 5,145 |
-| Stars today | 62 |
+| Stars | 25,671 |
+| Forks | 3,496 |
+| Stars today | 14 |
 
 ---
 
-## 16. [wolfSSL/wolfssl](https://github.com/wolfSSL/wolfssl)
+## 13. [fluent/fluent-bit](https://github.com/fluent/fluent-bit) 🆕
 
-The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud. wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.1 for the latest CVE fixes.
+Fast and Lightweight Logs, Metrics and Traces processor for Linux, BSD, OSX and Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,016 |
-| Forks | 1,091 |
-| Stars today | 1 |
+| Stars | 8,254 |
+| Forks | 2,079 |
+| Stars today | 5 |
 
 ---
 
-## 17. [antirez/ds4](https://github.com/antirez/ds4)
+## 14. [vanhauser-thc/thc-hydra](https://github.com/vanhauser-thc/thc-hydra) 🆕
 
-DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+hydra
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 24,625 |
-| Forks | 2,419 |
-| Stars today | 13 |
+| Stars | 12,686 |
+| Forks | 2,734 |
+| Stars today | 7 |
 
 ---
