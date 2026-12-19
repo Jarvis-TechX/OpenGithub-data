@@ -1,204 +1,204 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-18T05:11:22Z
+**Snapshot Time:** 2026-12-19T05:00:31Z
 **Total Repositories:** 15
-**New Entries:** 14
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) 🆕
-
-A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 165,512 |
-| Forks | 11,848 |
-| Stars today | 322 |
-
----
-
-## 2. [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) 🆕
-
-Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 91,566 |
-| Forks | 9,633 |
-| Stars today | 43 |
-
----
-
-## 3. [yikart/AiToEarn](https://github.com/yikart/AiToEarn) 🆕
-
-Let's use AI to Earn!
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 30,030 |
-| Forks | 5,112 |
-| Stars today | 321 |
-
----
-
-## 4. [morluto/rea](https://github.com/morluto/rea) 🆕
-
-Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:https://discord.gg/reatools
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 503,128 |
-| Forks | 120,427 |
-| Stars today | 1,215 |
-
----
-
-## 5. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 🆕
+## 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,094 |
-| Forks | 219 |
-| Stars today | 812 |
+| Stars | 4,214 |
+| Forks | 286 |
+| Stars today | 677 |
 
 ---
 
-## 6. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 109,734 |
-| Forks | 10,219 |
-| Stars today | 1,463 |
-
----
-
-## 7. [Expensify/App](https://github.com/Expensify/App) 🆕
-
-Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 5,141 |
-| Forks | 4,191 |
-| Stars today | 5 |
-
----
-
-## 8. [CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) 🆕
-
-SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,431 |
-| Forks | 545 |
-| Stars today | 151 |
-
----
-
-## 9. [sun168567/cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) 🆕
-
-在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 1,794 |
-| Forks | 302 |
-| Stars today | 28 |
-
----
-
-## 10. [mastra-ai/mastra](https://github.com/mastra-ai/mastra) 🆕
-
-Mastra is the modern TypeScript framework for AI-powered applications and agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 30,259 |
-| Forks | 3,231 |
-| Stars today | 24 |
-
----
-
-## 11. [emilkowalski/sonner](https://github.com/emilkowalski/sonner) 🆕
-
-An opinionated toast component for React.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 13,537 |
-| Forks | 516 |
-| Stars today | 24 |
-
----
-
-## 12. [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) 🆕
-
-autonomous red teaming platform; multi-agent offensive-security meta-harness
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,396 |
-| Forks | 1,571 |
-| Stars today | 92 |
-
----
-
-## 13. [ui-layouts/uilayouts](https://github.com/ui-layouts/uilayouts) 🆕
-
-UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to build modern interfaces, faster.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 3,958 |
-| Forks | 250 |
-| Stars today | 12 |
-
----
-
-## 14. [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) 🆕
+## 2. [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)
 
 Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 12,091 |
-| Forks | 1,520 |
-| Stars today | 68 |
+| Stars | 12,101 |
+| Forks | 1,529 |
+| Stars today | 22 |
 
 ---
 
-## 15. [truefoundry/trueforge](https://github.com/truefoundry/trueforge) 🆕
+## 3. [morluto/rea](https://github.com/morluto/rea)
 
-The open-source agent harness - the runtime layer that turns an LLM into a working agent.
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:https://discord.gg/reatools
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,239 |
-| Forks | 623 |
-| Stars today | 279 |
+| Stars | 504,098 |
+| Forks | 120,564 |
+| Stars today | 1,163 |
+
+---
+
+## 4. [YishenTu/claudian](https://github.com/YishenTu/claudian) 🆕
+
+An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 16,326 |
+| Forks | 1,146 |
+| Stars today | 9 |
+
+---
+
+## 5. [monid-ai/monid](https://github.com/monid-ai/monid) 🆕
+
+Monid - OpenRouter for agent tools. Join our community athttps://discord.gg/rQzztcgJV8
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 5,997 |
+| Forks | 820 |
+| Stars today | 41 |
+
+---
+
+## 6. [yikart/AiToEarn](https://github.com/yikart/AiToEarn)
+
+Let's use AI to Earn!
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 30,346 |
+| Forks | 5,166 |
+| Stars today | 481 |
+
+---
+
+## 7. [stablyai/orca](https://github.com/stablyai/orca) 🆕
+
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 194,866 |
+| Forks | 12,601 |
+| Stars today | 2,729 |
+
+---
+
+## 8. [vega-org/vega-app](https://github.com/vega-org/vega-app) 🆕
+
+A app to Play, Stream or Cast Media for andorid.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 1,828 |
+| Forks | 291 |
+| Stars today | 4 |
+
+---
+
+## 9. [garrytan/gstack](https://github.com/garrytan/gstack) 🆕
+
+Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 144,889 |
+| Forks | 21,475 |
+| Stars today | 224 |
+
+---
+
+## 10. [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) 🆕
+
+Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 2,769 |
+| Forks | 422 |
+| Stars today | 87 |
+
+---
+
+## 11. [shadcn-ui/ui](https://github.com/shadcn-ui/ui) 🆕
+
+Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 130,988 |
+| Forks | 11,116 |
+| Stars today | 85 |
+
+---
+
+## 12. [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST)
+
+autonomous red teaming platform; multi-agent offensive-security meta-harness
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 7,416 |
+| Forks | 1,582 |
+| Stars today | 55 |
+
+---
+
+## 13. [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) 🆕
+
+AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 6,637 |
+| Forks | 1,205 |
+| Stars today | 18 |
+
+---
+
+## 14. [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) 🆕
+
+A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), billion-context is all you need .
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 9,541 |
+| Forks | 789 |
+| Stars today | 50 |
+
+---
+
+## 15. [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) 🆕
+
+Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 28,343 |
+| Forks | 3,476 |
+| Stars today | 11 |
 
 ---

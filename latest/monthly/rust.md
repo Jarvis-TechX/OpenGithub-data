@@ -1,10 +1,10 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-18T05:12:05Z
-**Total Repositories:** 15
+**Snapshot Time:** 2026-12-19T05:01:09Z
+**Total Repositories:** 16
 **New Entries:** 3
-**Quality Score:** 97.33/100
+**Quality Score:** 97.50/100
 
 ---
 
@@ -15,9 +15,9 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 72,116 |
-| Forks | 3,489 |
-| Stars this month | 5,219 |
+| Stars | 72,243 |
+| Forks | 3,494 |
+| Stars this month | 5,331 |
 
 ---
 
@@ -28,9 +28,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 136,110 |
-| Forks | 22,456 |
-| Stars this month | 6,516 |
+| Stars | 136,278 |
+| Forks | 22,501 |
+| Stars this month | 6,558 |
 
 ---
 
@@ -41,9 +41,9 @@ Local voice dictation for mac, windows and linux
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,994 |
-| Forks | 843 |
-| Stars this month | 3,782 |
+| Stars | 11,116 |
+| Forks | 856 |
+| Stars this month | 3,711 |
 
 ---
 
@@ -54,9 +54,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 21,868 |
-| Forks | 1,799 |
-| Stars this month | 13,825 |
+| Stars | 22,436 |
+| Forks | 1,861 |
+| Stars this month | 14,331 |
 
 ---
 
@@ -67,46 +67,46 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 24,778 |
-| Forks | 840 |
-| Stars this month | 22,289 |
+| Stars | 26,385 |
+| Forks | 899 |
+| Stars this month | 23,631 |
 
 ---
 
-## 6. [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)
-
-herdr-core: terminals for coding agents
+## 6. [andrewyng/openworker](https://github.com/andrewyng/openworker)
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,274 |
-| Forks | 388 |
-| Stars this month | 505 |
+| Stars | 23,949 |
+| Forks | 3,392 |
+| Stars this month | 4,559 |
 
 ---
 
-## 7. [andrewyng/openworker](https://github.com/andrewyng/openworker) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,862 |
-| Forks | 3,382 |
-| Stars this month | 4,470 |
-
----
-
-## 8. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
+## 7. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
 
 Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,474 |
-| Forks | 305 |
-| Stars this month | 4,410 |
+| Stars | 5,721 |
+| Forks | 321 |
+| Stars this month | 4,691 |
+
+---
+
+## 8. [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)
+
+herdr-core: terminals for coding agents
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,294 |
+| Forks | 393 |
+| Stars this month | 492 |
 
 ---
 
@@ -117,9 +117,9 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,717 |
-| Forks | 3,711 |
-| Stars this month | 2,644 |
+| Stars | 35,743 |
+| Forks | 3,714 |
+| Stars this month | 2,619 |
 
 ---
 
@@ -130,9 +130,9 @@ Open source Loom alternative. Beautiful, shareable screen recordings.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 26,748 |
-| Forks | 2,634 |
-| Stars this month | 1,616 |
+| Stars | 26,785 |
+| Forks | 2,661 |
+| Stars this month | 1,603 |
 
 ---
 
@@ -143,60 +143,73 @@ programmatic video rendering framework that is actually fast
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,289 |
-| Forks | 276 |
-| Stars this month | 4,415 |
+| Stars | 7,308 |
+| Forks | 277 |
+| Stars this month | 4,421 |
 
 ---
 
-## 12. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein)
+## 12. [vectordotdev/vector](https://github.com/vectordotdev/vector) 🆕
+
+A high-performance observability data pipeline.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,139 |
+| Forks | 2,475 |
+| Stars this month | 376 |
+
+---
+
+## 13. [ardia-browser/ardia](https://github.com/ardia-browser/ardia) 🆕
+
+Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 4,805 |
+| Forks | 629 |
+| Stars this month | 2,256 |
+
+---
+
+## 14. [jub0t/Concat](https://github.com/jub0t/Concat) 🆕
+
+The open-source CapCut alternative (with MCP).
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 28,423 |
+| Forks | 3,470 |
+| Stars this month | 9,931 |
+
+---
+
+## 15. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein)
 
 Tiny, Performant & 100% Native client for Discord made in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 2,425 |
-| Forks | 280 |
-| Stars this month | 1,081 |
+| Stars | 2,449 |
+| Forks | 282 |
+| Stars this month | 1,074 |
 
 ---
 
-## 13. [longbridge/nsh](https://github.com/longbridge/nsh)
+## 16. [longbridge/nsh](https://github.com/longbridge/nsh)
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,943 |
-| Forks | 426 |
-| Stars this month | 1,966 |
-
----
-
-## 14. [bevyengine/bevy](https://github.com/bevyengine/bevy) 🆕
-
-A refreshingly simple data-driven game engine built in Rust
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 50,558 |
-| Forks | 5,205 |
-| Stars this month | 850 |
-
----
-
-## 15. [cjpais/Handy](https://github.com/cjpais/Handy) 🆕
-
-A free, open source, and extensible speech-to-text application that works completely offline.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 43,018 |
-| Forks | 4,133 |
-| Stars this month | 4,015 |
+| Stars | 5,117 |
+| Forks | 440 |
+| Stars this month | 2,032 |
 
 ---

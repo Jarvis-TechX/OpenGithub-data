@@ -1,8 +1,8 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-18T05:12:07Z
-**Total Repositories:** 16
+**Snapshot Time:** 2026-12-19T05:01:10Z
+**Total Repositories:** 17
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ The official NGINX Open Source repository.
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,519 |
-| Forks | 8,534 |
-| Stars this month | 2,511 |
+| Stars | 34,529 |
+| Forks | 8,537 |
+| Stars this month | 2,509 |
 
 ---
 
@@ -28,9 +28,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 158,431 |
-| Forks | 14,480 |
-| Stars this month | 3,593 |
+| Stars | 158,526 |
+| Forks | 14,485 |
+| Stars this month | 3,610 |
 
 ---
 
@@ -41,9 +41,9 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,522 |
-| Forks | 224 |
-| Stars this month | 1,250 |
+| Stars | 2,564 |
+| Forks | 226 |
+| Stars this month | 1,264 |
 
 ---
 
@@ -54,9 +54,9 @@ Simple DirectMedia Layer
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,225 |
+| Stars | 17,233 |
 | Forks | 3,245 |
-| Stars this month | 253 |
+| Stars this month | 254 |
 
 ---
 
@@ -67,9 +67,9 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 142,497 |
-| Forks | 8,772 |
-| Stars this month | 1,711 |
+| Stars | 142,536 |
+| Forks | 8,776 |
+| Stars this month | 1,738 |
 
 ---
 
@@ -80,9 +80,9 @@ This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is f
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,705 |
-| Forks | 13,713 |
-| Stars this month | 506 |
+| Stars | 29,716 |
+| Forks | 13,724 |
+| Stars this month | 507 |
 
 ---
 
@@ -93,125 +93,138 @@ A flexible distributed key-value database that is optimized for caching and othe
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,078 |
-| Forks | 1,575 |
-| Stars this month | 493 |
+| Stars | 28,086 |
+| Forks | 1,578 |
+| Stars this month | 483 |
 
 ---
 
-## 8. [meta/zstd](https://github.com/meta/zstd)
-
-Zstandard - Fast real-time compression algorithm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,517 |
-| Forks | 2,776 |
-| Stars this month | 391 |
-
----
-
-## 9. [karpathy/llama2.c](https://github.com/karpathy/llama2.c) 🆕
-
-Inference Llama 2 in one file of pure C
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 20,574 |
-| Forks | 2,708 |
-| Stars this month | 302 |
-
----
-
-## 10. [openssh/openssh-portable](https://github.com/openssh/openssh-portable) 🆕
-
-Portable OpenSSH
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 4,249 |
-| Forks | 2,266 |
-| Stars this month | 151 |
-
----
-
-## 11. [openssl/openssl](https://github.com/openssl/openssl)
-
-General purpose TLS and crypto library
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 31,743 |
-| Forks | 11,732 |
-| Stars this month | 323 |
-
----
-
-## 12. [madler/zlib](https://github.com/madler/zlib)
+## 8. [madler/zlib](https://github.com/madler/zlib)
 
 A massively spiffy yet delicately unobtrusive compression library.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,426 |
-| Forks | 2,957 |
-| Stars this month | 200 |
+| Stars | 7,432 |
+| Forks | 2,959 |
+| Stars this month | 206 |
 
 ---
 
-## 13. [nmap/nmap](https://github.com/nmap/nmap)
+## 9. [meta/zstd](https://github.com/meta/zstd)
 
-Nmap - the Network Mapper. Github mirror of official SVN repository.
+Zstandard - Fast real-time compression algorithm
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,302 |
-| Forks | 3,042 |
-| Stars this month | 317 |
+| Stars | 28,522 |
+| Forks | 2,780 |
+| Stars this month | 390 |
 
 ---
 
-## 14. [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware)
+## 10. [openssl/openssl](https://github.com/openssl/openssl)
 
-Flipper Zero firmware source code
+General purpose TLS and crypto library
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,203 |
-| Forks | 3,599 |
-| Stars this month | 313 |
+| Stars | 31,746 |
+| Forks | 11,741 |
+| Stars this month | 322 |
 
 ---
 
-## 15. [curl/curl](https://github.com/curl/curl)
+## 11. [karpathy/llama2.c](https://github.com/karpathy/llama2.c)
 
-A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+Inference Llama 2 in one file of pure C
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,849 |
-| Forks | 7,584 |
-| Stars this month | 610 |
+| Stars | 20,578 |
+| Forks | 2,708 |
+| Stars this month | 304 |
 
 ---
 
-## 16. [pgvector/pgvector](https://github.com/pgvector/pgvector)
+## 12. [daijro/camoucat](https://github.com/daijro/camoucat) 🆕
+
+🐱 Anti-detect browser based on Mozilla's Firefox
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 14,876 |
+| Forks | 1,337 |
+| Stars this month | 1,496 |
+
+---
+
+## 13. [pgvector/pgvector](https://github.com/pgvector/pgvector)
 
 Open-source vector similarity search for Postgres
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 24,054 |
-| Forks | 1,443 |
-| Stars this month | 371 |
+| Stars | 24,060 |
+| Forks | 1,444 |
+| Stars this month | 367 |
+
+---
+
+## 14. [curl/curl](https://github.com/curl/curl)
+
+A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 43,861 |
+| Forks | 7,586 |
+| Stars this month | 592 |
+
+---
+
+## 15. [nmap/nmap](https://github.com/nmap/nmap)
+
+Nmap - the Network Mapper. Github mirror of official SVN repository.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 14,308 |
+| Forks | 3,043 |
+| Stars this month | 320 |
+
+---
+
+## 16. [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware)
+
+Flipper Zero firmware source code
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 17,211 |
+| Forks | 3,601 |
+| Stars this month | 310 |
+
+---
+
+## 17. [brunodev85/winlator](https://github.com/brunodev85/winlator) 🆕
+
+Android application for running Windows applications with Wine and Box86/Box64
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 20,620 |
+| Forks | 2,162 |
+| Stars this month | 637 |
 
 ---

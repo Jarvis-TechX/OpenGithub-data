@@ -1,268 +1,256 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-18T05:11:30Z
-**Total Repositories:** 20
-**New Entries:** 15
+**Snapshot Time:** 2026-12-19T05:00:39Z
+**Total Repositories:** 19
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) 🆕
-
-The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 16,099 |
-| Forks | 2,577 |
-| Stars today | 30 |
-
----
-
-## 2. [keycloak/keycloak](https://github.com/keycloak/keycloak)
-
-Open Source Identity and Access Management For Modern Applications and Services
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 38,430 |
-| Forks | 9,370 |
-| Stars today | 20 |
-
----
-
-## 3. [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) 🆕
-
-Design patterns implemented in Java
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 94,981 |
-| Forks | 27,277 |
-| Stars today | 32 |
-
----
-
-## 4. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) 🆕
-
-All Algorithms implemented in Java
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 67,549 |
-| Forks | 21,563 |
-| Stars today | 28 |
-
----
-
-## 5. [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) 🆕
-
-Learn System Design concepts and prepare for interviews using free resources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 43,972 |
-| Forks | 9,023 |
-| Stars today | 25 |
-
----
-
-## 6. [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) 🆕
-
-OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 26,915 |
-| Forks | 7,811 |
-| Stars today | 4 |
-
----
-
-## 7. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
-
-Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 81,975 |
-| Forks | 41,986 |
-| Stars today | 28 |
-
----
-
-## 8. [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) 🆕
-
-LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 13,525 |
-| Forks | 2,763 |
-| Stars today | 5 |
-
----
-
-## 9. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) 🆕
-
-Dual pane Android file manager with focus on APKs
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,004 |
-| Forks | 132 |
-| Stars today | 82 |
-
----
-
-## 10. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) 🆕
-
-Morphe Patches
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,676 |
-| Forks | 518 |
-| Stars today | 17 |
-
----
-
-## 11. [comet-ml/opik](https://github.com/comet-ml/opik) 🆕
-
-Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 23,656 |
-| Forks | 2,050 |
-| Stars today | 9 |
-
----
-
-## 12. [terrakube-io/terrakube](https://github.com/terrakube-io/terrakube)
-
-Open source IaC Automation and Collaboration Software.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,119 |
-| Forks | 175 |
-| Stars today | 17 |
-
----
-
-## 13. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
-
-🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 696 |
-| Forks | 41 |
-| Stars today | 18 |
-
----
-
-## 14. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) 🆕
+## 1. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
 
 Open, Multi-modal Catalog for Data & AI
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 3,774 |
-| Forks | 739 |
-| Stars today | 137 |
+| Stars | 4,086 |
+| Forks | 761 |
+| Stars today | 68 |
 
 ---
 
-## 15. [netty/netty](https://github.com/netty/netty) 🆕
+## 2. [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
 
-Netty project - an event-driven asynchronous network application framework
+The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 35,077 |
-| Forks | 16,803 |
-| Stars today | 1 |
+| Stars | 16,114 |
+| Forks | 2,582 |
+| Stars today | 25 |
 
 ---
 
-## 16. [hiero-ledger/hiero-consensus-node](https://github.com/hiero-ledger/hiero-consensus-node)
+## 3. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
 
-Crypto, token, consensus, file, and smart contract services for a Hiero based network
+Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 410 |
-| Forks | 232 |
+| Stars | 81,992 |
+| Forks | 41,988 |
+| Stars today | 40 |
 
 ---
 
-## 17. [open-telemetry/opentelemetry-java-instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation) 🆕
+## 4. [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
 
-OpenTelemetry auto-instrumentation and instrumentation libraries for Java
+OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,678 |
-| Forks | 1,211 |
-| Stars today | 1 |
+| Stars | 26,920 |
+| Forks | 7,818 |
+| Stars today | 10 |
 
 ---
 
-## 18. [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) 🆕
+## 5. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
 
-Jetbrains Claude Code and Codex GUI Plugin
+All Algorithms implemented in Java
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,045 |
-| Forks | 720 |
-| Stars today | 12 |
+| Stars | 67,561 |
+| Forks | 21,585 |
+| Stars today | 13 |
 
 ---
 
-## 19. [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) 🆕
+## 6. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
 
-All-in-one IoT Platform - Device management, data collection, processing and visualization.
+Dual pane Android file manager with focus on APKs
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 22,804 |
-| Forks | 6,585 |
+| Stars | 1,014 |
+| Forks | 134 |
+| Stars today | 13 |
+
+---
+
+## 7. [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) 🆕
+
+Build distributed, production-grade, long-running agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,694 |
+| Forks | 1,736 |
+| Stars today | 9 |
+
+---
+
+## 8. [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) 🆕
+
+MCP Server for Ghidra
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 12,339 |
+| Forks | 1,362 |
+| Stars today | 27 |
+
+---
+
+## 9. [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns)
+
+Design patterns implemented in Java
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 94,979 |
+| Forks | 27,279 |
+| Stars today | 19 |
+
+---
+
+## 10. [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) 🆕
+
+A free, secure and open source app for Android to manage your 2-step verification tokens.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 13,862 |
+| Forks | 650 |
+| Stars today | 15 |
+
+---
+
+## 11. [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j)
+
+LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 13,528 |
+| Forks | 2,767 |
+| Stars today | 7 |
+
+---
+
+## 12. [JabRef/jabref](https://github.com/JabRef/jabref) 🆕
+
+Desktop app for managing BibTeX and BibLaTeX (.bib) libraries
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,978 |
+| Forks | 3,751 |
 | Stars today | 4 |
 
 ---
 
-## 20. [apache/seatunnel](https://github.com/apache/seatunnel) 🆕
+## 13. [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) 🆕
 
-SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.
+一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 9,887 |
-| Forks | 2,508 |
-| Stars today | 3 |
+| Stars | 48,835 |
+| Forks | 16,213 |
+| Stars today | 14 |
+
+---
+
+## 14. [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) 🆕
+
+Agentic AI Framework for Java Developers
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 11,270 |
+| Forks | 2,510 |
+| Stars today | 7 |
+
+---
+
+## 15. [apache/fineract](https://github.com/apache/fineract) 🆕
+
+Apache Fineract
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 2,741 |
+| Forks | 3,128 |
+| Stars today | 6 |
+
+---
+
+## 16. [yashoncode/meetube](https://github.com/yashoncode/meetube) 🆕
+
+MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 644 |
+| Forks | 66 |
+| Stars today | 10 |
+
+---
+
+## 17. [apache/kafka](https://github.com/apache/kafka) 🆕
+
+Apache Kafka - A distributed event streaming platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 34,508 |
+| Forks | 15,775 |
+| Stars today | 11 |
+
+---
+
+## 18. [keycloak/keycloak](https://github.com/keycloak/keycloak)
+
+Open Source Identity and Access Management For Modern Applications and Services
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 38,449 |
+| Forks | 9,374 |
+| Stars today | 22 |
+
+---
+
+## 19. [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) 🆕
+
+PDF Parser for AI-ready data. Open-source.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 30,476 |
+| Forks | 2,905 |
+| Stars today | 8 |
 
 ---

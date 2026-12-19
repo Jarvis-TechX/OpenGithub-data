@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-18T05:11:41Z
+**Snapshot Time:** 2026-12-19T05:00:48Z
 **Total Repositories:** 21
-**New Entries:** 3
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,354 |
-| Forks | 12,278 |
-| Stars this week | 16 |
+| Stars | 22,352 |
+| Forks | 12,283 |
+| Stars this week | 17 |
 
 ---
 
@@ -29,8 +29,8 @@
 |--------|-------|
 | Language | Ruby |
 | Stars | 17,041 |
-| Forks | 1,347 |
-| Stars this week | 26 |
+| Forks | 1,348 |
+| Stars this week | 22 |
 
 ---
 
@@ -41,35 +41,35 @@ Metasploit Framework
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,841 |
-| Forks | 15,103 |
+| Stars | 39,848 |
+| Forks | 15,110 |
 | Stars this week | 65 |
 
 ---
 
-## 4. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
+## 4. [rails/rails](https://github.com/rails/rails)
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,130 |
+| Forks | 22,429 |
+| Stars this week | 92 |
+
+---
+
+## 5. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
 
 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,732 |
-| Forks | 14,018 |
-| Stars this week | 11 |
-
----
-
-## 5. [Freika/dawarich](https://github.com/Freika/dawarich)
-
-Your favorite self-hostable alternative to Google Timeline (Google Location History)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 11,166 |
-| Forks | 442 |
-| Stars this week | 53 |
+| Stars | 15,729 |
+| Forks | 14,017 |
+| Stars this week | 10 |
 
 ---
 
@@ -92,26 +92,78 @@ OpenProject is the leading open source project management software for product, 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,410 |
-| Forks | 3,962 |
-| Stars this week | 248 |
+| Stars | 18,424 |
+| Forks | 3,966 |
+| Stars this week | 243 |
 
 ---
 
-## 8. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+## 8. [rubocop/rubocop](https://github.com/rubocop/rubocop) 🆕
+
+A Ruby static code analyzer and formatter, based on the community Ruby style guide.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 12,932 |
+| Forks | 3,180 |
+| Stars this week | 4 |
+
+---
+
+## 9. [fastlane/fastlane](https://github.com/fastlane/fastlane)
 
 🚀 The easiest way to automate building and releasing your iOS and Android apps
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,663 |
+| Stars | 42,668 |
 | Forks | 6,078 |
+| Stars this week | 48 |
+
+---
+
+## 10. [ruby/ruby](https://github.com/ruby/ruby)
+
+The Ruby Programming Language
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 23,911 |
+| Forks | 5,735 |
+| Stars this week | 29 |
+
+---
+
+## 11. [Freika/dawarich](https://github.com/Freika/dawarich)
+
+Your favorite self-hostable alternative to Google Timeline (Google Location History)
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 11,171 |
+| Forks | 442 |
 | Stars this week | 53 |
 
 ---
 
-## 9. [dependabot/demo](https://github.com/dependabot/demo)
+## 12. [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date) 🆕
+
+Informative site with EoL dates of everything
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 3,485 |
+| Forks | 1,387 |
+| Stars this week | 7 |
+
+---
+
+## 13. [dependabot/demo](https://github.com/dependabot/demo)
 
 🤖 Fork me to try out Dependabot
 
@@ -119,64 +171,25 @@ OpenProject is the leading open source project management software for product, 
 |--------|-------|
 | Language | Ruby |
 | Stars | 357 |
-| Forks | 5,218 |
+| Forks | 5,222 |
 | Stars this week | 1 |
 
 ---
 
-## 10. [jekyll/jekyll](https://github.com/jekyll/jekyll) 🆕
+## 14. [jekyll/jekyll](https://github.com/jekyll/jekyll)
 
 🌐 Jekyll is a blog-aware static site generator in Ruby
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 51,834 |
-| Forks | 10,311 |
-| Stars this week | 20 |
+| Stars | 51,841 |
+| Forks | 10,310 |
+| Stars this week | 25 |
 
 ---
 
-## 11. [mastodon/mastodon](https://github.com/mastodon/mastodon)
-
-Your self-hosted, globally interconnected microblogging community
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 50,711 |
-| Forks | 7,575 |
-| Stars this week | 81 |
-
----
-
-## 12. [github-linguist/linguist](https://github.com/github-linguist/linguist)
-
-Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 13,853 |
-| Forks | 5,573 |
-| Stars this week | 17 |
-
----
-
-## 13. [rails/rails](https://github.com/rails/rails)
-
-Ruby on Rails
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 59,114 |
-| Forks | 22,427 |
-| Stars this week | 75 |
-
----
-
-## 14. [ruby/rubygems](https://github.com/ruby/rubygems)
+## 15. [ruby/rubygems](https://github.com/ruby/rubygems)
 
 Library packaging and distribution for Ruby.
 
@@ -185,33 +198,20 @@ Library packaging and distribution for Ruby.
 | Language | Ruby |
 | Stars | 3,998 |
 | Forks | 1,988 |
-| Stars this week | 6 |
+| Stars this week | 5 |
 
 ---
 
-## 15. [ruby/ruby](https://github.com/ruby/ruby)
+## 16. [mastodon/mastodon](https://github.com/mastodon/mastodon)
 
-The Ruby Programming Language
+Your self-hosted, globally interconnected microblogging community
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,908 |
-| Forks | 5,732 |
-| Stars this week | 25 |
-
----
-
-## 16. [discourse/discourse](https://github.com/discourse/discourse)
-
-A platform for community discussion. Free, open, simple.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 48,205 |
-| Forks | 9,064 |
-| Stars this week | 34 |
+| Stars | 50,744 |
+| Forks | 7,575 |
+| Stars this week | 102 |
 
 ---
 
@@ -223,24 +223,24 @@ A collection of RBS for gems.
 |--------|-------|
 | Language | Ruby |
 | Stars | 303 |
-| Forks | 144 |
+| Forks | 145 |
 | Stars this week | 1 |
 
 ---
 
-## 18. [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db)
+## 18. [googleapis/google-cloud-ruby](https://github.com/googleapis/google-cloud-ruby) 🆕
 
-A database of vulnerable Ruby Gems
+Google Cloud Client Library for Ruby
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 1,083 |
-| Forks | 263 |
+| Stars | 1,423 |
+| Forks | 584 |
 
 ---
 
-## 19. [CMSgov/price-transparency-guide](https://github.com/CMSgov/price-transparency-guide) 🆕
+## 19. [CMSgov/price-transparency-guide](https://github.com/CMSgov/price-transparency-guide)
 
 The technical implementation guide for the tri-departmental price transparency rule.
 
@@ -253,27 +253,28 @@ The technical implementation guide for the tri-departmental price transparency r
 
 ---
 
-## 20. [antiwork/gumroad](https://github.com/antiwork/gumroad) 🆕
+## 20. [antiwork/gumroad](https://github.com/antiwork/gumroad)
 
 See what sticks
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 10,313 |
-| Forks | 2,147 |
-| Stars this week | 30 |
+| Stars | 10,321 |
+| Forks | 2,149 |
+| Stars this week | 31 |
 
 ---
 
-## 21. [DataDog/datadog-api-client-ruby](https://github.com/DataDog/datadog-api-client-ruby)
+## 21. [forem/forem](https://github.com/forem/forem) 🆕
 
-Ruby client for the Datadog API
+For empowering community 🌱
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 46 |
-| Forks | 23 |
+| Stars | 22,852 |
+| Forks | 4,209 |
+| Stars this week | 11 |
 
 ---

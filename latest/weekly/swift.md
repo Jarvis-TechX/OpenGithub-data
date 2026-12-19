@@ -1,7 +1,7 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-18T05:11:52Z
+**Snapshot Time:** 2026-12-19T05:00:58Z
 **Total Repositories:** 12
 **New Entries:** 3
 **Quality Score:** 100.00/100
@@ -15,22 +15,22 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 18,800 |
-| Forks | 1,292 |
-| Stars this week | 1,875 |
+| Stars | 18,942 |
+| Forks | 1,319 |
+| Stars this week | 1,613 |
 
 ---
 
-## 2. [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp)
+## 2. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 
-Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.
+ This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 590 |
-| Forks | 66 |
-| Stars this week | 65 |
+| Stars | 121,279 |
+| Forks | 11,484 |
+| Stars this week | 648 |
 
 ---
 
@@ -41,125 +41,125 @@ Agent S: the state-of-the-art open source computer use agents
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 13,234 |
-| Forks | 1,550 |
-| Stars this week | 82 |
+| Stars | 13,239 |
+| Forks | 1,551 |
+| Stars this week | 81 |
 
 ---
 
-## 4. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
+## 4. [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) 🆕
 
- This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
+bluetooth mesh chat, IRC vibes
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,197 |
-| Forks | 11,453 |
-| Stars this week | 629 |
+| Stars | 37,383 |
+| Forks | 5,913 |
+| Stars this week | 95 |
 
 ---
 
-## 5. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
-
-Telegram-iOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 9,657 |
-| Forks | 3,572 |
-| Stars this week | 47 |
-
----
-
-## 6. [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex)
-
-Native iPhone app for your Hermes agent
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,293 |
-| Forks | 303 |
-| Stars this week | 136 |
-
----
-
-## 7. [duongductrong/Snapzy](https://github.com/duongductrong/Snapzy) 🆕
-
-An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 3,763 |
-| Forks | 225 |
-| Stars this week | 51 |
-
----
-
-## 8. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli)
+## 5. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli)
 
 Run a virtual iPhone on an Apple Silicon Mac.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,492 |
-| Forks | 2,052 |
-| Stars this week | 149 |
+| Stars | 17,509 |
+| Forks | 2,054 |
+| Stars this week | 145 |
 
 ---
 
-## 9. [farzaa/clicky](https://github.com/farzaa/clicky) 🆕
-
-The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 8,179 |
-| Forks | 1,637 |
-| Stars this week | 66 |
-
----
-
-## 10. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
-
-Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 3,426 |
-| Forks | 572 |
-| Stars this week | 35 |
-
----
-
-## 11. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) 🆕
-
-Run iOS apps without actually installing them!
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,601 |
-| Forks | 1,471 |
-| Stars this week | 293 |
-
----
-
-## 12. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
+## 6. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
 
 Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 7,028 |
-| Forks | 546 |
-| Stars this week | 214 |
+| Stars | 7,055 |
+| Forks | 550 |
+| Stars this week | 198 |
+
+---
+
+## 7. [farzaa/clicky](https://github.com/farzaa/clicky)
+
+The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,181 |
+| Forks | 1,638 |
+| Stars this week | 70 |
+
+---
+
+## 8. [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex)
+
+Native iPhone app for your Hermes agent
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 2,300 |
+| Forks | 303 |
+| Stars this week | 124 |
+
+---
+
+## 9. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
+
+Telegram-iOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 9,659 |
+| Forks | 3,577 |
+| Stars this week | 42 |
+
+---
+
+## 10. [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) 🆕
+
+The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 7,410 |
+| Forks | 1,061 |
+| Stars this week | 68 |
+
+---
+
+## 11. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
+
+Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 3,432 |
+| Forks | 573 |
+| Stars this week | 33 |
+
+---
+
+## 12. [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) 🆕
+
+Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 29,242 |
+| Forks | 2,768 |
+| Stars this week | 125 |
 
 ---

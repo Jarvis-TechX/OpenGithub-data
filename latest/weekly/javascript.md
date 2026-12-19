@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-18T05:11:38Z
-**Total Repositories:** 12
-**New Entries:** 2
+**Snapshot Time:** 2026-12-19T05:00:46Z
+**Total Repositories:** 13
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 42,208 |
-| Forks | 2,782 |
-| Stars this week | 6,461 |
+| Stars | 42,583 |
+| Forks | 2,803 |
+| Stars this week | 6,346 |
 
 ---
 
@@ -28,9 +28,9 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 11,471 |
-| Forks | 1,351 |
-| Stars this week | 2,209 |
+| Stars | 12,074 |
+| Forks | 1,413 |
+| Stars this week | 3,250 |
 
 ---
 
@@ -41,9 +41,9 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 215,546 |
-| Forks | 12,640 |
-| Stars this week | 7,133 |
+| Stars | 216,131 |
+| Forks | 12,706 |
+| Stars this week | 7,072 |
 
 ---
 
@@ -54,9 +54,9 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 111,946 |
-| Forks | 7,663 |
-| Stars this week | 4,605 |
+| Stars | 112,189 |
+| Forks | 7,693 |
+| Stars this week | 4,421 |
 
 ---
 
@@ -67,99 +67,112 @@ A coding-agent skill for multi-phase security audits with independently verified
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 88,620 |
-| Forks | 6,089 |
-| Stars this week | 4,492 |
+| Stars | 88,823 |
+| Forks | 6,112 |
+| Stars this week | 4,118 |
 
 ---
 
-## 6. [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
+## 6. [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) 🆕
+
+Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 2,892 |
+| Forks | 238 |
+| Stars this week | 142 |
+
+---
+
+## 7. [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
 
 🚀 Awesome list of open source applications for macOS.https://serhii-londar.github.io/open-source-mac-os-appshttps://t.me/s/opensourcemacosapps
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,400 |
-| Forks | 3,807 |
-| Stars this week | 436 |
+| Stars | 52,418 |
+| Forks | 3,824 |
+| Stars this week | 186 |
 
 ---
 
-## 7. [is-a-dev/register](https://github.com/is-a-dev/register)
+## 8. [is-a-dev/register](https://github.com/is-a-dev/register)
 
 Grab your own sweet-looking '.is-a.dev' subdomain.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,168 |
-| Forks | 38,870 |
-| Stars this week | 143 |
+| Stars | 12,174 |
+| Forks | 38,999 |
+| Stars this week | 138 |
 
 ---
 
-## 8. [juliangarnier/anime](https://github.com/juliangarnier/anime) 🆕
+## 9. [juliangarnier/anime](https://github.com/juliangarnier/anime)
 
 JavaScript animation engine
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 76,060 |
-| Forks | 5,193 |
-| Stars this week | 429 |
+| Stars | 76,133 |
+| Forks | 5,198 |
+| Stars this week | 472 |
 
 ---
 
-## 9. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk)
-
-All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 6,695 |
-| Forks | 586 |
-| Stars this week | 530 |
-
----
-
-## 10. [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox) 🆕
+## 10. [mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox)
 
 The official repository of Mozilla's Firefox web browser.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 14,171 |
-| Forks | 1,941 |
-| Stars this week | 91 |
+| Stars | 14,187 |
+| Forks | 1,942 |
+| Stars this week | 95 |
 
 ---
 
-## 11. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
+## 11. [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) 🆕
 
-The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,436 |
-| Forks | 1,600 |
-| Stars this week | 1,156 |
+| Stars | 41,422 |
+| Forks | 2,258 |
+| Stars this week | 977 |
 
 ---
 
-## 12. [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates)
+## 12. [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) 🆕
 
-Community curated list of templates for the nuclei engine to find security vulnerabilities.
+⭐️ Companies that don't have a broken hiring process
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 13,577 |
-| Forks | 3,855 |
-| Stars this week | 55 |
+| Stars | 54,399 |
+| Forks | 4,034 |
+| Stars this week | 336 |
+
+---
+
+## 13. [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) 🆕
+
+A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 6,446 |
+| Forks | 259 |
+| Stars this week | 282 |
 
 ---

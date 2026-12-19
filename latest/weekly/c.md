@@ -1,88 +1,88 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-18T05:11:46Z
-**Total Repositories:** 14
+**Snapshot Time:** 2026-12-19T05:00:53Z
+**Total Repositories:** 13
 **New Entries:** 5
-**Quality Score:** 97.14/100
+**Quality Score:** 96.92/100
 
 ---
 
-## 1. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
-
-Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 2,522 |
-| Forks | 224 |
-| Stars this week | 561 |
-
----
-
-## 2. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
+## 1. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
 
 Display and control your Android device
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 158,431 |
-| Forks | 14,480 |
-| Stars this week | 1,433 |
+| Stars | 158,526 |
+| Forks | 14,485 |
+| Stars this week | 1,452 |
 
 ---
 
-## 3. [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) 🆕
+## 2. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+
+Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,564 |
+| Forks | 226 |
+| Stars this week | 553 |
+
+---
+
+## 3. [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)
 
 Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 24,214 |
-| Forks | 2,507 |
-| Stars this week | 1,404 |
+| Stars | 24,303 |
+| Forks | 2,511 |
+| Stars this week | 1,017 |
 
 ---
 
-## 4. [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
+## 4. [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) 🆕
 
 Open source SDK to build Muse gadgets
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,293 |
-| Forks | 804 |
-| Stars this week | 168 |
+| Stars | 3,317 |
+| Forks | 812 |
+| Stars this week | 165 |
 
 ---
 
-## 5. [libuv/libuv](https://github.com/libuv/libuv) 🆕
-
-Cross-platform asynchronous I/O
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 27,389 |
-| Forks | 4,042 |
-| Stars this week | 19 |
-
----
-
-## 6. [daijro/camoucat](https://github.com/daijro/camoucat)
+## 5. [daijro/camoucat](https://github.com/daijro/camoucat)
 
 🐱 Anti-detect browser based on Mozilla's Firefox
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,795 |
-| Forks | 1,333 |
-| Stars this week | 417 |
+| Stars | 14,876 |
+| Forks | 1,337 |
+| Stars this week | 476 |
+
+---
+
+## 6. [libuv/libuv](https://github.com/libuv/libuv)
+
+Cross-platform asynchronous I/O
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 27,392 |
+| Forks | 4,043 |
+| Stars this week | 20 |
 
 ---
 
@@ -93,97 +93,84 @@ Source code for Oracle VirtualBox
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,644 |
-| Forks | 324 |
-| Stars this week | 96 |
+| Stars | 1,687 |
+| Forks | 372 |
+| Stars this week | 135 |
 
 ---
 
-## 8. [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
+## 8. [PureDarwin/PureDarwin](https://github.com/PureDarwin/PureDarwin) 🆕
+
+Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,717 |
-| Forks | 440 |
-| Stars this week | 228 |
+| Stars | 3,375 |
+| Forks | 278 |
+| Stars this week | 322 |
 
 ---
 
-## 9. [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2)
-
-Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 323 |
-| Forks | 32 |
-| Stars this week | 48 |
-
----
-
-## 10. [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd)
-
-Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 2,822 |
-| Forks | 425 |
-| Stars this week | 114 |
-
----
-
-## 11. [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) 🆕
+## 9. [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP)
 
 FreeRDP is a free remote desktop protocol library and clients
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 14,181 |
-| Forks | 15,635 |
-| Stars this week | 66 |
+| Stars | 14,190 |
+| Forks | 15,638 |
+| Stars this week | 67 |
 
 ---
 
-## 12. [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ)
-
-ehviewer，用爱发电，快乐前行
+## 10. [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 30,625 |
-| Forks | 820 |
-| Stars this week | 416 |
+| Stars | 2,728 |
+| Forks | 443 |
+| Stars this week | 203 |
 
 ---
 
-## 13. [Mbed-TLS/mbedtls](https://github.com/Mbed-TLS/mbedtls) 🆕
+## 11. [openzfs/zfs](https://github.com/openzfs/zfs) 🆕
 
-An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.
+OpenZFS on Linux and FreeBSD
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,125 |
-| Forks | 3,061 |
-| Stars this week | 15 |
+| Stars | 12,642 |
+| Forks | 2,128 |
+| Stars this week | 23 |
 
 ---
 
-## 14. [CTCaer/hekate](https://github.com/CTCaer/hekate) 🆕
+## 12. [openwrt/openwrt](https://github.com/openwrt/openwrt) 🆕
 
-hekate - A GUI based Nintendo Switch Bootloader
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 9,155 |
-| Forks | 718 |
-| Stars this week | 51 |
+| Stars | 29,716 |
+| Forks | 13,724 |
+| Stars this week | 135 |
+
+---
+
+## 13. [libsdl-org/SDL](https://github.com/libsdl-org/SDL) 🆕
+
+Simple DirectMedia Layer
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 17,233 |
+| Forks | 3,245 |
+| Stars this week | 61 |
 
 ---

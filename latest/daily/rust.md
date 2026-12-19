@@ -1,139 +1,191 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-18T05:11:27Z
-**Total Repositories:** 10
-**New Entries:** 6
+**Snapshot Time:** 2026-12-19T05:00:36Z
+**Total Repositories:** 14
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+## 1. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 🆕
 
-A fast, native Microsoft Teams chat client.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 3,106 |
-| Forks | 331 |
-| Stars today | 670 |
-
----
-
-## 2. [degenview/degenview](https://github.com/degenview/degenview) 🆕
-
-Open-source TradingView alternative with Pine script support
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 477 |
-| Forks | 127 |
-| Stars today | 28 |
+| Stars | 10,651 |
+| Forks | 888 |
+| Stars today | 24 |
 
 ---
 
-## 3. [t8y2/dbx](https://github.com/t8y2/dbx)
+## 2. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 🆕
 
-lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 33,824 |
-| Forks | 3,045 |
-| Stars today | 225 |
+| Stars | 128,208 |
+| Forks | 7,829 |
+| Stars today | 418 |
 
 ---
 
-## 4. [storytold/pdfcraft](https://github.com/storytold/pdfcraft) 🆕
-
-PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,809 |
-| Forks | 8,117 |
-| Stars today | 164 |
-
----
-
-## 5. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
+## 3. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
 
 Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,675 |
-| Forks | 614 |
-| Stars today | 143 |
+| Stars | 4,805 |
+| Forks | 629 |
+| Stars today | 185 |
 
 ---
 
-## 6. [Automattic/harper](https://github.com/Automattic/harper) 🆕
+## 4. [trycua/cua](https://github.com/trycua/cua) 🆕
 
-Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
+Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 18,481 |
-| Forks | 934 |
+| Stars | 36,357 |
+| Forks | 2,751 |
+| Stars today | 123 |
+
+---
+
+## 5. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) 🆕
+
+Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 5,144 |
+| Forks | 463 |
+| Stars today | 92 |
+
+---
+
+## 6. [longbridge/nsh](https://github.com/longbridge/nsh) 🆕
+
+Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 5,117 |
+| Forks | 440 |
+| Stars today | 155 |
+
+---
+
+## 7. [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) 🆕
+
+Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 17,139 |
+| Forks | 1,352 |
+| Stars today | 43 |
+
+---
+
+## 8. [oxc-project/oxc](https://github.com/oxc-project/oxc) 🆕
+
+⚓ A collection of high-performance JavaScript tools.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,913 |
+| Forks | 1,544 |
+| Stars today | 26 |
+
+---
+
+## 9. [anomalyco/opencode](https://github.com/anomalyco/opencode) 🆕
+
+The open source coding agent.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 234,291 |
+| Forks | 32,212 |
+| Stars today | 398 |
+
+---
+
+## 10. [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) 🆕
+
+Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 7,027 |
+| Forks | 527 |
+| Stars today | 27 |
+
+---
+
+## 11. [huggingface/tokenizers](https://github.com/huggingface/tokenizers) 🆕
+
+💥 Fast State-of-the-Art Tokenizers optimized for Research and Production
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 11,433 |
+| Forks | 1,325 |
+| Stars today | 10 |
+
+---
+
+## 12. [lexmount/moli](https://github.com/lexmount/moli) 🆕
+
+Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 25,252 |
+| Forks | 746 |
 | Stars today | 39 |
 
 ---
 
-## 7. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
+## 13. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
 
-Minecraft 26.3 rewritten in Rust.
+A fast, native Microsoft Teams chat client.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,159 |
-| Forks | 2,533 |
-| Stars today | 539 |
+| Stars | 3,263 |
+| Forks | 348 |
+| Stars today | 283 |
 
 ---
 
-## 8. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) 🆕
+## 14. [lencx/ChatGPT](https://github.com/lencx/ChatGPT) 🆕
 
-Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 5,474 |
-| Forks | 305 |
-| Stars today | 278 |
-
----
-
-## 9. [rolldown/rolldown](https://github.com/rolldown/rolldown) 🆕
-
-Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.
+❄️ ChatGPT Desktop Application (Mac, Windows and Linux)
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,182 |
-| Forks | 1,004 |
-| Stars today | 9 |
-
----
-
-## 10. [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) 🆕
-
-A curated list of Rust code and resources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 61,596 |
-| Forks | 3,967 |
-| Stars today | 50 |
+| Stars | 54,782 |
+| Forks | 6,158 |
+| Stars today | 15 |
 
 ---

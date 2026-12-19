@@ -1,149 +1,150 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-18T05:11:32Z
+**Snapshot Time:** 2026-12-19T05:00:40Z
 **Total Repositories:** 11
-**New Entries:** 7
+**New Entries:** 8
 **Quality Score:** 96.36/100
 
 ---
 
-## 1. [justshivv/Opentune](https://github.com/justshivv/Opentune)
+## 1. [PimpinPumpkin/Vela](https://github.com/PimpinPumpkin/Vela) 🆕
 
-A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,448 |
-| Forks | 130 |
-| Stars today | 82 |
-
----
-
-## 2. [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se) 🆕
-
-SD Maid 2/SE is Android's most thorough cleaning tool.
+Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,694 |
-| Forks | 869 |
-| Stars today | 33 |
+| Stars | 3,072 |
+| Forks | 183 |
+| Stars today | 13 |
 
 ---
 
-## 3. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app)
+## 2. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app)
 
 The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,582 |
-| Forks | 1,187 |
-| Stars today | 18 |
+| Stars | 7,602 |
+| Forks | 1,190 |
+| Stars today | 22 |
 
 ---
 
-## 4. [android/skills](https://github.com/android/skills)
+## 3. [android/skills](https://github.com/android/skills)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,059 |
-| Forks | 746 |
-| Stars today | 18 |
+| Stars | 11,073 |
+| Forks | 753 |
+| Stars today | 14 |
 
 ---
 
-## 5. [thunderbird/thunderbird-android](https://github.com/thunderbird/thunderbird-android) 🆕
+## 4. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) 🆕
 
-Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)
+BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,413 |
-| Forks | 2,947 |
+| Stars | 8,866 |
+| Forks | 1,164 |
+| Stars today | 49 |
+
+---
+
+## 5. [JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) 🆕
+
+IntelliJ IDEA & IntelliJ Platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 20,810 |
+| Forks | 6,195 |
 | Stars today | 6 |
 
 ---
 
-## 6. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) 🆕
+## 6. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
 
 A feature-rich weather app with good visualizations and more than 50 sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,414 |
-| Forks | 466 |
-| Stars today | 39 |
+| Stars | 12,429 |
+| Forks | 467 |
+| Stars today | 15 |
 
 ---
 
-## 7. [Mangi-11/Eta](https://github.com/Mangi-11/Eta) 🆕
+## 7. [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) 🆕
 
-System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
+Painless E2E Automation for Mobile and Web
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,725 |
-| Forks | 451 |
-| Stars today | 30 |
+| Stars | 16,770 |
+| Forks | 1,064 |
+| Stars today | 10 |
 
 ---
 
-## 8. [DataDog/dd-sdk-android](https://github.com/DataDog/dd-sdk-android)
+## 8. [ktorio/ktor](https://github.com/ktorio/ktor) 🆕
 
-Datadog SDK for Android (Compatible with Kotlin and Java)
+Framework for quickly creating connected applications in Kotlin with minimal effort
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 230 |
-| Forks | 94 |
+| Stars | 14,600 |
+| Forks | 1,345 |
+| Stars today | 3 |
 
 ---
 
-## 9. [mihonapp/mihon](https://github.com/mihonapp/mihon) 🆕
+## 9. [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) 🆕
 
-Free and open source manga reader for Android
+A private messenger for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 26,289 |
-| Forks | 1,988 |
-| Stars today | 33 |
+| Stars | 29,820 |
+| Forks | 6,983 |
+| Stars today | 4 |
 
 ---
 
-## 10. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) 🆕
+## 10. [CeuiLiSA/Pixiv-Shaft](https://github.com/CeuiLiSA/Pixiv-Shaft) 🆕
 
-安卓 TV 红果短剧客户端
+Pixiv第三方Android客户端
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,750 |
-| Forks | 399 |
-| Stars today | 35 |
+| Stars | 8,684 |
+| Forks | 282 |
+| Stars today | 11 |
 
 ---
 
-## 11. [Davidona/StreamVault-IPTV](https://github.com/Davidona/StreamVault-IPTV) 🆕
+## 11. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) 🆕
 
-StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3.
+A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,173 |
-| Forks | 190 |
-| Stars today | 2 |
+| Stars | 3,952 |
+| Forks | 151 |
+| Stars today | 56 |
 
 ---
