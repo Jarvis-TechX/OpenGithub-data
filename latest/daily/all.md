@@ -1,178 +1,176 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-19T05:00:28Z
+**Snapshot Time:** 2026-12-21T05:26:28Z
 **Total Repositories:** 13
-**New Entries:** 6
-**Quality Score:** 100.00/100
+**New Entries:** 11
+**Quality Score:** 96.92/100
 
 ---
 
-## 1. [mattpocock/skills](https://github.com/mattpocock/skills)
+## 1. [google/GNM](https://github.com/google/GNM) 🆕
 
-Skills for Real Engineers. Straight from my .agents directory.
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
 | Metric | Value |
 |--------|-------|
-| Language | Shell |
-| Stars | 352,211 |
-| Forks | 29,857 |
-| Stars today | 1,243 |
+| Language | Python |
+| Stars | 4,665 |
+| Forks | 412 |
+| Stars today | 1,240 |
 
 ---
 
-## 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 🆕
+## 2. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) 🆕
+
+The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 930 |
+| Forks | 336 |
+| Stars today | 327 |
+
+---
+
+## 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,214 |
-| Forks | 286 |
-| Stars today | 677 |
+| Stars | 7,308 |
+| Forks | 479 |
+| Stars today | 1,369 |
 
 ---
 
-## 3. [openai/plugins](https://github.com/openai/plugins)
+## 4. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) 🆕
 
-OpenAI Plugins
+AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 
 | Metric | Value |
 |--------|-------|
-| Language | JavaScript |
-| Stars | 12,074 |
-| Forks | 1,413 |
-| Stars today | 1,136 |
+| Language | TypeScript |
+| Stars | 23,476 |
+| Forks | 2,070 |
+| Stars today | 57 |
 
 ---
 
-## 4. [php/php-src](https://github.com/php/php-src) 🆕
+## 5. [1jehuang/jcode](https://github.com/1jehuang/jcode) 🆕
 
-The PHP Interpreter
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,167 |
+| Forks | 2,735 |
+| Stars today | 180 |
+
+---
+
+## 6. [antirez/ds4](https://github.com/antirez/ds4) 🆕
+
+DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 42,002 |
-| Forks | 8,565 |
-| Stars today | 24 |
+| Stars | 25,113 |
+| Forks | 2,460 |
+| Stars today | 202 |
 
 ---
 
-## 5. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 7. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
 
-Skills for the Gemini API, SDK and model/agent interactions
+3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 6,648 |
-| Forks | 682 |
-| Stars today | 718 |
+| Stars | 52,951 |
+| Forks | 7,651 |
+| Stars today | 613 |
 
 ---
 
-## 6. [commaai/openpilot](https://github.com/commaai/openpilot)
-
-openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+## 8. [google-research/harness2](https://github.com/google-research/harness2) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 65,889 |
-| Forks | 11,623 |
-| Stars today | 719 |
+| Stars | 31,144 |
+| Forks | 3,091 |
+| Stars today | 352 |
 
 ---
 
-## 7. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+## 9. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) 🆕
 
-from vibe coding to agentic engineering - practice makes claude perfect
+claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 
 | Metric | Value |
 |--------|-------|
-| Language | HTML |
-| Stars | 73,707 |
-| Forks | 7,152 |
-| Stars today | 1,184 |
+| Language | Python |
+| Stars | 13,080 |
+| Forks | 1,851 |
+| Stars today | 188 |
 
 ---
 
-## 8. [obra/superpowers](https://github.com/obra/superpowers)
-
-An agentic skills framework & software development methodology that works.
-
-| Metric | Value |
-|--------|-------|
-| Language | Shell |
-| Stars | 340,519 |
-| Forks | 30,306 |
-| Stars today | 712 |
-
----
-
-## 9. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) 🆕
-
-Open, Multi-modal Catalog for Data & AI
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 4,086 |
-| Forks | 761 |
-| Stars today | 68 |
-
----
-
-## 10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 🆕
+## 10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,651 |
-| Forks | 888 |
-| Stars today | 24 |
+| Stars | 11,952 |
+| Forks | 942 |
+| Stars today | 533 |
 
 ---
 
-## 11. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+## 11. [immich-app/immich](https://github.com/immich-app/immich) 🆕
 
-Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+High performance self-hosted photo and video management solution.
 
 | Metric | Value |
 |--------|-------|
-| Language | Go |
-| Stars | 41,143 |
-| Forks | 1,092 |
-| Stars today | 323 |
+| Language | TypeScript |
+| Stars | 123,127 |
+| Forks | 7,992 |
+| Stars today | 682 |
 
 ---
 
-## 12. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) 🆕
+## 12. [openhackai/OpenHack](https://github.com/openhackai/OpenHack) 🆕
 
-Community maintained hardware plugin for vLLM on Huawei Ascend
+The #1 Open Source Pentest Harness
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,170 |
+| Forks | 565 |
+| Stars today | 511 |
+
+---
+
+## 13. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,526 |
-| Forks | 3,081 |
-| Stars today | 22 |
-
----
-
-## 13. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) 🆕
-
-PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,868 |
-| Forks | 894 |
-| Stars today | 38 |
+| Stars | 131,828 |
+| Forks | 14,837 |
+| Stars today | 659 |
 
 ---

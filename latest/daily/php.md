@@ -1,289 +1,87 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-19T05:00:34Z
-**Total Repositories:** 22
-**New Entries:** 16
+**Snapshot Time:** 2026-12-21T05:26:36Z
+**Total Repositories:** 6
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [grokability/snipe-it](https://github.com/grokability/snipe-it)
+## 1. [kanboard/kanboard](https://github.com/kanboard/kanboard) 🆕
 
-A free open source IT asset/license management system
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 15,408 |
-| Forks | 4,133 |
-| Stars today | 8 |
-
----
-
-## 2. [bagisto/bagisto](https://github.com/bagisto/bagisto) 🆕
-
-Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
+Kanban project management software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 28,570 |
-| Forks | 3,435 |
-| Stars today | 7 |
-
----
-
-## 3. [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) 🆕
-
-A pure PHP library for reading and writing spreadsheet files
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 14,011 |
-| Forks | 3,660 |
-
----
-
-## 4. [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) 🆕
-
-mailcow: dockerized - 🐮 + 🐋 = 💕
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 13,943 |
-| Forks | 1,897 |
-| Stars today | 6 |
-
----
-
-## 5. [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja)
-
-A source-available invoice, quote, project and time-tracking app built with Laravel
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,751 |
-| Forks | 2,868 |
-| Stars today | 10 |
-
----
-
-## 6. [espocrm/espocrm](https://github.com/espocrm/espocrm) 🆕
-
-EspoCRM – Open Source CRM Application
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 3,739 |
-| Forks | 1,086 |
-| Stars today | 2 |
-
----
-
-## 7. [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) 🆕
-
-WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket onhttps://core.trac.wordpress.org/with every pull request.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 3,535 |
-| Forks | 3,837 |
-| Stars today | 2 |
-
----
-
-## 8. [krayin/laravel-crm](https://github.com/krayin/laravel-crm) 🆕
-
-Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 24,377 |
-| Forks | 1,726 |
-| Stars today | 8 |
-
----
-
-## 9. [joomla/joomla-cms](https://github.com/joomla/joomla-cms) 🆕
-
-Home of the Joomla! Content Management System
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 5,179 |
-| Forks | 3,916 |
-
----
-
-## 10. [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one) 🆕
-
-📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,967 |
-| Forks | 1,142 |
+| Stars | 10,025 |
+| Forks | 2,046 |
 | Stars today | 5 |
 
 ---
 
-## 11. [DataDog/dd-trace-php](https://github.com/DataDog/dd-trace-php) 🆕
+## 2. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) 🆕
 
-Datadog PHP Clients
+A free, self-hostable news aggregator…
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 560 |
-| Forks | 194 |
+| Stars | 16,828 |
+| Forks | 1,417 |
+| Stars today | 8 |
 
 ---
 
-## 12. [symfony/symfony](https://github.com/symfony/symfony)
+## 3. [Leantime/leantime](https://github.com/Leantime/leantime) 🆕
 
-The Symfony PHP framework
+Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,473 |
-| Forks | 9,999 |
-| Stars today | 5 |
+| Stars | 12,246 |
+| Forks | 1,210 |
+| Stars today | 4 |
 
 ---
 
-## 13. [magento/magento2](https://github.com/magento/magento2) 🆕
+## 4. [nextcloud/server](https://github.com/nextcloud/server) 🆕
 
-Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at:https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and subsidiaries (collectively “Adobe”) are subject to the terms of the Adobe Contributor License Agreement.
+☁️ Nextcloud server, a safe home for all your data
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 12,251 |
-| Forks | 9,353 |
-| Stars today | 2 |
+| Stars | 37,925 |
+| Forks | 5,505 |
+| Stars today | 21 |
 
 ---
 
-## 14. [omegaup/omegaup](https://github.com/omegaup/omegaup) 🆕
+## 5. [wallabag/wallabag](https://github.com/wallabag/wallabag) 🆕
 
-omegaUp automatic programming contest evaluator & arena
+wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 388 |
-| Forks | 633 |
+| Stars | 13,110 |
+| Forks | 939 |
+| Stars today | 4 |
 
 ---
 
-## 15. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop)
+## 6. [matomo-org/matomo](https://github.com/matomo-org/matomo) 🆕
 
-PrestaShop is the universal open-source software platform to build your e-commerce solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 9,283 |
-| Forks | 5,066 |
-| Stars today | 1 |
-
----
-
-## 16. [craftcms/cms](https://github.com/craftcms/cms) 🆕
-
-Build bespoke content experiences with Craft.
+Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo.org/jobsMatomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,633 |
-| Forks | 755 |
-
----
-
-## 17. [filamentphp/filament](https://github.com/filamentphp/filament) 🆕
-
-An open-source framework for building polished, maintainable business software with Laravel.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 32,753 |
-| Forks | 4,273 |
-| Stars today | 7 |
-
----
-
-## 18. [livewire/livewire](https://github.com/livewire/livewire) 🆕
-
-A full-stack framework for Laravel that takes the pain out of building dynamic UIs.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 23,582 |
-| Forks | 1,775 |
-| Stars today | 1 |
-
----
-
-## 19. [thephpleague/commonmark](https://github.com/thephpleague/commonmark) 🆕
-
-Highly-extensible PHP Markdown parser which fully supports the CommonMark and GFM specs.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 2,983 |
-| Forks | 231 |
-
----
-
-## 20. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) 🆕
-
-FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 4,733 |
-| Forks | 777 |
+| Stars | 22,105 |
+| Forks | 2,952 |
 | Stars today | 3 |
-
----
-
-## 21. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce)
-
-A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,641 |
-| Forks | 10,673 |
-| Stars today | 1 |
-
----
-
-## 22. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
-
-Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,988 |
-| Forks | 3,675 |
-| Stars today | 1 |
 
 ---

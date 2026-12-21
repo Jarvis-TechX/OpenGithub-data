@@ -1,165 +1,202 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-19T05:00:29Z
-**Total Repositories:** 12
-**New Entries:** 9
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-21T05:26:29Z
+**Total Repositories:** 15
+**New Entries:** 11
+**Quality Score:** 97.33/100
 
 ---
 
-## 1. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 1. [google/GNM](https://github.com/google/GNM) 🆕
 
-Skills for the Gemini API, SDK and model/agent interactions
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 6,648 |
-| Forks | 682 |
-| Stars today | 718 |
+| Stars | 4,665 |
+| Forks | 412 |
+| Stars today | 1,240 |
 
 ---
 
-## 2. [commaai/openpilot](https://github.com/commaai/openpilot)
+## 2. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
 
-openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 65,889 |
-| Forks | 11,623 |
-| Stars today | 719 |
+| Stars | 52,951 |
+| Forks | 7,651 |
+| Stars today | 613 |
 
 ---
 
-## 3. [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
-
-Community maintained hardware plugin for vLLM on Huawei Ascend
+## 3. [google-research/harness2](https://github.com/google-research/harness2) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,526 |
-| Forks | 3,081 |
-| Stars today | 22 |
+| Stars | 31,145 |
+| Forks | 3,091 |
+| Stars today | 352 |
 
 ---
 
-## 4. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) 🆕
+## 4. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) 🆕
+
+claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 13,080 |
+| Forks | 1,851 |
+| Stars today | 188 |
+
+---
+
+## 5. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 131,828 |
+| Forks | 14,837 |
+| Stars today | 659 |
+
+---
+
+## 6. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)
 
 PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,868 |
-| Forks | 894 |
-| Stars today | 38 |
+| Stars | 4,341 |
+| Forks | 921 |
+| Stars today | 325 |
 
 ---
 
-## 5. [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) 🆕
+## 7. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) 🆕
 
-Official, Anthropic-managed directory of high quality Claude Code Plugins.
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 50,191 |
-| Forks | 5,357 |
-| Stars today | 75 |
+| Stars | 6,487 |
+| Forks | 666 |
+| Stars today | 277 |
 
 ---
 
-## 6. [BerriAI/litellm](https://github.com/BerriAI/litellm) 🆕
+## 8. [livekit/agents](https://github.com/livekit/agents) 🆕
 
-The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+A framework for building realtime voice AI agents 🤖🎙️📹
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 65,299 |
-| Forks | 14,207 |
-| Stars today | 74 |
+| Stars | 15,913 |
+| Forks | 4,401 |
+| Stars today | 81 |
 
 ---
 
-## 7. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) 🆕
+## 9. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 "Vibe-Trading: Your Personal Trading Agent"
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 40,265 |
-| Forks | 6,539 |
-| Stars today | 62 |
+| Stars | 41,112 |
+| Forks | 6,629 |
+| Stars today | 659 |
 
 ---
 
-## 8. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) 🆕
+## 10. [pytest-dev/pytest](https://github.com/pytest-dev/pytest) 🆕
+
+The pytest framework makes it easy to write small tests, yet scales to support complex functional testing
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 14,961 |
+| Forks | 3,913 |
+| Stars today | 28 |
+
+---
+
+## 11. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+
+Skills for the Gemini API, SDK and model/agent interactions
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 7,487 |
+| Forks | 742 |
+| Stars today | 564 |
+
+---
+
+## 12. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
 
 HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,323 |
-| Forks | 3,226 |
-| Stars today | 654 |
+| Stars | 16,176 |
+| Forks | 3,319 |
+| Stars today | 636 |
 
 ---
 
-## 9. [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) 🆕
+## 13. [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) 🆕
 
-Curated list of awesome Android apps making use of Shizuku
+Minimal CLI coding agent by Mistral
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,322 |
-| Forks | 373 |
-| Stars today | 18 |
+| Stars | 5,686 |
+| Forks | 857 |
+| Stars today | 10 |
 
 ---
 
-## 10. [mbillow/localthings](https://github.com/mbillow/localthings) 🆕
+## 14. [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) 🆕
 
-Control your Samsung appliances from Home Assistant over your home network, with no cloud account.
+Open-source voice-and-screen agent. Say it, your Mac does it.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,901 |
-| Forks | 209 |
-| Stars today | 48 |
+| Stars | 4,505 |
+| Forks | 729 |
+| Stars today | 190 |
 
 ---
 
-## 11. [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) 🆕
+## 15. [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) 🆕
 
-Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents
+TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,081 |
-| Forks | 530 |
-| Stars today | 17 |
-
----
-
-## 12. [langgenius/dify](https://github.com/langgenius/dify) 🆕
-
-Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 163,312 |
-| Forks | 25,894 |
+| Stars | 9,238 |
+| Forks | 2,269 |
 | Stars today | 69 |
 
 ---

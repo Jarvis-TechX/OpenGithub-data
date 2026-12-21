@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-19T05:01:02Z
-**Total Repositories:** 13
-**New Entries:** 0
+**Snapshot Time:** 2026-12-21T05:27:11Z
+**Total Repositories:** 14
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,074 |
-| Forks | 1,413 |
-| Stars this month | 3,939 |
+| Stars | 12,485 |
+| Forks | 1,462 |
+| Stars this month | 4,445 |
 
 ---
 
@@ -28,9 +28,9 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 42,583 |
-| Forks | 2,803 |
-| Stars this month | 8,378 |
+| Stars | 43,355 |
+| Forks | 2,856 |
+| Stars this month | 8,968 |
 
 ---
 
@@ -41,9 +41,9 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 67,113 |
-| Forks | 10,045 |
-| Stars this month | 6,037 |
+| Stars | 67,479 |
+| Forks | 10,110 |
+| Stars this month | 5,910 |
 
 ---
 
@@ -54,9 +54,9 @@ JavaScript 3D Library.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 121,637 |
-| Forks | 37,364 |
-| Stars this month | 2,949 |
+| Stars | 121,845 |
+| Forks | 37,396 |
+| Stars this month | 2,986 |
 
 ---
 
@@ -67,22 +67,22 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 216,132 |
-| Forks | 12,706 |
-| Stars this month | 22,879 |
+| Stars | 217,322 |
+| Forks | 12,808 |
+| Stars this month | 22,408 |
 
 ---
 
-## 6. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 6. [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) 🆕
 
-The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 324,764 |
-| Forks | 47,483 |
-| Stars this month | 19,648 |
+| Stars | 39,613 |
+| Forks | 7,629 |
+| Stars this month | 4,193 |
 
 ---
 
@@ -93,9 +93,9 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 112,189 |
-| Forks | 7,693 |
-| Stars this month | 14,824 |
+| Stars | 112,794 |
+| Forks | 7,766 |
+| Stars this month | 14,814 |
 
 ---
 
@@ -106,73 +106,86 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,592 |
-| Forks | 1,609 |
-| Stars this month | 5,137 |
+| Stars | 28,954 |
+| Forks | 1,635 |
+| Stars this month | 5,142 |
 
 ---
 
-## 9. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+## 9. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 325,845 |
+| Forks | 47,625 |
+| Stars this month | 19,132 |
+
+---
+
+## 10. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
 
 Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,615 |
-| Forks | 3,267 |
-| Stars this month | 2,558 |
+| Stars | 33,667 |
+| Forks | 3,276 |
+| Stars this month | 2,563 |
 
 ---
 
-## 10. [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
+## 11. [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
 
 Create beautiful slides on the web using a coding agent's frontend skills
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 34,746 |
-| Forks | 2,618 |
-| Stars this month | 2,286 |
+| Stars | 34,838 |
+| Forks | 2,626 |
+| Stars this month | 2,225 |
 
 ---
 
-## 11. [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)
+## 12. [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)
 
 Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.
 
 | Metric | Value |
 |--------|-------|
-| Language | JavaScript |
-| Stars | 74,881 |
-| Forks | 12,211 |
-| Stars this month | 3,396 |
+| Language | Python |
+| Stars | 74,963 |
+| Forks | 12,221 |
+| Stars this month | 2,946 |
 
 ---
 
-## 12. [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
+## 13. [yuaotian/antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) 🆕
 
-Vercel's official collection of agent skills
+🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 36,099 |
-| Forks | 3,167 |
-| Stars this month | 1,719 |
+| Stars | 6,965 |
+| Forks | 429 |
+| Stars this month | 1,916 |
 
 ---
 
-## 13. [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
+## 14. [github/awesome-copilot](https://github.com/github/awesome-copilot) 🆕
 
-🚀 Awesome list of open source applications for macOS.https://serhii-londar.github.io/open-source-mac-os-appshttps://t.me/s/opensourcemacosapps
+Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,418 |
-| Forks | 3,824 |
-| Stars this month | 1,058 |
+| Stars | 42,299 |
+| Forks | 5,618 |
+| Stars this month | 1,048 |
 
 ---

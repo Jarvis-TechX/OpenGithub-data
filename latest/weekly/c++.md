@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-19T05:00:54Z
-**Total Repositories:** 16
-**New Entries:** 3
+**Snapshot Time:** 2026-12-21T05:27:00Z
+**Total Repositories:** 15
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
@@ -15,203 +15,190 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,348 |
-| Forks | 1,357 |
-| Stars this week | 2,300 |
+| Stars | 8,935 |
+| Forks | 1,501 |
+| Stars this week | 2,155 |
 
 ---
 
-## 2. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+## 2. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) 🆕
+
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 11,257 |
+| Forks | 1,239 |
+| Stars this week | 419 |
+
+---
+
+## 3. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 
 A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,281 |
-| Forks | 1,154 |
-| Stars this week | 247 |
+| Stars | 13,368 |
+| Forks | 1,169 |
+| Stars this week | 258 |
 
 ---
 
-## 3. [Niko1221/Strata](https://github.com/Niko1221/Strata)
-
-Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 65,997 |
-| Forks | 7,340 |
-| Stars this week | 5,480 |
-
----
-
-## 4. [incoai/splash](https://github.com/incoai/splash)
-
-A local inference engine for Apple silicon, built around the model.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,464 |
-| Forks | 454 |
-| Stars this week | 489 |
-
----
-
-## 5. [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp)
-
-A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 15,318 |
-| Forks | 2,884 |
-| Stars this week | 163 |
-
----
-
-## 6. [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) 🆕
-
-Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 1,789 |
-| Forks | 140 |
-| Stars this week | 553 |
-
----
-
-## 7. [imputnet/helium](https://github.com/imputnet/helium)
-
-Private, fast, and honest web browser
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 24,010 |
-| Forks | 778 |
-| Stars this week | 377 |
-
----
-
-## 8. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
-
-qBittorrent BitTorrent client
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 42,843 |
-| Forks | 5,095 |
-| Stars this week | 492 |
-
----
-
-## 9. [man-group/ArcticDB](https://github.com/man-group/ArcticDB) 🆕
-
-ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,063 |
-| Forks | 310 |
-| Stars this week | 141 |
-
----
-
-## 10. [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)
-
-llama.cpp fork with additional SOTA quants and improved performance
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,613 |
-| Forks | 574 |
-| Stars this week | 94 |
-
----
-
-## 11. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
+## 4. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
 
 An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,904 |
-| Forks | 650 |
-| Stars this week | 164 |
+| Stars | 4,937 |
+| Forks | 655 |
+| Stars this week | 160 |
 
 ---
 
-## 12. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 5. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 66,975 |
+| Forks | 7,492 |
+| Stars this week | 4,537 |
+
+---
+
+## 6. [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000)
+
+Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,924 |
+| Forks | 143 |
+| Stars this week | 469 |
+
+---
+
+## 7. [mw00/project-maya](https://github.com/mw00/project-maya) 🆕
+
+Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 4,325 |
+| Forks | 656 |
+| Stars this week | 400 |
+
+---
+
+## 8. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
 ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,600 |
-| Forks | 9,482 |
-| Stars this week | 199 |
+| Stars | 51,640 |
+| Forks | 9,494 |
+| Stars this week | 178 |
 
 ---
 
-## 13. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)
+## 9. [elalish/manifold](https://github.com/elalish/manifold) 🆕
 
-A high performance, editable terrain system for Godot 4.
+Geometry library for topological robustness
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,385 |
-| Forks | 474 |
-| Stars this week | 176 |
+| Stars | 2,520 |
+| Forks | 316 |
+| Stars this week | 32 |
 
 ---
 
-## 14. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
+## 10. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
+
+qBittorrent BitTorrent client
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 42,917 |
+| Forks | 5,099 |
+| Stars this week | 491 |
+
+---
+
+## 11. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
 
 Industry-standard navigation-mesh toolset for games
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,817 |
-| Forks | 1,944 |
+| Stars | 8,857 |
+| Forks | 1,954 |
 | Stars this week | 169 |
 
 ---
 
-## 15. [simdjson/simdjson](https://github.com/simdjson/simdjson)
+## 12. [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)
 
-Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks
+llama.cpp fork with additional SOTA quants and improved performance
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 24,900 |
-| Forks | 1,393 |
-| Stars this week | 108 |
+| Stars | 3,624 |
+| Forks | 580 |
+| Stars this week | 68 |
 
 ---
 
-## 16. [nyosegawa/speech.cpp](https://github.com/nyosegawa/speech.cpp) 🆕
+## 13. [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp)
 
-Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.
+A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 815 |
-| Forks | 74 |
-| Stars this week | 89 |
+| Stars | 15,345 |
+| Forks | 2,886 |
+| Stars this week | 122 |
+
+---
+
+## 14. [godotengine/godot](https://github.com/godotengine/godot) 🆕
+
+Godot Engine – Multi-platform 2D and 3D game engine
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 122,580 |
+| Forks | 28,066 |
+| Stars this week | 546 |
+
+---
+
+## 15. [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) 🆕
+
+LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 3,762 |
+| Forks | 541 |
+| Stars this week | 72 |
 
 ---

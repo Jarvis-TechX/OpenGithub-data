@@ -1,10 +1,10 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-19T05:01:09Z
-**Total Repositories:** 16
-**New Entries:** 3
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-21T05:27:21Z
+**Total Repositories:** 15
+**New Entries:** 1
+**Quality Score:** 97.33/100
 
 ---
 
@@ -15,9 +15,9 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 72,243 |
-| Forks | 3,494 |
-| Stars this month | 5,331 |
+| Stars | 72,501 |
+| Forks | 3,498 |
+| Stars this month | 5,531 |
 
 ---
 
@@ -28,59 +28,61 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 136,278 |
-| Forks | 22,501 |
-| Stars this month | 6,558 |
+| Stars | 136,632 |
+| Forks | 22,570 |
+| Stars this month | 6,462 |
 
 ---
 
-## 3. [anomalyco/hex](https://github.com/anomalyco/hex)
+## 3. [longbridge/nsh](https://github.com/longbridge/nsh)
+
+Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 5,317 |
+| Forks | 455 |
+| Stars this month | 2,164 |
+
+---
+
+## 4. [anomalyco/hex](https://github.com/anomalyco/hex)
 
 Local voice dictation for mac, windows and linux
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 11,116 |
-| Forks | 856 |
-| Stars this month | 3,711 |
+| Stars | 11,300 |
+| Forks | 885 |
+| Stars this month | 3,659 |
 
 ---
 
-## 4. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 5. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 22,436 |
-| Forks | 1,861 |
-| Stars this month | 14,331 |
+| Stars | 23,480 |
+| Forks | 1,977 |
+| Stars this month | 15,408 |
 
 ---
 
-## 5. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 26,385 |
-| Forks | 899 |
-| Stars this month | 23,631 |
-
----
-
-## 6. [andrewyng/openworker](https://github.com/andrewyng/openworker)
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,949 |
-| Forks | 3,392 |
-| Stars this month | 4,559 |
+| Stars | 29,682 |
+| Forks | 991 |
+| Stars this month | 26,573 |
 
 ---
 
@@ -91,125 +93,110 @@ Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 conn
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,721 |
-| Forks | 321 |
-| Stars this month | 4,691 |
+| Stars | 6,129 |
+| Forks | 337 |
+| Stars this month | 5,086 |
 
 ---
 
-## 8. [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)
+## 8. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 24,052 |
+| Forks | 3,405 |
+| Stars this month | 4,635 |
+
+---
+
+## 9. [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)
 
 herdr-core: terminals for coding agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,294 |
-| Forks | 393 |
-| Stars this month | 492 |
+| Stars | 1,343 |
+| Forks | 399 |
+| Stars this month | 501 |
 
 ---
 
-## 9. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
+## 10. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
 
 Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,743 |
+| Stars | 35,782 |
 | Forks | 3,714 |
-| Stars this month | 2,619 |
+| Stars this month | 2,494 |
 
 ---
 
-## 10. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
+## 11. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
 
 Open source Loom alternative. Beautiful, shareable screen recordings.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 26,785 |
-| Forks | 2,661 |
-| Stars this month | 1,603 |
+| Stars | 26,902 |
+| Forks | 2,688 |
+| Stars this month | 1,596 |
 
 ---
 
-## 11. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
+## 12. [bevyengine/bevy](https://github.com/bevyengine/bevy) 🆕
 
-programmatic video rendering framework that is actually fast
+A refreshingly simple data-driven game engine built in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,308 |
-| Forks | 277 |
-| Stars this month | 4,421 |
+| Stars | 50,655 |
+| Forks | 5,220 |
+| Stars this month | 864 |
 
 ---
 
-## 12. [vectordotdev/vector](https://github.com/vectordotdev/vector) 🆕
-
-A high-performance observability data pipeline.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,139 |
-| Forks | 2,475 |
-| Stars this month | 376 |
-
----
-
-## 13. [ardia-browser/ardia](https://github.com/ardia-browser/ardia) 🆕
+## 13. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
 
 Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,805 |
-| Forks | 629 |
-| Stars this month | 2,256 |
+| Stars | 5,158 |
+| Forks | 671 |
+| Stars this month | 2,402 |
 
 ---
 
-## 14. [jub0t/Concat](https://github.com/jub0t/Concat) 🆕
+## 14. [jub0t/Concat](https://github.com/jub0t/Concat)
 
 The open-source CapCut alternative (with MCP).
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 28,423 |
-| Forks | 3,470 |
-| Stars this month | 9,931 |
+| Stars | 28,779 |
+| Forks | 3,519 |
+| Stars this month | 9,754 |
 
 ---
 
-## 15. [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein)
+## 15. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
 
-Tiny, Performant & 100% Native client for Discord made in Rust
+programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 2,449 |
-| Forks | 282 |
-| Stars this month | 1,074 |
-
----
-
-## 16. [longbridge/nsh](https://github.com/longbridge/nsh)
-
-Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 5,117 |
-| Forks | 440 |
-| Stars this month | 2,032 |
+| Stars | 7,382 |
+| Forks | 285 |
+| Stars this month | 4,474 |
 
 ---

@@ -1,214 +1,241 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-19T05:00:41Z
-**Total Repositories:** 16
-**New Entries:** 8
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-21T05:26:45Z
+**Total Repositories:** 18
+**New Entries:** 14
+**Quality Score:** 97.78/100
 
 ---
 
-## 1. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
+## 1. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) 🆕
 
-Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
+Free, open-source Windows optimization tool for performance, privacy, and simplicity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 388 |
-| Forks | 72 |
-| Stars today | 25 |
+| Stars | 14,784 |
+| Forks | 652 |
+| Stars today | 150 |
 
 ---
 
-## 2. [Zaneris/passenger](https://github.com/Zaneris/passenger)
+## 2. [builtbybel/Bloatynosy](https://github.com/builtbybel/Bloatynosy) 🆕
 
-A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
+The Windows debloater.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,315 |
-| Forks | 163 |
-| Stars today | 205 |
+| Stars | 6,248 |
+| Forks | 217 |
+| Stars today | 123 |
 
 ---
 
-## 3. [Facepunch/sbox-mounts](https://github.com/Facepunch/sbox-mounts)
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 89 |
-| Forks | 54 |
-| Stars today | 8 |
-
----
-
-## 4. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
-
-s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,731 |
-| Forks | 750 |
-| Stars today | 8 |
-
----
-
-## 5. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) 🆕
-
-UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 27,854 |
-| Forks | 1,024 |
-| Stars today | 22 |
-
----
-
-## 6. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
-
-Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 16,801 |
-| Forks | 1,707 |
-| Stars today | 31 |
-
----
-
-## 7. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell)
-
-PowerShell for every system!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 56,588 |
-| Forks | 8,600 |
-| Stars today | 24 |
-
----
-
-## 8. [dotnet/skills](https://github.com/dotnet/skills)
-
-Repository for skills to assist AI coding agents with .NET and C#
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,592 |
-| Forks | 537 |
-| Stars today | 14 |
-
----
-
-## 9. [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) 🆕
-
-This repository is for active development of the Azure SDK for .NET. For consumers of the SDK we recommend visiting our public developer docs athttps://learn.microsoft.com/dotnet/azure/or our versioned developer docs athttps://azure.github.io/azure-sdk-for-net.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,077 |
-| Forks | 5,246 |
-| Stars today | 1 |
-
----
-
-## 10. [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) 🆕
+## 3. [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer)
 
 Advanced UX and interoperability extension for Wand (WeMod) app
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 33,744 |
-| Forks | 3,003 |
-| Stars today | 34 |
+| Stars | 33,769 |
+| Forks | 3,291 |
+| Stars today | 33 |
 
 ---
 
-## 11. [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) 🆕
+## 4. [QuantConnect/Lean](https://github.com/QuantConnect/Lean) 🆕
 
-Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 17,986 |
-| Forks | 3,153 |
-| Stars today | 6 |
+| Stars | 23,114 |
+| Forks | 5,545 |
+| Stars today | 19 |
 
 ---
 
-## 12. [Tichau/FileConverter](https://github.com/Tichau/FileConverter) 🆕
+## 5. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
 
-File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows explorer.
+Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,962 |
-| Forks | 980 |
-| Stars today | 10 |
+| Stars | 460 |
+| Forks | 76 |
+| Stars today | 44 |
 
 ---
 
-## 13. [dotnet/efcore](https://github.com/dotnet/efcore) 🆕
+## 6. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) 🆕
 
-EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.
+Smart PVR for newsgroup and bittorrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,828 |
-| Forks | 3,487 |
+| Stars | 18,113 |
+| Forks | 2,140 |
+| Stars today | 25 |
 
 ---
 
-## 14. [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) 🆕
-
-Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 31,960 |
-| Forks | 2,943 |
-| Stars today | 6 |
-
----
-
-## 15. [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows) 🆕
-
-Windows Llama App Companion
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 700 |
-| Forks | 97 |
-| Stars today | 7 |
-
----
-
-## 16. [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact)
+## 7. [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact)
 
 📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,914 |
-| Forks | 1,438 |
-| Stars today | 32 |
+| Stars | 19,007 |
+| Forks | 1,444 |
+| Stars today | 43 |
+
+---
+
+## 8. [BepInEx/BepInEx](https://github.com/BepInEx/BepInEx) 🆕
+
+Unity / XNA game patcher and plugin framework
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,268 |
+| Forks | 955 |
+| Stars today | 3 |
+
+---
+
+## 9. [Orbmu2k/nvidiaProfileInspector](https://github.com/Orbmu2k/nvidiaProfileInspector) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 7,847 |
+| Forks | 408 |
+| Stars today | 5 |
+
+---
+
+## 10. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
+
+UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 27,902 |
+| Forks | 1,030 |
+| Stars today | 29 |
+
+---
+
+## 11. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) 🆕
+
+A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 8,445 |
+| Forks | 283 |
+| Stars today | 72 |
+
+---
+
+## 12. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) 🆕
+
+A Fable 2 & 3 Remake
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 755 |
+| Forks | 40 |
+| Stars today | 8 |
+
+---
+
+## 13. [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) 🆕
+
+🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 28,520 |
+| Forks | 1,798 |
+| Stars today | 40 |
+
+---
+
+## 14. [selvoxel/corestrap](https://github.com/selvoxel/corestrap) 🆕
+
+An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 3,308 |
+| Forks | 1,150 |
+| Stars today | 1 |
+
+---
+
+## 15. [riyasy/FlyPhotos](https://github.com/riyasy/FlyPhotos) 🆕
+
+A blazing fast ultra-light photo viewer replacement for Windows. Works similar to Picasa Photo Viewer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,095 |
+| Forks | 41 |
+| Stars today | 4 |
+
+---
+
+## 16. [ShareX/ShareX](https://github.com/ShareX/ShareX) 🆕
+
+ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 42,483 |
+| Forks | 4,187 |
+| Stars today | 36 |
+
+---
+
+## 17. [hellzerg/optimizer](https://github.com/hellzerg/optimizer) 🆕
+
+The finest Windows Optimizer
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 18,892 |
+| Forks | 1,251 |
+| Stars today | 23 |
+
+---
+
+## 18. [Jackett/Jackett](https://github.com/Jackett/Jackett) 🆕
+
+API Support for your favorite torrent trackers
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 16,523 |
+| Forks | 1,637 |
+| Stars today | 6 |
 
 ---

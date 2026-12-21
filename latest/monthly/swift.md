@@ -1,10 +1,10 @@
 # GitHub Trending - Swift
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-19T05:01:16Z
-**Total Repositories:** 13
-**New Entries:** 0
-**Quality Score:** 96.92/100
+**Snapshot Time:** 2026-12-21T05:27:30Z
+**Total Repositories:** 16
+**New Entries:** 4
+**Quality Score:** 97.50/100
 
 ---
 
@@ -15,35 +15,35 @@ The Swift Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 70,723 |
-| Forks | 11,048 |
-| Stars this month | 254 |
+| Stars | 70,734 |
+| Forks | 11,053 |
+| Stars this month | 246 |
 
 ---
 
-## 2. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller)
-
-An an app that installs Sidestore on iOS 27, fully on-device
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,992 |
-| Forks | 237 |
-| Stars this month | 1,532 |
-
----
-
-## 3. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
+## 2. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 
  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,279 |
-| Forks | 11,484 |
-| Stars this month | 2,675 |
+| Stars | 121,403 |
+| Forks | 11,568 |
+| Stars this month | 2,664 |
+
+---
+
+## 3. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller)
+
+An an app that installs Sidestore on iOS 27, fully on-device
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 3,079 |
+| Forks | 243 |
+| Stars this month | 1,584 |
 
 ---
 
@@ -52,100 +52,100 @@ An an app that installs Sidestore on iOS 27, fully on-device
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 234 |
-| Forks | 162 |
-| Stars this month | 126 |
+| Stars | 237 |
+| Forks | 166 |
+| Stars this month | 121 |
 
 ---
 
-## 5. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)
-
-Run iOS apps without actually installing them!
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,638 |
-| Forks | 1,473 |
-| Stars this month | 1,316 |
-
----
-
-## 6. [driceroland/Search](https://github.com/driceroland/Search)
+## 5. [driceroland/Search](https://github.com/driceroland/Search)
 
 A small, fast WebKit browser for macOS, by Office Commun.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,816 |
-| Forks | 605 |
-| Stars this month | 1,648 |
+| Stars | 4,846 |
+| Forks | 611 |
+| Stars this month | 1,451 |
 
 ---
 
-## 7. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
+## 6. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)
 
-Telegram-iOS
+Run iOS apps without actually installing them!
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,659 |
-| Forks | 3,577 |
-| Stars this month | 237 |
+| Stars | 15,719 |
+| Forks | 1,482 |
+| Stars this month | 1,322 |
 
 ---
 
-## 8. [exelban/stats](https://github.com/exelban/stats)
+## 7. [exelban/stats](https://github.com/exelban/stats)
 
 macOS system monitor in your menu bar
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 44,114 |
-| Forks | 1,707 |
-| Stars this month | 708 |
+| Stars | 44,152 |
+| Forks | 1,713 |
+| Stars this month | 703 |
 
 ---
 
-## 9. [frankea/Whisky](https://github.com/frankea/Whisky)
+## 8. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
 
-Active community fork of the archived whisky-app/whisky — a modern Wine wrapper for macOS built with SwiftUI
+Telegram-iOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,270 |
-| Forks | 88 |
-| Stars this month | 167 |
+| Stars | 9,671 |
+| Forks | 3,592 |
+| Stars this month | 236 |
 
 ---
 
-## 10. [jo32/tvbox-silicon](https://github.com/jo32/tvbox-silicon)
+## 9. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) 🆕
 
-Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.
+Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 822 |
-| Forks | 222 |
-| Stars this month | 286 |
+| Stars | 15,247 |
+| Forks | 790 |
+| Stars this month | 1,077 |
 
 ---
 
-## 11. [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
+## 10. [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
 
 Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,317 |
-| Forks | 507 |
-| Stars this month | 173 |
+| Stars | 8,325 |
+| Forks | 506 |
+| Stars this month | 175 |
+
+---
+
+## 11. [jo32/tvbox-silicon](https://github.com/jo32/tvbox-silicon)
+
+Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 839 |
+| Forks | 224 |
+| Stars this month | 283 |
 
 ---
 
@@ -156,21 +156,60 @@ The modern video player for macOS.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 47,588 |
-| Forks | 3,035 |
-| Stars this month | 496 |
+| Stars | 47,618 |
+| Forks | 3,043 |
+| Stars this month | 486 |
 
 ---
 
-## 13. [slopus/happy](https://github.com/slopus/happy)
+## 13. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) 🆕
+
+Conduit — native SwiftUI iOS client for Hermes Agent
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 909 |
+| Forks | 140 |
+| Stars this month | 248 |
+
+---
+
+## 14. [slopus/happy](https://github.com/slopus/happy)
 
 Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 25,122 |
-| Forks | 2,178 |
-| Stars this month | 509 |
+| Stars | 25,153 |
+| Forks | 2,180 |
+| Stars this month | 512 |
+
+---
+
+## 15. [github/CopilotForXcode](https://github.com/github/CopilotForXcode) 🆕
+
+AI coding assistant for Xcode
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 6,450 |
+| Forks | 2,147 |
+| Stars this month | 69 |
+
+---
+
+## 16. [apple/swift-nio](https://github.com/apple/swift-nio) 🆕
+
+Event-driven network application framework for high performance protocol servers & clients, non-blocking.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,573 |
+| Forks | 849 |
+| Stars this month | 26 |
 
 ---

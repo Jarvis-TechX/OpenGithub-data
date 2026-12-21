@@ -1,7 +1,7 @@
 # GitHub Trending - Php
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-19T05:01:07Z
+**Snapshot Time:** 2026-12-21T05:27:17Z
 **Total Repositories:** 22
 **New Entries:** 1
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 37,893 |
-| Forks | 5,493 |
-| Stars this month | 442 |
+| Stars | 37,925 |
+| Forks | 5,505 |
+| Stars this month | 449 |
 
 ---
 
@@ -28,9 +28,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,426 |
-| Forks | 12,203 |
-| Stars this month | 483 |
+| Stars | 35,427 |
+| Forks | 12,205 |
+| Stars this month | 478 |
 
 ---
 
@@ -41,9 +41,9 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 68,451 |
-| Forks | 6,309 |
-| Stars this month | 2,394 |
+| Stars | 68,512 |
+| Forks | 6,316 |
+| Stars this month | 2,368 |
 
 ---
 
@@ -54,61 +54,61 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,408 |
-| Forks | 4,133 |
-| Stars this month | 237 |
+| Stars | 15,419 |
+| Forks | 4,134 |
+| Stars this month | 234 |
 
 ---
 
-## 5. [metadist/synaplan](https://github.com/metadist/synaplan)
-
-Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,477 |
-| Forks | 181 |
-| Stars this month | 1,094 |
-
----
-
-## 6. [monicahq/monica](https://github.com/monicahq/monica)
+## 5. [monicahq/monica](https://github.com/monicahq/monica)
 
 Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 26,105 |
-| Forks | 2,665 |
-| Stars this month | 348 |
+| Stars | 26,118 |
+| Forks | 2,668 |
+| Stars this month | 355 |
 
 ---
 
-## 7. [symfony/symfony](https://github.com/symfony/symfony)
+## 6. [symfony/symfony](https://github.com/symfony/symfony)
 
 The Symfony PHP framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,473 |
-| Forks | 9,999 |
-| Stars this month | 202 |
+| Stars | 31,477 |
+| Forks | 10,008 |
+| Stars this month | 189 |
 
 ---
 
-## 8. [MISP/MISP](https://github.com/MISP/MISP)
+## 7. [MISP/MISP](https://github.com/MISP/MISP)
 
 MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,797 |
-| Forks | 1,714 |
-| Stars this month | 127 |
+| Stars | 6,811 |
+| Forks | 1,715 |
+| Stars this month | 131 |
+
+---
+
+## 8. [metadist/synaplan](https://github.com/metadist/synaplan)
+
+Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 1,502 |
+| Forks | 180 |
+| Stars this month | 1,043 |
 
 ---
 
@@ -119,26 +119,39 @@ MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,137 |
-| Forks | 1,173 |
-| Stars this month | 240 |
+| Stars | 6,148 |
+| Forks | 1,175 |
+| Stars this month | 243 |
 
 ---
 
-## 10. [filamentphp/filament](https://github.com/filamentphp/filament)
+## 10. [openemr/openemr](https://github.com/openemr/openemr)
 
-An open-source framework for building polished, maintainable business software with Laravel.
+The most popular open source electronic health records and medical practice management solution.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 32,753 |
-| Forks | 4,273 |
-| Stars this month | 286 |
+| Stars | 5,707 |
+| Forks | 3,182 |
+| Stars this month | 102 |
 
 ---
 
-## 11. [vimeo/psalm](https://github.com/vimeo/psalm)
+## 11. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
+
+A self hostable app that tracks prices and sends you notifications when prices match your preferences
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 1,845 |
+| Forks | 146 |
+| Stars this month | 327 |
+
+---
+
+## 12. [vimeo/psalm](https://github.com/vimeo/psalm)
 
 A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
 
@@ -147,149 +160,136 @@ A PHP static analysis tool for finding errors and security vulnerabilities in PH
 | Language | PHP |
 | Stars | 5,951 |
 | Forks | 777 |
-| Stars this month | 32 |
-
----
-
-## 12. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
-
-A self hostable app that tracks prices and sends you notifications when prices match your preferences
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,835 |
-| Forks | 144 |
-| Stars this month | 322 |
-
----
-
-## 13. [openemr/openemr](https://github.com/openemr/openemr)
-
-The most popular open source electronic health records and medical practice management solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 5,705 |
-| Forks | 3,180 |
-| Stars this month | 104 |
-
----
-
-## 14. [danog/MadelineProto](https://github.com/danog/MadelineProto)
-
-Async PHP client API for the telegram MTProto protocol
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 3,577 |
-| Forks | 953 |
 | Stars this month | 34 |
 
 ---
 
-## 15. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)
+## 13. [filamentphp/filament](https://github.com/filamentphp/filament)
 
-Free and Open Source ERP software
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 12,474 |
-| Forks | 668 |
-| Stars this month | 248 |
-
----
-
-## 16. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
-
-Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
+An open-source framework for building polished, maintainable business software with Laravel.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 7,988 |
-| Forks | 3,675 |
-| Stars this month | 115 |
+| Stars | 32,761 |
+| Forks | 4,273 |
+| Stars this month | 282 |
 
 ---
 
-## 17. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM)
-
-Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,023 |
-| Forks | 687 |
-| Stars this month | 26 |
-
----
-
-## 18. [wallabag/wallabag](https://github.com/wallabag/wallabag)
-
-wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 13,103 |
-| Forks | 934 |
-| Stars this month | 72 |
-
----
-
-## 19. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
+## 14. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
 
 A free, self-hostable news aggregator…
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 16,810 |
-| Forks | 1,410 |
-| Stars this month | 246 |
+| Stars | 16,828 |
+| Forks | 1,417 |
+| Stars this month | 245 |
 
 ---
 
-## 20. [opnsense/core](https://github.com/opnsense/core)
+## 15. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM)
 
-OPNsense GUI, API and systems backend
+Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,921 |
-| Forks | 1,054 |
-| Stars this month | 121 |
+| Stars | 1,025 |
+| Forks | 694 |
+| Stars this month | 29 |
 
 ---
 
-## 21. [bagisto/bagisto](https://github.com/bagisto/bagisto) 🆕
+## 16. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)
 
-Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
+Free and Open Source ERP software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 28,570 |
-| Forks | 3,435 |
-| Stars this month | 226 |
+| Stars | 12,491 |
+| Forks | 668 |
+| Stars this month | 254 |
 
 ---
 
-## 22. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+## 17. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
 
 SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,403 |
-| Forks | 25,205 |
-| Stars this month | 659 |
+| Stars | 75,439 |
+| Forks | 25,207 |
+| Stars this month | 662 |
+
+---
+
+## 18. [danog/MadelineProto](https://github.com/danog/MadelineProto)
+
+Async PHP client API for the telegram MTProto protocol
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 3,579 |
+| Forks | 953 |
+| Stars this month | 29 |
+
+---
+
+## 19. [wallabag/wallabag](https://github.com/wallabag/wallabag)
+
+wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 13,110 |
+| Forks | 939 |
+| Stars this month | 75 |
+
+---
+
+## 20. [bagisto/bagisto](https://github.com/bagisto/bagisto)
+
+Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 28,584 |
+| Forks | 3,435 |
+| Stars this month | 230 |
+
+---
+
+## 21. [krayin/laravel-crm](https://github.com/krayin/laravel-crm) 🆕
+
+Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 24,388 |
+| Forks | 1,728 |
+| Stars this month | 239 |
+
+---
+
+## 22. [opnsense/core](https://github.com/opnsense/core)
+
+OPNsense GUI, API and systems backend
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 4,924 |
+| Forks | 1,058 |
+| Stars this month | 121 |
 
 ---

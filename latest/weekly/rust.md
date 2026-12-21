@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-19T05:00:52Z
-**Total Repositories:** 12
-**New Entries:** 2
+**Snapshot Time:** 2026-12-21T05:26:58Z
+**Total Repositories:** 13
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,61 +15,61 @@
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 26,385 |
-| Forks | 899 |
-| Stars this week | 11,510 |
+| Stars | 29,682 |
+| Forks | 991 |
+| Stars this week | 11,319 |
 
 ---
 
-## 2. [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 7,802 |
-| Forks | 354 |
-| Stars this week | 2,593 |
-
----
-
-## 3. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 22,436 |
-| Forks | 1,861 |
-| Stars this week | 4,978 |
+| Stars | 23,480 |
+| Forks | 1,977 |
+| Stars this week | 4,510 |
 
 ---
 
-## 4. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
+## 3. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
 
 Minecraft 26.3 rewritten in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,276 |
-| Forks | 2,551 |
-| Stars this week | 3,257 |
+| Stars | 15,453 |
+| Forks | 2,603 |
+| Stars this week | 3,324 |
 
 ---
 
-## 5. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+## 4. [zed-industries/gpui](https://github.com/zed-industries/gpui)
 
-Hundreds of models & providers. One command to find what runs on your hardware.
+A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 41,574 |
-| Forks | 2,735 |
-| Stars this week | 1,813 |
+| Stars | 8,205 |
+| Forks | 416 |
+| Stars this week | 1,842 |
+
+---
+
+## 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 🆕
+
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 11,952 |
+| Forks | 942 |
+| Stars this week | 1,326 |
 
 ---
 
@@ -80,86 +80,99 @@ Built from the ground up for speed. Flectar Mail delivers native performance, in
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,078 |
-| Forks | 321 |
-| Stars this week | 1,112 |
+| Stars | 5,192 |
+| Forks | 328 |
+| Stars this week | 890 |
 
 ---
 
-## 7. [openai/codex](https://github.com/openai/codex)
+## 7. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) 🆕
 
-Coding agent that runs in your terminal
+A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 139,095 |
-| Forks | 22,005 |
-| Stars this week | 1,253 |
+| Stars | 166,291 |
+| Forks | 11,894 |
+| Stars this week | 2,140 |
 
 ---
 
-## 8. [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
-
-Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,470 |
-| Forks | 1,473 |
-| Stars this week | 1,175 |
-
----
-
-## 9. [cube-js/cube](https://github.com/cube-js/cube) 🆕
-
-📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 21,523 |
-| Forks | 2,246 |
-| Stars this week | 87 |
-
----
-
-## 10. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
-
-Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 1,878 |
-| Forks | 306 |
-| Stars this week | 915 |
-
----
-
-## 11. [longbridge/nsh](https://github.com/longbridge/nsh)
+## 8. [longbridge/nsh](https://github.com/longbridge/nsh)
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,117 |
-| Forks | 440 |
-| Stars this week | 667 |
+| Stars | 5,317 |
+| Forks | 455 |
+| Stars this week | 815 |
 
 ---
 
-## 12. [NORMAL-EX/LetRecovery](https://github.com/NORMAL-EX/LetRecovery) 🆕
+## 9. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+
+Hundreds of models & providers. One command to find what runs on your hardware.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 41,742 |
+| Forks | 2,750 |
+| Stars this week | 1,707 |
+
+---
+
+## 10. [NORMAL-EX/LetRecovery](https://github.com/NORMAL-EX/LetRecovery)
 
 一款免费开源的 Windows 系统重装工具
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,876 |
-| Forks | 410 |
-| Stars this week | 904 |
+| Stars | 4,074 |
+| Forks | 426 |
+| Stars this week | 919 |
+
+---
+
+## 11. [CapSoftware/Cap](https://github.com/CapSoftware/Cap) 🆕
+
+Open source Loom alternative. Beautiful, shareable screen recordings.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 26,902 |
+| Forks | 2,688 |
+| Stars this week | 539 |
+
+---
+
+## 12. [openai/codex](https://github.com/openai/codex)
+
+Coding agent that runs in your terminal
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 139,398 |
+| Forks | 22,057 |
+| Stars this week | 1,256 |
+
+---
+
+## 13. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+
+Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,948 |
+| Forks | 314 |
+| Stars this week | 551 |
 
 ---

@@ -1,150 +1,163 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-19T05:00:40Z
-**Total Repositories:** 11
-**New Entries:** 8
-**Quality Score:** 96.36/100
+**Snapshot Time:** 2026-12-21T05:26:44Z
+**Total Repositories:** 12
+**New Entries:** 12
+**Quality Score:** 96.67/100
 
 ---
 
-## 1. [PimpinPumpkin/Vela](https://github.com/PimpinPumpkin/Vela) 🆕
-
-Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras
+## 1. [impin2rex/Laya](https://github.com/impin2rex/Laya) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,072 |
-| Forks | 183 |
-| Stars today | 13 |
+| Stars | 297 |
+| Forks | 32 |
+| Stars today | 34 |
 
 ---
 
-## 2. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app)
+## 2. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) 🆕
 
-The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone
+Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,602 |
-| Forks | 1,190 |
-| Stars today | 22 |
+| Stars | 1,220 |
+| Forks | 132 |
+| Stars today | 162 |
 
 ---
 
-## 3. [android/skills](https://github.com/android/skills)
+## 3. [droidrun/mobilerun-portal](https://github.com/droidrun/mobilerun-portal) 🆕
+
+Automate your mobile devices with natural language commands - the counterpart android app for the mobilerun framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,073 |
-| Forks | 753 |
-| Stars today | 14 |
-
----
-
-## 4. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) 🆕
-
-BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,866 |
-| Forks | 1,164 |
-| Stars today | 49 |
-
----
-
-## 5. [JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) 🆕
-
-IntelliJ IDEA & IntelliJ Platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 20,810 |
-| Forks | 6,195 |
-| Stars today | 6 |
-
----
-
-## 6. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
-
-A feature-rich weather app with good visualizations and more than 50 sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 12,429 |
-| Forks | 467 |
-| Stars today | 15 |
-
----
-
-## 7. [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) 🆕
-
-Painless E2E Automation for Mobile and Web
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 16,770 |
-| Forks | 1,064 |
-| Stars today | 10 |
-
----
-
-## 8. [ktorio/ktor](https://github.com/ktorio/ktor) 🆕
-
-Framework for quickly creating connected applications in Kotlin with minimal effort
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 14,600 |
-| Forks | 1,345 |
-| Stars today | 3 |
-
----
-
-## 9. [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) 🆕
-
-A private messenger for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 29,820 |
-| Forks | 6,983 |
-| Stars today | 4 |
-
----
-
-## 10. [CeuiLiSA/Pixiv-Shaft](https://github.com/CeuiLiSA/Pixiv-Shaft) 🆕
-
-Pixiv第三方Android客户端
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,684 |
-| Forks | 282 |
+| Stars | 510 |
+| Forks | 175 |
 | Stars today | 11 |
 
 ---
 
-## 11. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) 🆕
+## 4. [subhra74/xdm](https://github.com/subhra74/xdm) 🆕
 
-A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
+Fast, reliable download accelerator and video downloader since 2013
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,952 |
-| Forks | 151 |
-| Stars today | 56 |
+| Stars | 9,365 |
+| Forks | 1,259 |
+| Stars today | 25 |
+
+---
+
+## 5. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) 🆕
+
+Kernel-based Android Root Solution & KPM
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 7,930 |
+| Forks | 1,510 |
+| Stars today | 25 |
+
+---
+
+## 6. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 🆕
+
+A Minecraft: Java Edition Launcher for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,478 |
+| Forks | 781 |
+| Stars today | 6 |
+
+---
+
+## 7. [Varun7009/Obsidian-Music](https://github.com/Varun7009/Obsidian-Music) 🆕
+
+🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 591 |
+| Forks | 35 |
+| Stars today | 5 |
+
+---
+
+## 8. [JunkFood02/Seal](https://github.com/JunkFood02/Seal) 🆕
+
+🦭 Video/Audio Downloader for Android, based on yt-dlp
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 31,825 |
+| Forks | 1,676 |
+| Stars today | 39 |
+
+---
+
+## 9. [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix) 🆕
+
+A UI library for Compose Multiplatform
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,066 |
+| Forks | 162 |
+| Stars today | 36 |
+
+---
+
+## 10. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
+
+A Kernel based root solution for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 22,368 |
+| Forks | 5,690 |
+| Stars today | 69 |
+
+---
+
+## 11. [mihonapp/mihon](https://github.com/mihonapp/mihon) 🆕
+
+Free and open source manga reader for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 26,388 |
+| Forks | 2,015 |
+| Stars today | 37 |
+
+---
+
+## 12. [jellyfin/jellyfin-androidtv](https://github.com/jellyfin/jellyfin-androidtv) 🆕
+
+Android TV Client for Jellyfin
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,836 |
+| Forks | 1,168 |
+| Stars today | 2 |
 
 ---
