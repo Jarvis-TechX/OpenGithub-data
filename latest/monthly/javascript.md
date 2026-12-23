@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-21T05:27:11Z
-**Total Repositories:** 14
-**New Entries:** 3
+**Snapshot Time:** 2026-12-23T05:53:38Z
+**Total Repositories:** 17
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,485 |
-| Forks | 1,462 |
-| Stars this month | 4,445 |
+| Stars | 12,833 |
+| Forks | 1,500 |
+| Stars this month | 4,790 |
 
 ---
 
@@ -28,22 +28,22 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 43,355 |
-| Forks | 2,856 |
-| Stars this month | 8,968 |
+| Stars | 43,989 |
+| Forks | 2,895 |
+| Stars this month | 9,706 |
 
 ---
 
-## 3. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+## 3. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 🆕
 
-Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 67,479 |
-| Forks | 10,110 |
-| Stars this month | 5,910 |
+| Stars | 32,213 |
+| Forks | 4,285 |
+| Stars this month | 12,372 |
 
 ---
 
@@ -54,74 +54,74 @@ JavaScript 3D Library.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 121,845 |
-| Forks | 37,396 |
-| Stars this month | 2,986 |
+| Stars | 122,161 |
+| Forks | 37,443 |
+| Stars this month | 3,144 |
 
 ---
 
-## 5. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+## 5. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
-Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 217,322 |
-| Forks | 12,808 |
-| Stars this month | 22,408 |
+| Stars | 67,884 |
+| Forks | 10,177 |
+| Stars this month | 5,977 |
 
 ---
 
-## 6. [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) 🆕
-
-Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 39,613 |
-| Forks | 7,629 |
-| Stars this month | 4,193 |
-
----
-
-## 7. [tt-a1i/archify](https://github.com/tt-a1i/archify)
+## 6. [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 112,794 |
-| Forks | 7,766 |
-| Stars this month | 14,814 |
+| Stars | 113,469 |
+| Forks | 7,818 |
+| Stars this month | 15,033 |
 
 ---
 
-## 8. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
+## 7. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+
+Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 218,443 |
+| Forks | 12,916 |
+| Stars this month | 22,311 |
+
+---
+
+## 8. [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)
+
+Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 39,871 |
+| Forks | 7,652 |
+| Stars this month | 4,221 |
+
+---
+
+## 9. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
 
 The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 28,954 |
-| Forks | 1,635 |
-| Stars this month | 5,142 |
-
----
-
-## 9. [affaan-m/ECC](https://github.com/affaan-m/ECC)
-
-The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 325,845 |
-| Forks | 47,625 |
-| Stars this month | 19,132 |
+| Stars | 29,381 |
+| Forks | 1,669 |
+| Stars this month | 5,422 |
 
 ---
 
@@ -132,60 +132,99 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,667 |
-| Forks | 3,276 |
-| Stars this month | 2,563 |
+| Stars | 33,731 |
+| Forks | 3,283 |
+| Stars this month | 2,614 |
 
 ---
 
-## 11. [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
+## 11. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 327,019 |
+| Forks | 47,721 |
+| Stars this month | 19,075 |
+
+---
+
+## 12. [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
 
 Create beautiful slides on the web using a coding agent's frontend skills
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 34,838 |
-| Forks | 2,626 |
-| Stars this month | 2,225 |
+| Stars | 34,984 |
+| Forks | 2,643 |
+| Stars this month | 2,291 |
 
 ---
 
-## 12. [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)
+## 13. [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) 🆕
 
-Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 74,963 |
-| Forks | 12,221 |
-| Stars this month | 2,946 |
-
----
-
-## 13. [yuaotian/antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) 🆕
-
-🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。
+🚀 Awesome list of open source applications for macOS.https://serhii-londar.github.io/open-source-mac-os-appshttps://t.me/s/opensourcemacosapps
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 6,965 |
-| Forks | 429 |
-| Stars this month | 1,916 |
+| Stars | 52,486 |
+| Forks | 3,894 |
+| Stars this month | 1,068 |
 
 ---
 
-## 14. [github/awesome-copilot](https://github.com/github/awesome-copilot) 🆕
+## 14. [greensock/GSAP](https://github.com/greensock/GSAP) 🆕
+
+GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 32,848 |
+| Forks | 2,664 |
+| Stars this month | 1,836 |
+
+---
+
+## 15. [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) 🆕
+
+dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 21,170 |
+| Forks | 6,284 |
+| Stars this month | 9,663 |
+
+---
+
+## 16. [github/awesome-copilot](https://github.com/github/awesome-copilot)
 
 Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 42,299 |
-| Forks | 5,618 |
-| Stars this month | 1,048 |
+| Stars | 42,372 |
+| Forks | 5,629 |
+| Stars this month | 1,060 |
+
+---
+
+## 17. [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) 🆕
+
+Community curated list of templates for the nuclei engine to find security vulnerabilities.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 13,603 |
+| Forks | 3,875 |
+| Stars this month | 232 |
 
 ---

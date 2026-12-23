@@ -1,178 +1,191 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-21T05:26:58Z
-**Total Repositories:** 13
-**New Entries:** 3
+**Snapshot Time:** 2026-12-23T05:53:26Z
+**Total Repositories:** 14
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 1. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) 🆕
+
+A fast, native Microsoft Teams chat client.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 3,790 |
+| Forks | 410 |
+| Stars this week | 2,253 |
+
+---
+
+## 2. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 29,682 |
-| Forks | 991 |
-| Stars this week | 11,319 |
+| Stars | 33,290 |
+| Forks | 1,097 |
+| Stars this week | 11,708 |
 
 ---
 
-## 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
-
-Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,480 |
-| Forks | 1,977 |
-| Stars this week | 4,510 |
-
----
-
-## 3. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
-
-Minecraft 26.3 rewritten in Rust.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 15,453 |
-| Forks | 2,603 |
-| Stars this week | 3,324 |
-
----
-
-## 4. [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 8,205 |
-| Forks | 416 |
-| Stars this week | 1,842 |
-
----
-
-## 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 🆕
+## 3. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 11,952 |
-| Forks | 942 |
-| Stars this week | 1,326 |
+| Stars | 13,388 |
+| Forks | 1,013 |
+| Stars this week | 2,823 |
 
 ---
 
-## 6. [flectar/mail](https://github.com/flectar/mail)
+## 4. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)
 
-Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+Minecraft 26.3 rewritten in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,192 |
-| Forks | 328 |
-| Stars this week | 890 |
+| Stars | 15,819 |
+| Forks | 2,634 |
+| Stars this week | 2,217 |
 
 ---
 
-## 7. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) 🆕
+## 5. [anomalyco/rune](https://github.com/anomalyco/rune) 🆕
+
+Rune: Native UI framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 14,091 |
+| Forks | 631 |
+| Stars this week | 3,217 |
+
+---
+
+## 6. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 24,453 |
+| Forks | 2,062 |
+| Stars this week | 4,045 |
+
+---
+
+## 7. [1jehuang/jcode](https://github.com/1jehuang/jcode) 🆕
+
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,800 |
+| Forks | 2,782 |
+| Stars this week | 1,094 |
+
+---
+
+## 8. [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) 🆕
+
+OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 7,880 |
+| Forks | 681 |
+| Stars this week | 259 |
+
+---
+
+## 9. [cube-js/cube](https://github.com/cube-js/cube) 🆕
+
+📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 21,762 |
+| Forks | 2,270 |
+| Stars this week | 359 |
+
+---
+
+## 10. [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) 🆕
+
+Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 3,549 |
+| Forks | 399 |
+| Stars this week | 290 |
+
+---
+
+## 11. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
 
 A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 166,291 |
-| Forks | 11,894 |
-| Stars this week | 2,140 |
+| Stars | 166,842 |
+| Forks | 11,917 |
+| Stars this week | 2,126 |
 
 ---
 
-## 8. [longbridge/nsh](https://github.com/longbridge/nsh)
+## 12. [trycua/cua](https://github.com/trycua/cua) 🆕
+
+Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 36,847 |
+| Forks | 2,793 |
+| Stars this week | 959 |
+
+---
+
+## 13. [longbridge/nsh](https://github.com/longbridge/nsh)
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,317 |
-| Forks | 455 |
-| Stars this week | 815 |
+| Stars | 5,452 |
+| Forks | 468 |
+| Stars this week | 797 |
 
 ---
 
-## 9. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+## 14. [ardia-browser/ardia](https://github.com/ardia-browser/ardia) 🆕
 
-Hundreds of models & providers. One command to find what runs on your hardware.
+Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 41,742 |
-| Forks | 2,750 |
-| Stars this week | 1,707 |
-
----
-
-## 10. [NORMAL-EX/LetRecovery](https://github.com/NORMAL-EX/LetRecovery)
-
-一款免费开源的 Windows 系统重装工具
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 4,074 |
-| Forks | 426 |
-| Stars this week | 919 |
-
----
-
-## 11. [CapSoftware/Cap](https://github.com/CapSoftware/Cap) 🆕
-
-Open source Loom alternative. Beautiful, shareable screen recordings.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 26,902 |
-| Forks | 2,688 |
-| Stars this week | 539 |
-
----
-
-## 12. [openai/codex](https://github.com/openai/codex)
-
-Coding agent that runs in your terminal
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 139,398 |
-| Forks | 22,057 |
-| Stars this week | 1,256 |
-
----
-
-## 13. [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
-
-Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 1,948 |
-| Forks | 314 |
-| Stars this week | 551 |
+| Stars | 5,682 |
+| Forks | 700 |
+| Stars this week | 1,313 |
 
 ---

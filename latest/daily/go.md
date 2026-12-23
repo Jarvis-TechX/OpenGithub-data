@@ -1,293 +1,230 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-21T05:26:37Z
-**Total Repositories:** 22
-**New Entries:** 22
+**Snapshot Time:** 2026-12-23T05:53:06Z
+**Total Repositories:** 17
+**New Entries:** 16
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) 🆕
+## 1. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) 🆕
 
-An (experimental) CLI for the Gemini API
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 5,547 |
-| Forks | 400 |
-| Stars today | 120 |
-
----
-
-## 2. [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) 🆕
-
-Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 51,967 |
-| Forks | 13,131 |
-| Stars today | 66 |
+| Stars | 60,097 |
+| Forks | 4,658 |
+| Stars today | 63 |
 
 ---
 
-## 3. [meshery/meshery](https://github.com/meshery/meshery) 🆕
+## 2. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) 🆕
 
-Meshery, the cloud native manager
+Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,600 |
-| Forks | 4,582 |
-| Stars today | 20 |
+| Stars | 10,232 |
+| Forks | 1,504 |
+| Stars today | 48 |
 
 ---
 
-## 4. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) 🆕
+## 3. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) 🆕
 
-Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
+Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,770 |
-| Forks | 746 |
-| Stars today | 22 |
+| Stars | 1,909 |
+| Forks | 234 |
+| Stars today | 290 |
 
 ---
 
-## 5. [zzet/gortex](https://github.com/zzet/gortex) 🆕
+## 4. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
 
-Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,996 |
-| Forks | 357 |
-| Stars today | 13 |
+| Stars | 50,044 |
+| Forks | 18,054 |
+| Stars today | 1,076 |
 
 ---
 
-## 6. [aldinokemal/go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) 🆕
+## 5. [Tencent/WeKnora](https://github.com/Tencent/WeKnora) 🆕
 
-GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.
+Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,305 |
-| Forks | 1,298 |
-| Stars today | 17 |
+| Stars | 39,868 |
+| Forks | 5,731 |
+| Stars today | 61 |
 
 ---
 
-## 7. [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) 🆕
+## 6. [QuantumNous/new-api](https://github.com/QuantumNous/new-api) 🆕
 
-Find leaked secrets everywhere.
+Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,625 |
-| Forks | 277 |
-| Stars today | 40 |
+| Stars | 54,039 |
+| Forks | 13,248 |
+| Stars today | 92 |
 
 ---
 
-## 8. [dagucloud/dagu](https://github.com/dagucloud/dagu) 🆕
+## 7. [Christ9038/Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper) 🆕
+
+闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 2,971 |
+| Forks | 758 |
+| Stars today | 59 |
+
+---
+
+## 8. [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) 🆕
+
+A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,400 |
+| Forks | 303 |
+| Stars today | 15 |
+
+---
+
+## 9. [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) 🆕
+
+Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 61,159 |
+| Forks | 9,366 |
+| Stars today | 63 |
+
+---
+
+## 10. [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) 🆕
+
+Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 14,610 |
+| Forks | 1,371 |
+| Stars today | 14 |
+
+---
+
+## 11. [juanfont/headscale](https://github.com/juanfont/headscale) 🆕
+
+An open source, self-hosted implementation of the Tailscale control server
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 47,227 |
+| Forks | 2,704 |
+| Stars today | 52 |
+
+---
+
+## 12. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) 🆕
+
+Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 1,710 |
+| Forks | 141 |
+| Stars today | 76 |
+
+---
+
+## 13. [dagucloud/dagu](https://github.com/dagucloud/dagu)
 
 Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,879 |
-| Forks | 487 |
+| Stars | 4,904 |
+| Forks | 497 |
 | Stars today | 10 |
 
 ---
 
-## 9. [strelov1/freehire](https://github.com/strelov1/freehire) 🆕
+## 14. [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) 🆕
 
-Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.
+Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,075 |
-| Forks | 436 |
-| Stars today | 12 |
+| Stars | 16,269 |
+| Forks | 819 |
+| Stars today | 24 |
 
 ---
 
-## 10. [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) 🆕
+## 15. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) 🆕
 
-CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
+Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 32,692 |
-| Forks | 4,201 |
-| Stars today | 9 |
+| Stars | 47,978 |
+| Forks | 10,471 |
+| Stars today | 96 |
 
 ---
 
-## 11. [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) 🆕
+## 16. [avelino/awesome-go](https://github.com/avelino/awesome-go) 🆕
 
-Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.
+A curated list of awesome Go frameworks, libraries and software
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,455 |
-| Forks | 3,085 |
-| Stars today | 6 |
+| Stars | 201,247 |
+| Forks | 13,899 |
+| Stars today | 237 |
 
 ---
 
-## 12. [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) 🆕
+## 17. [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) 🆕
 
-Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,491 |
-| Forks | 148 |
-| Stars today | 17 |
-
----
-
-## 13. [ollama/ollama](https://github.com/ollama/ollama) 🆕
-
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Easily sideload the IPA to AppleTV
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 190,901 |
-| Forks | 19,756 |
-| Stars today | 140 |
-
----
-
-## 14. [milvus-io/milvus](https://github.com/milvus-io/milvus) 🆕
-
-Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 46,921 |
-| Forks | 4,382 |
-| Stars today | 7 |
-
----
-
-## 15. [SagerNet/sing-box](https://github.com/SagerNet/sing-box) 🆕
-
-The universal proxy platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 41,133 |
-| Forks | 5,127 |
-| Stars today | 40 |
-
----
-
-## 16. [micro-editor/micro](https://github.com/micro-editor/micro) 🆕
-
-A modern and intuitive terminal-based text editor
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 30,137 |
-| Forks | 1,426 |
-| Stars today | 3 |
-
----
-
-## 17. [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) 🆕
-
-All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 34,127 |
-| Forks | 4,686 |
-| Stars today | 19 |
-
----
-
-## 18. [Azure/AgentBaker](https://github.com/Azure/AgentBaker) 🆕
-
-Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 165 |
-| Forks | 285 |
-
----
-
-## 19. [navidrome/navidrome](https://github.com/navidrome/navidrome) 🆕
-
-🎧 Your Personal Streaming Service
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 25,454 |
-| Forks | 1,912 |
-| Stars today | 20 |
-
----
-
-## 20. [Azure/azure-dev](https://github.com/Azure/azure-dev) 🆕
-
-A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 581 |
-| Forks | 404 |
-
----
-
-## 21. [gohugoio/hugo](https://github.com/gohugoio/hugo) 🆕
-
-The world’s fastest framework for building websites.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 90,794 |
-| Forks | 8,538 |
-| Stars today | 11 |
-
----
-
-## 22. [erigontech/erigon](https://github.com/erigontech/erigon) 🆕
-
-Ethereum implementation on the efficiency frontier
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,631 |
-| Forks | 1,612 |
-| Stars today | 3 |
+| Stars | 1,950 |
+| Forks | 126 |
+| Stars today | 8 |
 
 ---

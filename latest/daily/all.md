@@ -1,176 +1,267 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-21T05:26:28Z
-**Total Repositories:** 13
-**New Entries:** 11
-**Quality Score:** 96.92/100
+**Snapshot Time:** 2026-12-23T05:52:58Z
+**Total Repositories:** 20
+**New Entries:** 13
+**Quality Score:** 98.00/100
 
 ---
 
-## 1. [google/GNM](https://github.com/google/GNM) 🆕
+## 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) 🆕
+
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,383 |
+| Forks | 809 |
+| Stars today | 2,518 |
+
+---
+
+## 2. [google/GNM](https://github.com/google/GNM)
 
 An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 4,665 |
-| Forks | 412 |
-| Stars today | 1,240 |
+| Stars | 8,432 |
+| Forks | 763 |
+| Stars today | 2,312 |
 
 ---
 
-## 2. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) 🆕
+## 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) 🆕
 
-The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 | Metric | Value |
 |--------|-------|
-| Language | JavaScript |
-| Stars | 930 |
-| Forks | 336 |
-| Stars today | 327 |
+| Language | C++ |
+| Stars | 12,253 |
+| Forks | 1,295 |
+| Stars today | 568 |
 
 ---
 
-## 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 4. [google/skills](https://github.com/google/skills) 🆕
 
-Cinematic launch films and motion design from code, directed by your coding agent.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,308 |
-| Forks | 479 |
-| Stars today | 1,369 |
-
----
-
-## 4. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) 🆕
-
-AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 23,476 |
-| Forks | 2,070 |
-| Stars today | 57 |
-
----
-
-## 5. [1jehuang/jcode](https://github.com/1jehuang/jcode) 🆕
-
-High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,167 |
-| Forks | 2,735 |
-| Stars today | 180 |
-
----
-
-## 6. [antirez/ds4](https://github.com/antirez/ds4) 🆕
-
-DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 25,113 |
-| Forks | 2,460 |
-| Stars today | 202 |
-
----
-
-## 7. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
-
-3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+Agent Skills for Google products and technologies
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 52,951 |
-| Forks | 7,651 |
-| Stars today | 613 |
+| Stars | 26,820 |
+| Forks | 2,234 |
+| Stars today | 117 |
 
 ---
 
-## 8. [google-research/harness2](https://github.com/google-research/harness2) 🆕
+## 5. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+
+3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 31,144 |
-| Forks | 3,091 |
-| Stars today | 352 |
+| Stars | 54,320 |
+| Forks | 7,784 |
+| Stars today | 828 |
 
 ---
 
-## 9. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) 🆕
+## 6. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) 🆕
 
-claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+"Vibe-Trading: Your Personal Trading Agent"
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,080 |
-| Forks | 1,851 |
-| Stars today | 188 |
+| Stars | 42,613 |
+| Forks | 6,762 |
+| Stars today | 838 |
 
 ---
 
-## 10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+## 7. [NVIDIA/garak](https://github.com/NVIDIA/garak) 🆕
 
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+the LLM vulnerability scanner
 
 | Metric | Value |
 |--------|-------|
-| Language | Rust |
-| Stars | 11,952 |
-| Forks | 942 |
-| Stars today | 533 |
+| Language | Python |
+| Stars | 12,630 |
+| Forks | 1,883 |
+| Stars today | 1,025 |
 
 ---
 
-## 11. [immich-app/immich](https://github.com/immich-app/immich) 🆕
-
-High performance self-hosted photo and video management solution.
+## 8. [google-research/harness2](https://github.com/google-research/harness2)
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 123,127 |
-| Forks | 7,992 |
-| Stars today | 682 |
+| Language | Python |
+| Stars | 32,605 |
+| Forks | 3,218 |
+| Stars today | 510 |
 
 ---
 
-## 12. [openhackai/OpenHack](https://github.com/openhackai/OpenHack) 🆕
+## 9. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) 🆕
+
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 60,097 |
+| Forks | 4,658 |
+| Stars today | 63 |
+
+---
+
+## 10. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
 The #1 Open Source Pentest Harness
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,170 |
-| Forks | 565 |
-| Stars today | 511 |
+| Stars | 5,182 |
+| Forks | 799 |
+| Stars today | 1,089 |
 
 ---
 
-## 13. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
+## 11. [MengTo/Skills](https://github.com/MengTo/Skills) 🆕
 
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+
+| Metric | Value |
+|--------|-------|
+| Language | HTML |
+| Stars | 13,275 |
+| Forks | 1,399 |
+| Stars today | 920 |
+
+---
+
+## 12. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,799 |
+| Forks | 2,782 |
+| Stars today | 338 |
+
+---
+
+## 13. [twbs/bootstrap](https://github.com/twbs/bootstrap) 🆕
+
+The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 175,471 |
+| Forks | 78,585 |
+| Stars today | 22 |
+
+---
+
+## 14. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🆕
+
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 131,828 |
-| Forks | 14,837 |
-| Stars today | 659 |
+| Stars | 167,603 |
+| Forks | 17,530 |
+| Stars today | 432 |
+
+---
+
+## 15. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 13,387 |
+| Forks | 1,013 |
+| Stars today | 802 |
+
+---
+
+## 16. [earendil-works/pi](https://github.com/earendil-works/pi) 🆕
+
+AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 128,641 |
+| Forks | 16,729 |
+| Stars today | 321 |
+
+---
+
+## 17. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) 🆕
+
+UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+
+| Metric | Value |
+|--------|-------|
+| Language | HTML |
+| Stars | 7,587 |
+| Forks | 359 |
+| Stars today | 127 |
+
+---
+
+## 18. [vitejs/vite](https://github.com/vitejs/vite) 🆕
+
+Next generation frontend tooling. It's fast!
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 84,857 |
+| Forks | 9,341 |
+| Stars today | 42 |
+
+---
+
+## 19. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 10,732 |
+| Forks | 664 |
+| Stars today | 1,949 |
+
+---
+
+## 20. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🆕
+
+real time face swap and one-click video deepfake with only a single image
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 100,872 |
+| Forks | 14,758 |
+| Stars today | 417 |
 
 ---

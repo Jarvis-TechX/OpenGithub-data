@@ -1,202 +1,254 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-21T05:26:29Z
-**Total Repositories:** 15
-**New Entries:** 11
-**Quality Score:** 97.33/100
+**Snapshot Time:** 2026-12-23T05:52:59Z
+**Total Repositories:** 19
+**New Entries:** 14
+**Quality Score:** 97.89/100
 
 ---
 
-## 1. [google/GNM](https://github.com/google/GNM) 🆕
+## 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) 🆕
+
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,387 |
+| Forks | 809 |
+| Stars today | 2,518 |
+
+---
+
+## 2. [google/GNM](https://github.com/google/GNM)
 
 An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 4,665 |
-| Forks | 412 |
-| Stars today | 1,240 |
+| Stars | 8,432 |
+| Forks | 763 |
+| Stars today | 2,312 |
 
 ---
 
-## 2. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
+## 3. [google/skills](https://github.com/google/skills) 🆕
 
-3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+Agent Skills for Google products and technologies
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 52,951 |
-| Forks | 7,651 |
-| Stars today | 613 |
+| Stars | 26,821 |
+| Forks | 2,234 |
+| Stars today | 117 |
 
 ---
 
-## 3. [google-research/harness2](https://github.com/google-research/harness2) 🆕
+## 4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+
+3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 31,145 |
-| Forks | 3,091 |
-| Stars today | 352 |
+| Stars | 54,321 |
+| Forks | 7,784 |
+| Stars today | 828 |
 
 ---
 
-## 4. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) 🆕
-
-claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 13,080 |
-| Forks | 1,851 |
-| Stars today | 188 |
-
----
-
-## 5. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
-
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 131,828 |
-| Forks | 14,837 |
-| Stars today | 659 |
-
----
-
-## 6. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)
-
-PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 4,341 |
-| Forks | 921 |
-| Stars today | 325 |
-
----
-
-## 7. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) 🆕
-
-Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 6,487 |
-| Forks | 666 |
-| Stars today | 277 |
-
----
-
-## 8. [livekit/agents](https://github.com/livekit/agents) 🆕
-
-A framework for building realtime voice AI agents 🤖🎙️📹
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 15,913 |
-| Forks | 4,401 |
-| Stars today | 81 |
-
----
-
-## 9. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+## 5. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 "Vibe-Trading: Your Personal Trading Agent"
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,112 |
-| Forks | 6,629 |
-| Stars today | 659 |
+| Stars | 42,614 |
+| Forks | 6,762 |
+| Stars today | 838 |
 
 ---
 
-## 10. [pytest-dev/pytest](https://github.com/pytest-dev/pytest) 🆕
+## 6. [NVIDIA/garak](https://github.com/NVIDIA/garak) 🆕
 
-The pytest framework makes it easy to write small tests, yet scales to support complex functional testing
+the LLM vulnerability scanner
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 14,961 |
-| Forks | 3,913 |
-| Stars today | 28 |
+| Stars | 12,630 |
+| Forks | 1,883 |
+| Stars today | 1,025 |
 
 ---
 
-## 11. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
-
-Skills for the Gemini API, SDK and model/agent interactions
+## 7. [google-research/harness2](https://github.com/google-research/harness2)
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 7,487 |
-| Forks | 742 |
-| Stars today | 564 |
+| Stars | 32,605 |
+| Forks | 3,218 |
+| Stars today | 510 |
 
 ---
 
-## 12. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+## 8. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🆕
 
-HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,176 |
-| Forks | 3,319 |
-| Stars today | 636 |
+| Stars | 167,607 |
+| Forks | 17,530 |
+| Stars today | 432 |
 
 ---
 
-## 13. [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) 🆕
+## 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🆕
 
-Minimal CLI coding agent by Mistral
+real time face swap and one-click video deepfake with only a single image
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 5,686 |
-| Forks | 857 |
-| Stars today | 10 |
+| Stars | 100,874 |
+| Forks | 14,758 |
+| Stars today | 417 |
 
 ---
 
-## 14. [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) 🆕
+## 10. [sirkirby/unifi-mcp](https://github.com/sirkirby/unifi-mcp) 🆕
 
-Open-source voice-and-screen agent. Say it, your Mac does it.
+MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 4,505 |
-| Forks | 729 |
-| Stars today | 190 |
+| Stars | 1,463 |
+| Forks | 200 |
+| Stars today | 62 |
 
 ---
 
-## 15. [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) 🆕
+## 11. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🆕
 
-TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发
+LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,238 |
-| Forks | 2,269 |
-| Stars today | 69 |
+| Stars | 78,571 |
+| Forks | 60,347 |
+| Stars today | 568 |
+
+---
+
+## 12. [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) 🆕
+
+TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 15,345 |
+| Forks | 3,069 |
+| Stars today | 14 |
+
+---
+
+## 13. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 134,305 |
+| Forks | 15,064 |
+| Stars today | 1,362 |
+
+---
+
+## 14. [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 🆕
+
+Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 15,393 |
+| Forks | 1,960 |
+| Stars today | 72 |
+
+---
+
+## 15. [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) 🆕
+
+Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 1,327 |
+| Forks | 441 |
+| Stars today | 75 |
+
+---
+
+## 16. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) 🆕
+
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 86,890 |
+| Forks | 7,743 |
+| Stars today | 315 |
+
+---
+
+## 17. [MDX-Tom/gpt-instruct](https://github.com/MDX-Tom/gpt-instruct) 🆕
+
+A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 13,077 |
+| Forks | 1,655 |
+| Stars today | 93 |
+
+---
+
+## 18. [usestrix/strix](https://github.com/usestrix/strix) 🆕
+
+Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 81,773 |
+| Forks | 9,598 |
+| Stars today | 215 |
+
+---
+
+## 19. [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 🆕
+
+Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 61,424 |
+| Forks | 5,352 |
+| Stars today | 155 |
 
 ---

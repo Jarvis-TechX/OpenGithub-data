@@ -1,113 +1,150 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-21T05:26:46Z
-**Total Repositories:** 8
-**New Entries:** 6
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-23T05:53:14Z
+**Total Repositories:** 11
+**New Entries:** 11
+**Quality Score:** 96.36/100
 
 ---
 
-## 1. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
+## 1. [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) 🆕
 
-Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+Free and open-source macOS menu bar toolkit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,247 |
-| Forks | 790 |
-| Stars today | 444 |
+| Stars | 39,732 |
+| Forks | 2,224 |
+| Stars today | 133 |
 
 ---
 
-## 2. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) 🆕
-
-Agent S: the state-of-the-art open source computer use agents
+## 2. [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 13,261 |
-| Forks | 1,557 |
+| Stars | 261 |
+| Forks | 289 |
+| Stars today | 14 |
+
+---
+
+## 3. [iina/iina](https://github.com/iina/iina) 🆕
+
+The modern video player for macOS.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 47,648 |
+| Forks | 3,051 |
+| Stars today | 18 |
+
+---
+
+## 4. [zfdang/remote-buddy](https://github.com/zfdang/remote-buddy) 🆕
+
+遥控搭子 Remote Buddy
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 445 |
+| Forks | 51 |
+| Stars today | 8 |
+
+---
+
+## 5. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) 🆕
+
+Conduit — native SwiftUI iOS client for Hermes Agent
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 923 |
+| Forks | 144 |
+| Stars today | 8 |
+
+---
+
+## 6. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) 🆕
+
+Run a virtual iPhone on an Apple Silicon Mac.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 17,649 |
+| Forks | 2,068 |
+| Stars today | 70 |
+
+---
+
+## 7. [robbietilton/Compositor](https://github.com/robbietilton/Compositor) 🆕
+
+The Photoshop alternative for Mac
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 19,375 |
+| Forks | 1,931 |
+| Stars today | 30 |
+
+---
+
+## 8. [apple/container](https://github.com/apple/container) 🆕
+
+A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 52,761 |
+| Forks | 1,823 |
+| Stars today | 285 |
+
+---
+
+## 9. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) 🆕
+
+ This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 121,532 |
+| Forks | 11,671 |
+| Stars today | 81 |
+
+---
+
+## 10. [qeude/Defi](https://github.com/qeude/Defi) 🆕
+
+A fast, native scrollable-tiling window manager for macOS, inspired by Niri.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 365 |
+| Forks | 29 |
+| Stars today | 16 |
+
+---
+
+## 11. [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) 🆕
+
+Move and resize windows on macOS with keyboard shortcuts and snap areas
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 30,553 |
+| Forks | 1,077 |
 | Stars today | 9 |
-
----
-
-## 3. [YangJiiii/3105](https://github.com/YangJiiii/3105)
-
-Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 1,062 |
-| Forks | 234 |
-| Stars today | 3 |
-
----
-
-## 4. [swiftlang/swift](https://github.com/swiftlang/swift) 🆕
-
-The Swift Programming Language
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 70,734 |
-| Forks | 11,053 |
-| Stars today | 6 |
-
----
-
-## 5. [cristipufu/strata-files](https://github.com/cristipufu/strata-files) 🆕
-
-Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 700 |
-| Forks | 54 |
-| Stars today | 94 |
-
----
-
-## 6. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) 🆕
-
-An an app that installs Sidestore on iOS 27, fully on-device
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 3,079 |
-| Forks | 243 |
-| Stars today | 44 |
-
----
-
-## 7. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) 🆕
-
-Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 6,836 |
-| Forks | 192 |
-| Stars today | 113 |
-
----
-
-## 8. [github/CopilotForXcode](https://github.com/github/CopilotForXcode) 🆕
-
-AI coding assistant for Xcode
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 6,450 |
-| Forks | 2,147 |
-| Stars today | 2 |
 
 ---

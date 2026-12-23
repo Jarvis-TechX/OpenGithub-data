@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-21T05:27:13Z
-**Total Repositories:** 19
-**New Entries:** 0
+**Snapshot Time:** 2026-12-23T05:53:40Z
+**Total Repositories:** 22
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 199,780 |
-| Forks | 12,945 |
-| Stars this month | 68,391 |
+| Stars | 205,745 |
+| Forks | 13,353 |
+| Stars this month | 72,467 |
 
 ---
 
@@ -28,9 +28,9 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 106,825 |
-| Forks | 17,835 |
-| Stars this month | 40,056 |
+| Stars | 109,047 |
+| Forks | 18,102 |
+| Stars this month | 38,900 |
 
 ---
 
@@ -41,9 +41,9 @@ Cursor plugin specification and official plugins
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,723 |
-| Forks | 3,065 |
-| Stars this month | 8,997 |
+| Stars | 27,221 |
+| Forks | 2,971 |
+| Stars this month | 8,970 |
 
 ---
 
@@ -54,22 +54,22 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,588 |
-| Forks | 1,812 |
-| Stars this month | 7,815 |
+| Stars | 18,774 |
+| Forks | 1,662 |
+| Stars this month | 7,174 |
 
 ---
 
 ## 5. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 111,162 |
-| Forks | 10,397 |
-| Stars this month | 24,064 |
+| Stars | 112,368 |
+| Forks | 10,560 |
+| Stars this month | 24,312 |
 
 ---
 
@@ -80,61 +80,61 @@ The Open Standard for Generative UI
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 24,671 |
-| Forks | 1,642 |
-| Stars this month | 9,373 |
+| Stars | 24,905 |
+| Forks | 1,638 |
+| Stars this month | 9,512 |
 
 ---
 
-## 7. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
+## 7. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) 🆕
+
+There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 83,226 |
+| Forks | 6,030 |
+| Stars this month | 6,883 |
+
+---
+
+## 8. [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
 
 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,841 |
-| Forks | 742 |
-| Stars this month | 4,360 |
+| Stars | 9,127 |
+| Forks | 759 |
+| Stars this month | 4,467 |
 
 ---
 
-## 8. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+## 9. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 222,416 |
-| Forks | 11,704 |
-| Stars this month | 18,164 |
+| Stars | 223,201 |
+| Forks | 11,634 |
+| Stars this month | 17,097 |
 
 ---
 
-## 9. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+## 10. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
 
 Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 48,236 |
-| Forks | 7,400 |
-| Stars this month | 4,275 |
-
----
-
-## 10. [microsoft/playwright](https://github.com/microsoft/playwright)
-
-Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 103,011 |
-| Forks | 7,255 |
-| Stars this month | 2,514 |
+| Stars | 48,808 |
+| Forks | 7,468 |
+| Stars this month | 4,724 |
 
 ---
 
@@ -145,35 +145,35 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 95,886 |
-| Forks | 14,673 |
-| Stars this month | 5,149 |
+| Stars | 96,055 |
+| Forks | 14,700 |
+| Stars this month | 5,240 |
 
 ---
 
-## 12. [getpaseo/paseo](https://github.com/getpaseo/paseo)
+## 12. [microsoft/playwright](https://github.com/microsoft/playwright)
+
+Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 103,196 |
+| Forks | 7,285 |
+| Stars this month | 2,561 |
+
+---
+
+## 13. [getpaseo/paseo](https://github.com/getpaseo/paseo)
 
 Orchestrate multiple coding agents from desktop and mobile
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 28,524 |
-| Forks | 3,573 |
-| Stars this month | 4,184 |
-
----
-
-## 13. [motiondivision/motion](https://github.com/motiondivision/motion)
-
-A modern animation library for React and JavaScript
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 37,060 |
-| Forks | 1,786 |
-| Stars this month | 1,725 |
+| Stars | 28,681 |
+| Forks | 3,598 |
+| Stars this month | 4,174 |
 
 ---
 
@@ -184,73 +184,112 @@ The open agent skills tool - npx skills
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 44,473 |
-| Forks | 4,019 |
-| Stars this month | 4,363 |
+| Stars | 44,738 |
+| Forks | 4,055 |
+| Stars this month | 4,372 |
 
 ---
 
-## 15. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+## 15. [motiondivision/motion](https://github.com/motiondivision/motion)
+
+A modern animation library for React and JavaScript
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 37,221 |
+| Forks | 1,804 |
+| Stars this month | 1,812 |
+
+---
+
+## 16. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
 
 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 54,980 |
-| Forks | 6,467 |
-| Stars this month | 2,980 |
+| Stars | 55,125 |
+| Forks | 6,489 |
+| Stars this month | 3,079 |
 
 ---
 
-## 16. [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
+## 17. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) 🆕
 
-Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
+The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 19,976 |
-| Forks | 1,588 |
-| Stars this month | 2,321 |
+| Stars | 16,464 |
+| Forks | 1,636 |
+| Stars this month | 6,660 |
 
 ---
 
-## 17. [yc-software/qm](https://github.com/yc-software/qm)
+## 18. [honojs/hono](https://github.com/honojs/hono) 🆕
+
+Web framework built on Web Standards
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 33,583 |
+| Forks | 1,651 |
+| Stars this month | 850 |
+
+---
+
+## 19. [yc-software/qm](https://github.com/yc-software/qm)
 
 Multiplayer agent harness for teams
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,686 |
-| Forks | 2,067 |
-| Stars this month | 985 |
+| Stars | 16,698 |
+| Forks | 2,072 |
+| Stars this month | 981 |
 
 ---
 
-## 18. [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)
+## 20. [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) 🆕
 
-10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
+Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 67,580 |
-| Forks | 10,269 |
-| Stars this month | 12,273 |
+| Stars | 3,348 |
+| Forks | 308 |
+| Stars this month | 1,402 |
 
 ---
 
-## 19. [upstash/context7](https://github.com/upstash/context7)
+## 21. [upstash/context7](https://github.com/upstash/context7)
 
 Context7 Platform -- Up-to-date docs for AI agents
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 66,751 |
-| Forks | 3,417 |
-| Stars this month | 1,709 |
+| Stars | 66,844 |
+| Forks | 3,427 |
+| Stars this month | 1,697 |
+
+---
+
+## 22. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) 🆕
+
+Your AI workspace for models, agents, and productivity.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 54,724 |
+| Forks | 5,434 |
+| Stars this month | 1,190 |
 
 ---

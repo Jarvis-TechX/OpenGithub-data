@@ -1,163 +1,163 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-21T05:26:44Z
+**Snapshot Time:** 2026-12-23T05:53:12Z
 **Total Repositories:** 12
-**New Entries:** 12
+**New Entries:** 9
 **Quality Score:** 96.67/100
 
 ---
 
-## 1. [impin2rex/Laya](https://github.com/impin2rex/Laya) 🆕
+## 1. [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) 🆕
+
+微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 297 |
-| Forks | 32 |
-| Stars today | 34 |
+| Stars | 2,973 |
+| Forks | 638 |
+| Stars today | 62 |
 
 ---
 
-## 2. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) 🆕
+## 2. [anilbeesetti/nextplayer](https://github.com/anilbeesetti/nextplayer) 🆕
 
-Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
+An Android native video player
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,220 |
-| Forks | 132 |
-| Stars today | 162 |
+| Stars | 5,023 |
+| Forks | 440 |
+| Stars today | 26 |
 
 ---
 
-## 3. [droidrun/mobilerun-portal](https://github.com/droidrun/mobilerun-portal) 🆕
-
-Automate your mobile devices with natural language commands - the counterpart android app for the mobilerun framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 510 |
-| Forks | 175 |
-| Stars today | 11 |
-
----
-
-## 4. [subhra74/xdm](https://github.com/subhra74/xdm) 🆕
-
-Fast, reliable download accelerator and video downloader since 2013
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 9,365 |
-| Forks | 1,259 |
-| Stars today | 25 |
-
----
-
-## 5. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) 🆕
+## 3. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
 
 Kernel-based Android Root Solution & KPM
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,930 |
-| Forks | 1,510 |
-| Stars today | 25 |
+| Stars | 7,973 |
+| Forks | 1,512 |
+| Stars today | 24 |
 
 ---
 
-## 6. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 🆕
-
-A Minecraft: Java Edition Launcher for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,478 |
-| Forks | 781 |
-| Stars today | 6 |
-
----
-
-## 7. [Varun7009/Obsidian-Music](https://github.com/Varun7009/Obsidian-Music) 🆕
-
-🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 591 |
-| Forks | 35 |
-| Stars today | 5 |
-
----
-
-## 8. [JunkFood02/Seal](https://github.com/JunkFood02/Seal) 🆕
-
-🦭 Video/Audio Downloader for Android, based on yt-dlp
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 31,825 |
-| Forks | 1,676 |
-| Stars today | 39 |
-
----
-
-## 9. [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix) 🆕
+## 4. [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix)
 
 A UI library for Compose Multiplatform
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,066 |
-| Forks | 162 |
-| Stars today | 36 |
+| Stars | 2,100 |
+| Forks | 164 |
+| Stars today | 15 |
 
 ---
 
-## 10. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
+## 5. [guardianproject/orbot-android](https://github.com/guardianproject/orbot-android) 🆕
 
-A Kernel based root solution for Android
+The Github home of Orbot: Tor on Android (Also available on gitlab!)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 22,368 |
-| Forks | 5,690 |
-| Stars today | 69 |
+| Stars | 3,870 |
+| Forks | 508 |
+| Stars today | 6 |
 
 ---
 
-## 11. [mihonapp/mihon](https://github.com/mihonapp/mihon) 🆕
+## 6. [ModinMobileSTS/SlayTheAmethystModded](https://github.com/ModinMobileSTS/SlayTheAmethystModded) 🆕
 
-Free and open source manga reader for Android
+A modded Slay the Spire I/II experience on Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 26,388 |
-| Forks | 2,015 |
-| Stars today | 37 |
+| Stars | 613 |
+| Forks | 16 |
+| Stars today | 28 |
 
 ---
 
-## 12. [jellyfin/jellyfin-androidtv](https://github.com/jellyfin/jellyfin-androidtv) 🆕
-
-Android TV Client for Jellyfin
+## 7. [impin2rex/Laya](https://github.com/impin2rex/Laya)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,836 |
-| Forks | 1,168 |
-| Stars today | 2 |
+| Stars | 332 |
+| Forks | 32 |
+| Stars today | 17 |
+
+---
+
+## 8. [RetroMusicPlayer/RetroMusicPlayer](https://github.com/RetroMusicPlayer/RetroMusicPlayer) 🆕
+
+Best Material You Design music player for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 5,450 |
+| Forks | 965 |
+| Stars today | 1 |
+
+---
+
+## 9. [ktorio/ktor](https://github.com/ktorio/ktor) 🆕
+
+Framework for quickly creating connected applications in Kotlin with minimal effort
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 14,623 |
+| Forks | 1,362 |
+| Stars today | 18 |
+
+---
+
+## 10. [nextcloud/android](https://github.com/nextcloud/android) 🆕
+
+📱 Nextcloud Android app
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 5,809 |
+| Forks | 2,110 |
+| Stars today | 4 |
+
+---
+
+## 11. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) 🆕
+
+A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,176 |
+| Forks | 160 |
+| Stars today | 57 |
+
+---
+
+## 12. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) 🆕
+
+Headunit App for displaying Android Auto and Apple CarPlay
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,899 |
+| Forks | 408 |
+| Stars today | 34 |
 
 ---

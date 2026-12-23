@@ -1,8 +1,8 @@
 # GitHub Trending - Python
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-21T05:27:10Z
-**Total Repositories:** 19
+**Snapshot Time:** 2026-12-23T05:53:36Z
+**Total Repositories:** 20
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,35 +15,35 @@ A Claude Code skill bundle for bug hunting and external red-team work - 88 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 39,996 |
-| Forks | 3,670 |
-| Stars this month | 26,947 |
+| Stars | 40,454 |
+| Forks | 3,515 |
+| Stars this month | 23,986 |
 
 ---
 
-## 2. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 86,242 |
-| Forks | 7,825 |
-| Stars this month | 15,273 |
-
----
-
-## 3. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+## 2. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
 Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 48,998 |
-| Forks | 10,847 |
-| Stars this month | 6,220 |
+| Stars | 49,657 |
+| Forks | 11,217 |
+| Stars this month | 7,277 |
+
+---
+
+## 3. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 86,890 |
+| Forks | 7,743 |
+| Stars this month | 14,720 |
 
 ---
 
@@ -54,9 +54,9 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 75,040 |
-| Forks | 6,884 |
-| Stars this month | 14,224 |
+| Stars | 75,407 |
+| Forks | 6,810 |
+| Stars this month | 13,189 |
 
 ---
 
@@ -67,152 +67,152 @@ Public repository for Agent Skills
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 210,313 |
-| Forks | 24,612 |
-| Stars this month | 12,753 |
+| Stars | 211,023 |
+| Forks | 24,632 |
+| Stars this month | 12,610 |
 
 ---
 
-## 6. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
-
-Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 18,189 |
-| Forks | 1,381 |
-| Stars this month | 9,511 |
-
----
-
-## 7. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
-
-🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 77,622 |
-| Forks | 10,091 |
-| Stars this month | 10,441 |
-
----
-
-## 8. [jundot/omlx](https://github.com/jundot/omlx)
+## 6. [jundot/omlx](https://github.com/jundot/omlx)
 
 LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 26,056 |
-| Forks | 2,503 |
-| Stars this month | 2,360 |
+| Stars | 26,157 |
+| Forks | 2,519 |
+| Stars this month | 2,395 |
 
 ---
 
-## 9. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 7. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
-Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 84,819 |
-| Forks | 7,945 |
-| Stars this month | 5,179 |
+| Stars | 18,559 |
+| Forks | 1,403 |
+| Stars this month | 9,010 |
 
 ---
 
-## 10. [openai/skills](https://github.com/openai/skills)
+## 8. [openai/skills](https://github.com/openai/skills)
 
 Skills Catalog for Codex
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,585 |
-| Forks | 2,195 |
-| Stars this month | 1,809 |
+| Stars | 30,720 |
+| Forks | 2,211 |
+| Stars this month | 1,936 |
 
 ---
 
-## 11. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+## 9. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
 
-Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,034 |
-| Forks | 2,380 |
-| Stars this month | 5,283 |
+| Stars | 77,731 |
+| Forks | 10,001 |
+| Stars this month | 9,475 |
 
 ---
 
-## 12. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
+## 10. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+
+Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 84,979 |
+| Forks | 7,967 |
+| Stars this month | 5,211 |
+
+---
+
+## 11. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
 
 Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,784 |
-| Forks | 482 |
-| Stars this month | 619 |
+| Stars | 1,792 |
+| Forks | 481 |
+| Stars this month | 621 |
 
 ---
 
-## 13. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-The agent that grows with you
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 274,952 |
-| Forks | 62,855 |
-| Stars this month | 11,175 |
-
----
-
-## 14. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 166,129 |
-| Forks | 17,409 |
-| Stars this month | 14,474 |
-
----
-
-## 15. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
-
-Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 24,041 |
-| Forks | 2,667 |
-| Stars this month | 2,707 |
-
----
-
-## 16. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
+## 12. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
 
 Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 40,350 |
-| Forks | 3,798 |
-| Stars this month | 5,266 |
+| Stars | 40,824 |
+| Forks | 3,853 |
+| Stars this month | 5,499 |
+
+---
+
+## 13. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
+
+3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 54,321 |
+| Forks | 7,784 |
+| Stars this month | 4,126 |
+
+---
+
+## 14. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 12,235 |
+| Forks | 2,428 |
+| Stars this month | 5,326 |
+
+---
+
+## 15. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+The agent that grows with you
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 275,561 |
+| Forks | 63,057 |
+| Stars this month | 11,421 |
+
+---
+
+## 16. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
+
+Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 24,190 |
+| Forks | 2,693 |
+| Stars this month | 2,705 |
 
 ---
 
@@ -223,34 +223,47 @@ Agent skill that removes signs of AI-generated writing from text
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 82,969 |
-| Forks | 6,622 |
-| Stars this month | 11,521 |
+| Stars | 83,661 |
+| Forks | 6,676 |
+| Stars this month | 11,603 |
 
 ---
 
-## 18. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) 🆕
+## 18. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 167,608 |
+| Forks | 17,530 |
+| Stars this month | 14,790 |
+
+---
+
+## 19. [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) 🆕
+
+A CLI for interacting with Google Colab runtimes
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 4,943 |
+| Forks | 567 |
+| Stars this month | 2,097 |
+
+---
+
+## 20. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
 
 A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 67,265 |
-| Forks | 3,975 |
-| Stars this month | 5,675 |
-
----
-
-## 19. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) 🆕
-
-A feature-rich command-line audio/video downloader
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 217,125 |
-| Forks | 19,273 |
-| Stars this month | 8,244 |
+| Stars | 67,492 |
+| Forks | 3,983 |
+| Stars this month | 5,734 |
 
 ---

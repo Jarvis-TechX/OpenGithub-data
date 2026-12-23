@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-21T05:27:03Z
+**Snapshot Time:** 2026-12-23T05:53:30Z
 **Total Repositories:** 15
-**New Entries:** 4
+**New Entries:** 3
 **Quality Score:** 97.33/100
 
 ---
@@ -15,9 +15,9 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 9,557 |
-| Forks | 337 |
-| Stars this week | 2,246 |
+| Stars | 10,149 |
+| Forks | 359 |
+| Stars this week | 2,167 |
 
 ---
 
@@ -28,72 +28,72 @@ Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with ha
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,325 |
-| Forks | 409 |
-| Stars this week | 1,019 |
+| Stars | 4,629 |
+| Forks | 444 |
+| Stars this week | 876 |
 
 ---
 
-## 3. [tiann/KernelSU](https://github.com/tiann/KernelSU)
-
-A Kernel based root solution for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 22,368 |
-| Forks | 5,690 |
-| Stars this week | 461 |
-
----
-
-## 4. [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se)
-
-SD Maid 2/SE is Android's most thorough cleaning tool.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,752 |
-| Forks | 871 |
-| Stars this week | 226 |
-
----
-
-## 5. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+## 3. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
 
 Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 37,387 |
-| Forks | 4,085 |
-| Stars this week | 902 |
+| Stars | 37,572 |
+| Forks | 4,123 |
+| Stars this week | 814 |
 
 ---
 
-## 6. [justshivv/Opentune](https://github.com/justshivv/Opentune)
+## 4. [justshivv/Opentune](https://github.com/justshivv/Opentune)
 
 A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,549 |
-| Forks | 137 |
-| Stars this week | 433 |
+| Stars | 1,613 |
+| Forks | 140 |
+| Stars this week | 396 |
 
 ---
 
-## 7. [impin2rex/Laya](https://github.com/impin2rex/Laya) 🆕
+## 5. [impin2rex/Laya](https://github.com/impin2rex/Laya)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 297 |
+| Stars | 332 |
 | Forks | 32 |
-| Stars this week | 72 |
+| Stars this week | 106 |
+
+---
+
+## 6. [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager)
+
+💊 Application to use ReVanced on Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 30,528 |
+| Forks | 1,207 |
+| Stars this week | 117 |
+
+---
+
+## 7. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
+
+Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,315 |
+| Forks | 140 |
+| Stars this week | 444 |
 
 ---
 
@@ -104,99 +104,99 @@ A cross-platform music app using YouTube Music for backend
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,996 |
-| Forks | 905 |
-| Stars this week | 352 |
+| Stars | 15,084 |
+| Forks | 914 |
+| Stars this week | 340 |
 
 ---
 
-## 9. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager)
+## 9. [tiann/KernelSU](https://github.com/tiann/KernelSU)
 
-Morphe app patcher for Android
+A Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,821 |
-| Forks | 341 |
-| Stars this week | 270 |
+| Stars | 22,465 |
+| Forks | 5,733 |
+| Stars this week | 415 |
 
 ---
 
-## 10. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) 🆕
+## 10. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
 
-Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
+Android app for streaming and downloading media.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,227 |
-| Forks | 126 |
-| Stars this week | 120 |
+| Stars | 11,714 |
+| Forks | 1,314 |
+| Stars this week | 88 |
 
 ---
 
-## 11. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
+## 11. [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) 🆕
 
-Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
+An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,220 |
-| Forks | 132 |
-| Stars this week | 363 |
+| Stars | 169 |
+| Forks | 143 |
+| Stars this week | 8 |
 
 ---
 
-## 12. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 🆕
+## 12. [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se)
 
-A Minecraft: Java Edition Launcher for Android
+SD Maid 2/SE is Android's most thorough cleaning tool.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,478 |
-| Forks | 781 |
-| Stars this week | 53 |
+| Stars | 8,779 |
+| Forks | 871 |
+| Stars this week | 180 |
 
 ---
 
-## 13. [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager)
+## 13. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) 🆕
 
-💊 Application to use ReVanced on Android
+A feature-rich weather app with good visualizations and more than 50 sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 30,518 |
-| Forks | 1,204 |
-| Stars this week | 128 |
+| Stars | 12,513 |
+| Forks | 470 |
+| Stars this week | 159 |
 
 ---
 
-## 14. [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)
-
-BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,990 |
-| Forks | 1,190 |
-| Stars this week | 447 |
-
----
-
-## 15. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) 🆕
+## 14. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app)
 
 The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,632 |
-| Forks | 1,193 |
-| Stars this week | 135 |
+| Stars | 7,654 |
+| Forks | 1,192 |
+| Stars this week | 122 |
+
+---
+
+## 15. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
+
+Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,255 |
+| Forks | 127 |
+| Stars this week | 128 |
 
 ---

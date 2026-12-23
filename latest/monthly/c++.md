@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-21T05:27:24Z
-**Total Repositories:** 21
-**New Entries:** 1
+**Snapshot Time:** 2026-12-23T05:53:49Z
+**Total Repositories:** 22
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,8 +15,8 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,510 |
-| Forks | 39,655 |
+| Stars | 92,521 |
+| Forks | 39,624 |
 | Stars this month | 1,993 |
 
 ---
@@ -28,87 +28,87 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,587 |
-| Forks | 807 |
-| Stars this month | 713 |
+| Stars | 9,613 |
+| Forks | 811 |
+| Stars this month | 728 |
 
 ---
 
-## 3. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
-
-Port of OpenAI's Whisper model in C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 56,302 |
-| Forks | 6,432 |
-| Stars this month | 1,164 |
-
----
-
-## 4. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+## 3. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 
 A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,368 |
-| Forks | 1,169 |
-| Stars this month | 1,045 |
+| Stars | 13,446 |
+| Forks | 1,180 |
+| Stars this month | 1,107 |
 
 ---
 
-## 5. [incoai/splash](https://github.com/incoai/splash)
+## 4. [incoai/splash](https://github.com/incoai/splash)
 
 A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,621 |
-| Forks | 482 |
-| Stars this month | 2,027 |
+| Stars | 4,771 |
+| Forks | 511 |
+| Stars this month | 2,130 |
 
 ---
 
-## 6. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+## 5. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+
+Port of OpenAI's Whisper model in C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 56,390 |
+| Forks | 6,448 |
+| Stars this month | 1,182 |
+
+---
+
+## 6. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+
+ClickHouse® is a real-time analytics database management system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 51,712 |
+| Forks | 9,518 |
+| Stars this month | 826 |
+
+---
+
+## 7. [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
 Local inference engine optimized for NVIDIA Blackwell
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,935 |
-| Forks | 1,501 |
-| Stars this month | 7,284 |
+| Stars | 9,457 |
+| Forks | 1,613 |
+| Stars this month | 7,621 |
 
 ---
 
-## 7. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
+## 8. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
 
-A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+A lightweight, cross-platform remote desktop software with support for Web Client access
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 14,544 |
-| Forks | 1,576 |
-| Stars this month | 9,258 |
-
----
-
-## 8. [Niko1221/Strata](https://github.com/Niko1221/Strata)
-
-Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 66,976 |
-| Forks | 7,492 |
-| Stars this month | 20,891 |
+| Stars | 14,691 |
+| Forks | 1,595 |
+| Stars this month | 8,803 |
 
 ---
 
@@ -119,9 +119,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 140,024 |
-| Forks | 27,518 |
-| Stars this month | 5,164 |
+| Stars | 140,296 |
+| Forks | 27,668 |
+| Stars this month | 5,135 |
 
 ---
 
@@ -132,151 +132,164 @@ Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, B
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,006 |
-| Forks | 574 |
-| Stars this month | 701 |
+| Stars | 2,016 |
+| Forks | 577 |
+| Stars this month | 699 |
 
 ---
 
-## 11. [throneproj/Throne](https://github.com/throneproj/Throne)
+## 11. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 68,021 |
+| Forks | 7,620 |
+| Stars this month | 21,355 |
+
+---
+
+## 12. [throneproj/Throne](https://github.com/throneproj/Throne)
 
 Cross-platform GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,120 |
-| Forks | 655 |
-| Stars this month | 1,193 |
+| Stars | 9,180 |
+| Forks | 661 |
+| Stars this month | 1,218 |
 
 ---
 
-## 12. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
-
-OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,903 |
-| Forks | 4,005 |
-| Stars this month | 2,283 |
-
----
-
-## 13. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
-
-ClickHouse® is a real-time analytics database management system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 51,640 |
-| Forks | 9,494 |
-| Stars this month | 777 |
-
----
-
-## 14. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
+## 13. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
 
 Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,700 |
-| Forks | 176 |
-| Stars this month | 653 |
+| Stars | 1,709 |
+| Forks | 177 |
+| Stars this month | 630 |
 
 ---
 
-## 15. [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)
-
-Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 7,305 |
-| Forks | 560 |
-| Stars this month | 2,966 |
-
----
-
-## 16. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
-
-Self-hosted game stream host for Moonlight.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 45,183 |
-| Forks | 2,600 |
-| Stars this month | 1,658 |
-
----
-
-## 17. [godotengine/godot](https://github.com/godotengine/godot)
+## 14. [godotengine/godot](https://github.com/godotengine/godot)
 
 Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 122,580 |
-| Forks | 28,066 |
-| Stars this month | 2,385 |
+| Stars | 122,743 |
+| Forks | 28,110 |
+| Stars this month | 2,455 |
 
 ---
 
-## 18. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
+## 15. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
+
+Self-hosted game stream host for Moonlight.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 45,268 |
+| Forks | 2,616 |
+| Stars this month | 1,639 |
+
+---
+
+## 16. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+
+OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 13,916 |
+| Forks | 3,918 |
+| Stars this month | 1,916 |
+
+---
+
+## 17. [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) 🆕
+
+Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 8,432 |
+| Forks | 1,080 |
+| Stars this month | 344 |
+
+---
+
+## 18. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) 🆕
+
+A high performance, editable terrain system for Godot 4.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 5,480 |
+| Forks | 494 |
+| Stars this month | 689 |
+
+---
+
+## 19. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
 
 Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,070 |
-| Forks | 616 |
-| Stars this month | 1,844 |
+| Stars | 9,177 |
+| Forks | 624 |
+| Stars this month | 1,914 |
 
 ---
 
-## 19. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
+## 20. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) 🆕
 
-Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
+G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,743 |
-| Forks | 2,042 |
-| Stars this month | 701 |
+| Stars | 17,017 |
+| Forks | 3,755 |
+| Stars this month | 440 |
 
 ---
 
-## 20. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
+## 21. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
 
 Telegram Desktop messaging app
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 33,958 |
-| Forks | 7,929 |
-| Stars this month | 437 |
+| Stars | 34,000 |
+| Forks | 7,957 |
+| Stars this month | 461 |
 
 ---
 
-## 21. [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) 🆕
+## 22. [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy)
 
 Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,328 |
-| Forks | 80 |
-| Stars this month | 609 |
+| Stars | 1,344 |
+| Forks | 82 |
+| Stars this month | 618 |
 
 ---

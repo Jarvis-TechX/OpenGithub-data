@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-21T05:26:50Z
-**Total Repositories:** 12
-**New Entries:** 4
+**Snapshot Time:** 2026-12-23T05:53:18Z
+**Total Repositories:** 11
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
@@ -15,151 +15,138 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,485 |
-| Forks | 1,462 |
-| Stars this week | 3,746 |
+| Stars | 12,833 |
+| Forks | 1,500 |
+| Stars this week | 3,920 |
 
 ---
 
-## 2. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+## 2. [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) 🆕
+
+dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 21,170 |
+| Forks | 6,284 |
+| Stars this week | 2,492 |
+
+---
+
+## 3. [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 43,355 |
-| Forks | 2,856 |
-| Stars this week | 4,725 |
+| Stars | 43,989 |
+| Forks | 2,895 |
+| Stars this week | 2,916 |
 
 ---
 
-## 3. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-
-Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 217,322 |
-| Forks | 12,808 |
-| Stars this week | 5,590 |
-
----
-
-## 4. [tt-a1i/archify](https://github.com/tt-a1i/archify)
-
-Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 112,794 |
-| Forks | 7,766 |
-| Stars this week | 3,225 |
-
----
-
-## 5. [juliangarnier/anime](https://github.com/juliangarnier/anime)
+## 4. [juliangarnier/anime](https://github.com/juliangarnier/anime)
 
 JavaScript animation engine
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 76,230 |
-| Forks | 5,204 |
-| Stars this week | 540 |
+| Stars | 76,354 |
+| Forks | 5,215 |
+| Stars this week | 455 |
 
 ---
 
-## 6. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) 🆕
+## 5. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
 
 The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 930 |
-| Forks | 336 |
-| Stars this week | 568 |
+| Stars | 1,355 |
+| Forks | 383 |
+| Stars this week | 1,160 |
 
 ---
 
-## 7. [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills)
-
-Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 2,911 |
-| Forks | 239 |
-| Stars this week | 157 |
-
----
-
-## 8. [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese)
+## 6. [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese)
 
 GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 41,723 |
-| Forks | 2,277 |
-| Stars this week | 1,095 |
+| Stars | 42,019 |
+| Forks | 2,289 |
+| Stars this week | 1,106 |
 
 ---
 
-## 9. [Javis603/token-monitor](https://github.com/Javis603/token-monitor) 🆕
+## 7. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) 🆕
 
-Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.
+All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 4,817 |
-| Forks | 458 |
-| Stars this week | 471 |
+| Stars | 7,584 |
+| Forks | 651 |
+| Stars this week | 1,057 |
 
 ---
 
-## 10. [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) 🆕
+## 8. [Javis603/token-monitor](https://github.com/Javis603/token-monitor)
 
-🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.
+Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 26,289 |
-| Forks | 597 |
-| Stars this week | 1,214 |
+| Stars | 4,899 |
+| Forks | 467 |
+| Stars this week | 505 |
 
 ---
 
-## 11. [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards)
+## 9. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) 🆕
 
-⭐️ Companies that don't have a broken hiring process
+The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 54,461 |
-| Forks | 4,037 |
-| Stars this week | 352 |
+| Stars | 29,381 |
+| Forks | 1,669 |
+| Stars this week | 1,292 |
 
 ---
 
-## 12. [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) 🆕
+## 10. [nodejs/node](https://github.com/nodejs/node) 🆕
 
-Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord.
+Node.js JavaScript runtime ✨🐢🚀✨
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,783 |
-| Forks | 224 |
-| Stars this week | 163 |
+| Stars | 122,684 |
+| Forks | 37,589 |
+| Stars this week | 281 |
+
+---
+
+## 11. [mrdoob/three.js](https://github.com/mrdoob/three.js) 🆕
+
+JavaScript 3D Library.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 122,161 |
+| Forks | 37,443 |
+| Stars this week | 856 |
 
 ---

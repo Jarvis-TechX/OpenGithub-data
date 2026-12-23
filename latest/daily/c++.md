@@ -1,139 +1,178 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-21T05:26:41Z
-**Total Repositories:** 10
-**New Entries:** 9
+**Snapshot Time:** 2026-12-23T05:53:10Z
+**Total Repositories:** 13
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) 🆕
+## 1. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
 A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 11,257 |
-| Forks | 1,239 |
-| Stars today | 86 |
+| Stars | 12,253 |
+| Forks | 1,295 |
+| Stars today | 568 |
 
 ---
 
-## 2. [jesdga95/basalt](https://github.com/jesdga95/basalt) 🆕
+## 2. [IPADS-SAI/Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) 🆕
 
-Local inference engine optimized for NVIDIA Blackwell
+An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,935 |
-| Forks | 1,501 |
-| Stars today | 308 |
+| Stars | 929 |
+| Forks | 103 |
+| Stars today | 171 |
 
 ---
 
-## 3. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) 🆕
+## 3. [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) 🆕
 
-A free and strong UCI chess engine
+Tesseract Open Source OCR Engine (main repository)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,882 |
-| Forks | 3,281 |
-| Stars today | 22 |
+| Stars | 78,048 |
+| Forks | 10,969 |
+| Stars today | 21 |
 
 ---
 
-## 4. [electron/electron](https://github.com/electron/electron) 🆕
+## 4. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) 🆕
 
-Build cross-platform desktop apps with JavaScript, HTML, and CSS
+LLM inference in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 124,439 |
-| Forks | 17,995 |
-| Stars today | 22 |
+| Stars | 140,296 |
+| Forks | 27,668 |
+| Stars today | 172 |
 
 ---
 
-## 5. [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) 🆕
+## 5. [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) 🆕
 
-SquachWatch is a firmware for the Cheap Yellow Display that gamifies detecting things like Flock Cameras, Trackers, Meta Glasses and so much more!
+CUDA Templates and Python DSLs for High-Performance Linear Algebra
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 665 |
-| Forks | 143 |
-| Stars today | 3 |
+| Stars | 10,868 |
+| Forks | 2,239 |
+| Stars today | 12 |
 
 ---
 
-## 6. [ARMSX2/ARMSX3](https://github.com/ARMSX2/ARMSX3) 🆕
+## 6. [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) 🆕
 
-Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224
+Protocol Buffers - Google's data interchange format
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,265 |
-| Forks | 88 |
+| Stars | 72,259 |
+| Forks | 16,402 |
+| Stars today | 5 |
+
+---
+
+## 7. [apache/arrow](https://github.com/apache/arrow) 🆕
+
+Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 17,470 |
+| Forks | 4,578 |
 | Stars today | 6 |
 
 ---
 
-## 7. [ZimengXiong/PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) 🆕
+## 8. [google/googletest](https://github.com/google/googletest) 🆕
 
-Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.
+GoogleTest - Google Testing and Mocking Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,243 |
-| Forks | 92 |
-| Stars today | 20 |
+| Stars | 39,919 |
+| Forks | 11,050 |
+| Stars today | 11 |
 
 ---
 
-## 8. [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM)
+## 9. [incoai/splash](https://github.com/incoai/splash) 🆕
 
-LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.
+A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 7,200 |
-| Forks | 847 |
+| Stars | 4,771 |
+| Forks | 511 |
+| Stars today | 75 |
+
+---
+
+## 10. [google/perfetto](https://github.com/google/perfetto) 🆕
+
+Production-grade client-side tracing, profiling, and analysis for complex software systems.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 6,986 |
+| Forks | 989 |
+| Stars today | 5 |
+
+---
+
+## 11. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) 🆕
+
+ClickHouse® is a real-time analytics database management system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 51,712 |
+| Forks | 9,518 |
+| Stars today | 51 |
+
+---
+
+## 12. [ml-explore/mlx](https://github.com/ml-explore/mlx) 🆕
+
+MLX: An array framework for Apple silicon
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 29,596 |
+| Forks | 2,573 |
+| Stars today | 13 |
+
+---
+
+## 13. [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio) 🆕
+
+Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 3,039 |
+| Forks | 302 |
 | Stars today | 23 |
-
----
-
-## 9. [synfig/synfig](https://github.com/synfig/synfig) 🆕
-
-This is the Official source code repository of Synfig Studio animation software
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 2,569 |
-| Forks | 503 |
-| Stars today | 9 |
-
----
-
-## 10. [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) 🆕
-
-A lightweight utility that makes the Windows taskbar translucent/transparent.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 21,246 |
-| Forks | 1,301 |
-| Stars today | 17 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-21T05:27:06Z
+**Snapshot Time:** 2026-12-23T05:53:32Z
 **Total Repositories:** 12
-**New Entries:** 2
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 19,144 |
-| Forks | 1,339 |
-| Stars this week | 1,123 |
+| Stars | 19,465 |
+| Forks | 1,376 |
+| Stars this week | 992 |
 
 ---
 
@@ -28,22 +28,22 @@ Agent S: the state-of-the-art open source computer use agents
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 13,261 |
-| Forks | 1,557 |
-| Stars this week | 93 |
+| Stars | 13,301 |
+| Forks | 1,563 |
+| Stars this week | 89 |
 
 ---
 
-## 3. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) 🆕
+## 3. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
 
 Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,247 |
-| Forks | 790 |
-| Stars this week | 882 |
+| Stars | 15,309 |
+| Forks | 797 |
+| Stars this week | 938 |
 
 ---
 
@@ -54,112 +54,112 @@ Search your computer by what's in your files: photos, PDFs, documents, recording
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 7,108 |
-| Forks | 555 |
-| Stars this week | 221 |
+| Stars | 7,136 |
+| Forks | 559 |
+| Stars this week | 175 |
 
 ---
 
-## 5. [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk)
+## 5. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) 🆕
 
-The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription
+Free Weather Forecast API for non-commercial use
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 7,426 |
-| Forks | 1,063 |
-| Stars this week | 70 |
+| Stars | 6,866 |
+| Forks | 517 |
+| Stars this week | 45 |
 
 ---
 
-## 6. [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) 🆕
-
-Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 5,647 |
-| Forks | 435 |
-| Stars this week | 38 |
-
----
-
-## 7. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
+## 6. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 
  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,403 |
-| Forks | 11,568 |
-| Stars this week | 538 |
+| Stars | 121,532 |
+| Forks | 11,671 |
+| Stars this week | 527 |
 
 ---
 
-## 8. [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)
+## 7. [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo)
 
-Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
+Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 29,263 |
-| Forks | 2,772 |
-| Stars this week | 127 |
+| Stars | 5,659 |
+| Forks | 435 |
+| Stars this week | 36 |
 
 ---
 
-## 9. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
+## 8. [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk)
 
-Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,440 |
-| Forks | 578 |
-| Stars this week | 33 |
+| Stars | 7,438 |
+| Forks | 1,068 |
+| Stars this week | 64 |
 
 ---
 
-## 10. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
+## 9. [robbietilton/Compositor](https://github.com/robbietilton/Compositor) 🆕
 
-Telegram-iOS
+The Photoshop alternative for Mac
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,671 |
-| Forks | 3,592 |
-| Stars this week | 42 |
+| Stars | 19,375 |
+| Forks | 1,931 |
+| Stars this week | 204 |
 
 ---
 
-## 11. [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex)
+## 10. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) 🆕
 
-Native iPhone app for your Hermes agent
+Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,312 |
-| Forks | 303 |
-| Stars this week | 88 |
+| Stars | 6,915 |
+| Forks | 197 |
+| Stars this week | 306 |
 
 ---
 
-## 12. [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat)
+## 11. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) 🆕
 
-bluetooth mesh chat, IRC vibes
+Conduit — native SwiftUI iOS client for Hermes Agent
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,395 |
-| Forks | 5,916 |
-| Stars this week | 85 |
+| Stars | 923 |
+| Forks | 144 |
+| Stars this week | 68 |
+
+---
+
+## 12. [l984-451/Rivulet](https://github.com/l984-451/Rivulet) 🆕
+
+A native Apple TV app for Plex, Jellyfin, and Live TV
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 449 |
+| Forks | 91 |
+| Stars this week | 24 |
 
 ---

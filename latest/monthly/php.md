@@ -1,9 +1,9 @@
 # GitHub Trending - Php
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-21T05:27:17Z
-**Total Repositories:** 22
-**New Entries:** 1
+**Snapshot Time:** 2026-12-23T05:53:43Z
+**Total Repositories:** 23
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 37,925 |
-| Forks | 5,505 |
-| Stars this month | 449 |
+| Stars | 38,001 |
+| Forks | 5,537 |
+| Stars this month | 501 |
 
 ---
 
@@ -28,9 +28,9 @@ Laravel is a web application framework with expressive, elegant syntax.
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,427 |
-| Forks | 12,205 |
-| Stars this month | 478 |
+| Stars | 35,431 |
+| Forks | 12,135 |
+| Stars this month | 444 |
 
 ---
 
@@ -41,9 +41,9 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 68,512 |
-| Forks | 6,316 |
-| Stars this month | 2,368 |
+| Stars | 68,593 |
+| Forks | 6,331 |
+| Stars this month | 2,400 |
 
 ---
 
@@ -54,9 +54,9 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,419 |
-| Forks | 4,134 |
-| Stars this month | 234 |
+| Stars | 15,425 |
+| Forks | 4,142 |
+| Stars this month | 226 |
 
 ---
 
@@ -67,9 +67,9 @@ Personal CRM and backend for your agents. Remember everything about your friends
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 26,118 |
-| Forks | 2,668 |
-| Stars this month | 355 |
+| Stars | 26,133 |
+| Forks | 2,675 |
+| Stars this month | 364 |
 
 ---
 
@@ -80,9 +80,9 @@ The Symfony PHP framework
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 31,477 |
-| Forks | 10,008 |
-| Stars this month | 189 |
+| Stars | 31,505 |
+| Forks | 10,025 |
+| Stars this month | 216 |
 
 ---
 
@@ -93,100 +93,100 @@ MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,811 |
+| Stars | 6,820 |
 | Forks | 1,715 |
-| Stars this month | 131 |
+| Stars this month | 129 |
 
 ---
 
-## 8. [metadist/synaplan](https://github.com/metadist/synaplan)
+## 8. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
 
-Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
+SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,502 |
-| Forks | 180 |
-| Stars this month | 1,043 |
+| Stars | 75,484 |
+| Forks | 25,208 |
+| Stars this month | 675 |
 
 ---
 
-## 9. [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka)
-
-个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 6,148 |
-| Forks | 1,175 |
-| Stars this month | 243 |
-
----
-
-## 10. [openemr/openemr](https://github.com/openemr/openemr)
+## 9. [openemr/openemr](https://github.com/openemr/openemr)
 
 The most popular open source electronic health records and medical practice management solution.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,707 |
-| Forks | 3,182 |
-| Stars this month | 102 |
+| Stars | 5,714 |
+| Forks | 3,190 |
+| Stars this month | 104 |
 
 ---
 
-## 11. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
+## 10. [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka)
+
+个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 6,166 |
+| Forks | 1,179 |
+| Stars this month | 243 |
+
+---
+
+## 11. [metadist/synaplan](https://github.com/metadist/synaplan)
+
+Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 1,530 |
+| Forks | 180 |
+| Stars this month | 975 |
+
+---
+
+## 12. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
 
 A self hostable app that tracks prices and sends you notifications when prices match your preferences
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,845 |
-| Forks | 146 |
-| Stars this month | 327 |
+| Stars | 1,850 |
+| Forks | 147 |
+| Stars this month | 326 |
 
 ---
 
-## 12. [vimeo/psalm](https://github.com/vimeo/psalm)
+## 13. [vimeo/psalm](https://github.com/vimeo/psalm)
 
 A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,951 |
-| Forks | 777 |
-| Stars this month | 34 |
+| Stars | 5,952 |
+| Forks | 780 |
+| Stars this month | 33 |
 
 ---
 
-## 13. [filamentphp/filament](https://github.com/filamentphp/filament)
+## 14. [filamentphp/filament](https://github.com/filamentphp/filament)
 
 An open-source framework for building polished, maintainable business software with Laravel.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 32,761 |
+| Stars | 32,772 |
 | Forks | 4,273 |
-| Stars this month | 282 |
-
----
-
-## 14. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
-
-A free, self-hostable news aggregator…
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 16,828 |
-| Forks | 1,417 |
-| Stars this month | 245 |
+| Stars this month | 287 |
 
 ---
 
@@ -197,99 +197,112 @@ Free, open-source church management software for people, families, groups, event
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,025 |
-| Forks | 694 |
+| Stars | 1,028 |
+| Forks | 701 |
 | Stars this month | 29 |
 
 ---
 
-## 16. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)
+## 16. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
 
-Free and Open Source ERP software
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 12,491 |
-| Forks | 668 |
-| Stars this month | 254 |
-
----
-
-## 17. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
-
-SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+A free, self-hostable news aggregator…
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,439 |
-| Forks | 25,207 |
-| Stars this month | 662 |
+| Stars | 16,839 |
+| Forks | 1,427 |
+| Stars this month | 248 |
 
 ---
 
-## 18. [danog/MadelineProto](https://github.com/danog/MadelineProto)
-
-Async PHP client API for the telegram MTProto protocol
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 3,579 |
-| Forks | 953 |
-| Stars this month | 29 |
-
----
-
-## 19. [wallabag/wallabag](https://github.com/wallabag/wallabag)
+## 17. [wallabag/wallabag](https://github.com/wallabag/wallabag)
 
 wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 13,110 |
-| Forks | 939 |
-| Stars this month | 75 |
+| Stars | 13,114 |
+| Forks | 936 |
+| Stars this month | 79 |
 
 ---
 
-## 20. [bagisto/bagisto](https://github.com/bagisto/bagisto)
+## 18. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) 🆕
+
+Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 7,999 |
+| Forks | 3,680 |
+| Stars this month | 122 |
+
+---
+
+## 19. [bagisto/bagisto](https://github.com/bagisto/bagisto)
 
 Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 28,584 |
-| Forks | 3,435 |
-| Stars this month | 230 |
+| Stars | 28,604 |
+| Forks | 3,441 |
+| Stars this month | 246 |
 
 ---
 
-## 21. [krayin/laravel-crm](https://github.com/krayin/laravel-crm) 🆕
+## 20. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)
 
-Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
+Free and Open Source ERP software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 24,388 |
-| Forks | 1,728 |
-| Stars this month | 239 |
+| Stars | 12,510 |
+| Forks | 669 |
+| Stars this month | 266 |
 
 ---
 
-## 22. [opnsense/core](https://github.com/opnsense/core)
+## 21. [danog/MadelineProto](https://github.com/danog/MadelineProto)
 
-OPNsense GUI, API and systems backend
+Async PHP client API for the telegram MTProto protocol
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,924 |
-| Forks | 1,058 |
-| Stars this month | 121 |
+| Stars | 3,581 |
+| Forks | 953 |
+| Stars this month | 29 |
+
+---
+
+## 22. [cedar2025/Xboard](https://github.com/cedar2025/Xboard) 🆕
+
+High-performance panel based on V2board secondary development supporting new protocols and new features
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 4,998 |
+| Forks | 1,402 |
+| Stars this month | 134 |
+
+---
+
+## 23. [ellite/Wallos](https://github.com/ellite/Wallos) 🆕
+
+Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 9,045 |
+| Forks | 499 |
+| Stars this month | 194 |
 
 ---

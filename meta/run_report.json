@@ -1,18 +1,18 @@
 {
-  "run_timestamp": "2026-12-21T05:27:30Z",
+  "run_timestamp": "2026-12-23T05:53:54Z",
   "total_snapshots": 1,
   "snapshots": [
     {
       "language": "swift",
       "since": "monthly",
-      "timestamp": "2026-12-21T05:27:30Z",
-      "total_count": 16,
-      "new_repos_count": 4,
-      "quality_score": 97.5
+      "timestamp": "2026-12-23T05:53:54Z",
+      "total_count": 14,
+      "new_repos_count": 2,
+      "quality_score": 97.14
     }
   ],
   "metadata": {
     "quality_check_passed": true,
-    "new_repos_count": 4
+    "new_repos_count": 2
   }
 }
