@@ -1,267 +1,308 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-23T05:52:58Z
-**Total Repositories:** 20
-**New Entries:** 13
-**Quality Score:** 98.00/100
+**Snapshot Time:** 2026-12-24T05:56:57Z
+**Total Repositories:** 23
+**New Entries:** 19
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) 🆕
+## 1. [mlflow/mlflow](https://github.com/mlflow/mlflow) 🆕
 
-NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,383 |
-| Forks | 809 |
-| Stars today | 2,518 |
+| Stars | 29,706 |
+| Forks | 6,811 |
+| Stars today | 14 |
 
 ---
 
-## 2. [google/GNM](https://github.com/google/GNM)
+## 2. [pydantic/pydantic](https://github.com/pydantic/pydantic) 🆕
 
-An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+Data validation using Python type hints
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,432 |
-| Forks | 763 |
-| Stars today | 2,312 |
+| Stars | 30,273 |
+| Forks | 3,412 |
+| Stars today | 34 |
 
 ---
 
-## 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) 🆕
+## 3. [apache/kafka](https://github.com/apache/kafka) 🆕
 
-A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
-| Language | C++ |
-| Stars | 12,253 |
-| Forks | 1,295 |
-| Stars today | 568 |
+| Language | Java |
+| Stars | 34,490 |
+| Forks | 15,793 |
+| Stars today | 17 |
 
 ---
 
-## 4. [google/skills](https://github.com/google/skills) 🆕
+## 4. [solidjs/solid](https://github.com/solidjs/solid) 🆕
 
-Agent Skills for Google products and technologies
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 26,820 |
-| Forks | 2,234 |
-| Stars today | 117 |
-
----
-
-## 5. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 54,320 |
-| Forks | 7,784 |
-| Stars today | 828 |
-
----
-
-## 6. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) 🆕
-
-"Vibe-Trading: Your Personal Trading Agent"
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 42,613 |
-| Forks | 6,762 |
-| Stars today | 838 |
-
----
-
-## 7. [NVIDIA/garak](https://github.com/NVIDIA/garak) 🆕
-
-the LLM vulnerability scanner
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 12,630 |
-| Forks | 1,883 |
-| Stars today | 1,025 |
-
----
-
-## 8. [google-research/harness2](https://github.com/google-research/harness2)
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 32,605 |
-| Forks | 3,218 |
-| Stars today | 510 |
-
----
-
-## 9. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) 🆕
-
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 60,097 |
-| Forks | 4,658 |
-| Stars today | 63 |
-
----
-
-## 10. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
-
-The #1 Open Source Pentest Harness
+A declarative, efficient, and flexible JavaScript library for building user interfaces.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,182 |
-| Forks | 799 |
-| Stars today | 1,089 |
+| Stars | 37,230 |
+| Forks | 1,265 |
+| Stars today | 1 |
 
 ---
 
-## 11. [MengTo/Skills](https://github.com/MengTo/Skills) 🆕
+## 5. [sveltejs/svelte](https://github.com/sveltejs/svelte) 🆕
 
-Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-
-| Metric | Value |
-|--------|-------|
-| Language | HTML |
-| Stars | 13,275 |
-| Forks | 1,399 |
-| Stars today | 920 |
-
----
-
-## 12. [1jehuang/jcode](https://github.com/1jehuang/jcode)
-
-High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,799 |
-| Forks | 2,782 |
-| Stars today | 338 |
-
----
-
-## 13. [twbs/bootstrap](https://github.com/twbs/bootstrap) 🆕
-
-The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
+web development for the rest of us
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 175,471 |
-| Forks | 78,585 |
-| Stars today | 22 |
+| Stars | 90,273 |
+| Forks | 5,442 |
+| Stars today | 24 |
 
 ---
 
-## 14. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🆕
+## 6. [golang/go](https://github.com/golang/go) 🆕
+
+The Go programming language
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 138,441 |
+| Forks | 19,595 |
+| Stars today | 45 |
+
+---
+
+## 7. [dmlc/xgboost](https://github.com/dmlc/xgboost) 🆕
+
+Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 29,200 |
+| Forks | 9,049 |
+| Stars today | 5 |
+
+---
+
+## 8. [vllm-project/vllm](https://github.com/vllm-project/vllm) 🆕
+
+A high-throughput and memory-efficient inference and serving engine for LLMs
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 99,458 |
+| Forks | 26,732 |
+| Stars today | 55 |
+
+---
+
+## 9. [n8n-io/n8n](https://github.com/n8n-io/n8n) 🆕
+
+Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 215,233 |
+| Forks | 61,971 |
+| Stars today | 139 |
+
+---
+
+## 10. [electron/electron](https://github.com/electron/electron) 🆕
+
+Build cross-platform desktop apps with JavaScript, HTML, and CSS
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 124,564 |
+| Forks | 18,011 |
+| Stars today | 17 |
+
+---
+
+## 11. [eslint/eslint](https://github.com/eslint/eslint) 🆕
+
+Find and fix problems in your JavaScript code.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 27,793 |
+| Forks | 5,241 |
+| Stars today | 4 |
+
+---
+
+## 12. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
+
+π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 110,181 |
+| Forks | 14,188 |
+| Stars today | 649 |
+
+---
+
+## 13. [gohugoio/hugo](https://github.com/gohugoio/hugo) 🆕
+
+The world’s fastest framework for building websites.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 90,950 |
+| Forks | 8,494 |
+| Stars today | 14 |
+
+---
+
+## 14. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 167,603 |
-| Forks | 17,530 |
-| Stars today | 432 |
+| Stars | 168,820 |
+| Forks | 17,624 |
+| Stars today | 1,249 |
 
 ---
 
-## 15. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+## 15. [mongodb/mongo](https://github.com/mongodb/mongo) 🆕
 
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+The MongoDB Database
 
 | Metric | Value |
 |--------|-------|
-| Language | Rust |
-| Stars | 13,387 |
-| Forks | 1,013 |
-| Stars today | 802 |
+| Language | C++ |
+| Stars | 28,813 |
+| Forks | 5,872 |
+| Stars today | 7 |
 
 ---
 
-## 16. [earendil-works/pi](https://github.com/earendil-works/pi) 🆕
+## 16. [keycloak/keycloak](https://github.com/keycloak/keycloak) 🆕
+
+Open Source Identity and Access Management For Modern Applications and Services
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 38,652 |
+| Forks | 9,422 |
+| Stars today | 23 |
+
+---
+
+## 17. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) 🆕
+
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 8,906 |
+| Forks | 874 |
+| Stars today | 851 |
+
+---
+
+## 18. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 11,411 |
+| Forks | 942 |
+| Stars today | 2,957 |
+
+---
+
+## 19. [earendil-works/pi](https://github.com/earendil-works/pi)
 
 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 128,641 |
-| Forks | 16,729 |
-| Stars today | 321 |
+| Stars | 129,067 |
+| Forks | 16,774 |
+| Stars today | 526 |
 
 ---
 
-## 17. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) 🆕
+## 20. [appwrite/appwrite](https://github.com/appwrite/appwrite) 🆕
 
-UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
-
-| Metric | Value |
-|--------|-------|
-| Language | HTML |
-| Stars | 7,587 |
-| Forks | 359 |
-| Stars today | 127 |
-
----
-
-## 18. [vitejs/vite](https://github.com/vitejs/vite) 🆕
-
-Next generation frontend tooling. It's fast!
+The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 84,857 |
-| Forks | 9,341 |
-| Stars today | 42 |
+| Stars | 59,276 |
+| Forks | 5,942 |
+| Stars today | 34 |
 
 ---
 
-## 19. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 21. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
-Cinematic launch films and motion design from code, directed by your coding agent.
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 10,732 |
-| Forks | 664 |
-| Stars today | 1,949 |
+| Language | Go |
+| Stars | 60,501 |
+| Forks | 4,682 |
+| Stars today | 414 |
 
 ---
 
-## 20. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🆕
+## 22. [mrdoob/three.js](https://github.com/mrdoob/three.js) 🆕
 
-real time face swap and one-click video deepfake with only a single image
+JavaScript 3D Library.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 100,872 |
-| Forks | 14,758 |
-| Stars today | 417 |
+| Language | JavaScript |
+| Stars | 122,387 |
+| Forks | 37,470 |
+| Stars today | 150 |
+
+---
+
+## 23. [evanw/esbuild](https://github.com/evanw/esbuild) 🆕
+
+An extremely fast bundler for the web
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 40,354 |
+| Forks | 1,448 |
+| Stars today | 4 |
 
 ---

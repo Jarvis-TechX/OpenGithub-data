@@ -1,230 +1,334 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-23T05:53:06Z
-**Total Repositories:** 17
-**New Entries:** 16
+**Snapshot Time:** 2026-12-24T05:57:07Z
+**Total Repositories:** 25
+**New Entries:** 23
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) 🆕
+## 1. [golang/go](https://github.com/golang/go) 🆕
+
+The Go programming language
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 138,441 |
+| Forks | 19,595 |
+| Stars today | 45 |
+
+---
+
+## 2. [gohugoio/hugo](https://github.com/gohugoio/hugo) 🆕
+
+The world’s fastest framework for building websites.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 90,950 |
+| Forks | 8,494 |
+| Stars today | 14 |
+
+---
+
+## 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
 Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 60,097 |
-| Forks | 4,658 |
-| Stars today | 63 |
+| Stars | 60,501 |
+| Forks | 4,682 |
+| Stars today | 414 |
 
 ---
 
-## 2. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) 🆕
+## 4. [evanw/esbuild](https://github.com/evanw/esbuild) 🆕
 
-Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
+An extremely fast bundler for the web
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,232 |
-| Forks | 1,504 |
-| Stars today | 48 |
+| Stars | 40,354 |
+| Forks | 1,448 |
+| Stars today | 4 |
 
 ---
 
-## 3. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) 🆕
+## 5. [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) 🆕
+
+CNCF Jaeger, a Distributed Tracing Platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 23,582 |
+| Forks | 3,402 |
+| Stars today | 4 |
+
+---
+
+## 6. [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) 🆕
+
+A powerful little TUI framework 🏗
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 46,229 |
+| Forks | 1,452 |
+| Stars today | 16 |
+
+---
+
+## 7. [helm/helm](https://github.com/helm/helm) 🆕
+
+The Kubernetes Package Manager
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,829 |
+| Forks | 8,013 |
+| Stars today | 2 |
+
+---
+
+## 8. [goharbor/harbor](https://github.com/goharbor/harbor) 🆕
+
+Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,274 |
+| Forks | 5,527 |
+| Stars today | 4 |
+
+---
+
+## 9. [moby/moby](https://github.com/moby/moby) 🆕
+
+The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 72,469 |
+| Forks | 19,210 |
+| Stars today | 25 |
+
+---
+
+## 10. [grafana/grafana](https://github.com/grafana/grafana) 🆕
+
+The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 78,559 |
+| Forks | 15,118 |
+| Stars today | 27 |
+
+---
+
+## 11. [mikefarah/yq](https://github.com/mikefarah/yq) 🆕
+
+yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 16,519 |
+| Forks | 1,019 |
+| Stars today | 5 |
+
+---
+
+## 12. [etcd-io/etcd](https://github.com/etcd-io/etcd) 🆕
+
+Distributed reliable key-value store for the most critical data of a distributed system
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 52,842 |
+| Forks | 10,706 |
+| Stars today | 14 |
+
+---
+
+## 13. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) 🆕
+
+Production-Grade Container Scheduling and Management
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 127,794 |
+| Forks | 44,597 |
+| Stars today | 40 |
+
+---
+
+## 14. [go-gorm/gorm](https://github.com/go-gorm/gorm) 🆕
+
+The fantastic ORM library for Golang, aims to be developer friendly
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 40,060 |
+| Forks | 4,283 |
+| Stars today | 3 |
+
+---
+
+## 15. [containerd/containerd](https://github.com/containerd/containerd) 🆕
+
+An open and reliable container runtime
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 21,656 |
+| Forks | 4,305 |
+| Stars today | 5 |
+
+---
+
+## 16. [go-gitea/gitea](https://github.com/go-gitea/gitea) 🆕
+
+Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 59,817 |
+| Forks | 7,571 |
+| Stars today | 23 |
+
+---
+
+## 17. [podman-container-tools/podman](https://github.com/podman-container-tools/podman) 🆕
+
+Podman: A tool for managing OCI containers and pods.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 33,599 |
+| Forks | 3,538 |
+| Stars today | 12 |
+
+---
+
+## 18. [spf13/cobra](https://github.com/spf13/cobra) 🆕
+
+A Commander for modern Go CLI interactions
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 45,003 |
+| Forks | 3,359 |
+| Stars today | 6 |
+
+---
+
+## 19. [mudler/LocalAI](https://github.com/mudler/LocalAI) 🆕
+
+LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 51,112 |
+| Forks | 4,735 |
+| Stars today | 27 |
+
+---
+
+## 20. [cli/cli](https://github.com/cli/cli) 🆕
+
+GitHub’s official command line tool
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 47,764 |
+| Forks | 9,487 |
+| Stars today | 28 |
+
+---
+
+## 21. [pingcap/tidb](https://github.com/pingcap/tidb) 🆕
+
+TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 40,887 |
+| Forks | 6,369 |
+| Stars today | 7 |
+
+---
+
+## 22. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
 
 Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,909 |
-| Forks | 234 |
-| Stars today | 290 |
+| Stars | 2,004 |
+| Forks | 241 |
+| Stars today | 44 |
 
 ---
 
-## 4. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
+## 23. [pulumi/pulumi](https://github.com/pulumi/pulumi) 🆕
 
-ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+Pulumi - Infrastructure as Code in any programming language 🚀
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 50,044 |
-| Forks | 18,054 |
-| Stars today | 1,076 |
+| Stars | 26,058 |
+| Forks | 1,554 |
+| Stars today | 5 |
 
 ---
 
-## 5. [Tencent/WeKnora](https://github.com/Tencent/WeKnora) 🆕
+## 24. [istio/istio](https://github.com/istio/istio) 🆕
 
-Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
+Connect, secure, control, and observe services.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 39,868 |
-| Forks | 5,731 |
-| Stars today | 61 |
+| Stars | 38,639 |
+| Forks | 8,523 |
+| Stars today | 4 |
 
 ---
 
-## 6. [QuantumNous/new-api](https://github.com/QuantumNous/new-api) 🆕
+## 25. [caddyserver/caddy](https://github.com/caddyserver/caddy) 🆕
 
-Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
+Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 54,039 |
-| Forks | 13,248 |
-| Stars today | 92 |
-
----
-
-## 7. [Christ9038/Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper) 🆕
-
-闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 2,971 |
-| Forks | 758 |
-| Stars today | 59 |
-
----
-
-## 8. [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) 🆕
-
-A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,400 |
-| Forks | 303 |
-| Stars today | 15 |
-
----
-
-## 9. [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) 🆕
-
-Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 61,159 |
-| Forks | 9,366 |
-| Stars today | 63 |
-
----
-
-## 10. [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) 🆕
-
-Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 14,610 |
-| Forks | 1,371 |
-| Stars today | 14 |
-
----
-
-## 11. [juanfont/headscale](https://github.com/juanfont/headscale) 🆕
-
-An open source, self-hosted implementation of the Tailscale control server
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 47,227 |
-| Forks | 2,704 |
-| Stars today | 52 |
-
----
-
-## 12. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) 🆕
-
-Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,710 |
-| Forks | 141 |
-| Stars today | 76 |
-
----
-
-## 13. [dagucloud/dagu](https://github.com/dagucloud/dagu)
-
-Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 4,904 |
-| Forks | 497 |
-| Stars today | 10 |
-
----
-
-## 14. [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) 🆕
-
-Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 16,269 |
-| Forks | 819 |
-| Stars today | 24 |
-
----
-
-## 15. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) 🆕
-
-Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 47,978 |
-| Forks | 10,471 |
-| Stars today | 96 |
-
----
-
-## 16. [avelino/awesome-go](https://github.com/avelino/awesome-go) 🆕
-
-A curated list of awesome Go frameworks, libraries and software
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 201,247 |
-| Forks | 13,899 |
-| Stars today | 237 |
-
----
-
-## 17. [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) 🆕
-
-Easily sideload the IPA to AppleTV
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,950 |
-| Forks | 126 |
-| Stars today | 8 |
+| Stars | 80,419 |
+| Forks | 5,470 |
+| Stars today | 39 |
 
 ---

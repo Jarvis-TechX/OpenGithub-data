@@ -1,282 +1,281 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-23T05:53:02Z
+**Snapshot Time:** 2026-12-24T05:57:02Z
 **Total Repositories:** 21
-**New Entries:** 16
+**New Entries:** 18
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+## 1. [solidjs/solid](https://github.com/solidjs/solid) 🆕
 
-The #1 Open Source Pentest Harness
+A declarative, efficient, and flexible JavaScript library for building user interfaces.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 5,183 |
-| Forks | 799 |
-| Stars today | 1,089 |
+| Stars | 37,230 |
+| Forks | 1,265 |
+| Stars today | 1 |
 
 ---
 
-## 2. [earendil-works/pi](https://github.com/earendil-works/pi) 🆕
+## 2. [n8n-io/n8n](https://github.com/n8n-io/n8n) 🆕
+
+Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 215,233 |
+| Forks | 61,971 |
+| Stars today | 139 |
+
+---
+
+## 3. [earendil-works/pi](https://github.com/earendil-works/pi)
 
 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 128,641 |
-| Forks | 16,729 |
-| Stars today | 321 |
+| Stars | 129,067 |
+| Forks | 16,774 |
+| Stars today | 526 |
 
 ---
 
-## 3. [vitejs/vite](https://github.com/vitejs/vite) 🆕
+## 4. [appwrite/appwrite](https://github.com/appwrite/appwrite) 🆕
 
-Next generation frontend tooling. It's fast!
+The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 84,857 |
-| Forks | 9,341 |
-| Stars today | 42 |
+| Stars | 59,276 |
+| Forks | 5,942 |
+| Stars today | 34 |
 
 ---
 
-## 4. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 5. [storybookjs/storybook](https://github.com/storybookjs/storybook) 🆕
 
-Cinematic launch films and motion design from code, directed by your coding agent.
+Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 10,734 |
-| Forks | 664 |
-| Stars today | 1,949 |
+| Stars | 92,082 |
+| Forks | 10,577 |
+| Stars today | 14 |
 
 ---
 
-## 5. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) 🆕
+## 6. [outline/outline](https://github.com/outline/outline) 🆕
 
-跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 24,525 |
-| Forks | 2,387 |
-| Stars today | 1,015 |
+| Stars | 41,672 |
+| Forks | 3,741 |
+| Stars today | 15 |
 
 ---
 
-## 6. [immich-app/immich](https://github.com/immich-app/immich)
+## 7. [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) 🆕
 
-High performance self-hosted photo and video management solution.
+Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 123,652 |
-| Forks | 8,046 |
-| Stars today | 210 |
+| Stars | 30,496 |
+| Forks | 8,241 |
+| Stars today | 13 |
 
 ---
 
-## 7. [tianma-if/edgeever](https://github.com/tianma-if/edgeever) 🆕
+## 8. [nrwl/nx](https://github.com/nrwl/nx) 🆕
 
-AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.
+The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,611 |
-| Forks | 2,454 |
-| Stars today | 33 |
+| Stars | 29,532 |
+| Forks | 2,922 |
 
 ---
 
-## 8. [elie222/rakazo](https://github.com/elie222/rakazo) 🆕
+## 9. [nocodb/nocodb](https://github.com/nocodb/nocodb) 🆕
 
-Open-source Grok Bot alternative. Choose your own model and sandbox.
+🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 12,434 |
-| Forks | 2,225 |
-| Stars today | 101 |
+| Stars | 65,814 |
+| Forks | 5,185 |
+| Stars today | 8 |
 
 ---
 
-## 9. [chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama) 🆕
+## 10. [directus/directus](https://github.com/directus/directus) 🆕
 
-🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator "One Sentence to Complete Drama: Fully Automated from Script to Final Video"
+The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,607 |
-| Forks | 3,464 |
-| Stars today | 21 |
+| Stars | 39,373 |
+| Forks | 5,016 |
+| Stars today | 138 |
 
 ---
 
-## 10. [vercel-labs/skills](https://github.com/vercel-labs/skills) 🆕
+## 11. [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) 🆕
+
+Open-source, secure collaboration for defense and government.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 46,768 |
+| Forks | 14,358 |
+| Stars today | 16 |
+
+---
+
+## 12. [nuxt/nuxt](https://github.com/nuxt/nuxt) 🆕
+
+The full-stack Vue framework.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 61,174 |
+| Forks | 5,876 |
+| Stars today | 4 |
+
+---
+
+## 13. [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) 🆕
+
+The toolchain for agent-written machine code
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 6,024 |
+| Forks | 378 |
+| Stars today | 16 |
+
+---
+
+## 14. [onlook-dev/onlook](https://github.com/onlook-dev/onlook) 🆕
+
+The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 28,588 |
+| Forks | 2,259 |
+| Stars today | 85 |
+
+---
+
+## 15. [honojs/hono](https://github.com/honojs/hono) 🆕
+
+Web framework built on Web Standards
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 33,602 |
+| Forks | 1,655 |
+| Stars today | 26 |
+
+---
+
+## 16. [vercel-labs/skills](https://github.com/vercel-labs/skills)
 
 The open agent skills tool - npx skills
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 44,738 |
-| Forks | 4,056 |
-| Stars today | 142 |
+| Stars | 44,874 |
+| Forks | 4,066 |
+| Stars today | 141 |
 
 ---
 
-## 11. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) 🆕
+## 17. [motiondivision/motion](https://github.com/motiondivision/motion) 🆕
 
-The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
+A modern animation library for React and JavaScript
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,464 |
-| Forks | 1,636 |
-| Stars today | 228 |
+| Stars | 37,308 |
+| Forks | 1,808 |
+| Stars today | 86 |
 
 ---
 
-## 12. [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) 🆕
-
-⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 64,675 |
-| Forks | 25,007 |
-| Stars today | 63 |
-
----
-
-## 13. [pascalorg/editor](https://github.com/pascalorg/editor)
-
-Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 26,755 |
-| Forks | 3,350 |
-| Stars today | 95 |
-
----
-
-## 14. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) 🆕
-
-Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 48,808 |
-| Forks | 7,468 |
-| Stars today | 273 |
-
----
-
-## 15. [anthropics/claude-code](https://github.com/anthropics/claude-code) 🆕
+## 18. [anthropics/claude-code](https://github.com/anthropics/claude-code)
 
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 160,166 |
-| Forks | 24,847 |
-| Stars today | 137 |
+| Stars | 160,270 |
+| Forks | 24,844 |
+| Stars today | 138 |
 
 ---
 
-## 16. [readest/readest](https://github.com/readest/readest) 🆕
+## 19. [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) 🆕
 
-Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.
+A utility-first CSS framework for rapid UI development.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 27,641 |
-| Forks | 2,089 |
-| Stars today | 49 |
+| Stars | 99,170 |
+| Forks | 5,751 |
+| Stars today | 30 |
 
 ---
 
-## 17. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+## 20. [supabase/supabase](https://github.com/supabase/supabase) 🆕
 
-AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 23,796 |
-| Forks | 2,014 |
-| Stars today | 107 |
+| Stars | 116,269 |
+| Forks | 14,789 |
+| Stars today | 50 |
 
 ---
 
-## 18. [brijr/gui](https://github.com/brijr/gui) 🆕
+## 21. [jestjs/jest](https://github.com/jestjs/jest) 🆕
 
-Design real interfaces with your own AI agents
+Delightful JavaScript Testing.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 807 |
-| Forks | 99 |
-| Stars today | 59 |
-
----
-
-## 19. [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) 🆕
-
-Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 80,910 |
-| Forks | 5,396 |
-| Stars today | 189 |
-
----
-
-## 20. [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) 🆕
-
-⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 41,834 |
-| Forks | 5,012 |
-| Stars today | 137 |
-
----
-
-## 21. [stablyai/orca](https://github.com/stablyai/orca) 🆕
-
-Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 205,743 |
-| Forks | 13,353 |
-| Stars today | 2,960 |
+| Stars | 45,474 |
+| Forks | 6,726 |
+| Stars today | 2 |
 
 ---

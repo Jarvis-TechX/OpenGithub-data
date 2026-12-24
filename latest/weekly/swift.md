@@ -1,10 +1,10 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-23T05:53:32Z
+**Snapshot Time:** 2026-12-24T05:57:34Z
 **Total Repositories:** 12
-**New Entries:** 5
-**Quality Score:** 100.00/100
+**New Entries:** 4
+**Quality Score:** 96.67/100
 
 ---
 
@@ -15,61 +15,59 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 19,465 |
-| Forks | 1,376 |
-| Stars this week | 992 |
+| Stars | 19,588 |
+| Forks | 1,390 |
+| Stars this week | 994 |
 
 ---
 
-## 2. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
-
-Agent S: the state-of-the-art open source computer use agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 13,301 |
-| Forks | 1,563 |
-| Stars this week | 89 |
-
----
-
-## 3. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
+## 2. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
 
 Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,309 |
-| Forks | 797 |
-| Stars this week | 938 |
+| Stars | 15,321 |
+| Forks | 798 |
+| Stars this week | 948 |
 
 ---
 
-## 4. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
+## 3. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
 
-Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
+Agent S: the state-of-the-art open source computer use agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 7,136 |
-| Forks | 559 |
-| Stars this week | 175 |
+| Stars | 13,315 |
+| Forks | 1,565 |
+| Stars this week | 98 |
 
 ---
 
-## 5. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) 🆕
-
-Free Weather Forecast API for non-commercial use
+## 4. [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,866 |
-| Forks | 517 |
-| Stars this week | 45 |
+| Stars | 273 |
+| Forks | 343 |
+| Stars this week | 40 |
+
+---
+
+## 5. [apple/container](https://github.com/apple/container) 🆕
+
+A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 52,779 |
+| Forks | 1,817 |
+| Stars this week | 401 |
 
 ---
 
@@ -80,86 +78,86 @@ Free Weather Forecast API for non-commercial use
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,532 |
-| Forks | 11,671 |
-| Stars this week | 527 |
+| Stars | 121,610 |
+| Forks | 11,733 |
+| Stars this week | 546 |
 
 ---
 
-## 7. [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo)
+## 7. [ARahim3/DigUp](https://github.com/ARahim3/DigUp)
 
-Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
+Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 5,659 |
-| Forks | 435 |
-| Stars this week | 36 |
+| Stars | 7,158 |
+| Forks | 560 |
+| Stars this week | 160 |
 
 ---
 
-## 8. [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk)
-
-The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 7,438 |
-| Forks | 1,068 |
-| Stars this week | 64 |
-
----
-
-## 9. [robbietilton/Compositor](https://github.com/robbietilton/Compositor) 🆕
-
-The Photoshop alternative for Mac
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 19,375 |
-| Forks | 1,931 |
-| Stars this week | 204 |
-
----
-
-## 10. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) 🆕
+## 8. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)
 
 Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 6,915 |
-| Forks | 197 |
-| Stars this week | 306 |
+| Stars | 6,937 |
+| Forks | 198 |
+| Stars this week | 308 |
 
 ---
 
-## 11. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) 🆕
+## 9. [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) 🆕
 
-Conduit — native SwiftUI iOS client for Hermes Agent
+Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 923 |
-| Forks | 144 |
-| Stars this week | 68 |
+| Stars | 29,299 |
+| Forks | 2,780 |
+| Stars this week | 121 |
 
 ---
 
-## 12. [l984-451/Rivulet](https://github.com/l984-451/Rivulet) 🆕
+## 10. [robbietilton/Compositor](https://github.com/robbietilton/Compositor)
 
-A native Apple TV app for Plex, Jellyfin, and Live TV
+The Photoshop alternative for Mac
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 449 |
-| Forks | 91 |
-| Stars this week | 24 |
+| Stars | 19,398 |
+| Forks | 1,933 |
+| Stars this week | 212 |
+
+---
+
+## 11. [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo)
+
+Free Weather Forecast API for non-commercial use
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 6,873 |
+| Forks | 521 |
+| Stars this week | 45 |
+
+---
+
+## 12. [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school) 🆕
+
+给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 1,757 |
+| Forks | 466 |
+| Stars this week | 248 |
 
 ---

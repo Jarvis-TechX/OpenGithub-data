@@ -1,228 +1,282 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-23T05:53:08Z
-**Total Repositories:** 17
-**New Entries:** 11
-**Quality Score:** 97.65/100
+**Snapshot Time:** 2026-12-24T05:57:08Z
+**Total Repositories:** 21
+**New Entries:** 14
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [1jehuang/jcode](https://github.com/1jehuang/jcode)
-
-High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 23,799 |
-| Forks | 2,782 |
-| Stars today | 338 |
-
----
-
-## 2. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
-
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 13,388 |
-| Forks | 1,013 |
-| Stars today | 802 |
-
----
-
-## 3. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
+## 1. [ruvnet/RuView](https://github.com/ruvnet/RuView)
 
 π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 109,821 |
-| Forks | 14,159 |
-| Stars today | 1,367 |
+| Stars | 110,182 |
+| Forks | 14,188 |
+| Stars today | 649 |
 
 ---
 
-## 4. [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) 🆕
-
-Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 73,130 |
-| Forks | 3,679 |
-| Stars today | 91 |
-
----
-
-## 5. [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) 🆕
-
-OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 7,880 |
-| Forks | 681 |
-| Stars today | 57 |
-
----
-
-## 6. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 🆕
-
-The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 129,840 |
-| Forks | 7,939 |
-| Stars today | 468 |
-
----
-
-## 7. [trycua/cua](https://github.com/trycua/cua) 🆕
-
-Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 36,847 |
-| Forks | 2,793 |
-| Stars today | 132 |
-
----
-
-## 8. [Ray-lea/Argus](https://github.com/Ray-lea/Argus) 🆕
-
-现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 33,290 |
-| Forks | 1,097 |
-| Stars today | 1,934 |
-
----
-
-## 9. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
+## 2. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
 
 Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,682 |
-| Forks | 700 |
-| Stars today | 273 |
+| Stars | 5,845 |
+| Forks | 722 |
+| Stars today | 246 |
 
 ---
 
-## 10. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) 🆕
+## 3. [tokio-rs/tokio](https://github.com/tokio-rs/tokio) 🆕
 
-Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,120 |
-| Forks | 541 |
-| Stars today | 321 |
+| Stars | 34,199 |
+| Forks | 3,558 |
+| Stars today | 36 |
 
 ---
 
-## 11. [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence)
+## 4. [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)
 
-A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.
+Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,905 |
-| Forks | 130 |
-| Stars today | 87 |
+| Stars | 73,199 |
+| Forks | 3,685 |
+| Stars today | 82 |
 
 ---
 
-## 12. [oven-sh/bun](https://github.com/oven-sh/bun)
+## 5. [rust-lang/rust](https://github.com/rust-lang/rust) 🆕
+
+Empowering everyone to build reliable and efficient software.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 121,954 |
+| Forks | 16,214 |
+| Stars today | 111 |
+
+---
+
+## 6. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 13,848 |
+| Forks | 1,035 |
+| Stars today | 640 |
+
+---
+
+## 7. [pnpm/pnpm](https://github.com/pnpm/pnpm) 🆕
+
+Fast, disk space efficient package manager
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 37,348 |
+| Forks | 2,061 |
+| Stars today | 11 |
+
+---
+
+## 8. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,977 |
+| Forks | 2,792 |
+| Stars today | 269 |
+
+---
+
+## 9. [oven-sh/bun](https://github.com/oven-sh/bun)
 
 Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 97,589 |
-| Forks | 5,290 |
-| Stars today | 64 |
+| Stars | 97,492 |
+| Forks | 5,296 |
+| Stars today | 54 |
 
 ---
 
-## 13. [shadijhade/glint](https://github.com/shadijhade/glint)
+## 10. [astral-sh/ruff](https://github.com/astral-sh/ruff) 🆕
 
-A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.
+An extremely fast Python linter and code formatter, written in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 552 |
-| Forks | 40 |
-| Stars today | 65 |
+| Stars | 52,084 |
+| Forks | 2,853 |
+| Stars today | 37 |
 
 ---
 
-## 14. [wezterm/wezterm](https://github.com/wezterm/wezterm) 🆕
+## 11. [vectordotdev/vector](https://github.com/vectordotdev/vector) 🆕
 
-A GPU-accelerated cross-platform terminal emulator and multiplexer written by@wezand implemented in Rust
+A high-performance observability data pipeline.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 30,045 |
-| Forks | 2,042 |
-| Stars today | 55 |
+| Stars | 23,203 |
+| Forks | 2,500 |
+| Stars today | 5 |
 
 ---
 
-## 15. [storytold/effectcraft](https://github.com/storytold/effectcraft) 🆕
+## 12. [rust-lang/cargo](https://github.com/rust-lang/cargo) 🆕
 
-EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
+The Rust package manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,104 |
-| Forks | 4,898 |
+| Stars | 15,994 |
+| Forks | 3,275 |
+| Stars today | 5 |
+
+---
+
+## 13. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) 🆕
+
+Production-grade Rust-native trading engine with deterministic event-driven architecture
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 32,723 |
+| Forks | 4,556 |
+| Stars today | 142 |
+
+---
+
+## 14. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 35,016 |
+| Forks | 1,143 |
+| Stars today | 1,659 |
+
+---
+
+## 15. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) 🆕
+
+An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 137,288 |
+| Forks | 22,709 |
+| Stars today | 274 |
+
+---
+
+## 16. [serde-rs/serde](https://github.com/serde-rs/serde) 🆕
+
+Serialization framework for Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 11,263 |
+| Forks | 1,122 |
+| Stars today | 10 |
+
+---
+
+## 17. [clap-rs/clap](https://github.com/clap-rs/clap) 🆕
+
+A full featured, fast Command Line Argument Parser for Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 17,079 |
+| Forks | 1,354 |
+| Stars today | 2 |
+
+---
+
+## 18. [biomejs/biome](https://github.com/biomejs/biome) 🆕
+
+A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 26,520 |
+| Forks | 1,433 |
+| Stars today | 15 |
+
+---
+
+## 19. [servo/servo](https://github.com/servo/servo) 🆕
+
+Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 39,132 |
+| Forks | 3,999 |
 | Stars today | 44 |
 
 ---
 
-## 16. [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference) 🆕
+## 20. [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) 🆕
+
+Turn your coding agents into research agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,079 |
-| Forks | 212 |
-| Stars today | 16 |
+| Stars | 8,989 |
+| Forks | 658 |
+| Stars today | 18 |
 
 ---
 
-## 17. [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) 🆕
+## 21. [NVIDIA/cuda-rust](https://github.com/NVIDIA/cuda-rust) 🆕
 
-Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
+NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,549 |
-| Forks | 399 |
-| Stars today | 136 |
+| Stars | 4,455 |
+| Forks | 425 |
+| Stars today | 29 |
 
 ---

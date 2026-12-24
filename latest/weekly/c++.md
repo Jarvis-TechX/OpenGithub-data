@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-23T05:53:28Z
-**Total Repositories:** 17
-**New Entries:** 8
+**Snapshot Time:** 2026-12-24T05:57:29Z
+**Total Repositories:** 14
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A high-performance distributed file system designed to address the challenges of
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,253 |
-| Forks | 1,295 |
-| Stars this week | 1,383 |
+| Stars | 12,600 |
+| Forks | 1,322 |
+| Stars this week | 1,847 |
 
 ---
 
@@ -28,9 +28,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,455 |
-| Forks | 1,613 |
-| Stars this week | 2,060 |
+| Stars | 9,673 |
+| Forks | 1,663 |
+| Stars this week | 1,970 |
 
 ---
 
@@ -41,113 +41,113 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,446 |
-| Forks | 1,180 |
-| Stars this week | 271 |
+| Stars | 13,485 |
+| Forks | 1,168 |
+| Stars this week | 272 |
 
 ---
 
-## 4. [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) 🆕
+## 4. [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)
 
 ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 269 |
-| Forks | 169 |
-| Stars this week | 71 |
+| Stars | 287 |
+| Forks | 172 |
+| Stars this week | 77 |
 
 ---
 
-## 5. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
-
-An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,967 |
-| Forks | 662 |
-| Stars this week | 142 |
-
----
-
-## 6. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) 🆕
-
-A high performance, editable terrain system for Godot 4.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 5,480 |
-| Forks | 494 |
-| Stars this week | 161 |
-
----
-
-## 7. [mw00/project-maya](https://github.com/mw00/project-maya)
+## 5. [mw00/project-maya](https://github.com/mw00/project-maya)
 
 Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,416 |
-| Forks | 676 |
-| Stars this week | 373 |
+| Stars | 4,456 |
+| Forks | 687 |
+| Stars this week | 340 |
 
 ---
 
-## 8. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 6. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
 ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,712 |
-| Forks | 9,518 |
-| Stars this week | 185 |
+| Stars | 51,741 |
+| Forks | 9,529 |
+| Stars this week | 190 |
 
 ---
 
-## 9. [vpinball/vpinball](https://github.com/vpinball/vpinball) 🆕
+## 7. [MariaDB/server](https://github.com/MariaDB/server) 🆕
 
-Visual Pinball - An open source pinball table editor and simulator.
+MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,197 |
-| Forks | 215 |
-| Stars this week | 49 |
+| Stars | 8,846 |
+| Forks | 2,313 |
+| Stars this week | 75 |
 
 ---
 
-## 10. [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
+## 8. [incoai/splash](https://github.com/incoai/splash) 🆕
 
-Industry-standard navigation-mesh toolset for games
+A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,887 |
-| Forks | 1,965 |
-| Stars this week | 132 |
+| Stars | 4,870 |
+| Forks | 527 |
+| Stars this week | 538 |
 
 ---
 
-## 11. [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT)
+## 9. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
 
-LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization
+An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,772 |
-| Forks | 545 |
-| Stars this week | 71 |
+| Stars | 5,065 |
+| Forks | 670 |
+| Stars this week | 134 |
+
+---
+
+## 10. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)
+
+A high performance, editable terrain system for Godot 4.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 5,502 |
+| Forks | 498 |
+| Stars this week | 160 |
+
+---
+
+## 11. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) 🆕
+
+LLM inference in C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 140,452 |
+| Forks | 27,736 |
+| Stars this week | 1,075 |
 
 ---
 
@@ -158,73 +158,34 @@ Geometry library for topological robustness
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,532 |
-| Forks | 316 |
-| Stars this week | 38 |
+| Stars | 2,545 |
+| Forks | 318 |
+| Stars this week | 50 |
 
 ---
 
-## 13. [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) 🆕
+## 13. [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT)
 
-Open source IFC library and geometry engine
+LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,105 |
-| Forks | 1,057 |
-| Stars this week | 29 |
+| Stars | 3,777 |
+| Forks | 549 |
+| Stars this week | 68 |
 
 ---
 
-## 14. [imputnet/helium](https://github.com/imputnet/helium) 🆕
+## 14. [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio) 🆕
 
-Private, fast, and honest web browser
+Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 24,189 |
-| Forks | 791 |
-| Stars this week | 347 |
-
----
-
-## 15. [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) 🆕
-
-Tesseract Open Source OCR Engine (main repository)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 78,048 |
-| Forks | 10,969 |
-| Stars this week | 131 |
-
----
-
-## 16. [ARMSX2/ARMSX3](https://github.com/ARMSX2/ARMSX3) 🆕
-
-Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 1,280 |
-| Forks | 91 |
-| Stars this week | 75 |
-
----
-
-## 17. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) 🆕
-
-A free and strong UCI chess engine
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 17,903 |
-| Forks | 3,282 |
-| Stars this week | 121 |
+| Stars | 4,228 |
+| Forks | 567 |
+| Stars this week | 79 |
 
 ---

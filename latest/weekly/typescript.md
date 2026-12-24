@@ -1,9 +1,9 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-23T05:53:20Z
+**Snapshot Time:** 2026-12-24T05:57:21Z
 **Total Repositories:** 18
-**New Entries:** 6
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Cinematic launch films and motion design from code, directed by your coding agen
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 10,734 |
-| Forks | 664 |
-| Stars this week | 8,028 |
+| Stars | 11,808 |
+| Forks | 730 |
+| Stars this week | 9,219 |
 
 ---
 
@@ -28,9 +28,9 @@ Cinematic launch films and motion design from code, directed by your coding agen
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 24,525 |
-| Forks | 2,387 |
-| Stars this week | 7,768 |
+| Stars | 24,954 |
+| Forks | 2,422 |
+| Stars this week | 6,692 |
 
 ---
 
@@ -41,113 +41,113 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 205,743 |
-| Forks | 13,353 |
-| Stars this week | 19,518 |
+| Stars | 208,676 |
+| Forks | 13,545 |
+| Stars this week | 19,541 |
 
 ---
 
-## 4. [garrytan/gstack](https://github.com/garrytan/gstack)
-
-Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 145,462 |
-| Forks | 21,504 |
-| Stars this week | 1,340 |
-
----
-
-## 5. [yikart/AiToEarn](https://github.com/yikart/AiToEarn)
+## 4. [yikart/AiToEarn](https://github.com/yikart/AiToEarn)
 
 Let's use AI to Earn!
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,928 |
-| Forks | 5,293 |
-| Stars this week | 1,713 |
+| Stars | 30,997 |
+| Forks | 5,316 |
+| Stars this week | 1,590 |
 
 ---
 
-## 6. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) 🆕
+## 5. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
 
 Your AI workspace for models, agents, and productivity.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 54,724 |
-| Forks | 5,434 |
-| Stars this week | 319 |
+| Stars | 54,758 |
+| Forks | 5,440 |
+| Stars this week | 334 |
 
 ---
 
-## 7. [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)
+## 6. [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)
 
 BookOrbit: Your Reading Space
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,838 |
-| Forks | 678 |
-| Stars this week | 743 |
+| Stars | 8,899 |
+| Forks | 680 |
+| Stars this week | 760 |
 
 ---
 
-## 8. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+## 7. [garrytan/gstack](https://github.com/garrytan/gstack)
 
-Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 112,367 |
-| Forks | 10,560 |
-| Stars this week | 6,148 |
+| Stars | 145,582 |
+| Forks | 21,511 |
+| Stars this week | 1,292 |
 
 ---
 
-## 9. [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)
+## 8. [immich-app/immich](https://github.com/immich-app/immich)
+
+High performance self-hosted photo and video management solution.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 123,777 |
+| Forks | 8,061 |
+| Stars this week | 2,189 |
+
+---
+
+## 9. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
+
+The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 16,848 |
+| Forks | 1,669 |
+| Stars this week | 1,617 |
+
+---
+
+## 10. [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)
 
 Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 12,164 |
-| Forks | 1,536 |
-| Stars this week | 171 |
+| Stars | 12,201 |
+| Forks | 1,542 |
+| Stars this week | 168 |
 
 ---
 
-## 10. [anomalyco/models.dev](https://github.com/anomalyco/models.dev) 🆕
-
-An open-source database of AI models.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 8,056 |
-| Forks | 2,464 |
-| Stars this week | 113 |
-
----
-
-## 11. [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) 🆕
+## 11. [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST)
 
 autonomous red teaming platform; multi-agent offensive-security meta-harness
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,528 |
-| Forks | 1,634 |
-| Stars this week | 257 |
+| Stars | 7,553 |
+| Forks | 1,644 |
+| Stars this week | 280 |
 
 ---
 
@@ -158,86 +158,86 @@ Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-st
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,068 |
-| Forks | 1,654 |
-| Stars this week | 331 |
+| Stars | 15,095 |
+| Forks | 1,660 |
+| Stars this week | 349 |
 
 ---
 
-## 13. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) 🆕
+## 13. [anomalyco/models.dev](https://github.com/anomalyco/models.dev)
 
-The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
+An open-source database of AI models.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,464 |
-| Forks | 1,636 |
-| Stars this week | 1,497 |
+| Stars | 8,083 |
+| Forks | 2,472 |
+| Stars this week | 120 |
 
 ---
 
-## 14. [immich-app/immich](https://github.com/immich-app/immich) 🆕
+## 14. [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) 🆕
 
-High performance self-hosted photo and video management solution.
+Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 123,652 |
-| Forks | 8,046 |
-| Stars this week | 2,114 |
+| Stars | 30,496 |
+| Forks | 8,241 |
+| Stars this week | 73 |
 
 ---
 
-## 15. [konvajs/konva](https://github.com/konvajs/konva)
-
-Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 15,473 |
-| Forks | 1,144 |
-| Stars this week | 230 |
-
----
-
-## 16. [cline/cline](https://github.com/cline/cline) 🆕
+## 15. [cline/cline](https://github.com/cline/cline)
 
 Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 72,308 |
-| Forks | 8,218 |
-| Stars this week | 228 |
+| Stars | 72,327 |
+| Forks | 8,226 |
+| Stars this week | 223 |
 
 ---
 
-## 17. [monid-ai/monid](https://github.com/monid-ai/monid)
+## 16. [pascalorg/editor](https://github.com/pascalorg/editor) 🆕
 
-Monid - OpenRouter for agent tools. Join our community athttps://discord.gg/rQzztcgJV8
+Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,089 |
-| Forks | 836 |
-| Stars this week | 406 |
+| Stars | 26,816 |
+| Forks | 3,360 |
+| Stars this week | 564 |
 
 ---
 
-## 18. [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom)
+## 17. [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) 🆕
 
-Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
+The toolchain for agent-written machine code
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 2,906 |
-| Forks | 435 |
-| Stars this week | 334 |
+| Stars | 6,024 |
+| Forks | 378 |
+| Stars this week | 372 |
+
+---
+
+## 18. [ant-design/ant-design](https://github.com/ant-design/ant-design) 🆕
+
+An enterprise-class UI design language and React UI library
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 100,728 |
+| Forks | 54,607 |
+| Stars this week | 143 |
 
 ---

@@ -1,66 +1,79 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-23T05:53:05Z
-**Total Repositories:** 20
-**New Entries:** 19
+**Snapshot Time:** 2026-12-24T05:57:05Z
+**Total Repositories:** 23
+**New Entries:** 15
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [grokability/snipe-it](https://github.com/grokability/snipe-it) 🆕
-
-A free open source IT asset/license management system
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 15,425 |
-| Forks | 4,142 |
-| Stars today | 5 |
-
----
-
-## 2. [nextcloud/all-in-one](https://github.com/nextcloud/all-in-one) 🆕
-
-📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,986 |
-| Forks | 1,146 |
-| Stars today | 6 |
-
----
-
-## 3. [coollabsio/coolify](https://github.com/coollabsio/coolify) 🆕
+## 1. [coollabsio/coolify](https://github.com/coollabsio/coolify)
 
 An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 68,593 |
-| Forks | 6,331 |
-| Stars today | 52 |
+| Stars | 68,629 |
+| Forks | 6,335 |
+| Stars today | 39 |
 
 ---
 
-## 4. [cedar2025/Xboard](https://github.com/cedar2025/Xboard) 🆕
+## 2. [symfony/symfony](https://github.com/symfony/symfony) 🆕
+
+The Symfony PHP framework
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 31,508 |
+| Forks | 10,034 |
+| Stars today | 5 |
+
+---
+
+## 3. [nextcloud/server](https://github.com/nextcloud/server)
+
+☁️ Nextcloud server, a safe home for all your data
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 38,013 |
+| Forks | 5,538 |
+| Stars today | 17 |
+
+---
+
+## 4. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+
+SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 75,509 |
+| Forks | 25,210 |
+| Stars today | 28 |
+
+---
+
+## 5. [cedar2025/Xboard](https://github.com/cedar2025/Xboard)
 
 High-performance panel based on V2board secondary development supporting new protocols and new features
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,998 |
+| Stars | 5,003 |
 | Forks | 1,402 |
-| Stars today | 7 |
+| Stars today | 11 |
 
 ---
 
-## 5. [twigphp/Twig](https://github.com/twigphp/Twig) 🆕
+## 6. [twigphp/Twig](https://github.com/twigphp/Twig)
 
 Twig, the flexible, fast, and secure template language for PHP
 
@@ -68,199 +81,220 @@ Twig, the flexible, fast, and secure template language for PHP
 |--------|-------|
 | Language | PHP |
 | Stars | 8,385 |
-| Forks | 1,301 |
+| Forks | 1,305 |
 
 ---
 
-## 6. [nextcloud/server](https://github.com/nextcloud/server)
+## 7. [krayin/laravel-crm](https://github.com/krayin/laravel-crm) 🆕
 
-☁️ Nextcloud server, a safe home for all your data
+Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 38,001 |
-| Forks | 5,537 |
-| Stars today | 53 |
+| Stars | 24,415 |
+| Forks | 1,730 |
+| Stars today | 11 |
 
 ---
 
-## 7. [bagisto/bagisto](https://github.com/bagisto/bagisto) 🆕
-
-Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 28,604 |
-| Forks | 3,441 |
-| Stars today | 13 |
-
----
-
-## 8. [ellite/Wallos](https://github.com/ellite/Wallos) 🆕
+## 8. [ellite/Wallos](https://github.com/ellite/Wallos)
 
 Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,045 |
-| Forks | 499 |
-| Stars today | 8 |
+| Stars | 9,050 |
+| Forks | 500 |
+| Stars today | 10 |
 
 ---
 
-## 9. [Qloapps/QloApps](https://github.com/Qloapps/QloApps) 🆕
+## 9. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) 🆕
 
-QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.
+A free, self-hostable news aggregator…
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 14,685 |
-| Forks | 857 |
-| Stars today | 12 |
+| Stars | 16,848 |
+| Forks | 1,430 |
+| Stars today | 14 |
 
 ---
 
-## 10. [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop) 🆕
+## 10. [laravel/framework](https://github.com/laravel/framework) 🆕
 
-WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket onhttps://core.trac.wordpress.org/with every pull request.
+Laravel is a web application framework with expressive, elegant syntax.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,538 |
-| Forks | 3,840 |
-| Stars today | 2 |
+| Stars | 35,432 |
+| Forks | 12,134 |
+| Stars today | 4 |
 
 ---
 
-## 11. [akaunting/akaunting](https://github.com/akaunting/akaunting) 🆕
+## 11. [matomo-org/matomo](https://github.com/matomo-org/matomo) 🆕
 
-Online Accounting Software
+Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo.org/jobsMatomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,406 |
-| Forks | 3,041 |
-| Stars today | 7 |
+| Stars | 22,115 |
+| Forks | 2,956 |
+| Stars today | 5 |
 
 ---
 
-## 12. [kimai/kimai](https://github.com/kimai/kimai) 🆕
+## 12. [omegaup/omegaup](https://github.com/omegaup/omegaup) 🆕
 
-Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version:https://www.kimai.org
+omegaUp automatic programming contest evaluator & arena
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,226 |
-| Forks | 908 |
-| Stars today | 1 |
+| Stars | 391 |
+| Forks | 640 |
 
 ---
 
-## 13. [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) 🆕
+## 13. [grokability/snipe-it](https://github.com/grokability/snipe-it)
 
-个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
+A free open source IT asset/license management system
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,166 |
-| Forks | 1,179 |
-| Stars today | 8 |
+| Stars | 15,423 |
+| Forks | 4,142 |
+| Stars today | 4 |
 
 ---
 
-## 14. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) 🆕
+## 14. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) 🆕
 
-SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,484 |
-| Forks | 25,208 |
-| Stars today | 25 |
-
----
-
-## 15. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) 🆕
-
-A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,644 |
-| Forks | 10,674 |
-| Stars today | 1 |
-
----
-
-## 16. [aonez/Keka](https://github.com/aonez/Keka) 🆕
-
-The macOS & iOS file archiver
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,821 |
-| Forks | 311 |
+| Stars | 8,007 |
+| Forks | 3,685 |
 | Stars today | 3 |
 
 ---
 
-## 17. [osTicket/osTicket](https://github.com/osTicket/osTicket) 🆕
+## 15. [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin) 🆕
 
-The osTicket open source ticketing system official project repository, for versions 1.8 and later
+A web interface for MySQL and MariaDB
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 4,036 |
-| Forks | 1,866 |
+| Stars | 7,996 |
+| Forks | 3,638 |
+
+---
+
+## 16. [dompdf/dompdf](https://github.com/dompdf/dompdf) 🆕
+
+HTML to PDF converter for PHP
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 11,222 |
+| Forks | 1,868 |
 | Stars today | 1 |
 
 ---
 
-## 18. [MISP/MISP](https://github.com/MISP/MISP) 🆕
+## 17. [CarbonPHP/carbon](https://github.com/CarbonPHP/carbon) 🆕
 
-MISP (core software) - Open Source Threat Intelligence and Sharing Platform
+A simple PHP API extension for DateTime.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,820 |
-| Forks | 1,715 |
-| Stars today | 6 |
+| Stars | 216 |
+| Forks | 60 |
 
 ---
 
-## 19. [MiczFlor/RPi-Jukebox-RFID](https://github.com/MiczFlor/RPi-Jukebox-RFID) 🆕
+## 18. [yiisoft/yii2](https://github.com/yiisoft/yii2) 🆕
 
-A Raspberry Pi jukebox, playing local music, podcasts, web radio and streams triggered by RFID cards, web app or home automation. All plug and play via USB. GPIO scripts available.
+Yii 2: The Fast, Secure and Professional PHP Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,852 |
-| Forks | 488 |
+| Stars | 14,271 |
+| Forks | 6,736 |
 
 ---
 
-## 20. [silverstripe/silverstripe-framework](https://github.com/silverstripe/silverstripe-framework) 🆕
+## 19. [vimeo/psalm](https://github.com/vimeo/psalm) 🆕
 
-Silverstripe Framework, the MVC framework that powers Silverstripe CMS
+A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 728 |
-| Forks | 811 |
+| Stars | 5,952 |
+| Forks | 781 |
+
+---
+
+## 20. [bagisto/bagisto](https://github.com/bagisto/bagisto)
+
+Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 28,613 |
+| Forks | 3,444 |
+| Stars today | 12 |
+
+---
+
+## 21. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) 🆕
+
+FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 4,740 |
+| Forks | 783 |
+| Stars today | 4 |
+
+---
+
+## 22. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) 🆕
+
+Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 1,027 |
+| Forks | 703 |
+
+---
+
+## 23. [wallabag/wallabag](https://github.com/wallabag/wallabag) 🆕
+
+wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 13,111 |
+| Forks | 938 |
 
 ---

@@ -1,254 +1,308 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-23T05:52:59Z
-**Total Repositories:** 19
-**New Entries:** 14
-**Quality Score:** 97.89/100
+**Snapshot Time:** 2026-12-24T05:56:58Z
+**Total Repositories:** 23
+**New Entries:** 17
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) 🆕
+## 1. [mlflow/mlflow](https://github.com/mlflow/mlflow) 🆕
 
-NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,387 |
-| Forks | 809 |
-| Stars today | 2,518 |
+| Stars | 29,706 |
+| Forks | 6,811 |
+| Stars today | 14 |
 
 ---
 
-## 2. [google/GNM](https://github.com/google/GNM)
+## 2. [pydantic/pydantic](https://github.com/pydantic/pydantic) 🆕
 
-An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+Data validation using Python type hints
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,432 |
-| Forks | 763 |
-| Stars today | 2,312 |
+| Stars | 30,274 |
+| Forks | 3,412 |
+| Stars today | 34 |
 
 ---
 
-## 3. [google/skills](https://github.com/google/skills) 🆕
+## 3. [vllm-project/vllm](https://github.com/vllm-project/vllm) 🆕
 
-Agent Skills for Google products and technologies
+A high-throughput and memory-efficient inference and serving engine for LLMs
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 26,821 |
-| Forks | 2,234 |
-| Stars today | 117 |
+| Stars | 99,458 |
+| Forks | 26,732 |
+| Stars today | 55 |
 
 ---
 
-## 4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 54,321 |
-| Forks | 7,784 |
-| Stars today | 828 |
-
----
-
-## 5. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-
-"Vibe-Trading: Your Personal Trading Agent"
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 42,614 |
-| Forks | 6,762 |
-| Stars today | 838 |
-
----
-
-## 6. [NVIDIA/garak](https://github.com/NVIDIA/garak) 🆕
-
-the LLM vulnerability scanner
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 12,630 |
-| Forks | 1,883 |
-| Stars today | 1,025 |
-
----
-
-## 7. [google-research/harness2](https://github.com/google-research/harness2)
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 32,605 |
-| Forks | 3,218 |
-| Stars today | 510 |
-
----
-
-## 8. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🆕
+## 4. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 167,607 |
-| Forks | 17,530 |
-| Stars today | 432 |
+| Stars | 168,820 |
+| Forks | 17,624 |
+| Stars today | 1,249 |
 
 ---
 
-## 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🆕
+## 5. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) 🆕
 
-real time face swap and one-click video deepfake with only a single image
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 100,874 |
-| Forks | 14,758 |
-| Stars today | 417 |
+| Stars | 8,906 |
+| Forks | 874 |
+| Stars today | 851 |
 
 ---
 
-## 10. [sirkirby/unifi-mcp](https://github.com/sirkirby/unifi-mcp) 🆕
+## 6. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 11,411 |
+| Forks | 942 |
+| Stars today | 2,957 |
+
+---
+
+## 7. [huggingface/transformers](https://github.com/huggingface/transformers) 🆕
+
+🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 170,182 |
+| Forks | 35,594 |
+| Stars today | 59 |
+
+---
+
+## 8. [streamlit/streamlit](https://github.com/streamlit/streamlit) 🆕
+
+Streamlit — The agent-native framework for data apps and dashboards.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 46,945 |
+| Forks | 4,506 |
+| Stars today | 29 |
+
+---
+
+## 9. [google/GNM](https://github.com/google/GNM)
+
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,102 |
+| Forks | 811 |
+| Stars today | 1,035 |
+
+---
+
+## 10. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+
+3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 54,751 |
+| Forks | 7,824 |
+| Stars today | 546 |
+
+---
+
+## 11. [numpy/numpy](https://github.com/numpy/numpy) 🆕
+
+The fundamental package for scientific computing with Python.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 33,743 |
+| Forks | 13,165 |
+| Stars today | 10 |
+
+---
+
+## 12. [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) 🆕
+
+Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 31,563 |
+| Forks | 3,941 |
+| Stars today | 5 |
+
+---
+
+## 13. [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) 🆕
+
+DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 43,503 |
+| Forks | 5,152 |
+| Stars today | 6 |
+
+---
+
+## 14. [beenuar/AiSOC](https://github.com/beenuar/AiSOC) 🆕
+
+Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,483 |
+| Forks | 1,084 |
+| Stars today | 64 |
+
+---
+
+## 15. [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) 🆕
+
+Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 64,503 |
+| Forks | 12,153 |
+| Stars today | 33 |
+
+---
+
+## 16. [apache/airflow](https://github.com/apache/airflow) 🆕
+
+Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 48,060 |
+| Forks | 18,734 |
+| Stars today | 19 |
+
+---
+
+## 17. [google/skills](https://github.com/google/skills)
+
+Agent Skills for Google products and technologies
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 27,179 |
+| Forks | 2,257 |
+| Stars today | 441 |
+
+---
+
+## 18. [apache/superset](https://github.com/apache/superset) 🆕
+
+Apache Superset is a Data Visualization and Data Exploration Platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 76,105 |
+| Forks | 18,751 |
+| Stars today | 22 |
+
+---
+
+## 19. [sirkirby/unifi-mcp](https://github.com/sirkirby/unifi-mcp)
 
 MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,463 |
-| Forks | 200 |
-| Stars today | 62 |
+| Stars | 1,492 |
+| Forks | 204 |
+| Stars today | 34 |
 
 ---
 
-## 11. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🆕
+## 20. [python-poetry/poetry](https://github.com/python-poetry/poetry) 🆕
 
-LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+Python packaging and dependency management made easy
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 78,571 |
-| Forks | 60,347 |
-| Stars today | 568 |
+| Stars | 34,372 |
+| Forks | 2,754 |
+| Stars today | 9 |
 
 ---
 
-## 12. [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) 🆕
+## 21. [python/cpython](https://github.com/python/cpython) 🆕
 
-TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
+The Python programming language
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,345 |
-| Forks | 3,069 |
-| Stars today | 14 |
+| Stars | 76,815 |
+| Forks | 36,099 |
+| Stars today | 32 |
 
 ---
 
-## 13. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+## 22. [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) 🆕
 
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+The batteries-included agent harness.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 134,305 |
-| Forks | 15,064 |
-| Stars today | 1,362 |
+| Stars | 32,213 |
+| Forks | 4,590 |
+| Stars today | 36 |
 
 ---
 
-## 14. [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 🆕
+## 23. [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) 🆕
 
-Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.
+AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,393 |
-| Forks | 1,960 |
-| Stars today | 72 |
-
----
-
-## 15. [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) 🆕
-
-Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 1,327 |
-| Forks | 441 |
-| Stars today | 75 |
-
----
-
-## 16. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) 🆕
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 86,890 |
-| Forks | 7,743 |
-| Stars today | 315 |
-
----
-
-## 17. [MDX-Tom/gpt-instruct](https://github.com/MDX-Tom/gpt-instruct) 🆕
-
-A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 13,077 |
-| Forks | 1,655 |
-| Stars today | 93 |
-
----
-
-## 18. [usestrix/strix](https://github.com/usestrix/strix) 🆕
-
-Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 81,773 |
-| Forks | 9,598 |
-| Stars today | 215 |
-
----
-
-## 19. [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 🆕
-
-Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 61,424 |
-| Forks | 5,352 |
-| Stars today | 155 |
+| Stars | 86,583 |
+| Forks | 6,656 |
+| Stars today | 254 |
 
 ---

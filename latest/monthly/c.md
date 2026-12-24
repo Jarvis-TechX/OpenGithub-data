@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-23T05:53:48Z
-**Total Repositories:** 15
-**New Entries:** 1
-**Quality Score:** 97.33/100
+**Snapshot Time:** 2026-12-24T05:57:49Z
+**Total Repositories:** 17
+**New Entries:** 3
+**Quality Score:** 100.00/100
 
 ---
 
@@ -15,9 +15,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 158,902 |
-| Forks | 14,519 |
-| Stars this month | 3,737 |
+| Stars | 158,987 |
+| Forks | 14,527 |
+| Stars this month | 3,739 |
 
 ---
 
@@ -28,22 +28,22 @@ Zstandard - Fast real-time compression algorithm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,546 |
-| Forks | 2,784 |
-| Stars this month | 381 |
+| Stars | 28,555 |
+| Forks | 2,788 |
+| Stars this month | 383 |
 
 ---
 
-## 3. [nginx/nginx](https://github.com/nginx/nginx)
+## 3. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
-The official NGINX Open Source repository.
+Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 34,594 |
-| Forks | 8,451 |
-| Stars this month | 1,862 |
+| Stars | 142,856 |
+| Forks | 8,794 |
+| Stars this month | 1,854 |
 
 ---
 
@@ -54,85 +54,87 @@ This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is f
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,828 |
-| Forks | 13,755 |
-| Stars this month | 566 |
+| Stars | 29,851 |
+| Forks | 13,765 |
+| Stars this month | 581 |
 
 ---
 
-## 5. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-
-Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 142,779 |
-| Forks | 8,799 |
-| Stars this month | 1,806 |
-
----
-
-## 6. [VirtualBox/virtualbox](https://github.com/VirtualBox/virtualbox)
+## 5. [VirtualBox/virtualbox](https://github.com/VirtualBox/virtualbox)
 
 Source code for Oracle VirtualBox
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,740 |
-| Forks | 410 |
-| Stars this month | 242 |
+| Stars | 1,750 |
+| Forks | 419 |
+| Stars this month | 250 |
 
 ---
 
-## 7. [06066060606060/t2can-universal-unlock](https://github.com/06066060606060/t2can-universal-unlock) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 773 |
-| Forks | 255 |
-| Stars this month | 547 |
-
----
-
-## 8. [libsdl-org/SDL](https://github.com/libsdl-org/SDL)
+## 6. [libsdl-org/SDL](https://github.com/libsdl-org/SDL)
 
 Simple DirectMedia Layer
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,264 |
-| Forks | 3,258 |
-| Stars this month | 249 |
+| Stars | 17,276 |
+| Forks | 3,262 |
+| Stars this month | 261 |
 
 ---
 
-## 9. [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)
+## 7. [nginx/nginx](https://github.com/nginx/nginx)
 
-A free Windows-compatible Operating System
+The official NGINX Open Source repository.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,157 |
-| Forks | 226 |
-| Stars this month | 1,233 |
+| Stars | 34,613 |
+| Forks | 8,442 |
+| Stars this month | 1,707 |
 
 ---
 
-## 10. [madler/zlib](https://github.com/madler/zlib)
+## 8. [shirudo-dev/shirudo](https://github.com/shirudo-dev/shirudo) 🆕
 
-A massively spiffy yet delicately unobtrusive compression library.
+eBPF-based security platform
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,456 |
-| Forks | 2,963 |
-| Stars this month | 218 |
+| Stars | 2,956 |
+| Forks | 335 |
+| Stars this month | 2,716 |
+
+---
+
+## 9. [valkey-io/valkey](https://github.com/valkey-io/valkey)
+
+A flexible distributed key-value database that is optimized for caching and other realtime workloads.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,153 |
+| Forks | 1,616 |
+| Stars this month | 442 |
+
+---
+
+## 10. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi)
+
+Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 770 |
+| Forks | 110 |
+| Stars this month | 242 |
 
 ---
 
@@ -143,60 +145,86 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,925 |
-| Forks | 259 |
-| Stars this month | 1,434 |
+| Stars | 3,185 |
+| Forks | 286 |
+| Stars this month | 1,560 |
 
 ---
 
-## 12. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi)
+## 12. [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)
 
-Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
+A free Windows-compatible Operating System
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 762 |
-| Forks | 109 |
-| Stars this month | 241 |
+| Stars | 3,174 |
+| Forks | 230 |
+| Stars this month | 1,124 |
 
 ---
 
-## 13. [daijro/camoucat](https://github.com/daijro/camoucat)
+## 13. [madler/zlib](https://github.com/madler/zlib)
+
+A massively spiffy yet delicately unobtrusive compression library.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 7,458 |
+| Forks | 2,968 |
+| Stars this month | 219 |
+
+---
+
+## 14. [bol-van/zapret2](https://github.com/bol-van/zapret2) 🆕
+
+anti-dpi software
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 7,061 |
+| Forks | 346 |
+| Stars this month | 659 |
+
+---
+
+## 15. [daijro/camoucat](https://github.com/daijro/camoucat)
 
 🐱 Anti-detect browser based on Mozilla's Firefox
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 15,041 |
-| Forks | 1,359 |
-| Stars this month | 1,503 |
+| Stars | 15,074 |
+| Forks | 1,361 |
+| Stars this month | 1,524 |
 
 ---
 
-## 14. [valkey-io/valkey](https://github.com/valkey-io/valkey)
+## 16. [git/git](https://github.com/git/git) 🆕
 
-A flexible distributed key-value database that is optimized for caching and other realtime workloads.
+Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,143 |
-| Forks | 1,605 |
-| Stars this month | 456 |
+| Stars | 64,898 |
+| Forks | 28,781 |
+| Stars this month | 615 |
 
 ---
 
-## 15. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
+## 17. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
 
 HandBrake's development repository
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 25,506 |
+| Stars | 25,529 |
 | Forks | 1,803 |
-| Stars this month | 463 |
+| Stars this month | 477 |
 
 ---

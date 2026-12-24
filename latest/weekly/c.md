@@ -1,9 +1,9 @@
 # GitHub Trending - C
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-23T05:53:27Z
+**Snapshot Time:** 2026-12-24T05:57:28Z
 **Total Repositories:** 13
-**New Entries:** 3
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,87 +15,87 @@ DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 25,238 |
-| Forks | 2,473 |
-| Stars this week | 643 |
+| Stars | 25,265 |
+| Forks | 2,477 |
+| Stars this week | 656 |
 
 ---
 
-## 2. [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr)
-
-ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 1,936 |
-| Forks | 280 |
-| Stars this week | 436 |
-
----
-
-## 3. [PureDarwin/PureDarwin](https://github.com/PureDarwin/PureDarwin)
-
-Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,543 |
-| Forks | 301 |
-| Stars this week | 317 |
-
----
-
-## 4. [henrypp/memreduct](https://github.com/henrypp/memreduct)
-
-Lightweight real-time memory management application to monitor and clean system memory on your computer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 11,841 |
-| Forks | 667 |
-| Stars this week | 224 |
-
----
-
-## 5. [php/php-src](https://github.com/php/php-src)
+## 2. [php/php-src](https://github.com/php/php-src)
 
 The PHP Interpreter
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 42,051 |
-| Forks | 8,582 |
-| Stars this week | 160 |
-
----
-
-## 6. [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk)
-
-Open source SDK to build Muse gadgets
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,404 |
-| Forks | 840 |
+| Stars | 42,053 |
+| Forks | 8,588 |
 | Stars this week | 162 |
 
 ---
 
-## 7. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
+## 3. [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr)
 
-Display and control your Android device
+ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 158,902 |
-| Forks | 14,519 |
-| Stars this week | 744 |
+| Stars | 2,007 |
+| Forks | 293 |
+| Stars this week | 517 |
+
+---
+
+## 4. [VirtualBox/virtualbox](https://github.com/VirtualBox/virtualbox) 🆕
+
+Source code for Oracle VirtualBox
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,750 |
+| Forks | 419 |
+| Stars this week | 149 |
+
+---
+
+## 5. [PureDarwin/PureDarwin](https://github.com/PureDarwin/PureDarwin)
+
+Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 3,559 |
+| Forks | 303 |
+| Stars this week | 288 |
+
+---
+
+## 6. [henrypp/memreduct](https://github.com/henrypp/memreduct)
+
+Lightweight real-time memory management application to monitor and clean system memory on your computer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 11,867 |
+| Forks | 668 |
+| Stars this week | 224 |
+
+---
+
+## 7. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)
+
+An advanced Kernel based root solution for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 5,318 |
+| Forks | 1,390 |
+| Stars this week | 109 |
 
 ---
 
@@ -106,73 +106,73 @@ This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is f
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,828 |
-| Forks | 13,755 |
-| Stars this week | 168 |
+| Stars | 29,851 |
+| Forks | 13,765 |
+| Stars this week | 183 |
 
 ---
 
-## 9. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)
-
-An advanced Kernel based root solution for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 5,307 |
-| Forks | 1,391 |
-| Stars this week | 109 |
-
----
-
-## 10. [darktable-org/darktable](https://github.com/darktable-org/darktable) 🆕
-
-darktable is an open source photography workflow application and raw developer
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 13,766 |
-| Forks | 1,563 |
-| Stars this week | 125 |
-
----
-
-## 11. [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn) 🆕
-
-OpenVPN is an open source VPN daemon
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 15,021 |
-| Forks | 3,469 |
-| Stars this week | 66 |
-
----
-
-## 12. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+## 9. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
 
 Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,925 |
-| Forks | 259 |
-| Stars this week | 464 |
+| Stars | 3,185 |
+| Forks | 286 |
+| Stars this week | 643 |
 
 ---
 
-## 13. [aircrack-ng/aircrack-ng](https://github.com/aircrack-ng/aircrack-ng) 🆕
+## 10. [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk)
+
+Open source SDK to build Muse gadgets
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 3,421 |
+| Forks | 844 |
+| Stars this week | 141 |
+
+---
+
+## 11. [darktable-org/darktable](https://github.com/darktable-org/darktable)
+
+darktable is an open source photography workflow application and raw developer
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 13,795 |
+| Forks | 1,562 |
+| Stars this week | 160 |
+
+---
+
+## 12. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) 🆕
+
+HandBrake's development repository
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 25,529 |
+| Forks | 1,803 |
+| Stars this week | 129 |
+
+---
+
+## 13. [aircrack-ng/aircrack-ng](https://github.com/aircrack-ng/aircrack-ng)
 
 WiFi security auditing tools suite
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 8,105 |
-| Forks | 1,438 |
-| Stars this week | 45 |
+| Stars | 8,109 |
+| Forks | 1,439 |
+| Stars this week | 41 |
 
 ---

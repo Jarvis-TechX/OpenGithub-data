@@ -1,125 +1,125 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-23T05:53:47Z
-**Total Repositories:** 18
-**New Entries:** 4
-**Quality Score:** 97.78/100
+**Snapshot Time:** 2026-12-24T05:57:47Z
+**Total Repositories:** 14
+**New Entries:** 2
+**Quality Score:** 97.14/100
 
 ---
 
-## 1. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
-
-Truly independent web browser
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 72,676 |
-| Forks | 3,500 |
-| Stars this month | 5,753 |
-
----
-
-## 2. [anomalyco/rune](https://github.com/anomalyco/rune) 🆕
+## 1. [anomalyco/rune](https://github.com/anomalyco/rune)
 
 Rune: Native UI framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,091 |
-| Forks | 631 |
-| Stars this month | 6,230 |
+| Stars | 14,295 |
+| Forks | 644 |
+| Stars this month | 6,430 |
 
 ---
 
-## 3. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
+## 2. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 137,070 |
-| Forks | 22,665 |
-| Stars this month | 6,591 |
+| Stars | 137,289 |
+| Forks | 22,709 |
+| Stars this month | 6,628 |
 
 ---
 
-## 4. [longbridge/nsh](https://github.com/longbridge/nsh)
+## 3. [longbridge/nsh](https://github.com/longbridge/nsh)
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,452 |
-| Forks | 468 |
-| Stars this month | 2,223 |
+| Stars | 5,514 |
+| Forks | 480 |
+| Stars this month | 2,231 |
 
 ---
 
-## 5. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 4. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
+
+Truly independent web browser
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 72,717 |
+| Forks | 3,506 |
+| Stars this month | 5,794 |
+
+---
+
+## 5. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🆕
+
+π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 110,182 |
+| Forks | 14,188 |
+| Stars this month | 5,411 |
+
+---
+
+## 6. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 24,453 |
-| Forks | 2,062 |
-| Stars this month | 16,189 |
+| Stars | 24,772 |
+| Forks | 2,093 |
+| Stars this month | 16,573 |
 
 ---
 
-## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 7. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 33,290 |
-| Forks | 1,097 |
-| Stars this month | 30,310 |
+| Stars | 35,016 |
+| Forks | 1,144 |
+| Stars this month | 31,784 |
 
 ---
 
-## 7. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
+## 8. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
 
 Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,455 |
-| Forks | 355 |
-| Stars this month | 5,382 |
+| Stars | 6,634 |
+| Forks | 362 |
+| Stars this month | 5,337 |
 
 ---
 
-## 8. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+## 9. [andrewyng/openworker](https://github.com/andrewyng/openworker)
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 24,147 |
-| Forks | 3,406 |
-| Stars this month | 4,687 |
-
----
-
-## 9. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
-
-Open source Loom alternative. Beautiful, shareable screen recordings.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 27,004 |
-| Forks | 2,702 |
-| Stars this month | 1,628 |
+| Stars | 24,179 |
+| Forks | 3,407 |
+| Stars this month | 4,703 |
 
 ---
 
@@ -130,48 +130,48 @@ A refreshingly simple data-driven game engine built in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 50,761 |
-| Forks | 5,240 |
-| Stars this month | 914 |
+| Stars | 50,789 |
+| Forks | 5,250 |
+| Stars this month | 930 |
 
 ---
 
-## 11. [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)
+## 11. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
 
-herdr-core: terminals for coding agents
+Open source Loom alternative. Beautiful, shareable screen recordings.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 1,383 |
-| Forks | 409 |
-| Stars this month | 519 |
+| Stars | 27,042 |
+| Forks | 2,713 |
+| Stars this month | 1,611 |
 
 ---
 
-## 12. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
-
-Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 5,682 |
-| Forks | 700 |
-| Stars this month | 2,827 |
-
----
-
-## 13. [1jehuang/jcode](https://github.com/1jehuang/jcode) 🆕
+## 12. [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
 High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 23,800 |
-| Forks | 2,782 |
-| Stars this month | 1,818 |
+| Stars | 23,977 |
+| Forks | 2,792 |
+| Stars this month | 2,037 |
+
+---
+
+## 13. [vectordotdev/vector](https://github.com/vectordotdev/vector) 🆕
+
+A high-performance observability data pipeline.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 23,203 |
+| Forks | 2,500 |
+| Stars this month | 386 |
 
 ---
 
@@ -182,60 +182,8 @@ programmatic video rendering framework that is actually fast
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,470 |
-| Forks | 290 |
-| Stars this month | 4,532 |
-
----
-
-## 15. [windmill-labs/windmill](https://github.com/windmill-labs/windmill) 🆕
-
-Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 19,211 |
-| Forks | 1,213 |
-| Stars this month | 557 |
-
----
-
-## 16. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
-
-Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 35,827 |
-| Forks | 3,716 |
-| Stars this month | 2,389 |
-
----
-
-## 17. [jub0t/Concat](https://github.com/jub0t/Concat)
-
-The open-source CapCut alternative (with MCP).
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 29,263 |
-| Forks | 3,559 |
-| Stars this month | 9,789 |
-
----
-
-## 18. [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) 🆕
-
-Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 73,130 |
-| Forks | 3,679 |
-| Stars this month | 2,080 |
+| Stars | 7,637 |
+| Forks | 305 |
+| Stars this month | 4,629 |
 
 ---

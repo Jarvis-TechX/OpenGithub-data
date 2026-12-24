@@ -1,88 +1,88 @@
 # GitHub Trending - Ruby
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-23T05:53:03Z
-**Total Repositories:** 16
-**New Entries:** 8
+**Snapshot Time:** 2026-12-24T05:57:03Z
+**Total Repositories:** 21
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [we-promise/sure](https://github.com/we-promise/sure)
+## 1. [ruby/ruby](https://github.com/ruby/ruby) 🆕
 
-The personal finance app for everyone (by everyone)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 19,691 |
-| Forks | 1,730 |
-| Stars today | 31 |
-
----
-
-## 2. [jekyll/jekyll](https://github.com/jekyll/jekyll)
-
-🌐 Jekyll is a blog-aware static site generator in Ruby
+The Ruby Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 51,843 |
-| Forks | 10,314 |
-| Stars today | 3 |
+| Stars | 23,943 |
+| Forks | 5,747 |
+| Stars today | 4 |
 
 ---
 
-## 3. [opf/openproject](https://github.com/opf/openproject) 🆕
-
-OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 18,541 |
-| Forks | 3,995 |
-| Stars today | 21 |
-
----
-
-## 4. [fastlane/fastlane](https://github.com/fastlane/fastlane) 🆕
-
-🚀 The easiest way to automate building and releasing your iOS and Android apps
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 42,694 |
-| Forks | 6,085 |
-| Stars today | 6 |
-
----
-
-## 5. [mastodon/mastodon](https://github.com/mastodon/mastodon) 🆕
+## 2. [mastodon/mastodon](https://github.com/mastodon/mastodon)
 
 Your self-hosted, globally interconnected microblogging community
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,811 |
-| Forks | 7,582 |
-| Stars today | 46 |
+| Stars | 50,843 |
+| Forks | 7,583 |
+| Stars today | 24 |
 
 ---
 
-## 6. [discourse/discourse](https://github.com/discourse/discourse)
+## 3. [we-promise/sure](https://github.com/we-promise/sure)
+
+The personal finance app for everyone (by everyone)
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 19,702 |
+| Forks | 1,740 |
+| Stars today | 27 |
+
+---
+
+## 4. [discourse/discourse](https://github.com/discourse/discourse)
 
 A platform for community discussion. Free, open, simple.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 48,218 |
-| Forks | 9,066 |
-| Stars today | 6 |
+| Stars | 48,216 |
+| Forks | 9,067 |
+| Stars today | 5 |
+
+---
+
+## 5. [rails/rails](https://github.com/rails/rails)
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,179 |
+| Forks | 22,385 |
+| Stars today | 16 |
+
+---
+
+## 6. [huginn/huginn](https://github.com/huginn/huginn) 🆕
+
+Create agents that monitor and act on your behalf. Your agents are standing by!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 50,885 |
+| Forks | 4,402 |
+| Stars today | 20 |
 
 ---
 
@@ -93,89 +93,103 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 41,830 |
-| Forks | 10,224 |
-| Stars today | 62 |
+| Stars | 41,870 |
+| Forks | 10,233 |
+| Stars today | 43 |
 
 ---
 
-## 8. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
+## 8. [spree/spree](https://github.com/spree/spree) 🆕
 
-🍻 Default casks (upstream binary packages) for the package manager for everywhere
+Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,358 |
-| Forks | 12,308 |
-| Stars today | 4 |
+| Stars | 15,901 |
+| Forks | 5,337 |
+| Stars today | 3 |
 
 ---
 
-## 9. [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db)
+## 9. [docusealco/docuseal](https://github.com/docusealco/docuseal) 🆕
 
-A database of vulnerable Ruby Gems
+Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 1,083 |
-| Forks | 266 |
+| Stars | 19,400 |
+| Forks | 2,029 |
+| Stars today | 5 |
 
 ---
 
-## 10. [github/explore](https://github.com/github/explore) 🆕
+## 10. [opf/openproject](https://github.com/opf/openproject)
 
-Community-curated topic and collection pages on GitHub
+OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 4,995 |
-| Forks | 14,824 |
-| Stars today | 1 |
+| Stars | 18,555 |
+| Forks | 4,002 |
+| Stars today | 19 |
 
 ---
 
-## 11. [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) 🆕
+## 11. [fastlane/fastlane](https://github.com/fastlane/fastlane)
 
-A collaborative list of awesome Swift libraries and resources. Feel free to contribute!
+🚀 The easiest way to automate building and releasing your iOS and Android apps
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 26,439 |
-| Forks | 3,173 |
-| Stars today | 2 |
+| Stars | 42,697 |
+| Forks | 6,085 |
+| Stars today | 5 |
 
 ---
 
-## 12. [ruby/rubygems](https://github.com/ruby/rubygems) 🆕
+## 12. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) 🆕
 
-Library packaging and distribution for Ruby.
+Metasploit Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 4,002 |
-| Forks | 1,991 |
+| Stars | 39,880 |
+| Forks | 15,123 |
+| Stars today | 6 |
 
 ---
 
-## 13. [rails/rails](https://github.com/rails/rails)
+## 13. [rack/rack](https://github.com/rack/rack) 🆕
 
-Ruby on Rails
+A modular Ruby web server interface.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 59,160 |
-| Forks | 22,427 |
-| Stars today | 20 |
+| Stars | 5,137 |
+| Forks | 1,747 |
 
 ---
 
-## 14. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
+## 14. [Freika/dawarich](https://github.com/Freika/dawarich) 🆕
+
+Your favorite self-hostable alternative to Google Timeline (Google Location History)
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 11,223 |
+| Forks | 448 |
+| Stars today | 28 |
+
+---
+
+## 15. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
 
 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
@@ -183,32 +197,83 @@ Ruby on Rails
 |--------|-------|
 | Language | Ruby |
 | Stars | 15,736 |
-| Forks | 14,025 |
-| Stars today | 2 |
+| Forks | 14,026 |
+| Stars today | 1 |
 
 ---
 
-## 15. [zammad/zammad](https://github.com/zammad/zammad) 🆕
+## 16. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
 
-Zammad is a web based open source helpdesk/customer support system.
+🍻 Default casks (upstream binary packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 6,222 |
-| Forks | 1,136 |
+| Stars | 22,360 |
+| Forks | 12,312 |
 | Stars today | 2 |
 
 ---
 
-## 16. [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection) 🆕
+## 17. [citation-style-language/styles](https://github.com/citation-style-language/styles) 🆕
 
-A collection of RBS for gems.
+Official repository for Citation Style Language (CSL) citation styles.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 303 |
-| Forks | 145 |
+| Stars | 3,951 |
+| Forks | 4,227 |
+| Stars today | 1 |
+
+---
+
+## 18. [Homebrew/brew](https://github.com/Homebrew/brew) 🆕
+
+🍺 The Package Manager for Everywhere
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 50,627 |
+| Forks | 11,473 |
+| Stars today | 9 |
+
+---
+
+## 19. [thewca/worldcubeassociation.org](https://github.com/thewca/worldcubeassociation.org) 🆕
+
+All of the code that runs on worldcubeassociation.org
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 420 |
+| Forks | 224 |
+
+---
+
+## 20. [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) 🆕
+
+Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 12,485 |
+| Forks | 601 |
+| Stars today | 4 |
+
+---
+
+## 21. [rubocop/rubocop](https://github.com/rubocop/rubocop) 🆕
+
+A Ruby static code analyzer and formatter, based on the community Ruby style guide.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 12,933 |
+| Forks | 3,184 |
 
 ---

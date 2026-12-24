@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-23T05:53:22Z
-**Total Repositories:** 23
-**New Entries:** 5
+**Snapshot Time:** 2026-12-24T05:57:23Z
+**Total Repositories:** 22
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,26 +15,13 @@
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 51,843 |
-| Forks | 10,314 |
-| Stars this week | 35 |
+| Stars | 51,842 |
+| Forks | 10,317 |
+| Stars this week | 30 |
 
 ---
 
-## 2. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
-
-🍻 Default casks (upstream binary packages) for the package manager for everywhere
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 22,358 |
-| Forks | 12,308 |
-| Stars this week | 14 |
-
----
-
-## 3. [ruby/ruby](https://github.com/ruby/ruby)
+## 2. [ruby/ruby](https://github.com/ruby/ruby)
 
 The Ruby Programming Language
 
@@ -42,25 +29,76 @@ The Ruby Programming Language
 |--------|-------|
 | Language | Ruby |
 | Stars | 23,943 |
-| Forks | 5,746 |
+| Forks | 5,747 |
 | Stars this week | 45 |
 
 ---
 
-## 4. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
+## 3. [discourse/discourse](https://github.com/discourse/discourse)
 
-🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
+A platform for community discussion. Free, open, simple.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,736 |
-| Forks | 14,025 |
-| Stars this week | 9 |
+| Stars | 48,216 |
+| Forks | 9,067 |
+| Stars this week | 40 |
 
 ---
 
-## 5. [spree/spree](https://github.com/spree/spree)
+## 4. [rails/rails](https://github.com/rails/rails)
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,179 |
+| Forks | 22,385 |
+| Stars this week | 111 |
+
+---
+
+## 5. [huginn/huginn](https://github.com/huginn/huginn)
+
+Create agents that monitor and act on your behalf. Your agents are standing by!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 50,885 |
+| Forks | 4,402 |
+| Stars this week | 109 |
+
+---
+
+## 6. [GSA-TTS/identity-idp](https://github.com/GSA-TTS/identity-idp) 🆕
+
+Login.gov Core App: Identity Provider (IdP)
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 605 |
+| Forks | 174 |
+| Stars this week | 2 |
+
+---
+
+## 7. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
+
+Datadog's client library for Ruby
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 419 |
+| Forks | 432 |
+
+---
+
+## 8. [spree/spree](https://github.com/spree/spree)
 
 Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
 
@@ -68,72 +106,34 @@ Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST API
 |--------|-------|
 | Language | Ruby |
 | Stars | 15,901 |
-| Forks | 5,334 |
+| Forks | 5,337 |
+| Stars this week | 12 |
+
+---
+
+## 9. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
+
+🍻 Default casks (upstream binary packages) for the package manager for everywhere
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 22,360 |
+| Forks | 12,312 |
 | Stars this week | 13 |
 
 ---
 
-## 6. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
-
-Datadog's client library for Ruby
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 420 |
-| Forks | 431 |
-
----
-
-## 7. [rails/rails](https://github.com/rails/rails)
-
-Ruby on Rails
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 59,160 |
-| Forks | 22,427 |
-| Stars this week | 103 |
-
----
-
-## 8. [discourse/discourse](https://github.com/discourse/discourse)
-
-A platform for community discussion. Free, open, simple.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 48,218 |
-| Forks | 9,066 |
-| Stars this week | 39 |
-
----
-
-## 9. [forem/forem](https://github.com/forem/forem)
+## 10. [forem/forem](https://github.com/forem/forem)
 
 For empowering community 🌱
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,857 |
-| Forks | 4,192 |
-| Stars this week | 12 |
-
----
-
-## 10. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
-
-Metasploit Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 39,874 |
-| Forks | 15,121 |
-| Stars this week | 60 |
+| Stars | 22,859 |
+| Forks | 4,193 |
+| Stars this week | 11 |
 
 ---
 
@@ -144,52 +144,78 @@ Your favorite self-hostable alternative to Google Timeline (Google Location Hist
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 11,199 |
-| Forks | 445 |
-| Stars this week | 55 |
+| Stars | 11,223 |
+| Forks | 448 |
+| Stars this week | 72 |
 
 ---
 
-## 12. [huginn/huginn](https://github.com/huginn/huginn) 🆕
+## 12. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
 
-Create agents that monitor and act on your behalf. Your agents are standing by!
+🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,869 |
-| Forks | 4,397 |
-| Stars this week | 95 |
+| Stars | 15,736 |
+| Forks | 14,026 |
+| Stars this week | 9 |
 
 ---
 
-## 13. [github/explore](https://github.com/github/explore) 🆕
+## 13. [fastlane/fastlane](https://github.com/fastlane/fastlane)
 
-Community-curated topic and collection pages on GitHub
+🚀 The easiest way to automate building and releasing your iOS and Android apps
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 4,995 |
-| Forks | 14,824 |
-| Stars this week | 12 |
+| Stars | 42,697 |
+| Forks | 6,085 |
+| Stars this week | 41 |
 
 ---
 
-## 14. [rubocop/rubocop](https://github.com/rubocop/rubocop)
+## 14. [zammad/zammad](https://github.com/zammad/zammad)
 
-A Ruby static code analyzer and formatter, based on the community Ruby style guide.
+Zammad is a web based open source helpdesk/customer support system.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 12,934 |
-| Forks | 3,181 |
-| Stars this week | 6 |
+| Stars | 6,228 |
+| Forks | 1,138 |
+| Stars this week | 19 |
 
 ---
 
-## 15. [antiwork/gumroad](https://github.com/antiwork/gumroad)
+## 15. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
+
+Metasploit Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,880 |
+| Forks | 15,123 |
+| Stars this week | 58 |
+
+---
+
+## 16. [mastodon/mastodon](https://github.com/mastodon/mastodon) 🆕
+
+Your self-hosted, globally interconnected microblogging community
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 50,843 |
+| Forks | 7,583 |
+| Stars this week | 161 |
+
+---
+
+## 17. [antiwork/gumroad](https://github.com/antiwork/gumroad)
 
 See what sticks
 
@@ -197,47 +223,21 @@ See what sticks
 |--------|-------|
 | Language | Ruby |
 | Stars | 10,334 |
-| Forks | 2,154 |
-| Stars this week | 35 |
+| Forks | 2,155 |
+| Stars this week | 33 |
 
 ---
 
-## 16. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+## 18. [rubocop/rubocop](https://github.com/rubocop/rubocop)
 
-🚀 The easiest way to automate building and releasing your iOS and Android apps
+A Ruby static code analyzer and formatter, based on the community Ruby style guide.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,694 |
-| Forks | 6,085 |
-| Stars this week | 42 |
-
----
-
-## 17. [sidekiq/sidekiq](https://github.com/sidekiq/sidekiq) 🆕
-
-Simple, efficient background processing for Ruby
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 13,576 |
-| Forks | 2,477 |
-| Stars this week | 2 |
-
----
-
-## 18. [zammad/zammad](https://github.com/zammad/zammad) 🆕
-
-Zammad is a web based open source helpdesk/customer support system.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 6,222 |
-| Forks | 1,136 |
-| Stars this week | 24 |
+| Stars | 12,933 |
+| Forks | 3,184 |
+| Stars this week | 6 |
 
 ---
 
@@ -248,60 +248,47 @@ OpenProject is the leading open source project management software for product, 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 18,541 |
-| Forks | 3,995 |
-| Stars this week | 201 |
+| Stars | 18,555 |
+| Forks | 4,002 |
+| Stars this week | 190 |
 
 ---
 
-## 20. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
+## 20. [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date) 🆕
 
-Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
+Informative site with EoL dates of everything
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 41,830 |
-| Forks | 10,224 |
-| Stars this week | 320 |
+| Stars | 3,491 |
+| Forks | 1,390 |
+| Stars this week | 7 |
 
 ---
 
-## 21. [postalserver/postal](https://github.com/postalserver/postal)
+## 21. [instructure/canvas-lms](https://github.com/instructure/canvas-lms) 🆕
 
-📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
+The open LMS by Instructure, Inc.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 17,047 |
-| Forks | 1,351 |
-| Stars this week | 14 |
+| Stars | 6,951 |
+| Forks | 3,080 |
+| Stars this week | 5 |
 
 ---
 
-## 22. [demarche-numerique/demarche.numerique.gouv.fr](https://github.com/demarche-numerique/demarche.numerique.gouv.fr) 🆕
+## 22. [sidekiq/sidekiq](https://github.com/sidekiq/sidekiq)
 
-Dématérialiser et simplifier les démarches administratives
+Simple, efficient background processing for Ruby
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 289 |
-| Forks | 107 |
-| Stars this week | 9 |
-
----
-
-## 23. [activeadmin/activeadmin](https://github.com/activeadmin/activeadmin)
-
-The administration framework for Ruby on Rails applications.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 9,712 |
-| Forks | 3,311 |
-| Stars this week | 1 |
+| Stars | 13,574 |
+| Forks | 2,477 |
+| Stars this week | 4 |
 
 ---
