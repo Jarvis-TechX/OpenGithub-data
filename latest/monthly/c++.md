@@ -1,7 +1,7 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-24T05:57:50Z
+**Snapshot Time:** 2026-12-25T05:52:48Z
 **Total Repositories:** 22
 **New Entries:** 2
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,525 |
-| Forks | 39,617 |
-| Stars this month | 1,992 |
+| Stars | 92,532 |
+| Forks | 39,618 |
+| Stars this month | 1,990 |
 
 ---
 
@@ -28,9 +28,9 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,635 |
-| Forks | 811 |
-| Stars this month | 744 |
+| Stars | 9,661 |
+| Forks | 812 |
+| Stars this month | 751 |
 
 ---
 
@@ -41,9 +41,9 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,870 |
-| Forks | 527 |
-| Stars this month | 2,171 |
+| Stars | 4,947 |
+| Forks | 543 |
+| Stars this month | 2,198 |
 
 ---
 
@@ -54,9 +54,9 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,485 |
-| Forks | 1,168 |
-| Stars this month | 1,141 |
+| Stars | 13,546 |
+| Forks | 1,182 |
+| Stars this month | 1,159 |
 
 ---
 
@@ -67,9 +67,9 @@ Port of OpenAI's Whisper model in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 56,414 |
-| Forks | 6,445 |
-| Stars this month | 1,188 |
+| Stars | 56,430 |
+| Forks | 6,452 |
+| Stars this month | 1,176 |
 
 ---
 
@@ -80,9 +80,9 @@ ClickHouse® is a real-time analytics database management system
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,741 |
-| Forks | 9,529 |
-| Stars this month | 835 |
+| Stars | 51,768 |
+| Forks | 9,532 |
+| Stars this month | 845 |
 
 ---
 
@@ -93,113 +93,113 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,673 |
-| Forks | 1,663 |
-| Stars this month | 7,726 |
+| Stars | 9,847 |
+| Forks | 1,703 |
+| Stars this month | 7,833 |
 
 ---
 
-## 8. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
+## 8. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) 🆕
+
+A lightweight, cross-platform remote desktop software with support for Web Client access
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 14,856 |
+| Forks | 1,614 |
+| Stars this month | 7,745 |
+
+---
+
+## 9. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 
 LLM inference in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 140,452 |
-| Forks | 27,736 |
-| Stars this month | 5,135 |
+| Stars | 140,610 |
+| Forks | 27,804 |
+| Stars this month | 5,185 |
 
 ---
 
-## 9. [Niko1221/Strata](https://github.com/Niko1221/Strata)
-
-Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 68,497 |
-| Forks | 7,688 |
-| Stars this month | 21,372 |
-
----
-
-## 10. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
-
-Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 2,024 |
-| Forks | 578 |
-| Stars this month | 680 |
-
----
-
-## 11. [throneproj/Throne](https://github.com/throneproj/Throne)
+## 10. [throneproj/Throne](https://github.com/throneproj/Throne)
 
 Cross-platform GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,215 |
-| Forks | 667 |
-| Stars this month | 1,231 |
+| Stars | 9,245 |
+| Forks | 672 |
+| Stars this month | 1,261 |
 
 ---
 
-## 12. [godotengine/godot](https://github.com/godotengine/godot)
+## 11. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
 
-Godot Engine – Multi-platform 2D and 3D game engine
+Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 122,668 |
-| Forks | 28,122 |
-| Stars this month | 2,494 |
+| Stars | 2,031 |
+| Forks | 578 |
+| Stars this month | 676 |
 
 ---
 
-## 13. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
-
-Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 1,715 |
-| Forks | 178 |
-| Stars this month | 624 |
-
----
-
-## 14. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
+## 12. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
 
 Telegram Desktop messaging app
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,018 |
-| Forks | 7,965 |
-| Stars this month | 455 |
+| Stars | 34,024 |
+| Forks | 7,977 |
+| Stars this month | 460 |
 
 ---
 
-## 15. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
+## 13. [godotengine/godot](https://github.com/godotengine/godot)
 
-Self-hosted game stream host for Moonlight.
+Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 45,358 |
-| Forks | 2,618 |
-| Stars this month | 1,653 |
+| Stars | 122,759 |
+| Forks | 28,099 |
+| Stars this month | 2,522 |
+
+---
+
+## 14. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 68,912 |
+| Forks | 7,750 |
+| Stars this month | 21,451 |
+
+---
+
+## 15. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
+
+Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,721 |
+| Forks | 178 |
+| Stars this month | 622 |
 
 ---
 
@@ -210,48 +210,48 @@ A high performance, editable terrain system for Godot 4.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,502 |
-| Forks | 498 |
-| Stars this month | 708 |
+| Stars | 5,533 |
+| Forks | 505 |
+| Stars this month | 722 |
 
 ---
 
-## 17. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
-
-A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 9,241 |
-| Forks | 628 |
-| Stars this month | 1,923 |
-
----
-
-## 18. [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)
-
-Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,449 |
-| Forks | 1,082 |
-| Stars this month | 347 |
-
----
-
-## 19. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) 🆕
+## 17. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
 
 A free and strong UCI chess engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,931 |
-| Forks | 3,291 |
-| Stars this month | 483 |
+| Stars | 17,960 |
+| Forks | 3,298 |
+| Stars this month | 496 |
+
+---
+
+## 18. [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)
+
+Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 8,469 |
+| Forks | 1,089 |
+| Stars this month | 357 |
+
+---
+
+## 19. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
+
+A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 9,290 |
+| Forks | 631 |
+| Stars this month | 1,897 |
 
 ---
 
@@ -262,34 +262,34 @@ G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,032 |
-| Forks | 3,759 |
-| Stars this month | 439 |
+| Stars | 17,046 |
+| Forks | 3,766 |
+| Stars this month | 438 |
 
 ---
 
-## 21. [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy)
+## 21. [imputnet/helium](https://github.com/imputnet/helium) 🆕
 
-Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.
+Private, fast, and honest web browser
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,351 |
-| Forks | 82 |
-| Stars this month | 622 |
+| Stars | 24,302 |
+| Forks | 797 |
+| Stars this month | 1,439 |
 
 ---
 
-## 22. [ClassicOldSong/Apollo](https://github.com/ClassicOldSong/Apollo) 🆕
+## 22. [ClassicOldSong/Apollo](https://github.com/ClassicOldSong/Apollo)
 
 Sunshine fork - The easiest way to stream with the native resolution of your client device
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,171 |
-| Forks | 663 |
-| Stars this month | 547 |
+| Stars | 12,185 |
+| Forks | 667 |
+| Stars this month | 548 |
 
 ---

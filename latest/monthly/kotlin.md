@@ -1,8 +1,8 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-24T05:57:53Z
-**Total Repositories:** 17
+**Snapshot Time:** 2026-12-25T05:52:50Z
+**Total Repositories:** 16
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,35 +15,35 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 10,450 |
-| Forks | 370 |
-| Stars this month | 8,131 |
+| Stars | 10,747 |
+| Forks | 377 |
+| Stars this month | 8,310 |
 
 ---
 
-## 2. [justshivv/Opentune](https://github.com/justshivv/Opentune)
-
-A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,629 |
-| Forks | 145 |
-| Stars this month | 1,238 |
-
----
-
-## 3. [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)
+## 2. [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)
 
 A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,803 |
-| Forks | 368 |
-| Stars this month | 1,224 |
+| Stars | 3,815 |
+| Forks | 369 |
+| Stars this month | 1,229 |
+
+---
+
+## 3. [justshivv/Opentune](https://github.com/justshivv/Opentune)
+
+A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,639 |
+| Forks | 147 |
+| Stars this month | 1,237 |
 
 ---
 
@@ -54,9 +54,9 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 37,669 |
-| Forks | 4,142 |
-| Stars this month | 3,343 |
+| Stars | 37,748 |
+| Forks | 4,156 |
+| Stars this month | 3,346 |
 
 ---
 
@@ -67,164 +67,151 @@ Turn a private Telegram channel into your personal cloud drive. Android, Windows
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,337 |
-| Forks | 149 |
-| Stars this month | 773 |
+| Stars | 1,362 |
+| Forks | 151 |
+| Stars this month | 785 |
 
 ---
 
-## 6. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
-
-安卓 TV 红果短剧客户端
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,937 |
-| Forks | 415 |
-| Stars this month | 1,325 |
-
----
-
-## 7. [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store)
+## 6. [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store)
 
 The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,018 |
-| Forks | 187 |
-| Stars this month | 660 |
+| Stars | 5,038 |
+| Forks | 190 |
+| Stars this month | 665 |
 
 ---
 
-## 8. [tiann/KernelSU](https://github.com/tiann/KernelSU)
-
-A Kernel based root solution for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 22,516 |
-| Forks | 5,756 |
-| Stars this month | 1,633 |
-
----
-
-## 9. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) 🆕
+## 7. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder)
 
 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 29,776 |
-| Forks | 3,630 |
-| Stars this month | 840 |
+| Stars | 29,797 |
+| Forks | 3,637 |
+| Stars this month | 848 |
 
 ---
 
-## 10. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
-
-A cross-platform music app using YouTube Music for backend
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 15,111 |
-| Forks | 917 |
-| Stars this month | 1,412 |
-
----
-
-## 11. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
-
-A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 4,216 |
-| Forks | 161 |
-| Stars this month | 2,001 |
-
----
-
-## 12. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
+## 8. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
 
 A feature-rich weather app with good visualizations and more than 50 sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,528 |
-| Forks | 473 |
-| Stars this month | 474 |
+| Stars | 12,543 |
+| Forks | 474 |
+| Stars this month | 473 |
 
 ---
 
-## 13. [JetBrains/kotlin](https://github.com/JetBrains/kotlin)
+## 9. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 
-The Kotlin Programming Language.
+A cross-platform music app using YouTube Music for backend
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 53,701 |
-| Forks | 6,534 |
-| Stars this month | 399 |
+| Stars | 15,147 |
+| Forks | 924 |
+| Stars this month | 1,406 |
 
 ---
 
-## 14. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
+## 10. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
 
 Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,271 |
-| Forks | 127 |
-| Stars this month | 411 |
+| Stars | 2,282 |
+| Forks | 128 |
+| Stars this month | 418 |
 
 ---
 
-## 15. [AbrahamPaulJ/nightmare-mobile](https://github.com/AbrahamPaulJ/nightmare-mobile) 🆕
+## 11. [wxxsfxyzm/InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) 🆕
 
-On-device, ComfyUI-style node graph for image, video and music generation on Android, on the Qualcomm Hexagon NPU with INT8. MiniMax H3, Wan 2.2 14B, SD1.5, SDXL, FLUX.2, Z-Image, Anima, Qwen Image 2.1, Krea 2, MOSS-Image; music with ACE-Step, YuE2 and ACE-Music Flash. Inpainting, ControlNet, LoRA, IP-Adapter. Fully offline, no account.
+More Expressive InstallerX !
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 518 |
-| Forks | 53 |
-| Stars this month | 221 |
+| Stars | 8,209 |
+| Forks | 312 |
+| Stars this month | 578 |
 
 ---
 
-## 16. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)
+## 12. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)
 
 Compose Multiplatform Liquid Glass effect
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,263 |
-| Forks | 437 |
-| Stars this month | 524 |
+| Stars | 5,281 |
+| Forks | 438 |
+| Stars this month | 525 |
 
 ---
 
-## 17. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager)
+## 13. [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV)
+
+安卓 TV 红果短剧客户端
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,962 |
+| Forks | 420 |
+| Stars this month | 1,291 |
+
+---
+
+## 14. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+
+A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,253 |
+| Forks | 163 |
+| Stars this month | 2,007 |
+
+---
+
+## 15. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager)
 
 Morphe app patcher for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,942 |
-| Forks | 347 |
-| Stars this month | 1,219 |
+| Stars | 11,987 |
+| Forks | 351 |
+| Stars this month | 1,236 |
+
+---
+
+## 16. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) 🆕
+
+Android GUI proxy utility (Empowered by sing-box)
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,475 |
+| Forks | 122 |
+| Stars this month | 590 |
 
 ---

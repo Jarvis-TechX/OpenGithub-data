@@ -1,204 +1,189 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-24T05:57:14Z
-**Total Repositories:** 15
-**New Entries:** 13
+**Snapshot Time:** 2026-12-25T05:52:16Z
+**Total Repositories:** 14
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [bitwarden/server](https://github.com/bitwarden/server) 🆕
-
-Bitwarden infrastructure/backend (API, database, Docker, etc).
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 20,906 |
-| Forks | 1,891 |
-| Stars today | 7 |
-
----
-
-## 2. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) 🆕
-
-ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 38,611 |
-| Forks | 10,882 |
-| Stars today | 2 |
-
----
-
-## 3. [Ruben2776/PicView](https://github.com/Ruben2776/PicView) 🆕
+## 1. [Ruben2776/PicView](https://github.com/Ruben2776/PicView)
 
 Fast, free and customizable picture viewer
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,015 |
-| Forks | 229 |
-| Stars today | 30 |
+| Stars | 4,029 |
+| Forks | 232 |
+| Stars today | 27 |
 
 ---
 
-## 4. [dotnet/runtime](https://github.com/dotnet/runtime) 🆕
+## 2. [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) 🆕
 
-.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
+OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,561 |
-| Forks | 5,871 |
-| Stars today | 4 |
+| Stars | 34,322 |
+| Forks | 2,359 |
+| Stars today | 55 |
 
 ---
 
-## 5. [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)
+## 3. [QuantConnect/Lean](https://github.com/QuantConnect/Lean) 🆕
 
-Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,933 |
-| Forks | 2,200 |
-| Stars today | 267 |
+| Stars | 23,165 |
+| Forks | 5,565 |
+| Stars today | 18 |
 
 ---
 
-## 6. [ShareX/ShareX](https://github.com/ShareX/ShareX) 🆕
+## 4. [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) 🆕
 
-ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
+.NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,624 |
-| Forks | 4,192 |
-| Stars today | 46 |
+| Stars | 27,399 |
+| Forks | 3,875 |
+| Stars today | 15 |
 
 ---
 
-## 7. [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) 🆕
+## 5. [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) 🆕
 
-A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
+This repository is for active development of the Azure SDK for .NET. For consumers of the SDK we recommend visiting our public developer docs athttps://learn.microsoft.com/dotnet/azure/or our versioned developer docs athttps://azure.github.io/azure-sdk-for-net.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,853 |
-| Forks | 633 |
-| Stars today | 80 |
+| Stars | 6,079 |
+| Forks | 5,251 |
+| Stars today | 1 |
 
 ---
 
-## 8. [2dust/v2rayN](https://github.com/2dust/v2rayN) 🆕
+## 6. [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) 🆕
 
-A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+One framework for creating powerful cross-platform games.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 123,577 |
-| Forks | 16,560 |
-| Stars today | 101 |
+| Stars | 14,744 |
+| Forks | 3,129 |
+| Stars today | 1 |
 
 ---
 
-## 9. [Gordin/GameHelper2](https://github.com/Gordin/GameHelper2) 🆕
+## 7. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) 🆕
 
-Overlay for Path of Exile 2
+Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 124 |
-| Forks | 47 |
-| Stars today | 2 |
+| Stars | 16,964 |
+| Forks | 1,729 |
+| Stars today | 28 |
 
 ---
 
-## 10. [mRemoteNG/mRemoteNG](https://github.com/mRemoteNG/mRemoteNG) 🆕
-
-mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 11,284 |
-| Forks | 1,658 |
-| Stars today | 2 |
-
----
-
-## 11. [Jackett/Jackett](https://github.com/Jackett/Jackett) 🆕
-
-API Support for your favorite torrent trackers
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 16,535 |
-| Forks | 1,641 |
-| Stars today | 6 |
-
----
-
-## 12. [dotnet/efcore](https://github.com/dotnet/efcore) 🆕
+## 8. [dotnet/efcore](https://github.com/dotnet/efcore)
 
 EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,828 |
-| Forks | 3,497 |
-| Stars today | 1 |
+| Stars | 14,829 |
+| Forks | 3,496 |
+| Stars today | 2 |
 
 ---
 
-## 13. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) 🆕
+## 9. [2dust/v2rayN](https://github.com/2dust/v2rayN)
 
-Bring macOS “Quick Look” feature to Windows
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 26,466 |
-| Forks | 1,405 |
-| Stars today | 26 |
+| Stars | 123,680 |
+| Forks | 16,562 |
+| Stars today | 115 |
 
 ---
 
-## 14. [Prowlarr/Prowlarr](https://github.com/Prowlarr/Prowlarr)
+## 10. [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) 🆕
 
-Prowlarr is an indexer manager/proxy built on the popular *arr .net/reactjs base stack to integrate with your various PVR apps, supporting management of both Torrent Trackers and Usenet Indexers.
+🔍 Quick file search & app launcher for Windows with community-made plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 7,825 |
-| Forks | 465 |
-| Stars today | 7 |
+| Stars | 16,440 |
+| Forks | 728 |
+| Stars today | 9 |
 
 ---
 
-## 15. [NickvisionApps/Parabolic](https://github.com/NickvisionApps/Parabolic) 🆕
+## 11. [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) 🆕
 
-Download web video and audio
+Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 8,023 |
-| Forks | 399 |
-| Stars today | 7 |
+| Stars | 5,114 |
+| Forks | 158 |
+| Stars today | 8 |
+
+---
+
+## 12. [RMC-14/RMC-14](https://github.com/RMC-14/RMC-14) 🆕
+
+RMC-14 is an asymmetric PvP game that runs on Robust Toolbox.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 285 |
+| Forks | 979 |
+
+---
+
+## 13. [pnp/powershell](https://github.com/pnp/powershell) 🆕
+
+PnP PowerShell
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 927 |
+| Forks | 409 |
+
+---
+
+## 14. [dotnet/runtime](https://github.com/dotnet/runtime)
+
+.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 18,567 |
+| Forks | 5,864 |
+| Stars today | 6 |
 
 ---

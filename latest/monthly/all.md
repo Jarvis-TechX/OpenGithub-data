@@ -1,7 +1,7 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-24T05:57:36Z
+**Snapshot Time:** 2026-12-25T05:52:36Z
 **Total Repositories:** 18
 **New Entries:** 2
 **Quality Score:** 98.33/100
@@ -15,61 +15,61 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 50,991 |
-| Forks | 18,374 |
-| Stars this month | 33,801 |
+| Stars | 51,853 |
+| Forks | 18,704 |
+| Stars this month | 33,170 |
 
 ---
 
-## 2. [openai/plugins](https://github.com/openai/plugins)
-
-OpenAI Plugins
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 12,974 |
-| Forks | 1,508 |
-| Stars this month | 4,867 |
-
----
-
-## 3. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+## 2. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
 Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 49,761 |
-| Forks | 11,287 |
-| Stars this month | 7,204 |
+| Stars | 49,855 |
+| Forks | 11,345 |
+| Stars this month | 7,115 |
 
 ---
 
-## 4. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+## 3. [openai/plugins](https://github.com/openai/plugins)
 
-A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+OpenAI Plugins
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 40,635 |
-| Forks | 3,525 |
-| Stars this month | 22,094 |
+| Language | JavaScript |
+| Stars | 13,094 |
+| Forks | 1,519 |
+| Stars this month | 4,845 |
 
 ---
 
-## 5. [stablyai/orca](https://github.com/stablyai/orca)
+## 4. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 208,678 |
-| Forks | 13,545 |
-| Stars this month | 74,100 |
+| Stars | 211,582 |
+| Forks | 13,746 |
+| Stars this month | 75,633 |
+
+---
+
+## 5. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) 🆕
+
+AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 26,968 |
+| Forks | 2,546 |
+| Stars this month | 7,830 |
 
 ---
 
@@ -80,9 +80,9 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 87,164 |
-| Forks | 7,760 |
-| Stars this month | 14,246 |
+| Stars | 87,420 |
+| Forks | 7,781 |
+| Stars this month | 13,821 |
 
 ---
 
@@ -92,126 +92,126 @@ A collection of DESIGN.md files analysis by popular brand design systems. Drop o
 
 | Metric | Value |
 |--------|-------|
-| Stars | 145,258 |
-| Forks | 15,562 |
-| Stars this month | 16,540 |
+| Stars | 145,924 |
+| Forks | 15,611 |
+| Stars this month | 17,222 |
 
 ---
 
-## 8. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) 🆕
+## 8. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 
 Skills for the Gemini API, SDK and model/agent interactions
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 7,931 |
-| Forks | 781 |
-| Stars this month | 3,336 |
+| Stars | 8,089 |
+| Forks | 799 |
+| Stars this month | 3,352 |
 
 ---
 
-## 9. [MengTo/Skills](https://github.com/MengTo/Skills)
+## 9. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+
+A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 40,795 |
+| Forks | 3,533 |
+| Stars this month | 20,419 |
+
+---
+
+## 10. [MengTo/Skills](https://github.com/MengTo/Skills)
 
 Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 13,754 |
-| Forks | 1,428 |
-| Stars this month | 5,386 |
+| Stars | 13,934 |
+| Forks | 1,448 |
+| Stars this month | 5,720 |
 
 ---
 
-## 10. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+## 11. [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 44,193 |
-| Forks | 2,911 |
-| Stars this month | 9,936 |
+| Stars | 44,370 |
+| Forks | 2,923 |
+| Stars this month | 10,117 |
 
 ---
 
-## 11. [cursor/plugins](https://github.com/cursor/plugins)
+## 12. [cursor/plugins](https://github.com/cursor/plugins)
 
 Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 27,440 |
-| Forks | 2,998 |
-| Stars this month | 8,802 |
+| Stars | 27,617 |
+| Forks | 3,033 |
+| Stars this month | 8,651 |
 
 ---
 
-## 12. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+## 13. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+The Open Standard for Generative UI
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 25,360 |
+| Forks | 1,670 |
+| Stars this month | 9,800 |
+
+---
+
+## 14. [wondelai/skills](https://github.com/wondelai/skills) 🆕
+
+Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Shell |
+| Stars | 3,881 |
+| Forks | 382 |
+| Stars this month | 1,041 |
+
+---
+
+## 15. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
 The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 110,086 |
-| Forks | 18,229 |
-| Stars this month | 37,026 |
+| Stars | 111,261 |
+| Forks | 18,388 |
+| Stars this month | 35,219 |
 
 ---
 
-## 13. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-
-"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 75,627 |
-| Forks | 6,830 |
-| Stars this month | 12,567 |
-
----
-
-## 14. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
-
-A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 32,649 |
-| Forks | 4,337 |
-| Stars this month | 12,417 |
-
----
-
-## 15. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+## 16. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
 A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,863 |
-| Forks | 1,651 |
-| Stars this month | 6,836 |
-
----
-
-## 16. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 113,018 |
-| Forks | 10,632 |
-| Stars this month | 24,469 |
+| Stars | 18,943 |
+| Forks | 1,657 |
+| Stars this month | 6,526 |
 
 ---
 
@@ -222,21 +222,21 @@ Public repository for Agent Skills
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 211,394 |
-| Forks | 24,674 |
-| Stars this month | 12,468 |
+| Stars | 212,000 |
+| Forks | 24,712 |
+| Stars this month | 12,436 |
 
 ---
 
-## 18. [thesysdev/openui](https://github.com/thesysdev/openui) 🆕
+## 18. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 
-The Open Standard for Generative UI
+A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 25,072 |
-| Forks | 1,652 |
-| Stars this month | 9,639 |
+| Language | JavaScript |
+| Stars | 33,075 |
+| Forks | 4,381 |
+| Stars this month | 12,470 |
 
 ---

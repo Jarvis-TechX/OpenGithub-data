@@ -1,308 +1,243 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-24T05:56:58Z
-**Total Repositories:** 23
-**New Entries:** 17
+**Snapshot Time:** 2026-12-25T05:52:03Z
+**Total Repositories:** 18
+**New Entries:** 14
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [mlflow/mlflow](https://github.com/mlflow/mlflow) 🆕
-
-The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 29,706 |
-| Forks | 6,811 |
-| Stars today | 14 |
-
----
-
-## 2. [pydantic/pydantic](https://github.com/pydantic/pydantic) 🆕
-
-Data validation using Python type hints
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 30,274 |
-| Forks | 3,412 |
-| Stars today | 34 |
-
----
-
-## 3. [vllm-project/vllm](https://github.com/vllm-project/vllm) 🆕
-
-A high-throughput and memory-efficient inference and serving engine for LLMs
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 99,458 |
-| Forks | 26,732 |
-| Stars today | 55 |
-
----
-
-## 4. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+## 1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 168,820 |
-| Forks | 17,624 |
-| Stars today | 1,249 |
+| Stars | 170,493 |
+| Forks | 17,755 |
+| Stars today | 1,251 |
 
 ---
 
-## 5. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) 🆕
-
-Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 8,906 |
-| Forks | 874 |
-| Stars today | 851 |
-
----
-
-## 6. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-
-NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 11,411 |
-| Forks | 942 |
-| Stars today | 2,957 |
-
----
-
-## 7. [huggingface/transformers](https://github.com/huggingface/transformers) 🆕
-
-🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 170,182 |
-| Forks | 35,594 |
-| Stars today | 59 |
-
----
-
-## 8. [streamlit/streamlit](https://github.com/streamlit/streamlit) 🆕
-
-Streamlit — The agent-native framework for data apps and dashboards.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 46,945 |
-| Forks | 4,506 |
-| Stars today | 29 |
-
----
-
-## 9. [google/GNM](https://github.com/google/GNM)
-
-An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 9,102 |
-| Forks | 811 |
-| Stars today | 1,035 |
-
----
-
-## 10. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 54,751 |
-| Forks | 7,824 |
-| Stars today | 546 |
-
----
-
-## 11. [numpy/numpy](https://github.com/numpy/numpy) 🆕
-
-The fundamental package for scientific computing with Python.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 33,743 |
-| Forks | 13,165 |
-| Stars today | 10 |
-
----
-
-## 12. [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) 🆕
-
-Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 31,563 |
-| Forks | 3,941 |
-| Stars today | 5 |
-
----
-
-## 13. [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) 🆕
-
-DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 43,503 |
-| Forks | 5,152 |
-| Stars today | 6 |
-
----
-
-## 14. [beenuar/AiSOC](https://github.com/beenuar/AiSOC) 🆕
-
-Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 9,483 |
-| Forks | 1,084 |
-| Stars today | 64 |
-
----
-
-## 15. [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) 🆕
-
-Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 64,503 |
-| Forks | 12,153 |
-| Stars today | 33 |
-
----
-
-## 16. [apache/airflow](https://github.com/apache/airflow) 🆕
-
-Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 48,060 |
-| Forks | 18,734 |
-| Stars today | 19 |
-
----
-
-## 17. [google/skills](https://github.com/google/skills)
+## 2. [google/skills](https://github.com/google/skills)
 
 Agent Skills for Google products and technologies
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 27,179 |
-| Forks | 2,257 |
-| Stars today | 441 |
+| Stars | 27,536 |
+| Forks | 2,275 |
+| Stars today | 267 |
 
 ---
 
-## 18. [apache/superset](https://github.com/apache/superset) 🆕
+## 3. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 
-Apache Superset is a Data Visualization and Data Exploration Platform
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,105 |
-| Forks | 18,751 |
-| Stars today | 22 |
+| Stars | 12,517 |
+| Forks | 1,067 |
+| Stars today | 1,669 |
 
 ---
 
-## 19. [sirkirby/unifi-mcp](https://github.com/sirkirby/unifi-mcp)
+## 4. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 
-MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,492 |
-| Forks | 204 |
+| Stars | 10,379 |
+| Forks | 964 |
+| Stars today | 986 |
+
+---
+
+## 5. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🆕
+
+real time face swap and one-click video deepfake with only a single image
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 102,083 |
+| Forks | 14,857 |
+| Stars today | 450 |
+
+---
+
+## 6. [BerriAI/litellm](https://github.com/BerriAI/litellm) 🆕
+
+The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 65,836 |
+| Forks | 14,390 |
+| Stars today | 75 |
+
+---
+
+## 7. [anthropics/skills](https://github.com/anthropics/skills) 🆕
+
+Public repository for Agent Skills
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 212,000 |
+| Forks | 24,712 |
+| Stars today | 414 |
+
+---
+
+## 8. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) 🆕
+
+📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 17,196 |
+| Forks | 2,484 |
+| Stars today | 361 |
+
+---
+
+## 9. [x119/OpenIHU](https://github.com/x119/OpenIHU) 🆕
+
+Take control of your Volvo.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 262 |
+| Forks | 54 |
+| Stars today | 37 |
+
+---
+
+## 10. [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) 🆕
+
+ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 21,304 |
+| Forks | 1,686 |
+| Stars today | 40 |
+
+---
+
+## 11. [confident-ai/deepeval](https://github.com/confident-ai/deepeval) 🆕
+
+The LLM Evaluation Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 20,471 |
+| Forks | 2,545 |
+| Stars today | 20 |
+
+---
+
+## 12. [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) 🆕
+
+High Performance Serving Runtime For Interactive Super Intelligence System
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 2,430 |
+| Forks | 1,009 |
 | Stars today | 34 |
 
 ---
 
-## 20. [python-poetry/poetry](https://github.com/python-poetry/poetry) 🆕
+## 13. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) 🆕
 
-Python packaging and dependency management made easy
+VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 34,372 |
-| Forks | 2,754 |
-| Stars today | 9 |
+| Stars | 44,620 |
+| Forks | 5,090 |
+| Stars today | 84 |
 
 ---
 
-## 21. [python/cpython](https://github.com/python/cpython) 🆕
+## 14. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) 🆕
 
-The Python programming language
+100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 76,815 |
-| Forks | 36,099 |
-| Stars today | 32 |
+| Stars | 149,305 |
+| Forks | 22,055 |
+| Stars today | 138 |
 
 ---
 
-## 22. [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) 🆕
+## 15. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) 🆕
 
-The batteries-included agent harness.
+"Vibe-Trading: Your Personal Trading Agent"
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 32,213 |
-| Forks | 4,590 |
+| Stars | 43,524 |
+| Forks | 6,849 |
+| Stars today | 392 |
+
+---
+
+## 16. [sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X) 🆕
+
+A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,546 |
+| Forks | 1,832 |
 | Stars today | 36 |
 
 ---
 
-## 23. [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) 🆕
+## 17. [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) 🆕
 
-AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
+An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 86,583 |
-| Forks | 6,656 |
-| Stars today | 254 |
+| Stars | 48,039 |
+| Forks | 5,212 |
+| Stars today | 93 |
+
+---
+
+## 18. [docling-project/docling](https://github.com/docling-project/docling) 🆕
+
+Get your documents ready for gen AI
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 72,421 |
+| Forks | 5,745 |
+| Stars today | 47 |
 
 ---

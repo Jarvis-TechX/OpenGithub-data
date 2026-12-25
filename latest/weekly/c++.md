@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-24T05:57:29Z
-**Total Repositories:** 14
-**New Entries:** 4
+**Snapshot Time:** 2026-12-25T05:52:30Z
+**Total Repositories:** 16
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A high-performance distributed file system designed to address the challenges of
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,600 |
-| Forks | 1,322 |
-| Stars this week | 1,847 |
+| Stars | 12,729 |
+| Forks | 1,334 |
+| Stars this week | 2,094 |
 
 ---
 
@@ -28,164 +28,190 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,673 |
-| Forks | 1,663 |
-| Stars this week | 1,970 |
+| Stars | 9,847 |
+| Forks | 1,703 |
+| Stars this week | 1,863 |
 
 ---
 
-## 3. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
-
-A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,485 |
-| Forks | 1,168 |
-| Stars this week | 272 |
-
----
-
-## 4. [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)
-
-ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 287 |
-| Forks | 172 |
-| Stars this week | 77 |
-
----
-
-## 5. [mw00/project-maya](https://github.com/mw00/project-maya)
-
-Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,456 |
-| Forks | 687 |
-| Stars this week | 340 |
-
----
-
-## 6. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 3. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
 ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,741 |
-| Forks | 9,529 |
-| Stars this week | 190 |
+| Stars | 51,768 |
+| Forks | 9,532 |
+| Stars this week | 207 |
 
 ---
 
-## 7. [MariaDB/server](https://github.com/MariaDB/server) 🆕
+## 4. [godotengine/godot](https://github.com/godotengine/godot) 🆕
 
-MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
+Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,846 |
-| Forks | 2,313 |
-| Stars this week | 75 |
+| Stars | 122,759 |
+| Forks | 28,099 |
+| Stars this week | 608 |
 
 ---
 
-## 8. [incoai/splash](https://github.com/incoai/splash) 🆕
+## 5. [incoai/splash](https://github.com/incoai/splash)
 
 A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 4,870 |
-| Forks | 527 |
-| Stars this week | 538 |
+| Stars | 4,947 |
+| Forks | 543 |
+| Stars this week | 560 |
 
 ---
 
-## 9. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
+## 6. [MariaDB/server](https://github.com/MariaDB/server)
+
+MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 8,853 |
+| Forks | 2,318 |
+| Stars this week | 71 |
+
+---
+
+## 7. [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)
+
+ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 295 |
+| Forks | 177 |
+| Stars this week | 83 |
+
+---
+
+## 8. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+
+A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 13,546 |
+| Forks | 1,182 |
+| Stars this week | 301 |
+
+---
+
+## 9. [electron/electron](https://github.com/electron/electron) 🆕
+
+Build cross-platform desktop apps with JavaScript, HTML, and CSS
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 124,622 |
+| Forks | 18,013 |
+| Stars this week | 270 |
+
+---
+
+## 10. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
 
 An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,065 |
-| Forks | 670 |
-| Stars this week | 134 |
+| Stars | 5,131 |
+| Forks | 678 |
+| Stars this week | 250 |
 
 ---
 
-## 10. [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)
+## 11. [grpc/grpc](https://github.com/grpc/grpc) 🆕
 
-A high performance, editable terrain system for Godot 4.
+C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,502 |
-| Forks | 498 |
-| Stars this week | 160 |
+| Stars | 45,552 |
+| Forks | 11,345 |
+| Stars this week | 58 |
 
 ---
 
-## 11. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) 🆕
+## 12. [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) 🆕
+
+An Open Source Machine Learning Framework for Everyone
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 200,266 |
+| Forks | 76,789 |
+| Stars this week | 275 |
+
+---
+
+## 13. [dmlc/xgboost](https://github.com/dmlc/xgboost) 🆕
+
+Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 29,231 |
+| Forks | 9,047 |
+| Stars this week | 149 |
+
+---
+
+## 14. [mw00/project-maya](https://github.com/mw00/project-maya)
+
+Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 4,477 |
+| Forks | 689 |
+| Stars this week | 315 |
+
+---
+
+## 15. [mongodb/mongo](https://github.com/mongodb/mongo) 🆕
+
+The MongoDB Database
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 28,843 |
+| Forks | 5,872 |
+| Stars this week | 125 |
+
+---
+
+## 16. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 
 LLM inference in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 140,452 |
-| Forks | 27,736 |
-| Stars this week | 1,075 |
-
----
-
-## 12. [elalish/manifold](https://github.com/elalish/manifold)
-
-Geometry library for topological robustness
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 2,545 |
-| Forks | 318 |
-| Stars this week | 50 |
-
----
-
-## 13. [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT)
-
-LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 3,777 |
-| Forks | 549 |
-| Stars this week | 68 |
-
----
-
-## 14. [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio) 🆕
-
-Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,228 |
-| Forks | 567 |
-| Stars this week | 79 |
+| Stars | 140,610 |
+| Forks | 27,805 |
+| Stars this week | 1,064 |
 
 ---

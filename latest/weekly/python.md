@@ -1,215 +1,241 @@
 # GitHub Trending - Python
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-24T05:57:18Z
-**Total Repositories:** 16
-**New Entries:** 4
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-25T05:52:19Z
+**Total Repositories:** 18
+**New Entries:** 7
+**Quality Score:** 97.78/100
 
 ---
 
-## 1. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
-
-Skills for the Gemini API, SDK and model/agent interactions
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 7,931 |
-| Forks | 781 |
-| Stars this week | 2,498 |
-
----
-
-## 2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-Autonomous Hacking Agent for Red Team
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 23,268 |
-| Forks | 3,952 |
-| Stars this week | 5,794 |
-
----
-
-## 3. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) 🆕
+## 1. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 
 Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,906 |
-| Forks | 874 |
-| Stars this week | 2,748 |
+| Stars | 10,379 |
+| Forks | 964 |
+| Stars this week | 3,416 |
 
 ---
 
-## 4. [commaai/openpilot](https://github.com/commaai/openpilot)
+## 2. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 
-openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+Skills for the Gemini API, SDK and model/agent interactions
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 66,678 |
-| Forks | 11,703 |
-| Stars this week | 1,937 |
+| Stars | 8,089 |
+| Forks | 799 |
+| Stars this week | 2,406 |
 
 ---
 
-## 5. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+## 3. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 "Vibe-Trading: Your Personal Trading Agent"
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 43,212 |
-| Forks | 6,806 |
-| Stars this week | 2,785 |
+| Stars | 43,524 |
+| Forks | 6,849 |
+| Stars this week | 3,183 |
 
 ---
 
-## 6. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+## 4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 54,751 |
-| Forks | 7,824 |
-| Stars this week | 2,983 |
+| Stars | 54,951 |
+| Forks | 7,861 |
+| Stars this week | 3,231 |
 
 ---
 
-## 7. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+## 5. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
 
 HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,592 |
-| Forks | 3,379 |
-| Stars this week | 2,008 |
+| Stars | 16,757 |
+| Forks | 3,398 |
+| Stars this week | 2,115 |
 
 ---
 
-## 8. [t3dotgg/tstack](https://github.com/t3dotgg/tstack) 🆕
+## 6. [commaai/openpilot](https://github.com/commaai/openpilot)
 
-The agent skills I use every day. Works with Claude Code and Codex.
+openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 5,401 |
-| Forks | 439 |
-| Stars this week | 678 |
+| Stars | 66,769 |
+| Forks | 11,712 |
+| Stars this week | 1,845 |
 
 ---
 
-## 9. [NVIDIA/garak](https://github.com/NVIDIA/garak)
+## 7. [NVIDIA/garak](https://github.com/NVIDIA/garak)
 
 the LLM vulnerability scanner
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,931 |
-| Forks | 1,912 |
-| Stars this week | 2,364 |
+| Stars | 13,054 |
+| Forks | 1,930 |
+| Stars this week | 2,487 |
 
 ---
 
-## 10. [google-research/harness2](https://github.com/google-research/harness2)
+## 8. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 33,100 |
-| Forks | 3,247 |
-| Stars this week | 3,847 |
+| Stars | 23,675 |
+| Forks | 4,033 |
+| Stars this week | 4,863 |
 
 ---
 
-## 11. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
+## 9. [google-research/harness2](https://github.com/google-research/harness2)
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 33,248 |
+| Forks | 3,269 |
+| Stars this week | 4,010 |
+
+---
+
+## 10. [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks) 🆕
+
+DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 803 |
+| Forks | 157 |
+| Stars this week | 102 |
+
+---
+
+## 11. [t3dotgg/tstack](https://github.com/t3dotgg/tstack)
+
+The agent skills I use every day. Works with Claude Code and Codex.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 5,436 |
+| Forks | 439 |
+| Stars this week | 663 |
+
+---
+
+## 12. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🆕
+
+real time face swap and one-click video deepfake with only a single image
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 102,083 |
+| Forks | 14,857 |
+| Stars this week | 2,093 |
+
+---
+
+## 13. [mbillow/localthings](https://github.com/mbillow/localthings) 🆕
+
+Control your Samsung appliances from Home Assistant over your home network, with no cloud account.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 2,123 |
+| Forks | 229 |
+| Stars this week | 232 |
+
+---
+
+## 14. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
 
 Wan: Open and Advanced Large-Scale Video Generative Models
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 20,672 |
-| Forks | 2,962 |
-| Stars this week | 569 |
+| Stars | 20,754 |
+| Forks | 2,980 |
+| Stars this week | 582 |
 
 ---
 
-## 12. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+## 15. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) 🆕
 
-The agent that grows with you
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 275,814 |
-| Forks | 63,202 |
-| Stars this week | 2,565 |
+| Stars | 135,331 |
+| Forks | 15,168 |
+| Stars this week | 5,925 |
 
 ---
 
-## 13. [future-agi/future-agi](https://github.com/future-agi/future-agi)
+## 16. [google/skills](https://github.com/google/skills) 🆕
 
-Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+Agent Skills for Google products and technologies
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,891 |
-| Forks | 775 |
-| Stars this week | 941 |
+| Stars | 27,536 |
+| Forks | 2,275 |
+| Stars this week | 1,076 |
 
 ---
 
-## 14. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) 🆕
+## 17. [openai/openai-python](https://github.com/openai/openai-python) 🆕
 
-PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+The official Python library for the OpenAI API
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 4,437 |
-| Forks | 935 |
-| Stars this week | 861 |
+| Stars | 32,445 |
+| Forks | 5,237 |
+| Stars this week | 106 |
 
 ---
 
-## 15. [openai/openai-agents-python](https://github.com/openai/openai-agents-python) 🆕
+## 18. [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) 🆕
 
-A lightweight, powerful framework for multi-agent workflows
+Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 31,512 |
-| Forks | 5,298 |
-| Stars this week | 231 |
-
----
-
-## 16. [experientiallabs/experiential](https://github.com/experientiallabs/experiential)
-
-Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 25,749 |
-| Forks | 402 |
-| Stars this week | 1,995 |
+| Stars | 1,393 |
+| Forks | 461 |
+| Stars this week | 455 |
 
 ---

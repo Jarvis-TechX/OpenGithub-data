@@ -1,9 +1,9 @@
 # GitHub Trending - Php
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-24T05:57:44Z
+**Snapshot Time:** 2026-12-25T05:52:43Z
 **Total Repositories:** 23
-**New Entries:** 1
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,35 +15,35 @@
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 38,013 |
+| Stars | 38,028 |
 | Forks | 5,538 |
-| Stars this month | 497 |
+| Stars this month | 503 |
 
 ---
 
-## 2. [laravel/framework](https://github.com/laravel/framework)
-
-Laravel is a web application framework with expressive, elegant syntax.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 35,432 |
-| Forks | 12,134 |
-| Stars this month | 416 |
-
----
-
-## 3. [coollabsio/coolify](https://github.com/coollabsio/coolify)
+## 2. [coollabsio/coolify](https://github.com/coollabsio/coolify)
 
 An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 68,629 |
-| Forks | 6,335 |
-| Stars this month | 2,397 |
+| Stars | 68,647 |
+| Forks | 6,333 |
+| Stars this month | 2,382 |
+
+---
+
+## 3. [laravel/framework](https://github.com/laravel/framework)
+
+Laravel is a web application framework with expressive, elegant syntax.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 35,435 |
+| Forks | 12,138 |
+| Stars this month | 383 |
 
 ---
 
@@ -54,9 +54,9 @@ A free open source IT asset/license management system
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 15,423 |
-| Forks | 4,142 |
-| Stars this month | 217 |
+| Stars | 15,426 |
+| Forks | 4,143 |
+| Stars this month | 210 |
 
 ---
 
@@ -67,9 +67,9 @@ Personal CRM and backend for your agents. Remember everything about your friends
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 26,142 |
-| Forks | 2,680 |
-| Stars this month | 370 |
+| Stars | 26,143 |
+| Forks | 2,684 |
+| Stars this month | 367 |
 
 ---
 
@@ -81,7 +81,7 @@ The Symfony PHP framework
 |--------|-------|
 | Language | PHP |
 | Stars | 31,508 |
-| Forks | 10,034 |
+| Forks | 10,041 |
 | Stars this month | 219 |
 
 ---
@@ -93,22 +93,22 @@ MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,822 |
-| Forks | 1,719 |
-| Stars this month | 125 |
+| Stars | 6,825 |
+| Forks | 1,718 |
+| Stars this month | 126 |
 
 ---
 
-## 8. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+## 8. [filamentphp/filament](https://github.com/filamentphp/filament)
 
-SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+An open-source framework for building polished, maintainable business software with Laravel.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 75,509 |
-| Forks | 25,210 |
-| Stars this month | 686 |
+| Stars | 32,780 |
+| Forks | 4,279 |
+| Stars this month | 277 |
 
 ---
 
@@ -119,9 +119,9 @@ SecLists is the security tester's companion. It's a collection of multiple types
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,173 |
-| Forks | 1,177 |
-| Stars this month | 231 |
+| Stars | 6,188 |
+| Forks | 1,175 |
+| Stars this month | 246 |
 
 ---
 
@@ -132,35 +132,35 @@ The most popular open source electronic health records and medical practice mana
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,721 |
-| Forks | 3,191 |
-| Stars this month | 107 |
+| Stars | 5,723 |
+| Forks | 3,196 |
+| Stars this month | 104 |
 
 ---
 
-## 11. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
+## 11. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+
+SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 75,519 |
+| Forks | 25,206 |
+| Stars this month | 677 |
+
+---
+
+## 12. [jez500/pricebuddy](https://github.com/jez500/pricebuddy)
 
 A self hostable app that tracks prices and sends you notifications when prices match your preferences
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,852 |
+| Stars | 1,857 |
 | Forks | 148 |
-| Stars this month | 324 |
-
----
-
-## 12. [vimeo/psalm](https://github.com/vimeo/psalm)
-
-A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 5,952 |
-| Forks | 781 |
-| Stars this month | 33 |
+| Stars this month | 327 |
 
 ---
 
@@ -171,9 +171,9 @@ Dolibarr ERP CRM is a modern software package to manage your company or foundati
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 8,007 |
-| Forks | 3,685 |
-| Stars this month | 118 |
+| Stars | 8,011 |
+| Forks | 3,687 |
+| Stars this month | 123 |
 
 ---
 
@@ -184,48 +184,48 @@ Free, open-source church management software for people, families, groups, event
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,027 |
-| Forks | 703 |
-| Stars this month | 29 |
+| Stars | 1,029 |
+| Forks | 707 |
+| Stars this month | 30 |
 
 ---
 
-## 15. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
+## 15. [vimeo/psalm](https://github.com/vimeo/psalm)
+
+A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 5,954 |
+| Forks | 785 |
+| Stars this month | 32 |
+
+---
+
+## 16. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
 
 A free, self-hostable news aggregator…
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 16,848 |
-| Forks | 1,430 |
-| Stars this month | 253 |
+| Stars | 16,856 |
+| Forks | 1,435 |
+| Stars this month | 254 |
 
 ---
 
-## 16. [wallabag/wallabag](https://github.com/wallabag/wallabag)
+## 17. [wallabag/wallabag](https://github.com/wallabag/wallabag)
 
 wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 13,111 |
-| Forks | 938 |
+| Stars | 13,113 |
+| Forks | 940 |
 | Stars this month | 79 |
-
----
-
-## 17. [bagisto/bagisto](https://github.com/bagisto/bagisto)
-
-Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 28,613 |
-| Forks | 3,444 |
-| Stars this month | 246 |
 
 ---
 
@@ -236,73 +236,73 @@ Wallos: Open-source, self-hostable personal subscription tracker. Visualize your
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,050 |
-| Forks | 500 |
-| Stars this month | 191 |
+| Stars | 9,057 |
+| Forks | 501 |
+| Stars this month | 194 |
 
 ---
 
-## 19. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)
-
-Free and Open Source ERP software
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 12,520 |
-| Forks | 671 |
-| Stars this month | 272 |
-
----
-
-## 20. [metadist/synaplan](https://github.com/metadist/synaplan)
-
-Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,554 |
-| Forks | 180 |
-| Stars this month | 936 |
-
----
-
-## 21. [filamentphp/filament](https://github.com/filamentphp/filament)
-
-An open-source framework for building polished, maintainable business software with Laravel.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 32,776 |
-| Forks | 4,275 |
-| Stars this month | 290 |
-
----
-
-## 22. [krayin/laravel-crm](https://github.com/krayin/laravel-crm) 🆕
+## 19. [krayin/laravel-crm](https://github.com/krayin/laravel-crm)
 
 Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 24,415 |
-| Forks | 1,730 |
-| Stars this month | 256 |
+| Stars | 24,422 |
+| Forks | 1,732 |
+| Stars this month | 259 |
 
 ---
 
-## 23. [danog/MadelineProto](https://github.com/danog/MadelineProto)
+## 20. [bagisto/bagisto](https://github.com/bagisto/bagisto)
 
-Async PHP client API for the telegram MTProto protocol
+Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 3,582 |
-| Forks | 953 |
-| Stars this month | 28 |
+| Stars | 28,628 |
+| Forks | 3,445 |
+| Stars this month | 255 |
+
+---
+
+## 21. [cedar2025/Xboard](https://github.com/cedar2025/Xboard) 🆕
+
+High-performance panel based on V2board secondary development supporting new protocols and new features
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 5,012 |
+| Forks | 1,404 |
+| Stars this month | 139 |
+
+---
+
+## 22. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp)
+
+Free and Open Source ERP software
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 12,534 |
+| Forks | 672 |
+| Stars this month | 276 |
+
+---
+
+## 23. [matomo-org/matomo](https://github.com/matomo-org/matomo) 🆕
+
+Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo.org/jobsMatomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 22,122 |
+| Forks | 2,955 |
+| Stars this month | 103 |
 
 ---

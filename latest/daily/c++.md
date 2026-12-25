@@ -1,204 +1,191 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-24T05:57:11Z
-**Total Repositories:** 15
-**New Entries:** 10
+**Snapshot Time:** 2026-12-25T05:52:13Z
+**Total Repositories:** 14
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [dmlc/xgboost](https://github.com/dmlc/xgboost) 🆕
-
-Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 29,200 |
-| Forks | 9,049 |
-| Stars today | 5 |
-
----
-
-## 2. [electron/electron](https://github.com/electron/electron) 🆕
-
-Build cross-platform desktop apps with JavaScript, HTML, and CSS
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 124,564 |
-| Forks | 18,011 |
-| Stars today | 17 |
-
----
-
-## 3. [mongodb/mongo](https://github.com/mongodb/mongo) 🆕
-
-The MongoDB Database
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 28,813 |
-| Forks | 5,872 |
-| Stars today | 7 |
-
----
-
-## 4. [envoyproxy/envoy](https://github.com/envoyproxy/envoy) 🆕
-
-Cloud-native high-performance edge/middle/service proxy
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 29,450 |
-| Forks | 5,825 |
-| Stars today | 6 |
-
----
-
-## 5. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
-
-ClickHouse® is a real-time analytics database management system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 51,741 |
-| Forks | 9,529 |
-| Stars today | 38 |
-
----
-
-## 6. [incoai/splash](https://github.com/incoai/splash)
-
-A local inference engine for Apple silicon, built around the model.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,869 |
-| Forks | 527 |
-| Stars today | 91 |
-
----
-
-## 7. [duckdb/duckdb](https://github.com/duckdb/duckdb) 🆕
-
-DuckDB is a high-performance analytical database system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 44,358 |
-| Forks | 4,416 |
-| Stars today | 66 |
-
----
-
-## 8. [grpc/grpc](https://github.com/grpc/grpc) 🆕
-
-C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 45,548 |
-| Forks | 11,342 |
-| Stars today | 4 |
-
----
-
-## 9. [MariaDB/server](https://github.com/MariaDB/server) 🆕
-
-MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 8,846 |
-| Forks | 2,313 |
-| Stars today | 7 |
-
----
-
-## 10. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
-
-LLM inference in C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 140,452 |
-| Forks | 27,736 |
-| Stars today | 172 |
-
----
-
-## 11. [react/react-native](https://github.com/react/react-native) 🆕
-
-A framework for building native applications using React
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 127,226 |
-| Forks | 25,522 |
-| Stars today | 10 |
-
----
-
-## 12. [microsoft/WSL](https://github.com/microsoft/WSL) 🆕
-
-Windows Subsystem for Linux
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 34,716 |
-| Forks | 1,938 |
-| Stars today | 10 |
-
----
-
-## 13. [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) 🆕
-
-Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 7,354 |
-| Forks | 1,722 |
-| Stars today | 5 |
-
----
-
-## 14. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+## 1. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
 A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,600 |
-| Forks | 1,322 |
-| Stars today | 495 |
+| Stars | 12,729 |
+| Forks | 1,334 |
+| Stars today | 230 |
 
 ---
 
-## 15. [IPADS-SAI/Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android)
+## 2. [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) 🆕
 
-An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.
+Multi-Joint dynamics with Contact. A general purpose physics simulator.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,019 |
-| Forks | 117 |
-| Stars today | 89 |
+| Stars | 19,251 |
+| Forks | 2,291 |
+| Stars today | 30 |
+
+---
+
+## 3. [incoai/splash](https://github.com/incoai/splash)
+
+A local inference engine for Apple silicon, built around the model.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 4,947 |
+| Forks | 543 |
+| Stars today | 90 |
+
+---
+
+## 4. [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) 🆕
+
+FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 35,075 |
+| Forks | 5,006 |
+| Stars today | 29 |
+
+---
+
+## 5. [rime/weasel](https://github.com/rime/weasel) 🆕
+
+【小狼毫】Rime for Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 8,673 |
+| Forks | 945 |
+| Stars today | 16 |
+
+---
+
+## 6. [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) 🆕
+
+An Open Source Machine Learning Framework for Everyone
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 200,266 |
+| Forks | 76,789 |
+| Stars today | 67 |
+
+---
+
+## 7. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) 🆕
+
+An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 5,131 |
+| Forks | 678 |
+| Stars today | 138 |
+
+---
+
+## 8. [k4yt3x/video2x](https://github.com/k4yt3x/video2x) 🆕
+
+A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 23,267 |
+| Forks | 2,043 |
+| Stars today | 18 |
+
+---
+
+## 9. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) 🆕
+
+Mesh optimization library that makes meshes smaller and faster to render
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 9,661 |
+| Forks | 812 |
+| Stars today | 25 |
+
+---
+
+## 10. [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) 🆕
+
+Tool for automatic PS5 executables porting to Linux and Windows
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 64,034 |
+| Forks | 6,220 |
+| Stars today | 26 |
+
+---
+
+## 11. [mavlink/qgroundcontrol](https://github.com/mavlink/qgroundcontrol) 🆕
+
+Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows)
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 5,217 |
+| Forks | 5,246 |
+| Stars today | 18 |
+
+---
+
+## 12. [PX4/PX4-Autopilot](https://github.com/PX4/PX4-Autopilot) 🆕
+
+PX4 Autopilot Software
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 13,321 |
+| Forks | 16,440 |
+| Stars today | 24 |
+
+---
+
+## 13. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 🆕
+
+Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 16,872 |
+| Forks | 2,064 |
+| Stars today | 24 |
+
+---
+
+## 14. [islandmed/SculptForge](https://github.com/islandmed/SculptForge) 🆕
+
+Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 919 |
+| Forks | 123 |
+| Stars today | 16 |
 
 ---

@@ -1,201 +1,163 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-24T05:57:15Z
-**Total Repositories:** 15
-**New Entries:** 10
-**Quality Score:** 97.33/100
+**Snapshot Time:** 2026-12-25T05:52:17Z
+**Total Repositories:** 12
+**New Entries:** 7
+**Quality Score:** 96.67/100
 
 ---
 
-## 1. [swiftlang/swift](https://github.com/swiftlang/swift) 🆕
-
-The Swift Programming Language
+## 1. [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos)
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 70,744 |
-| Forks | 10,972 |
-| Stars today | 4 |
+| Stars | 280 |
+| Forks | 361 |
+| Stars today | 9 |
 
 ---
 
-## 2. [apple/container](https://github.com/apple/container)
-
-A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 52,779 |
-| Forks | 1,817 |
-| Stars today | 42 |
-
----
-
-## 3. [xtool-org/xtool](https://github.com/xtool-org/xtool) 🆕
-
-Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 19,588 |
-| Forks | 1,390 |
-| Stars today | 136 |
-
----
-
-## 4. [momenbasel/PureMac](https://github.com/momenbasel/PureMac) 🆕
-
-Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 8,773 |
-| Forks | 503 |
-| Stars today | 37 |
-
----
-
-## 5. [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school) 🆕
+## 2. [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school)
 
 给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 1,757 |
-| Forks | 466 |
-| Stars today | 150 |
+| Stars | 1,857 |
+| Forks | 486 |
+| Stars today | 71 |
 
 ---
 
-## 6. [slopus/happy](https://github.com/slopus/happy) 🆕
-
-Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 25,188 |
-| Forks | 2,181 |
-| Stars today | 11 |
-
----
-
-## 7. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli)
-
-Run a virtual iPhone on an Apple Silicon Mac.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 17,678 |
-| Forks | 2,070 |
-| Stars today | 65 |
-
----
-
-## 8. [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)
-
-Free and open-source macOS menu bar toolkit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 39,858 |
-| Forks | 2,243 |
-| Stars today | 117 |
-
----
-
-## 9. [timmyy123/LLM-Hub](https://github.com/timmyy123/LLM-Hub) 🆕
-
-Local LLM, image&video&music generator, run 26b moe models on 8gb phones
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 722 |
-| Forks | 186 |
-| Stars today | 2 |
-
----
-
-## 10. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
+## 3. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 
  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,610 |
-| Forks | 11,733 |
-| Stars today | 72 |
+| Stars | 121,685 |
+| Forks | 11,771 |
+| Stars today | 87 |
 
 ---
 
-## 11. [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos)
+## 4. [utmapp/UTM](https://github.com/utmapp/UTM) 🆕
+
+Virtual machines for iOS and macOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 273 |
-| Forks | 343 |
-| Stars today | 25 |
+| Stars | 37,601 |
+| Forks | 1,961 |
+| Stars today | 56 |
 
 ---
 
-## 12. [steipete/CodexBar](https://github.com/steipete/CodexBar) 🆕
+## 5. [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
+
+Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,867 |
+| Forks | 506 |
+| Stars today | 36 |
+
+---
+
+## 6. [steipete/CodexBar](https://github.com/steipete/CodexBar)
 
 Show usage stats for OpenAI Codex and Claude Code, without having to login.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 23,885 |
-| Forks | 2,356 |
-| Stars today | 12 |
+| Stars | 23,893 |
+| Forks | 2,362 |
+| Stars today | 15 |
 
 ---
 
-## 13. [ob-f/OpenBot](https://github.com/ob-f/OpenBot) 🆕
+## 7. [groue/GRDB.swift](https://github.com/groue/GRDB.swift) 🆕
 
-OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.
+A toolkit for SQLite databases, with a focus on application development
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,983 |
-| Forks | 721 |
-| Stars today | 5 |
+| Stars | 8,794 |
+| Forks | 1,149 |
+| Stars today | 2 |
 
 ---
 
-## 14. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) 🆕
+## 8. [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) 🆕
 
-Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+RSS reader for macOS and iOS.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,453 |
-| Forks | 582 |
-| Stars today | 4 |
+| Stars | 10,642 |
+| Forks | 803 |
+| Stars today | 6 |
 
 ---
 
-## 15. [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) 🆕
+## 9. [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios) 🆕
 
-A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
+Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,051 |
-| Forks | 1,694 |
+| Stars | 988 |
+| Forks | 435 |
+| Stars today | 1 |
+
+---
+
+## 10. [tisfeng/Easydict](https://github.com/tisfeng/Easydict) 🆕
+
+一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 15,738 |
+| Forks | 858 |
+| Stars today | 14 |
+
+---
+
+## 11. [firebase/firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) 🆕
+
+Firebase SDK for Apple App Development
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 7,019 |
+| Forks | 1,837 |
+| Stars today | 1 |
+
+---
+
+## 12. [frs0n/GestaltEdit](https://github.com/frs0n/GestaltEdit) 🆕
+
+iOS 27 MobileGestalt editor
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 1,518 |
+| Forks | 113 |
+| Stars today | 19 |
 
 ---

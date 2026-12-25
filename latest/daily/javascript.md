@@ -1,230 +1,178 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-24T05:57:00Z
-**Total Repositories:** 17
-**New Entries:** 13
+**Snapshot Time:** 2026-12-25T05:52:04Z
+**Total Repositories:** 13
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [sveltejs/svelte](https://github.com/sveltejs/svelte)
+## 1. [google-gemini/demolab](https://github.com/google-gemini/demolab) 🆕
 
-web development for the rest of us
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 90,273 |
-| Forks | 5,442 |
-| Stars today | 24 |
-
----
-
-## 2. [eslint/eslint](https://github.com/eslint/eslint) 🆕
-
-Find and fix problems in your JavaScript code.
+Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 27,793 |
-| Forks | 5,241 |
-| Stars today | 4 |
+| Stars | 9,582 |
+| Forks | 601 |
+| Stars today | 560 |
 
 ---
 
-## 3. [mrdoob/three.js](https://github.com/mrdoob/three.js)
-
-JavaScript 3D Library.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 122,388 |
-| Forks | 37,470 |
-| Stars today | 150 |
-
----
-
-## 4. [axios/axios](https://github.com/axios/axios) 🆕
-
-Promise based HTTP client for the browser and node.js
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 109,525 |
-| Forks | 12,148 |
-| Stars today | 22 |
-
----
-
-## 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 2. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 327,571 |
-| Forks | 47,780 |
-| Stars today | 685 |
+| Stars | 328,299 |
+| Forks | 47,870 |
+| Stars today | 530 |
 
 ---
 
-## 6. [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)
+## 3. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🆕
 
-An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
+Production-grade engineering skills for AI coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 32,915 |
-| Forks | 2,822 |
-| Stars today | 251 |
+| Stars | 126,652 |
+| Forks | 13,175 |
+| Stars today | 179 |
 
 ---
 
-## 7. [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) 🆕
+## 4. [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) 🆕
 
-A fancy self-hosted monitoring tool
+无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 95,881 |
-| Forks | 8,986 |
-| Stars today | 39 |
+| Stars | 5,353 |
+| Forks | 797 |
+| Stars today | 38 |
 
 ---
 
-## 8. [vercel/next.js](https://github.com/vercel/next.js) 🆕
+## 5. [twbs/bootstrap](https://github.com/twbs/bootstrap) 🆕
 
-The React Framework
+The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 144,002 |
-| Forks | 32,161 |
-| Stars today | 36 |
+| Stars | 175,661 |
+| Forks | 78,580 |
+| Stars today | 88 |
 
 ---
 
-## 9. [greensock/GSAP](https://github.com/greensock/GSAP) 🆕
+## 6. [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) 🆕
 
-GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
+Community curated list of templates for the nuclei engine to find security vulnerabilities.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 32,926 |
-| Forks | 2,669 |
-| Stars today | 71 |
+| Stars | 13,611 |
+| Forks | 3,883 |
+| Stars today | 5 |
 
 ---
 
-## 10. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) 🆕
+## 7. [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) 🆕
 
-Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+收录某些奇怪的视频。
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 68,172 |
-| Forks | 10,213 |
-| Stars today | 276 |
+| Stars | 4,570 |
+| Forks | 291 |
+| Stars today | 1,935 |
 
 ---
 
-## 11. [mui/material-ui](https://github.com/mui/material-ui) 🆕
+## 8. [elvisc06/antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) 🆕
 
-Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.
+Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 99,555 |
-| Forks | 32,461 |
-| Stars today | 8 |
+| Stars | 3,880 |
+| Forks | 217 |
+| Stars today | 232 |
 
 ---
 
-## 12. [fastify/fastify](https://github.com/fastify/fastify) 🆕
+## 9. [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free) 🆕
 
-Fast and low overhead web framework, for Node.js
+免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 37,556 |
-| Forks | 3,121 |
-| Stars today | 6 |
+| Stars | 19,286 |
+| Forks | 1,397 |
+| Stars today | 90 |
 
 ---
 
-## 13. [tt-a1i/archify](https://github.com/tt-a1i/archify) 🆕
+## 10. [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) 🆕
 
-Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 113,751 |
-| Forks | 7,818 |
-| Stars today | 307 |
+| Stars | 12,575 |
+| Forks | 927 |
+| Stars today | 32 |
 
 ---
 
-## 14. [jquery/jquery](https://github.com/jquery/jquery) 🆕
+## 11. [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) 🆕
 
-jQuery JavaScript Library
+Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 60,176 |
-| Forks | 20,630 |
-| Stars today | 9 |
+| Stars | 7,036 |
+| Forks | 598 |
+| Stars today | 137 |
 
 ---
 
-## 15. [airbnb/javascript](https://github.com/airbnb/javascript) 🆕
+## 12. [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) 🆕
 
-JavaScript Style Guide
+One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 148,026 |
-| Forks | 26,441 |
-| Stars today | 6 |
+| Stars | 2,709 |
+| Forks | 273 |
+| Stars today | 16 |
 
 ---
 
-## 16. [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) 🆕
+## 13. [bohr109/cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) 🆕
 
-📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
+Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 196,787 |
-| Forks | 30,942 |
-| Stars today | 8 |
-
----
-
-## 17. [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) 🆕
-
-Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 27,536 |
-| Forks | 3,788 |
-| Stars today | 131 |
+| Stars | 891 |
+| Forks | 84 |
+| Stars today | 26 |
 
 ---

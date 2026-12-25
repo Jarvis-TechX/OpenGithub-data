@@ -1,281 +1,256 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-24T05:57:02Z
-**Total Repositories:** 21
-**New Entries:** 18
+**Snapshot Time:** 2026-12-25T05:52:05Z
+**Total Repositories:** 19
+**New Entries:** 15
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [solidjs/solid](https://github.com/solidjs/solid) 🆕
-
-A declarative, efficient, and flexible JavaScript library for building user interfaces.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 37,230 |
-| Forks | 1,265 |
-| Stars today | 1 |
-
----
-
-## 2. [n8n-io/n8n](https://github.com/n8n-io/n8n) 🆕
-
-Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 215,233 |
-| Forks | 61,971 |
-| Stars today | 139 |
-
----
-
-## 3. [earendil-works/pi](https://github.com/earendil-works/pi)
+## 1. [earendil-works/pi](https://github.com/earendil-works/pi)
 
 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 129,067 |
-| Forks | 16,774 |
-| Stars today | 526 |
+| Stars | 129,506 |
+| Forks | 16,825 |
+| Stars today | 422 |
 
 ---
 
-## 4. [appwrite/appwrite](https://github.com/appwrite/appwrite) 🆕
+## 2. [stablyai/orca](https://github.com/stablyai/orca) 🆕
 
-The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 59,276 |
-| Forks | 5,942 |
-| Stars today | 34 |
+| Stars | 211,581 |
+| Forks | 13,746 |
+| Stars today | 3,035 |
 
 ---
 
-## 5. [storybookjs/storybook](https://github.com/storybookjs/storybook) 🆕
+## 3. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) 🆕
 
-Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
+The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 92,082 |
-| Forks | 10,577 |
-| Stars today | 14 |
+| Stars | 111,261 |
+| Forks | 18,388 |
+| Stars today | 1,051 |
 
 ---
 
-## 6. [outline/outline](https://github.com/outline/outline) 🆕
+## 4. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) 🆕
 
-The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.
+A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 41,672 |
-| Forks | 3,741 |
-| Stars today | 15 |
+| Stars | 8,472 |
+| Forks | 760 |
+| Stars today | 435 |
 
 ---
 
-## 7. [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) 🆕
-
-Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 30,496 |
-| Forks | 8,241 |
-| Stars today | 13 |
-
----
-
-## 8. [nrwl/nx](https://github.com/nrwl/nx) 🆕
-
-The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 29,532 |
-| Forks | 2,922 |
-
----
-
-## 9. [nocodb/nocodb](https://github.com/nocodb/nocodb) 🆕
-
-🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 65,814 |
-| Forks | 5,185 |
-| Stars today | 8 |
-
----
-
-## 10. [directus/directus](https://github.com/directus/directus) 🆕
-
-The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 39,373 |
-| Forks | 5,016 |
-| Stars today | 138 |
-
----
-
-## 11. [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) 🆕
-
-Open-source, secure collaboration for defense and government.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 46,768 |
-| Forks | 14,358 |
-| Stars today | 16 |
-
----
-
-## 12. [nuxt/nuxt](https://github.com/nuxt/nuxt) 🆕
-
-The full-stack Vue framework.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 61,174 |
-| Forks | 5,876 |
-| Stars today | 4 |
-
----
-
-## 13. [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) 🆕
-
-The toolchain for agent-written machine code
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 6,024 |
-| Forks | 378 |
-| Stars today | 16 |
-
----
-
-## 14. [onlook-dev/onlook](https://github.com/onlook-dev/onlook) 🆕
+## 5. [onlook-dev/onlook](https://github.com/onlook-dev/onlook)
 
 The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 28,588 |
-| Forks | 2,259 |
-| Stars today | 85 |
+| Stars | 28,654 |
+| Forks | 2,264 |
+| Stars today | 66 |
 
 ---
 
-## 15. [honojs/hono](https://github.com/honojs/hono) 🆕
+## 6. [makecindy/cindy](https://github.com/makecindy/cindy) 🆕
 
-Web framework built on Web Standards
+Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,602 |
-| Forks | 1,655 |
-| Stars today | 26 |
+| Stars | 11,532 |
+| Forks | 1,616 |
+| Stars today | 74 |
 
 ---
 
-## 16. [vercel-labs/skills](https://github.com/vercel-labs/skills)
+## 7. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) 🆕
 
-The open agent skills tool - npx skills
+The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 44,874 |
-| Forks | 4,066 |
-| Stars today | 141 |
+| Stars | 17,066 |
+| Forks | 1,695 |
+| Stars today | 310 |
 
 ---
 
-## 17. [motiondivision/motion](https://github.com/motiondivision/motion) 🆕
-
-A modern animation library for React and JavaScript
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 37,308 |
-| Forks | 1,808 |
-| Stars today | 86 |
-
----
-
-## 18. [anthropics/claude-code](https://github.com/anthropics/claude-code)
+## 8. [anthropics/claude-code](https://github.com/anthropics/claude-code)
 
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 160,270 |
-| Forks | 24,844 |
-| Stars today | 138 |
+| Stars | 160,369 |
+| Forks | 24,853 |
+| Stars today | 124 |
 
 ---
 
-## 19. [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) 🆕
+## 9. [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) 🆕
 
-A utility-first CSS framework for rapid UI development.
+AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 99,170 |
-| Forks | 5,751 |
-| Stars today | 30 |
+| Stars | 7,335 |
+| Forks | 1,283 |
+| Stars today | 415 |
 
 ---
 
-## 20. [supabase/supabase](https://github.com/supabase/supabase) 🆕
+## 10. [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) 🆕
 
-The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
+紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 116,269 |
-| Forks | 14,789 |
-| Stars today | 50 |
+| Stars | 21,791 |
+| Forks | 4,229 |
+| Stars today | 96 |
 
 ---
 
-## 21. [jestjs/jest](https://github.com/jestjs/jest) 🆕
+## 11. [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) 🆕
 
-Delightful JavaScript Testing.
+Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 45,474 |
-| Forks | 6,726 |
-| Stars today | 2 |
+| Stars | 5,818 |
+| Forks | 1,799 |
+| Stars today | 18 |
+
+---
+
+## 12. [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) 🆕
+
+A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 31,481 |
+| Forks | 1,768 |
+| Stars today | 65 |
+
+---
+
+## 13. [Effect-TS/effect](https://github.com/Effect-TS/effect) 🆕
+
+Build production-ready applications in TypeScript
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 18,041 |
+| Forks | 1,034 |
+| Stars today | 13 |
+
+---
+
+## 14. [e2e-inc/e2e](https://github.com/e2e-inc/e2e) 🆕
+
+e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 15,375 |
+| Forks | 905 |
+| Stars today | 43 |
+
+---
+
+## 15. [n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 215,448 |
+| Forks | 61,987 |
+| Stars today | 341 |
+
+---
+
+## 16. [better-auth/better-auth](https://github.com/better-auth/better-auth) 🆕
+
+The most comprehensive authentication framework
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 31,212 |
+| Forks | 3,238 |
+| Stars today | 14 |
+
+---
+
+## 17. [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) 🆕
+
+AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 28,887 |
+| Forks | 2,630 |
+| Stars today | 200 |
+
+---
+
+## 18. [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) 🆕
+
+Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 20,968 |
+| Forks | 3,485 |
+| Stars today | 12 |
+
+---
+
+## 19. [microsoft/playwright](https://github.com/microsoft/playwright) 🆕
+
+Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 103,373 |
+| Forks | 7,298 |
+| Stars today | 85 |
 
 ---
