@@ -1,10 +1,10 @@
 # GitHub Trending - C#
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-25T05:52:51Z
-**Total Repositories:** 18
-**New Entries:** 4
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-26T05:45:21Z
+**Total Repositories:** 20
+**New Entries:** 5
+**Quality Score:** 98.00/100
 
 ---
 
@@ -15,9 +15,9 @@ UniGetUI: The Graphical Interface for your package managers. Could be terribly d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 27,981 |
-| Forks | 1,036 |
-| Stars this month | 847 |
+| Stars | 28,011 |
+| Forks | 1,039 |
+| Stars this month | 857 |
 
 ---
 
@@ -28,87 +28,87 @@ A free, open-source Windows desktop organizer with native-feeling WinUI 3 widget
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 11,906 |
-| Forks | 639 |
-| Stars this month | 2,339 |
+| Stars | 11,955 |
+| Forks | 640 |
+| Stars this month | 2,324 |
 
 ---
 
-## 3. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 🆕
-
-Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 9,729 |
-| Forks | 1,094 |
-| Stars this month | 293 |
-
----
-
-## 4. [ppy/osu](https://github.com/ppy/osu)
-
-rhythm is just a *click* away!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 19,746 |
-| Forks | 2,956 |
-| Stars this month | 283 |
-
----
-
-## 5. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
+## 3. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
 
 Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 23,165 |
-| Forks | 5,565 |
-| Stars this month | 526 |
+| Stars | 23,174 |
+| Forks | 5,568 |
+| Stars this month | 508 |
 
 ---
 
-## 6. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
-
-Free, open-source Windows optimization tool for performance, privacy, and simplicity.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 14,934 |
-| Forks | 657 |
-| Stars this month | 1,935 |
-
----
-
-## 7. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
+## 4. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
 
 一款面向安卓开发的多功能玩机工具箱
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,834 |
-| Forks | 251 |
-| Stars this month | 1,822 |
+| Stars | 2,857 |
+| Forks | 256 |
+| Stars this month | 1,422 |
 
 ---
 
-## 8. [ShareX/ShareX](https://github.com/ShareX/ShareX)
+## 5. [ShareX/ShareX](https://github.com/ShareX/ShareX)
 
 ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 42,656 |
-| Forks | 4,194 |
-| Stars this month | 1,414 |
+| Stars | 42,682 |
+| Forks | 4,197 |
+| Stars this month | 1,419 |
+
+---
+
+## 6. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
+
+s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 6,767 |
+| Forks | 759 |
+| Stars this month | 246 |
+
+---
+
+## 7. [ppy/osu](https://github.com/ppy/osu)
+
+rhythm is just a *click* away!
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 19,750 |
+| Forks | 2,959 |
+| Stars this month | 269 |
+
+---
+
+## 8. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
+
+A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 8,542 |
+| Forks | 286 |
+| Stars this month | 880 |
 
 ---
 
@@ -119,125 +119,149 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,546 |
+| Stars | 2,564 |
 | Forks | 177 |
-| Stars this month | 1,744 |
+| Stars this month | 1,745 |
 
 ---
 
-## 10. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
-
-s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,756 |
-| Forks | 758 |
-| Stars this month | 238 |
-
----
-
-## 11. [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner)
-
-A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 8,526 |
-| Forks | 286 |
-| Stars this month | 919 |
-
----
-
-## 12. [hellzerg/optimizer](https://github.com/hellzerg/optimizer)
+## 10. [hellzerg/optimizer](https://github.com/hellzerg/optimizer)
 
 The finest Windows Optimizer
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,011 |
-| Forks | 1,254 |
-| Stars this month | 766 |
+| Stars | 19,046 |
+| Forks | 1,258 |
+| Stars this month | 786 |
 
 ---
 
-## 13. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) 🆕
+## 11. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient) 🆕
 
-the subtitle editor :)
+Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,448 |
-| Forks | 1,453 |
-| Stars this month | 372 |
+| Stars | 556 |
+| Forks | 99 |
+| Stars this month | 393 |
 
 ---
 
-## 14. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
+## 12. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) 🆕
+
+A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 39,795 |
+| Forks | 4,147 |
+| Stars this month | 450 |
+
+---
+
+## 13. [Orbmu2k/nvidiaProfileInspector](https://github.com/Orbmu2k/nvidiaProfileInspector) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 7,881 |
+| Forks | 412 |
+| Stars this month | 267 |
+
+---
+
+## 14. [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
+
+Free, open-source Windows optimization tool for performance, privacy, and simplicity.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 14,992 |
+| Forks | 660 |
+| Stars this month | 1,981 |
+
+---
+
+## 15. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
 
 ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,611 |
+| Stars | 38,612 |
 | Forks | 10,880 |
-| Stars this month | 148 |
+| Stars this month | 147 |
 
 ---
 
-## 15. [builtbybel/Bloatynosy](https://github.com/builtbybel/Bloatynosy)
+## 16. [builtbybel/Bloatynosy](https://github.com/builtbybel/Bloatynosy)
 
 The Windows debloater.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,327 |
-| Forks | 224 |
-| Stars this month | 442 |
+| Stars | 6,337 |
+| Forks | 225 |
+| Stars this month | 456 |
 
 ---
 
-## 16. [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) 🆕
+## 17. [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher)
 
 🔍 Quick file search & app launcher for Windows with community-made plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,440 |
-| Forks | 728 |
-| Stars this month | 406 |
+| Stars | 16,447 |
+| Forks | 730 |
+| Stars this month | 410 |
 
 ---
 
-## 17. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion)
+## 18. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
 
-A Fable 2 & 3 Remake
+The Free Software Media System - Server Backend & API
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 771 |
-| Forks | 41 |
-| Stars this month | 209 |
+| Stars | 60,930 |
+| Forks | 6,051 |
+| Stars this month | 1,283 |
 
 ---
 
-## 18. [wushuai0802/myfinder-device-battery](https://github.com/wushuai0802/myfinder-device-battery) 🆕
+## 19. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
 
-macOS-style mouse and headset battery indicator card for Windows and MyDockFinder (ATK Mouse & HyperX Headset)
+Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 721 |
-| Forks | 57 |
-| Stars this month | 277 |
+| Stars | 9,737 |
+| Forks | 1,095 |
+| Stars this month | 301 |
+
+---
+
+## 20. [Radarr/Radarr](https://github.com/Radarr/Radarr) 🆕
+
+Movie organizer/manager for usenet and torrent users.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 15,074 |
+| Forks | 1,308 |
+| Stars this month | 211 |
 
 ---

@@ -1,10 +1,10 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-25T05:52:45Z
-**Total Repositories:** 17
-**New Entries:** 3
-**Quality Score:** 97.65/100
+**Snapshot Time:** 2026-12-26T05:45:16Z
+**Total Repositories:** 18
+**New Entries:** 4
+**Quality Score:** 97.78/100
 
 ---
 
@@ -15,9 +15,9 @@ Rune: Native UI framework
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,517 |
-| Forks | 667 |
-| Stars this month | 6,549 |
+| Stars | 14,717 |
+| Forks | 685 |
+| Stars this month | 6,660 |
 
 ---
 
@@ -28,9 +28,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 137,459 |
-| Forks | 22,739 |
-| Stars this month | 6,578 |
+| Stars | 137,618 |
+| Forks | 22,762 |
+| Stars this month | 6,529 |
 
 ---
 
@@ -41,9 +41,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 110,396 |
-| Forks | 14,213 |
-| Stars this month | 5,642 |
+| Stars | 110,474 |
+| Forks | 14,216 |
+| Stars this month | 5,652 |
 
 ---
 
@@ -54,9 +54,9 @@ Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,571 |
-| Forks | 490 |
-| Stars this month | 2,215 |
+| Stars | 5,615 |
+| Forks | 495 |
+| Stars this month | 2,167 |
 
 ---
 
@@ -67,9 +67,9 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 72,764 |
-| Forks | 3,512 |
-| Stars this month | 4,648 |
+| Stars | 72,809 |
+| Forks | 3,515 |
+| Stars this month | 4,045 |
 
 ---
 
@@ -80,9 +80,9 @@ Truly independent web browser
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 36,424 |
-| Forks | 1,183 |
-| Stars this month | 33,379 |
+| Stars | 37,628 |
+| Forks | 1,227 |
+| Stars this month | 34,408 |
 
 ---
 
@@ -93,59 +93,59 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 25,038 |
-| Forks | 2,122 |
-| Stars this month | 16,840 |
+| Stars | 25,272 |
+| Forks | 2,141 |
+| Stars this month | 16,931 |
 
 ---
 
-## 8. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
+## 8. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) 🆕
 
-Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
+Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,801 |
-| Forks | 375 |
-| Stars this month | 5,410 |
+| Stars | 6,566 |
+| Forks | 584 |
+| Stars this month | 5,934 |
 
 ---
 
-## 9. [andrewyng/openworker](https://github.com/andrewyng/openworker)
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,199 |
-| Forks | 3,411 |
-| Stars this month | 4,712 |
-
----
-
-## 10. [bevyengine/bevy](https://github.com/bevyengine/bevy)
+## 9. [bevyengine/bevy](https://github.com/bevyengine/bevy)
 
 A refreshingly simple data-driven game engine built in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 50,822 |
-| Forks | 5,255 |
-| Stars this month | 942 |
+| Stars | 50,853 |
+| Forks | 5,262 |
+| Stars this month | 951 |
 
 ---
 
-## 11. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+## 10. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
 
-High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 24,024 |
-| Forks | 2,800 |
-| Stars this month | 2,138 |
+| Stars | 7,009 |
+| Forks | 377 |
+| Stars this month | 5,428 |
+
+---
+
+## 11. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 24,217 |
+| Forks | 3,408 |
+| Stars this month | 4,715 |
 
 ---
 
@@ -156,73 +156,86 @@ Open source Loom alternative. Beautiful, shareable screen recordings.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 27,086 |
-| Forks | 2,716 |
-| Stars this month | 1,602 |
+| Stars | 27,128 |
+| Forks | 2,718 |
+| Stars this month | 1,579 |
 
 ---
 
-## 13. [vectordotdev/vector](https://github.com/vectordotdev/vector)
+## 13. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 🆕
 
-A high-performance observability data pipeline.
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 23,210 |
-| Forks | 2,499 |
-| Stars this month | 386 |
+| Stars | 14,515 |
+| Forks | 1,068 |
+| Stars this month | 4,503 |
 
 ---
 
-## 14. [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) 🆕
-
-Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 73,261 |
-| Forks | 3,689 |
-| Stars this month | 2,107 |
-
----
-
-## 15. [hyperium/hyper](https://github.com/hyperium/hyper) 🆕
-
-An HTTP library for Rust
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 16,602 |
-| Forks | 1,889 |
-| Stars this month | 279 |
-
----
-
-## 16. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
+## 14. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
 
 programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,748 |
-| Forks | 311 |
-| Stars this month | 4,786 |
+| Stars | 7,818 |
+| Forks | 318 |
+| Stars this month | 4,864 |
 
 ---
 
-## 17. [windmill-labs/windmill](https://github.com/windmill-labs/windmill) 🆕
+## 15. [ardia-browser/ardia](https://github.com/ardia-browser/ardia) 🆕
 
-Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.
+Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 19,246 |
-| Forks | 1,214 |
-| Stars this month | 557 |
+| Stars | 6,038 |
+| Forks | 752 |
+| Stars this month | 3,072 |
+
+---
+
+## 16. [hyperium/hyper](https://github.com/hyperium/hyper)
+
+An HTTP library for Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 16,604 |
+| Forks | 1,889 |
+| Stars this month | 278 |
+
+---
+
+## 17. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 24,110 |
+| Forks | 2,815 |
+| Stars this month | 2,167 |
+
+---
+
+## 18. [pydantic/monty](https://github.com/pydantic/monty) 🆕
+
+A secure Python sandbox, written in Rust, for code written by AI.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 10,293 |
+| Forks | 611 |
+| Stars this month | 1,116 |
 
 ---

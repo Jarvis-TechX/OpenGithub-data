@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-25T05:52:12Z
-**Total Repositories:** 17
-**New Entries:** 13
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-26T05:44:44Z
+**Total Repositories:** 13
+**New Entries:** 8
+**Quality Score:** 96.92/100
 
 ---
 
@@ -15,216 +15,162 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,460 |
-| Forks | 321 |
-| Stars today | 308 |
+| Stars | 3,834 |
+| Forks | 348 |
+| Stars today | 281 |
 
 ---
 
-## 2. [containers/bubblewrap](https://github.com/containers/bubblewrap) 🆕
-
-Low-level unprivileged sandboxing tool used by Flatpak and similar projects
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 10,085 |
-| Forks | 443 |
-| Stars today | 21 |
-
----
-
-## 3. [34736384/genshin-fps-unlock](https://github.com/34736384/genshin-fps-unlock) 🆕
-
-unlocks the 60 fps cap
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,759 |
-| Forks | 271 |
-| Stars today | 42 |
-
----
-
-## 4. [pgvector/pgvector](https://github.com/pgvector/pgvector) 🆕
-
-Open-source vector similarity search for Postgres
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 24,113 |
-| Forks | 1,446 |
-| Stars today | 8 |
-
----
-
-## 5. [micropython/micropython](https://github.com/micropython/micropython) 🆕
-
-MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 22,378 |
-| Forks | 9,140 |
-| Stars today | 3 |
-
----
-
-## 6. [EthanArbuckle/fairplay-decrypt](https://github.com/EthanArbuckle/fairplay-decrypt) 🆕
-
-Offline FairPlay App Store IPA decryption with independent key derivation
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 2,610 |
-| Forks | 422 |
-| Stars today | 6 |
-
----
-
-## 7. [meta/zstd](https://github.com/meta/zstd) 🆕
-
-Zstandard - Fast real-time compression algorithm
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 28,564 |
-| Forks | 2,789 |
-| Stars today | 11 |
-
----
-
-## 8. [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr)
-
-ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 2,047 |
-| Forks | 302 |
-| Stars today | 50 |
-
----
-
-## 9. [microsoft/mimalloc](https://github.com/microsoft/mimalloc) 🆕
-
-mimalloc is a compact general purpose allocator with excellent performance.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 13,659 |
-| Forks | 1,246 |
-| Stars today | 2 |
-
----
-
-## 10. [darktable-org/darktable](https://github.com/darktable-org/darktable)
-
-darktable is an open source photography workflow application and raw developer
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 13,821 |
-| Forks | 1,565 |
-| Stars today | 25 |
-
----
-
-## 11. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) 🆕
-
-A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 13,605 |
-| Forks | 2,116 |
-| Stars today | 121 |
-
----
-
-## 12. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-
-Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 142,918 |
-| Forks | 8,794 |
-| Stars today | 94 |
-
----
-
-## 13. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) 🆕
-
-Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 50,361 |
-| Forks | 4,185 |
-| Stars today | 53 |
-
----
-
-## 14. [semgrep/semgrep](https://github.com/semgrep/semgrep) 🆕
+## 2. [semgrep/semgrep](https://github.com/semgrep/semgrep)
 
 Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 18,489 |
-| Forks | 1,263 |
-| Stars today | 37 |
+| Stars | 18,512 |
+| Forks | 1,268 |
+| Stars today | 22 |
 
 ---
 
-## 15. [FreeRTOS/FreeRTOS-Kernel](https://github.com/FreeRTOS/FreeRTOS-Kernel) 🆕
+## 3. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
 
-FreeRTOS kernel files only, submoduled intohttps://github.com/FreeRTOS/FreeRTOSand various other repos.
+A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,747 |
-| Forks | 1,679 |
-| Stars today | 1 |
+| Stars | 13,692 |
+| Forks | 2,129 |
+| Stars today | 88 |
 
 ---
 
-## 16. [betaflight/betaflight](https://github.com/betaflight/betaflight) 🆕
+## 4. [iNavFlight/inav](https://github.com/iNavFlight/inav) 🆕
+
+INAV: Navigation-enabled flight control software
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 4,380 |
+| Forks | 1,997 |
+| Stars today | 10 |
+
+---
+
+## 5. [betaflight/betaflight](https://github.com/betaflight/betaflight)
 
 Open Source Flight Controller Firmware
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 11,962 |
-| Forks | 4,246 |
-| Stars today | 20 |
+| Stars | 11,965 |
+| Forks | 4,245 |
+| Stars today | 5 |
 
 ---
 
-## 17. [allinurl/goaccess](https://github.com/allinurl/goaccess) 🆕
+## 6. [c-ares/c-ares](https://github.com/c-ares/c-ares) 🆕
 
-GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.
+A C library for asynchronous DNS requests
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 21,236 |
-| Forks | 1,225 |
+| Stars | 2,229 |
+| Forks | 803 |
+| Stars today | 1 |
+
+---
+
+## 7. [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick) 🆕
+
+ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 18,156 |
+| Forks | 1,757 |
+| Stars today | 3 |
+
+---
+
+## 8. [systemd/systemd](https://github.com/systemd/systemd) 🆕
+
+The systemd System and Service Manager
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 17,176 |
+| Forks | 4,970 |
 | Stars today | 4 |
+
+---
+
+## 9. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+
+Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 50,380 |
+| Forks | 4,192 |
+| Stars today | 30 |
+
+---
+
+## 10. [coredevices/PebbleOS](https://github.com/coredevices/PebbleOS) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,596 |
+| Forks | 379 |
+| Stars today | 3 |
+
+---
+
+## 11. [portapack-mayhem/mayhem-firmware](https://github.com/portapack-mayhem/mayhem-firmware) 🆕
+
+The firmware for the HackRF+PortaPack H1/H2/H4/H4M
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 5,618 |
+| Forks | 982 |
+| Stars today | 3 |
+
+---
+
+## 12. [OSGeo/grass](https://github.com/OSGeo/grass) 🆕
+
+GRASS - free and open-source geospatial processing engine
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,217 |
+| Forks | 505 |
+| Stars today | 1 |
+
+---
+
+## 13. [confluentinc/librdkafka](https://github.com/confluentinc/librdkafka) 🆕
+
+The Apache Kafka C/C++ library
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,100 |
+| Forks | 3,292 |
+| Stars today | 1 |
 
 ---

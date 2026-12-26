@@ -1,86 +1,87 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-25T05:52:14Z
-**Total Repositories:** 16
-**New Entries:** 11
+**Snapshot Time:** 2026-12-26T05:44:46Z
+**Total Repositories:** 18
+**New Entries:** 14
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) 🆕
+## 1. [apache/kafka](https://github.com/apache/kafka)
+
+Apache Kafka - A distributed event streaming platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 34,541 |
+| Forks | 15,802 |
+| Stars today | 10 |
+
+---
+
+## 2. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair)
 
 No clever tagline needed.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 14,311 |
-| Forks | 1,968 |
-| Stars today | 45 |
+| Stars | 14,329 |
+| Forks | 1,973 |
+| Stars today | 23 |
 
 ---
 
-## 2. [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) 🆕
+## 3. [traccar/traccar](https://github.com/traccar/traccar) 🆕
 
-Ghidra is a software reverse engineering (SRE) framework
+Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 103,942 |
-| Forks | 11,977 |
-| Stars today | 83 |
+| Stars | 8,429 |
+| Forks | 3,577 |
+| Stars today | 19 |
 
 ---
 
-## 3. [apache/camel](https://github.com/apache/camel)
+## 4. [apache/gravitino](https://github.com/apache/gravitino) 🆕
 
-Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.
+World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,457 |
-| Forks | 5,226 |
-| Stars today | 3 |
+| Stars | 3,525 |
+| Forks | 1,042 |
+| Stars today | 2 |
 
 ---
 
-## 4. [apache/doris](https://github.com/apache/doris)
+## 5. [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) 🆕
 
-Apache Doris is a real-time analytics and hybrid search database for AI agents.
+OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,351 |
-| Forks | 4,076 |
-| Stars today | 7 |
+| Stars | 26,936 |
+| Forks | 7,837 |
+| Stars today | 1 |
 
 ---
 
-## 5. [apache/druid](https://github.com/apache/druid) 🆕
+## 6. [apache/seatunnel](https://github.com/apache/seatunnel) 🆕
 
-Apache Druid: a high performance real-time analytics database.
+SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 14,108 |
-| Forks | 3,855 |
-
----
-
-## 6. [apache/iotdb](https://github.com/apache/iotdb) 🆕
-
-Apache IoTDB
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,455 |
-| Forks | 1,196 |
+| Stars | 9,907 |
+| Forks | 2,523 |
 | Stars today | 2 |
 
 ---
@@ -92,125 +93,151 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,731 |
-| Forks | 9,429 |
-| Stars today | 178 |
+| Stars | 38,751 |
+| Forks | 9,435 |
+| Stars today | 21 |
 
 ---
 
-## 8. [apache/kafka](https://github.com/apache/kafka)
+## 8. [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) 🆕
 
-Apache Kafka - A distributed event streaming platform
+Jenkins automation server
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,534 |
-| Forks | 15,802 |
-| Stars today | 121 |
-
----
-
-## 9. [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) 🆕
-
-Agentic AI Framework for Java Developers
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 11,284 |
-| Forks | 2,523 |
+| Stars | 26,867 |
+| Forks | 9,874 |
 | Stars today | 4 |
 
 ---
 
-## 10. [niedev/RTranslator](https://github.com/niedev/RTranslator) 🆕
+## 9. [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) 🆕
 
-Open source real-time translation app for Android that runs locally
+LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,854 |
-| Forks | 988 |
-| Stars today | 7 |
+| Stars | 13,567 |
+| Forks | 2,784 |
+| Stars today | 3 |
 
 ---
 
-## 11. [apache/hertzbeat](https://github.com/apache/hertzbeat)
+## 10. [apache/doris](https://github.com/apache/doris)
 
-An AI-powered next-generation open source real-time observability system.
+Apache Doris is a real-time analytics and hybrid search database for AI agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 7,585 |
-| Forks | 1,394 |
-| Stars today | 7 |
+| Stars | 16,355 |
+| Forks | 4,077 |
+| Stars today | 9 |
 
 ---
 
-## 12. [SysAdminDoc/HushFacebook](https://github.com/SysAdminDoc/HushFacebook) 🆕
+## 11. [netty/netty](https://github.com/netty/netty) 🆕
 
-Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.
+Netty project - an event-driven asynchronous network application framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 703 |
-| Forks | 40 |
-| Stars today | 4 |
+| Stars | 35,078 |
+| Forks | 16,836 |
+| Stars today | 3 |
 
 ---
 
-## 13. [apache/pulsar](https://github.com/apache/pulsar) 🆕
+## 12. [apache/paimon](https://github.com/apache/paimon) 🆕
 
-Apache Pulsar - distributed pub-sub messaging system
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 15,407 |
-| Forks | 3,823 |
-| Stars today | 2 |
-
----
-
-## 14. [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) 🆕
-
-The ZAP by Checkmarx Core project
+Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,565 |
-| Forks | 2,789 |
-| Stars today | 16 |
-
----
-
-## 15. [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) 🆕
-
-Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 9,695 |
-| Forks | 4,492 |
+| Stars | 3,478 |
+| Forks | 1,481 |
 | Stars today | 1 |
 
 ---
 
-## 16. [dromara/fast-request](https://github.com/dromara/fast-request) 🆕
+## 13. [apache/fineract](https://github.com/apache/fineract) 🆕
 
-IntelliJ IDEA plugin Fast Request
+Apache Fineract
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 675 |
-| Forks | 297 |
-| Stars today | 26 |
+| Stars | 2,758 |
+| Forks | 3,164 |
+| Stars today | 1 |
+
+---
+
+## 14. [StarRocks/starrocks](https://github.com/StarRocks/starrocks) 🆕
+
+The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 12,378 |
+| Forks | 2,744 |
+| Stars today | 2 |
+
+---
+
+## 15. [alibaba/nacos](https://github.com/alibaba/nacos) 🆕
+
+an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 33,608 |
+| Forks | 13,274 |
+| Stars today | 6 |
+
+---
+
+## 16. [bazelbuild/bazel](https://github.com/bazelbuild/bazel) 🆕
+
+a fast, scalable, multi-language and extensible build system
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 26,246 |
+| Forks | 4,749 |
+| Stars today | 6 |
+
+---
+
+## 17. [OpenFeign/feign](https://github.com/OpenFeign/feign) 🆕
+
+Feign makes writing java http clients easier
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 9,797 |
+| Forks | 1,965 |
+| Stars today | 1 |
+
+---
+
+## 18. [apache/poi](https://github.com/apache/poi) 🆕
+
+Mirror of Apache POI gitbox. The Java API for Microsoft Documents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 2,301 |
+| Forks | 884 |
+| Stars today | 1 |
 
 ---

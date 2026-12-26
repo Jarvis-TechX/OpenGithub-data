@@ -1,49 +1,49 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-25T05:52:26Z
-**Total Repositories:** 24
-**New Entries:** 12
+**Snapshot Time:** 2026-12-26T05:44:58Z
+**Total Repositories:** 23
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+## 1. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
 
-Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 41,361 |
-| Forks | 1,129 |
-| Stars this week | 711 |
-
----
-
-## 2. [ollama/ollama](https://github.com/ollama/ollama)
-
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 191,323 |
-| Forks | 19,874 |
-| Stars this week | 949 |
+| Stars | 2,251 |
+| Forks | 253 |
+| Stars this week | 996 |
 
 ---
 
-## 3. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) 🆕
+## 2. [gohugoio/hugo](https://github.com/gohugoio/hugo) 🆕
+
+The world’s fastest framework for building websites.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 91,053 |
+| Forks | 8,495 |
+| Stars this week | 316 |
+
+---
+
+## 3. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
 
 Production-Grade Container Scheduling and Management
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 127,830 |
-| Forks | 44,605 |
-| Stars this week | 253 |
+| Stars | 127,866 |
+| Forks | 44,607 |
+| Stars this week | 259 |
 
 ---
 
@@ -54,182 +54,130 @@ Git with a cup of tea! Painless self-hosted all-in-one software development serv
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 59,829 |
-| Forks | 7,573 |
-| Stars this week | 173 |
+| Stars | 59,846 |
+| Forks | 7,577 |
+| Stars this week | 175 |
 
 ---
 
-## 5. [skydive-project/skydive](https://github.com/skydive-project/skydive) 🆕
+## 5. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+
+Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 41,390 |
+| Forks | 1,131 |
+| Stars this week | 405 |
+
+---
+
+## 6. [skydive-project/skydive](https://github.com/skydive-project/skydive)
 
 An open source real-time network topology and protocols analyzer
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,311 |
-| Forks | 496 |
-| Stars this week | 270 |
+| Stars | 3,324 |
+| Forks | 500 |
+| Stars this week | 237 |
 
 ---
 
-## 6. [containerd/containerd](https://github.com/containerd/containerd) 🆕
+## 7. [ollama/ollama](https://github.com/ollama/ollama)
 
-An open and reliable container runtime
+Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 21,657 |
-| Forks | 4,307 |
-| Stars this week | 65 |
+| Stars | 191,428 |
+| Forks | 19,896 |
+| Stars this week | 910 |
 
 ---
 
-## 7. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
+## 8. [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks)
 
-Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.
+Find leaked secrets everywhere.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,167 |
-| Forks | 246 |
-| Stars this week | 944 |
+| Stars | 3,708 |
+| Forks | 288 |
+| Stars this week | 212 |
 
 ---
 
-## 8. [podman-container-tools/podman](https://github.com/podman-container-tools/podman)
-
-Podman: A tool for managing OCI containers and pods.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 33,604 |
-| Forks | 3,541 |
-| Stars this week | 90 |
-
----
-
-## 9. [grafana/grafana](https://github.com/grafana/grafana) 🆕
-
-The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 78,571 |
-| Forks | 15,121 |
-| Stars this week | 182 |
-
----
-
-## 10. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
-
-Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,822 |
-| Forks | 760 |
-| Stars this week | 246 |
-
----
-
-## 11. [gofiber/fiber](https://github.com/gofiber/fiber)
-
-⚡️ Express inspired web framework written in Go
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 41,193 |
-| Forks | 2,204 |
-| Stars this week | 353 |
-
----
-
-## 12. [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) 🆕
-
-CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 32,746 |
-| Forks | 4,204 |
-| Stars this week | 81 |
-
----
-
-## 13. [hashicorp/terraform](https://github.com/hashicorp/terraform) 🆕
+## 9. [hashicorp/terraform](https://github.com/hashicorp/terraform)
 
 Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 50,606 |
+| Stars | 50,621 |
 | Forks | 10,603 |
-| Stars this week | 149 |
+| Stars this week | 144 |
 
 ---
 
-## 14. [rclone/rclone](https://github.com/rclone/rclone) 🆕
-
-"rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 61,937 |
-| Forks | 5,937 |
-| Stars this week | 190 |
-
----
-
-## 15. [t8y2/motty](https://github.com/t8y2/motty)
-
-SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 5,550 |
-| Forks | 522 |
-| Stars this week | 861 |
-
----
-
-## 16. [traefik/traefik](https://github.com/traefik/traefik) 🆕
-
-The Cloud Native Application Proxy
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 66,169 |
-| Forks | 6,422 |
-| Stars this week | 195 |
-
----
-
-## 17. [golang/go](https://github.com/golang/go) 🆕
+## 10. [golang/go](https://github.com/golang/go)
 
 The Go programming language
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 138,528 |
-| Forks | 19,602 |
-| Stars this week | 413 |
+| Stars | 138,567 |
+| Forks | 19,598 |
+| Stars this week | 412 |
 
 ---
 
-## 18. [istio/istio](https://github.com/istio/istio)
+## 11. [podman-container-tools/podman](https://github.com/podman-container-tools/podman)
+
+Podman: A tool for managing OCI containers and pods.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 33,609 |
+| Forks | 3,541 |
+| Stars this week | 85 |
+
+---
+
+## 12. [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
+
+Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,832 |
+| Forks | 760 |
+| Stars this week | 189 |
+
+---
+
+## 13. [traefik/traefik](https://github.com/traefik/traefik)
+
+The Cloud Native Application Proxy
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 66,182 |
+| Forks | 6,428 |
+| Stars this week | 186 |
+
+---
+
+## 14. [istio/istio](https://github.com/istio/istio)
 
 Connect, secure, control, and observe services.
 
@@ -237,85 +185,124 @@ Connect, secure, control, and observe services.
 |--------|-------|
 | Language | Go |
 | Stars | 38,637 |
-| Forks | 8,520 |
+| Forks | 8,524 |
 | Stars this week | 48 |
 
 ---
 
-## 19. [etcd-io/etcd](https://github.com/etcd-io/etcd) 🆕
+## 15. [containerd/containerd](https://github.com/containerd/containerd)
+
+An open and reliable container runtime
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 21,659 |
+| Forks | 4,308 |
+| Stars this week | 63 |
+
+---
+
+## 16. [etcd-io/etcd](https://github.com/etcd-io/etcd)
 
 Distributed reliable key-value store for the most critical data of a distributed system
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 52,852 |
-| Forks | 10,707 |
-| Stars this week | 114 |
+| Stars | 52,860 |
+| Forks | 10,710 |
+| Stars this week | 116 |
 
 ---
 
-## 20. [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks)
-
-Find leaked secrets everywhere.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,696 |
-| Forks | 285 |
-| Stars this week | 321 |
-
----
-
-## 21. [pulumi/pulumi](https://github.com/pulumi/pulumi) 🆕
-
-Pulumi - Infrastructure as Code in any programming language 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 26,059 |
-| Forks | 1,556 |
-| Stars this week | 58 |
-
----
-
-## 22. [mudler/LocalAI](https://github.com/mudler/LocalAI)
+## 17. [mudler/LocalAI](https://github.com/mudler/LocalAI)
 
 LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 51,132 |
-| Forks | 4,740 |
-| Stars this week | 237 |
+| Stars | 51,148 |
+| Forks | 4,743 |
+| Stars this week | 230 |
 
 ---
 
-## 23. [aldinokemal/go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice)
+## 18. [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach)
+
+CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 32,747 |
+| Forks | 4,207 |
+| Stars this week | 81 |
+
+---
+
+## 19. [pingcap/tidb](https://github.com/pingcap/tidb) 🆕
+
+TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 40,888 |
+| Forks | 6,371 |
+| Stars this week | 63 |
+
+---
+
+## 20. [aldinokemal/go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice)
 
 GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 5,348 |
-| Forks | 1,309 |
+| Stars | 5,354 |
+| Forks | 1,310 |
 | Stars this week | 125 |
 
 ---
 
-## 24. [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) 🆕
+## 21. [rclone/rclone](https://github.com/rclone/rclone)
 
-CNCF Jaeger, a Distributed Tracing Platform
+"rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 23,585 |
-| Forks | 3,406 |
-| Stars this week | 64 |
+| Stars | 61,960 |
+| Forks | 5,944 |
+| Stars this week | 195 |
+
+---
+
+## 22. [grafana/grafana](https://github.com/grafana/grafana)
+
+The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 78,583 |
+| Forks | 15,126 |
+| Stars this week | 177 |
+
+---
+
+## 23. [gofiber/fiber](https://github.com/gofiber/fiber)
+
+⚡️ Express inspired web framework written in Go
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 41,197 |
+| Forks | 2,209 |
+| Stars this week | 130 |
 
 ---

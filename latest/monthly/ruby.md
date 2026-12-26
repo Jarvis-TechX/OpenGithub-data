@@ -1,9 +1,9 @@
 # GitHub Trending - Ruby
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-25T05:52:41Z
-**Total Repositories:** 23
-**New Entries:** 0
+**Snapshot Time:** 2026-12-26T05:45:12Z
+**Total Repositories:** 24
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ The Ruby Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,941 |
-| Forks | 5,745 |
-| Stars this month | 145 |
+| Stars | 23,940 |
+| Forks | 5,746 |
+| Stars this month | 140 |
 
 ---
 
@@ -29,25 +29,12 @@ The Ruby Programming Language
 |--------|-------|
 | Language | Ruby |
 | Stars | 22,363 |
-| Forks | 12,322 |
-| Stars this month | 71 |
+| Forks | 12,324 |
+| Stars this month | 70 |
 
 ---
 
-## 3. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
-
-Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 41,911 |
-| Forks | 10,239 |
-| Stars this month | 1,503 |
-
----
-
-## 4. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
+## 3. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
 
 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
@@ -55,34 +42,47 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 |--------|-------|
 | Language | Ruby |
 | Stars | 15,741 |
-| Forks | 14,026 |
+| Forks | 14,030 |
 | Stars this month | 75 |
 
 ---
 
-## 5. [opf/openproject](https://github.com/opf/openproject)
-
-OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 18,567 |
-| Forks | 4,007 |
-| Stars this month | 894 |
-
----
-
-## 6. [github-linguist/linguist](https://github.com/github-linguist/linguist)
+## 4. [github-linguist/linguist](https://github.com/github-linguist/linguist)
 
 Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 13,907 |
-| Forks | 5,584 |
-| Stars this month | 130 |
+| Stars | 13,911 |
+| Forks | 5,585 |
+| Stars this month | 132 |
+
+---
+
+## 5. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
+
+Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 41,939 |
+| Forks | 10,247 |
+| Stars this month | 1,452 |
+
+---
+
+## 6. [opf/openproject](https://github.com/opf/openproject)
+
+OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 18,591 |
+| Forks | 4,011 |
+| Stars this month | 869 |
 
 ---
 
@@ -93,9 +93,9 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 19,405 |
+| Stars | 19,410 |
 | Forks | 2,029 |
-| Stars this month | 293 |
+| Stars this month | 287 |
 
 ---
 
@@ -106,7 +106,7 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 42,700 |
+| Stars | 42,706 |
 | Forks | 6,089 |
 | Stars this month | 219 |
 
@@ -119,39 +119,13 @@ A platform for community discussion. Free, open, simple.
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 48,224 |
-| Forks | 9,066 |
+| Stars | 48,228 |
+| Forks | 9,068 |
 | Stars this month | 179 |
 
 ---
 
-## 10. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
-
-API Documentation Browser
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 39,752 |
-| Forks | 2,668 |
-| Stars this month | 130 |
-
----
-
-## 11. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-
-🤖 Dependabot's core logic for creating update PRs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,922 |
-| Forks | 1,651 |
-| Stars this month | 64 |
-
----
-
-## 12. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
+## 10. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb)
 
 Datadog's client library for Ruby
 
@@ -164,16 +138,42 @@ Datadog's client library for Ruby
 
 ---
 
-## 13. [mastodon/mastodon](https://github.com/mastodon/mastodon)
+## 11. [mastodon/mastodon](https://github.com/mastodon/mastodon)
 
 Your self-hosted, globally interconnected microblogging community
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,873 |
-| Forks | 7,584 |
+| Stars | 50,895 |
+| Forks | 7,585 |
 | Stars this month | 569 |
+
+---
+
+## 12. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
+
+🤖 Dependabot's core logic for creating update PRs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 5,924 |
+| Forks | 1,653 |
+| Stars this month | 65 |
+
+---
+
+## 13. [rails/rails](https://github.com/rails/rails)
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,229 |
+| Forks | 22,388 |
+| Stars this month | 543 |
 
 ---
 
@@ -184,9 +184,9 @@ Your self-hosted, globally interconnected microblogging community
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 17,044 |
-| Forks | 1,352 |
-| Stars this month | 92 |
+| Stars | 17,043 |
+| Forks | 1,353 |
+| Stars this month | 88 |
 
 ---
 
@@ -197,39 +197,65 @@ Your self-hosted, globally interconnected microblogging community
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 51,845 |
-| Forks | 10,319 |
-| Stars this month | 109 |
+| Stars | 51,846 |
+| Forks | 10,318 |
+| Stars this month | 110 |
 
 ---
 
-## 16. [rails/rails](https://github.com/rails/rails)
+## 16. [spree/spree](https://github.com/spree/spree)
 
-Ruby on Rails
+Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 59,215 |
-| Forks | 22,388 |
-| Stars this month | 546 |
+| Stars | 15,904 |
+| Forks | 5,340 |
+| Stars this month | 76 |
 
 ---
 
-## 17. [basecamp/kamal](https://github.com/basecamp/kamal)
+## 17. [community/community](https://github.com/community/community) 🆕
+
+Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 9,048 |
+| Forks | 4,952 |
+| Stars this month | 100 |
+
+---
+
+## 18. [basecamp/kamal](https://github.com/basecamp/kamal)
 
 Deploy web apps anywhere.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 14,828 |
+| Stars | 14,829 |
 | Forks | 784 |
-| Stars this month | 90 |
+| Stars this month | 89 |
 
 ---
 
-## 18. [otwcode/otwarchive](https://github.com/otwcode/otwarchive)
+## 19. [huginn/huginn](https://github.com/huginn/huginn) 🆕
+
+Create agents that monitor and act on your behalf. Your agents are standing by!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 50,910 |
+| Forks | 4,402 |
+| Stars this month | 320 |
+
+---
+
+## 20. [otwcode/otwarchive](https://github.com/otwcode/otwarchive)
 
 The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project
 
@@ -237,72 +263,59 @@ The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Proje
 |--------|-------|
 | Language | Ruby |
 | Stars | 2,494 |
-| Forks | 919 |
-| Stars this month | 49 |
+| Forks | 918 |
+| Stars this month | 45 |
 
 ---
 
-## 19. [zammad/zammad](https://github.com/zammad/zammad)
+## 21. [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
+
+API Documentation Browser
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,754 |
+| Forks | 2,669 |
+| Stars this month | 130 |
+
+---
+
+## 22. [zammad/zammad](https://github.com/zammad/zammad)
 
 Zammad is a web based open source helpdesk/customer support system.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 6,228 |
-| Forks | 1,140 |
-| Stars this month | 102 |
+| Stars | 6,231 |
+| Forks | 1,139 |
+| Stars this month | 99 |
 
 ---
 
-## 20. [spree/spree](https://github.com/spree/spree)
+## 23. [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) 🆕
 
-Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
+The Rails application that powers OpenStreetMap
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,903 |
-| Forks | 5,340 |
-| Stars this month | 78 |
+| Stars | 2,931 |
+| Forks | 1,151 |
+| Stars this month | 41 |
 
 ---
 
-## 21. [ruby/rubygems](https://github.com/ruby/rubygems)
-
-Library packaging and distribution for Ruby.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 4,003 |
-| Forks | 1,995 |
-| Stars this month | 14 |
-
----
-
-## 22. [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq)
-
-GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 24,536 |
-| Forks | 5,847 |
-| Stars this month | 50 |
-
----
-
-## 23. [Homebrew/brew](https://github.com/Homebrew/brew)
+## 24. [Homebrew/brew](https://github.com/Homebrew/brew)
 
 🍺 The Package Manager for Everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,635 |
-| Forks | 11,473 |
-| Stars this month | 332 |
+| Stars | 50,640 |
+| Forks | 11,475 |
+| Stars this month | 326 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-25T05:52:49Z
+**Snapshot Time:** 2026-12-26T05:45:19Z
 **Total Repositories:** 21
-**New Entries:** 2
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,731 |
-| Forks | 9,429 |
-| Stars this month | 765 |
+| Stars | 38,751 |
+| Forks | 9,435 |
+| Stars this month | 766 |
 
 ---
 
@@ -28,9 +28,9 @@ Apache Kafka - A distributed event streaming platform
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,534 |
+| Stars | 34,541 |
 | Forks | 15,802 |
-| Stars this month | 580 |
+| Stars this month | 520 |
 
 ---
 
@@ -41,9 +41,9 @@ MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 817 |
-| Forks | 83 |
-| Stars this month | 485 |
+| Stars | 827 |
+| Forks | 85 |
+| Stars this month | 461 |
 
 ---
 
@@ -54,35 +54,35 @@ Telegram client based on Android sources with new features
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,094 |
-| Forks | 665 |
-| Stars this month | 646 |
+| Stars | 2,097 |
+| Forks | 670 |
+| Stars this month | 297 |
 
 ---
 
-## 5. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-
-Morphe Patches
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,825 |
-| Forks | 551 |
-| Stars this month | 733 |
-
----
-
-## 6. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
+## 5. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
 
 Telegram for Android source
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,795 |
-| Forks | 11,183 |
-| Stars this month | 456 |
+| Stars | 30,804 |
+| Forks | 11,203 |
+| Stars this month | 445 |
+
+---
+
+## 6. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+
+Morphe Patches
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,857 |
+| Forks | 553 |
+| Stars this month | 736 |
 
 ---
 
@@ -93,9 +93,9 @@ Dual pane Android file manager with focus on APKs
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,179 |
-| Forks | 157 |
-| Stars this month | 505 |
+| Stars | 1,195 |
+| Forks | 162 |
+| Stars this month | 509 |
 
 ---
 
@@ -106,35 +106,35 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,819 |
-| Forks | 8,847 |
-| Stars this month | 2,379 |
+| Stars | 67,900 |
+| Forks | 8,862 |
+| Stars this month | 2,378 |
 
 ---
 
-## 9. [halo-dev/halo](https://github.com/halo-dev/halo) 🆕
+## 9. [microg/GmsCore](https://github.com/microg/GmsCore)
 
-Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。
+Free implementation of Play Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 40,851 |
-| Forks | 10,307 |
-| Stars this month | 542 |
+| Stars | 15,965 |
+| Forks | 3,506 |
+| Stars this month | 573 |
 
 ---
 
-## 10. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
+## 10. [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp)
 
-The launcher for Minecraft: Bedrock Edition on Android
+Magic tool for pentest from your android device!
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 845 |
-| Forks | 265 |
-| Stars this month | 114 |
+| Stars | 2,561 |
+| Forks | 385 |
+| Stars this month | 418 |
 
 ---
 
@@ -145,35 +145,35 @@ Quarkus: Supersonic Subatomic Java.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,059 |
-| Forks | 3,465 |
-| Stars this month | 99 |
+| Stars | 16,063 |
+| Forks | 3,467 |
+| Stars this month | 100 |
 
 ---
 
-## 12. [microg/GmsCore](https://github.com/microg/GmsCore)
+## 12. [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects)
 
-Free implementation of Play Services
+🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 15,939 |
-| Forks | 3,501 |
-| Stars this month | 568 |
+| Stars | 5,890 |
+| Forks | 5,218 |
+| Stars this month | 267 |
 
 ---
 
-## 13. [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp)
+## 13. [libgdx/libgdx](https://github.com/libgdx/libgdx)
 
-Magic tool for pentest from your android device!
+Desktop/Android/HTML5/iOS Java game development framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,547 |
-| Forks | 381 |
-| Stars this month | 417 |
+| Stars | 25,678 |
+| Forks | 6,549 |
+| Stars this month | 176 |
 
 ---
 
@@ -184,35 +184,35 @@ Spring Framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,390 |
-| Forks | 39,832 |
+| Stars | 60,393 |
+| Forks | 39,834 |
 | Stars this month | 161 |
 
 ---
 
-## 15. [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects)
+## 15. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API) 🆕
 
-🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.
+The API and the developer guide for Shizuku and Sui.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,886 |
-| Forks | 5,216 |
-| Stars this month | 262 |
+| Stars | 3,012 |
+| Forks | 1,445 |
+| Stars this month | 189 |
 
 ---
 
-## 16. [libgdx/libgdx](https://github.com/libgdx/libgdx)
+## 16. [apache/cassandra](https://github.com/apache/cassandra)
 
-Desktop/Android/HTML5/iOS Java game development framework
+Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 25,674 |
-| Forks | 6,549 |
-| Stars this month | 172 |
+| Stars | 10,203 |
+| Forks | 4,022 |
+| Stars this month | 93 |
 
 ---
 
@@ -223,60 +223,60 @@ Termux add-on app which exposes device functionality as API to command line prog
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,926 |
-| Forks | 1,089 |
-| Stars this month | 231 |
+| Stars | 4,933 |
+| Forks | 1,092 |
+| Stars this month | 230 |
 
 ---
 
-## 18. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
+## 18. [traccar/traccar](https://github.com/traccar/traccar) 🆕
 
-A libre lightweight streaming front-end for Android.
+Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,606 |
-| Forks | 4,146 |
-| Stars this month | 799 |
+| Stars | 8,429 |
+| Forks | 3,577 |
+| Stars this month | 246 |
 
 ---
 
-## 19. [apache/cassandra](https://github.com/apache/cassandra)
-
-Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 10,202 |
-| Forks | 4,022 |
-| Stars this month | 95 |
-
----
-
-## 20. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X)
-
-The main repository of Telegram X — official alternative Telegram client for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,378 |
-| Forks | 1,276 |
-| Stars this month | 157 |
-
----
-
-## 21. [skydeadpeng/hongguo-android-cast](https://github.com/skydeadpeng/hongguo-android-cast) 🆕
+## 19. [skydeadpeng/hongguo-android-cast](https://github.com/skydeadpeng/hongguo-android-cast)
 
 红果短剧 Android 客户端（手机 / TV / DLNA 投屏 + IPTV 电视直播）：支持红果短剧后台连播/无损合并/云同步；内置 IPTV 直播（默认源/智能测速/M3U/TXT/4K 原画投屏与切线）及 21 个影视来源（爱看机器人/韩小圈/苹果CMS/黄果等，支持多清晰度与线路切换及投屏）。
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 521 |
-| Forks | 62 |
-| Stars this month | 347 |
+| Stars | 526 |
+| Forks | 64 |
+| Stars this month | 349 |
+
+---
+
+## 20. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) 🆕
+
+🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 930 |
+| Forks | 56 |
+| Stars this month | 491 |
+
+---
+
+## 21. [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android)
+
+The launcher for Minecraft: Bedrock Edition on Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 849 |
+| Forks | 271 |
+| Stars this month | 118 |
 
 ---

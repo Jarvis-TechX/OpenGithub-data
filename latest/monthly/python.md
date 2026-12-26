@@ -1,9 +1,9 @@
 # GitHub Trending - Python
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-25T05:52:37Z
+**Snapshot Time:** 2026-12-26T05:45:07Z
 **Total Repositories:** 20
-**New Entries:** 2
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,48 +15,48 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 49,855 |
-| Forks | 11,345 |
-| Stars this month | 7,115 |
+| Stars | 49,944 |
+| Forks | 11,396 |
+| Stars this month | 6,998 |
 
 ---
 
-## 2. [langbot-app/LangBot](https://github.com/langbot-app/LangBot) 🆕
+## 2. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
 AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 26,968 |
-| Forks | 2,546 |
-| Stars this month | 7,830 |
+| Stars | 27,171 |
+| Forks | 2,561 |
+| Stars this month | 7,999 |
 
 ---
 
-## 3. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 87,420 |
-| Forks | 7,781 |
-| Stars this month | 13,821 |
-
----
-
-## 4. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 3. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 
 Skills for the Gemini API, SDK and model/agent interactions
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,089 |
-| Forks | 799 |
-| Stars this month | 3,352 |
+| Stars | 8,240 |
+| Forks | 812 |
+| Stars this month | 3,447 |
+
+---
+
+## 4. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 87,666 |
+| Forks | 7,794 |
+| Stars this month | 13,118 |
 
 ---
 
@@ -67,22 +67,22 @@ A Claude Code skill bundle for bug hunting and external red-team work - 88 skill
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 40,795 |
-| Forks | 3,533 |
-| Stars this month | 20,419 |
+| Stars | 40,973 |
+| Forks | 3,540 |
+| Stars this month | 18,972 |
 
 ---
 
-## 6. [anthropics/skills](https://github.com/anthropics/skills)
+## 6. [wondelai/skills](https://github.com/wondelai/skills) 🆕
 
-Public repository for Agent Skills
+Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 212,000 |
-| Forks | 24,712 |
-| Stars this month | 12,436 |
+| Language | Shell |
+| Stars | 4,033 |
+| Forks | 393 |
+| Stars this month | 1,155 |
 
 ---
 
@@ -93,9 +93,9 @@ Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 85,137 |
-| Forks | 7,992 |
-| Stars this month | 5,215 |
+| Stars | 85,248 |
+| Forks | 7,999 |
+| Stars this month | 5,206 |
 
 ---
 
@@ -106,48 +106,48 @@ LLM inference server with continuous batching & SSD caching for Apple Silicon �
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 26,258 |
-| Forks | 2,535 |
-| Stars this month | 2,411 |
+| Stars | 26,328 |
+| Forks | 2,541 |
+| Stars this month | 2,440 |
 
 ---
 
-## 9. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+## 9. [anthropics/skills](https://github.com/anthropics/skills)
 
-"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
+Public repository for Agent Skills
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 75,786 |
-| Forks | 6,837 |
-| Stars this month | 11,688 |
+| Stars | 212,297 |
+| Forks | 24,752 |
+| Stars this month | 12,428 |
 
 ---
 
-## 10. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+## 10. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 18,682 |
-| Forks | 1,421 |
-| Stars this month | 8,248 |
+| Stars | 55,088 |
+| Forks | 7,884 |
+| Stars this month | 4,890 |
 
 ---
 
-## 11. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+## 11. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
-3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 54,951 |
-| Forks | 7,861 |
-| Stars this month | 4,757 |
+| Language | Rust |
+| Stars | 18,746 |
+| Forks | 1,426 |
+| Stars this month | 7,825 |
 
 ---
 
@@ -158,112 +158,112 @@ Salesforce's curated collection of agent skills for building applications. Optim
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,796 |
+| Stars | 1,797 |
 | Forks | 485 |
 | Stars this month | 623 |
 
 ---
 
-## 13. [openai/skills](https://github.com/openai/skills)
+## 13. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 75,883 |
+| Forks | 6,839 |
+| Stars this month | 10,656 |
+
+---
+
+## 14. [openai/skills](https://github.com/openai/skills)
 
 Skills Catalog for Codex
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,774 |
-| Forks | 2,214 |
-| Stars this month | 1,804 |
+| Stars | 30,793 |
+| Forks | 2,216 |
+| Stars this month | 1,779 |
 
 ---
 
-## 14. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
-
-Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 24,325 |
-| Forks | 2,712 |
-| Stars this month | 2,675 |
-
----
-
-## 15. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
-
-Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 12,628 |
-| Forks | 2,484 |
-| Stars this month | 5,462 |
-
----
-
-## 16. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+## 15. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 The agent that grows with you
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 276,032 |
-| Forks | 63,313 |
-| Stars this month | 11,467 |
+| Stars | 276,287 |
+| Forks | 63,418 |
+| Stars this month | 11,455 |
 
 ---
 
-## 17. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+## 16. [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
 
-"Vibe-Trading: Your Personal Trading Agent"
+Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 43,525 |
-| Forks | 6,849 |
-| Stars this month | 4,725 |
+| Stars | 24,412 |
+| Forks | 2,724 |
+| Stars this month | 2,682 |
 
 ---
 
-## 18. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
-
-🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 77,828 |
-| Forks | 10,019 |
-| Stars this month | 8,126 |
-
----
-
-## 19. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
+## 17. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
 
 Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,222 |
-| Forks | 3,906 |
-| Stars this month | 5,621 |
+| Stars | 41,420 |
+| Forks | 3,930 |
+| Stars this month | 5,720 |
 
 ---
 
-## 20. [google/skills](https://github.com/google/skills) 🆕
+## 18. [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+
+Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 12,743 |
+| Forks | 2,509 |
+| Stars this month | 5,451 |
+
+---
+
+## 19. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+
+"Vibe-Trading: Your Personal Trading Agent"
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 43,769 |
+| Forks | 6,870 |
+| Stars this month | 4,983 |
+
+---
+
+## 20. [google/skills](https://github.com/google/skills)
 
 Agent Skills for Google products and technologies
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 27,536 |
-| Forks | 2,275 |
-| Stars this month | 2,733 |
+| Stars | 27,677 |
+| Forks | 2,290 |
+| Stars this month | 3,069 |
 
 ---

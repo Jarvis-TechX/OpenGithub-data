@@ -1,66 +1,66 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-25T05:52:32Z
-**Total Repositories:** 18
-**New Entries:** 7
-**Quality Score:** 97.78/100
+**Snapshot Time:** 2026-12-26T05:45:03Z
+**Total Repositories:** 16
+**New Entries:** 4
+**Quality Score:** 97.50/100
 
 ---
 
-## 1. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
-
-A modern, cool, sleek music player. made with <3
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 10,747 |
-| Forks | 377 |
-| Stars this week | 2,204 |
-
----
-
-## 2. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
+## 1. [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive)
 
 Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,362 |
-| Forks | 151 |
-| Stars this week | 468 |
+| Stars | 1,378 |
+| Forks | 154 |
+| Stars this week | 474 |
 
 ---
 
-## 3. [fw867/hypercar](https://github.com/fw867/hypercar) 🆕
+## 2. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
+
+A modern, cool, sleek music player. made with <3
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,013 |
+| Forks | 384 |
+| Stars this week | 2,157 |
+
+---
+
+## 3. [fw867/hypercar](https://github.com/fw867/hypercar)
 
 安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 539 |
-| Forks | 82 |
-| Stars this week | 163 |
+| Stars | 560 |
+| Forks | 85 |
+| Stars this week | 142 |
 
 ---
 
-## 4. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid)
+## 4. [ktorio/ktor](https://github.com/ktorio/ktor)
 
-Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
+Framework for quickly creating connected applications in Kotlin with minimal effort
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,929 |
-| Forks | 468 |
-| Stars this week | 959 |
+| Stars | 14,629 |
+| Forks | 1,358 |
+| Stars this week | 34 |
 
 ---
 
-## 5. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
+## 5. [JetBrains/kotlin](https://github.com/JetBrains/kotlin)
 
 The Kotlin Programming Language.
 
@@ -68,174 +68,148 @@ The Kotlin Programming Language.
 |--------|-------|
 | Language | Kotlin |
 | Stars | 53,701 |
-| Forks | 6,535 |
-| Stars this week | 56 |
+| Forks | 6,537 |
+| Stars this week | 53 |
 
 ---
 
-## 6. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) 🆕
+## 6. [prototux/AARE](https://github.com/prototux/AARE) 🆕
 
-Headunit App for displaying Android Auto and Apple CarPlay
+An open-source reimplementation of the phone side of Android Auto
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,973 |
-| Forks | 414 |
-| Stars this week | 142 |
+| Stars | 962 |
+| Forks | 106 |
+| Stars this week | 146 |
 
 ---
 
-## 7. [ktorio/ktor](https://github.com/ktorio/ktor) 🆕
+## 7. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) 🆕
 
-Framework for quickly creating connected applications in Kotlin with minimal effort
+Full-featured audio/video downloader for Android using yt-dlp
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,625 |
-| Forks | 1,357 |
-| Stars this week | 31 |
+| Stars | 11,838 |
+| Forks | 592 |
+| Stars this week | 180 |
 
 ---
 
-## 8. [impin2rex/Laya](https://github.com/impin2rex/Laya)
+## 8. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid)
+
+Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 351 |
-| Forks | 32 |
-| Stars this week | 117 |
+| Stars | 5,047 |
+| Forks | 478 |
+| Stars this week | 966 |
 
 ---
 
-## 9. [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)
-
-An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library
+## 9. [impin2rex/Laya](https://github.com/impin2rex/Laya)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 171 |
-| Forks | 144 |
-| Stars this week | 9 |
+| Stars | 356 |
+| Forks | 31 |
+| Stars this week | 118 |
 
 ---
 
-## 10. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
-
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 37,748 |
-| Forks | 4,156 |
-| Stars this week | 791 |
-
----
-
-## 11. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2)
-
-A Minecraft: Java Edition Launcher for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,503 |
-| Forks | 811 |
-| Stars this week | 48 |
-
----
-
-## 12. [mihonapp/mihon](https://github.com/mihonapp/mihon)
-
-Free and open source manga reader for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 26,507 |
-| Forks | 2,042 |
-| Stars this week | 244 |
-
----
-
-## 13. [anilbeesetti/nextplayer](https://github.com/anilbeesetti/nextplayer)
-
-An Android native video player
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 5,041 |
-| Forks | 442 |
-| Stars this week | 114 |
-
----
-
-## 14. [Yigder/Prism](https://github.com/Yigder/Prism)
-
-Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,090 |
-| Forks | 86 |
-| Stars this week | 99 |
-
----
-
-## 15. [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway) 🆕
+## 10. [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway)
 
 The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 6,264 |
-| Forks | 1,130 |
-| Stars this week | 127 |
+| Stars | 6,285 |
+| Forks | 1,132 |
+| Stars this week | 150 |
 
 ---
 
-## 16. [Varun7009/Obsidian-Music](https://github.com/Varun7009/Obsidian-Music)
+## 11. [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) 🆕
 
-🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨
+Auto-battle app for F/GO Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 609 |
-| Forks | 37 |
-| Stars this week | 51 |
+| Stars | 2,537 |
+| Forks | 401 |
+| Stars this week | 30 |
 
 ---
 
-## 17. [JunkFood02/Seal](https://github.com/JunkFood02/Seal) 🆕
+## 12. [JunkFood02/Seal](https://github.com/JunkFood02/Seal)
 
 🦭 Video/Audio Downloader for Android, based on yt-dlp
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 31,964 |
-| Forks | 1,680 |
-| Stars this week | 277 |
+| Stars | 31,990 |
+| Forks | 1,685 |
+| Stars this week | 280 |
 
 ---
 
-## 18. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) 🆕
+## 13. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
+
+Headunit App for displaying Android Auto and Apple CarPlay
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,995 |
+| Forks | 416 |
+| Stars this week | 170 |
+
+---
+
+## 14. [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)
+
+An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 170 |
+| Forks | 144 |
+| Stars this week | 10 |
+
+---
+
+## 15. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
 
 Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,282 |
-| Forks | 128 |
-| Stars this week | 128 |
+| Stars | 2,290 |
+| Forks | 129 |
+| Stars this week | 109 |
+
+---
+
+## 16. [subhra74/xdm](https://github.com/subhra74/xdm) 🆕
+
+Fast, reliable download accelerator and video downloader since 2013
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 9,443 |
+| Forks | 1,263 |
+| Stars this week | 163 |
 
 ---
