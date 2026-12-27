@@ -1,204 +1,189 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-26T05:44:48Z
-**Total Repositories:** 15
+**Snapshot Time:** 2026-12-27T05:35:36Z
+**Total Repositories:** 14
 **New Entries:** 10
-**Quality Score:** 100.00/100
+**Quality Score:** 97.14/100
 
 ---
 
-## 1. [Ruben2776/PicView](https://github.com/Ruben2776/PicView)
-
-Fast, free and customizable picture viewer
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 4,041 |
-| Forks | 233 |
-| Stars today | 4 |
-
----
-
-## 2. [timschneeb/GalaxyBudsClient](https://github.com/timschneeb/GalaxyBudsClient) 🆕
-
-Unofficial Galaxy Buds Manager for Windows, macOS, Linux, and Android
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 5,450 |
-| Forks | 364 |
-| Stars today | 4 |
-
----
-
-## 3. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) 🆕
+## 1. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
 
 Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,916 |
-| Forks | 4,941 |
+| Stars | 28,919 |
+| Forks | 4,940 |
+| Stars today | 4 |
+
+---
+
+## 2. [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 12,350 |
+| Forks | 499 |
+| Stars today | 28 |
+
+---
+
+## 3. [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) 🆕
+
+Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 18,027 |
+| Forks | 3,157 |
 | Stars today | 7 |
 
 ---
 
-## 4. [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) 🆕
+## 4. [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) 🆕
 
-A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
+.NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 39,795 |
-| Forks | 4,147 |
+| Stars | 27,423 |
+| Forks | 3,876 |
 | Stars today | 13 |
 
 ---
 
-## 5. [adamhathcock/sharpcompress](https://github.com/adamhathcock/sharpcompress) 🆕
+## 5. [Scighost/Starward](https://github.com/Scighost/Starward) 🆕
 
-SharpCompress is a fully managed C# library to deal with many compression types and formats.
+Game Launcher for miHoYo - 米家游戏启动器
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,602 |
-| Forks | 540 |
-| Stars today | 2 |
+| Stars | 4,673 |
+| Forks | 270 |
+| Stars today | 5 |
 
 ---
 
-## 6. [naudio/NAudio](https://github.com/naudio/NAudio) 🆕
+## 6. [selvoxel/corestrap](https://github.com/selvoxel/corestrap) 🆕
 
-Audio and MIDI library for .NET
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,283 |
-| Forks | 1,143 |
-| Stars today | 1 |
-
----
-
-## 7. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
-
-The Free Software Media System - Server Backend & API
+An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 60,930 |
-| Forks | 6,051 |
-| Stars today | 37 |
-
----
-
-## 8. [dotnet/runtime](https://github.com/dotnet/runtime)
-
-.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 18,569 |
-| Forks | 5,865 |
+| Stars | 3,323 |
+| Forks | 1,158 |
 | Stars today | 4 |
 
 ---
 
-## 9. [MUnique/OpenMU](https://github.com/MUnique/OpenMU) 🆕
+## 7. [Gordin/GameHelper2](https://github.com/Gordin/GameHelper2) 🆕
 
-This project aims to create an easy to use, extendable and customizable server for a MMORPG called "MU Online".
+Overlay for Path of Exile 2
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,366 |
-| Forks | 735 |
+| Stars | 140 |
+| Forks | 48 |
 | Stars today | 4 |
 
 ---
 
-## 10. [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
-
-Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 23,174 |
-| Forks | 5,568 |
-| Stars today | 12 |
-
----
-
-## 11. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
+## 8. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
 
 Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,993 |
-| Forks | 1,735 |
-| Stars today | 29 |
+| Stars | 17,042 |
+| Forks | 1,740 |
+| Stars today | 47 |
 
 ---
 
-## 12. [microsoft/microsoft-ui-reactor](https://github.com/microsoft/microsoft-ui-reactor) 🆕
+## 9. [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) 🆕
 
-Reactor is an experimental set of extensions to WinUI
+WinUI app for building smaller, customized Windows 11 images.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,026 |
-| Forks | 80 |
-| Stars today | 3 |
+| Stars | 23,273 |
+| Forks | 1,759 |
+| Stars today | 36 |
 
 ---
 
-## 13. [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
+## 10. [2dust/v2rayN](https://github.com/2dust/v2rayN) 🆕
 
-Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,132 |
-| Forks | 158 |
-| Stars today | 8 |
+| Stars | 123,831 |
+| Forks | 16,576 |
+| Stars today | 93 |
 
 ---
 
-## 14. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient) 🆕
+## 11. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
 
-Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
+The Free Software Media System - Server Backend & API
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 556 |
-| Forks | 99 |
-| Stars today | 19 |
+| Stars | 60,963 |
+| Forks | 6,059 |
+| Stars today | 36 |
 
 ---
 
-## 15. [ppy/osu](https://github.com/ppy/osu) 🆕
+## 12. [Radarr/Radarr](https://github.com/Radarr/Radarr) 🆕
 
-rhythm is just a *click* away!
+Movie organizer/manager for usenet and torrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,750 |
-| Forks | 2,959 |
-| Stars today | 5 |
+| Stars | 15,076 |
+| Forks | 1,312 |
+| Stars today | 11 |
+
+---
+
+## 13. [dotnet/runtime](https://github.com/dotnet/runtime)
+
+.NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 18,573 |
+| Forks | 5,869 |
+| Stars today | 1 |
+
+---
+
+## 14. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) 🆕
+
+ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 38,616 |
+| Forks | 10,889 |
+| Stars today | 4 |
 
 ---

@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-26T05:45:17Z
+**Snapshot Time:** 2026-12-27T05:36:08Z
 **Total Repositories:** 16
-**New Entries:** 3
-**Quality Score:** 100.00/100
+**New Entries:** 4
+**Quality Score:** 97.50/100
 
 ---
 
@@ -15,9 +15,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 159,198 |
-| Forks | 14,546 |
-| Stars this month | 3,738 |
+| Stars | 159,280 |
+| Forks | 14,559 |
+| Stars this month | 3,749 |
 
 ---
 
@@ -28,9 +28,9 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 142,995 |
-| Forks | 8,795 |
-| Stars this month | 1,951 |
+| Stars | 143,060 |
+| Forks | 8,803 |
+| Stars this month | 1,985 |
 
 ---
 
@@ -41,9 +41,9 @@ This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is f
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,893 |
-| Forks | 13,785 |
-| Stars this month | 590 |
+| Stars | 29,912 |
+| Forks | 13,804 |
+| Stars this month | 601 |
 
 ---
 
@@ -54,9 +54,9 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,834 |
-| Forks | 348 |
-| Stars this month | 2,120 |
+| Stars | 4,095 |
+| Forks | 364 |
+| Stars this month | 2,460 |
 
 ---
 
@@ -67,9 +67,9 @@ Simple DirectMedia Layer
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,290 |
-| Forks | 3,268 |
-| Stars this month | 261 |
+| Stars | 17,298 |
+| Forks | 3,271 |
+| Stars this month | 268 |
 
 ---
 
@@ -80,9 +80,9 @@ Source code for Oracle VirtualBox
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,765 |
-| Forks | 430 |
-| Stars this month | 265 |
+| Stars | 1,772 |
+| Forks | 436 |
+| Stars this month | 266 |
 
 ---
 
@@ -93,9 +93,9 @@ A flexible distributed key-value database that is optimized for caching and othe
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,163 |
-| Forks | 1,619 |
-| Stars this month | 425 |
+| Stars | 28,175 |
+| Forks | 1,630 |
+| Stars this month | 412 |
 
 ---
 
@@ -106,35 +106,35 @@ Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 781 |
-| Forks | 112 |
-| Stars this month | 250 |
+| Stars | 797 |
+| Forks | 115 |
+| Stars this month | 257 |
 
 ---
 
-## 9. [madler/zlib](https://github.com/madler/zlib)
-
-A massively spiffy yet delicately unobtrusive compression library.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,459 |
-| Forks | 2,968 |
-| Stars this month | 215 |
-
----
-
-## 10. [git/git](https://github.com/git/git)
+## 9. [git/git](https://github.com/git/git)
 
 Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 64,953 |
-| Forks | 28,779 |
-| Stars this month | 633 |
+| Stars | 64,976 |
+| Forks | 28,786 |
+| Stars this month | 651 |
+
+---
+
+## 10. [madler/zlib](https://github.com/madler/zlib)
+
+A massively spiffy yet delicately unobtrusive compression library.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 7,463 |
+| Forks | 2,966 |
+| Stars this month | 216 |
 
 ---
 
@@ -145,73 +145,71 @@ Standalone implementation of Zygisk
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 11,785 |
-| Forks | 653 |
-| Stars this month | 649 |
+| Stars | 11,816 |
+| Forks | 654 |
+| Stars this month | 667 |
 
 ---
 
-## 12. [bol-van/zapret2](https://github.com/bol-van/zapret2) 🆕
-
-anti-dpi software
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,081 |
-| Forks | 349 |
-| Stars this month | 655 |
-
----
-
-## 13. [henrypp/memreduct](https://github.com/henrypp/memreduct) 🆕
-
-Lightweight real-time memory management application to monitor and clean system memory on your computer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 11,907 |
-| Forks | 671 |
-| Stars this month | 579 |
-
----
-
-## 14. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
+## 12. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
 
 HandBrake's development repository
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 25,561 |
+| Stars | 25,584 |
 | Forks | 1,807 |
-| Stars this month | 485 |
+| Stars this month | 493 |
 
 ---
 
-## 15. [meta/zstd](https://github.com/meta/zstd)
+## 13. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) 🆕
 
-Zstandard - Fast real-time compression algorithm
+An advanced Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,572 |
-| Forks | 2,792 |
-| Stars this month | 366 |
+| Stars | 5,351 |
+| Forks | 1,400 |
+| Stars this month | 385 |
 
 ---
 
-## 16. [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules) 🆕
+## 14. [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr) 🆕
 
-NVIDIA Linux open GPU kernel module source
+ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,781 |
-| Forks | 2,085 |
-| Stars this month | 161 |
+| Stars | 2,112 |
+| Forks | 315 |
+| Stars this month | 721 |
+
+---
+
+## 15. [tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass) 🆕
+
+Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,004 |
+| Forks | 502 |
+| Stars this month | 434 |
+
+---
+
+## 16. [effekseer/Effekseer](https://github.com/effekseer/Effekseer) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 2,917 |
+| Forks | 486 |
+| Stars this month | 719 |
 
 ---

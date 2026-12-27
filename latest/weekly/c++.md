@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-26T05:45:01Z
-**Total Repositories:** 17
-**New Entries:** 4
+**Snapshot Time:** 2026-12-27T05:35:50Z
+**Total Repositories:** 15
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A high-performance distributed file system designed to address the challenges of
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,823 |
-| Forks | 1,344 |
-| Stars this week | 2,137 |
+| Stars | 12,901 |
+| Forks | 1,351 |
+| Stars this week | 2,021 |
 
 ---
 
@@ -28,61 +28,61 @@ Build cross-platform desktop apps with JavaScript, HTML, and CSS
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 124,646 |
-| Forks | 18,014 |
-| Stars this week | 273 |
+| Stars | 124,672 |
+| Forks | 18,020 |
+| Stars this week | 292 |
 
 ---
 
-## 3. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+## 3. [incoai/splash](https://github.com/incoai/splash)
 
-ClickHouse® is a real-time analytics database management system
+A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,770 |
-| Forks | 9,538 |
-| Stars this week | 195 |
+| Stars | 5,080 |
+| Forks | 568 |
+| Stars this week | 557 |
 
 ---
 
-## 4. [dmlc/xgboost](https://github.com/dmlc/xgboost)
+## 4. [villevu/UnhobbleX](https://github.com/villevu/UnhobbleX) 🆕
+
+Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 2,679 |
+| Forks | 80 |
+| Stars this week | 1,364 |
+
+---
+
+## 5. [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
 Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 29,241 |
-| Forks | 9,052 |
-| Stars this week | 152 |
+| Stars | 29,255 |
+| Forks | 9,056 |
+| Stars this week | 162 |
 
 ---
 
-## 5. [godotengine/godot](https://github.com/godotengine/godot)
+## 6. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
-Godot Engine – Multi-platform 2D and 3D game engine
+ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 122,831 |
-| Forks | 28,116 |
-| Stars this week | 600 |
-
----
-
-## 6. [jesdga95/basalt](https://github.com/jesdga95/basalt)
-
-Local inference engine optimized for NVIDIA Blackwell
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 10,068 |
-| Forks | 1,743 |
-| Stars this week | 1,750 |
+| Stars | 51,788 |
+| Forks | 9,548 |
+| Stars this week | 189 |
 
 ---
 
@@ -93,48 +93,48 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,603 |
-| Forks | 1,192 |
-| Stars this week | 320 |
+| Stars | 13,674 |
+| Forks | 1,204 |
+| Stars this week | 333 |
 
 ---
 
-## 8. [MariaDB/server](https://github.com/MariaDB/server)
+## 8. [godotengine/godot](https://github.com/godotengine/godot)
 
-MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
+Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,857 |
-| Forks | 2,321 |
-| Stars this week | 72 |
+| Stars | 122,934 |
+| Forks | 28,141 |
+| Stars this week | 622 |
 
 ---
 
-## 9. [incoai/splash](https://github.com/incoai/splash)
-
-A local inference engine for Apple silicon, built around the model.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 5,010 |
-| Forks | 557 |
-| Stars this week | 563 |
-
----
-
-## 10. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
+## 9. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
 
 An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,156 |
-| Forks | 686 |
-| Stars this week | 252 |
+| Stars | 5,166 |
+| Forks | 690 |
+| Stars this week | 250 |
+
+---
+
+## 10. [MariaDB/server](https://github.com/MariaDB/server)
+
+MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 8,868 |
+| Forks | 2,325 |
+| Stars this week | 79 |
 
 ---
 
@@ -145,9 +145,9 @@ The MongoDB Database
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 28,856 |
-| Forks | 5,872 |
-| Stars this week | 130 |
+| Stars | 28,862 |
+| Forks | 5,877 |
+| Stars this week | 142 |
 
 ---
 
@@ -158,22 +158,22 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 310 |
-| Forks | 192 |
-| Stars this week | 86 |
+| Stars | 321 |
+| Forks | 208 |
+| Stars this week | 91 |
 
 ---
 
-## 13. [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) 🆕
+## 13. [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract)
 
 Tesseract Open Source OCR Engine (main repository)
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 78,103 |
-| Forks | 10,972 |
-| Stars this week | 153 |
+| Stars | 78,114 |
+| Forks | 10,973 |
+| Stars this week | 154 |
 
 ---
 
@@ -184,47 +184,21 @@ C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 45,552 |
+| Stars | 45,564 |
 | Forks | 11,342 |
-| Stars this week | 61 |
+| Stars this week | 70 |
 
 ---
 
-## 15. [mzzvxm/LARecomp](https://github.com/mzzvxm/LARecomp) 🆕
-
-A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 900 |
-| Forks | 34 |
-| Stars this week | 444 |
-
----
-
-## 16. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) 🆕
+## 15. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
 
 A free and strong UCI chess engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,990 |
-| Forks | 3,305 |
-| Stars this week | 163 |
-
----
-
-## 17. [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio) 🆕
-
-Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 4,258 |
-| Forks | 570 |
-| Stars this week | 79 |
+| Stars | 18,017 |
+| Forks | 3,309 |
+| Stars this week | 164 |
 
 ---

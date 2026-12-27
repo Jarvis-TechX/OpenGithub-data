@@ -1,179 +1,131 @@
 # GitHub Trending - Ruby
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-26T05:44:40Z
-**Total Repositories:** 24
+**Snapshot Time:** 2026-12-27T05:35:27Z
+**Total Repositories:** 22
 **New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask)
-
-🍻 Default casks (upstream binary packages) for the package manager for everywhere
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 22,363 |
-| Forks | 12,324 |
-| Stars today | 1 |
-
----
-
-## 2. [rails/rails](https://github.com/rails/rails)
-
-Ruby on Rails
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 59,229 |
-| Forks | 22,388 |
-| Stars today | 20 |
-
----
-
-## 3. [ruby/rubygems](https://github.com/ruby/rubygems)
-
-Library packaging and distribution for Ruby.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 4,003 |
-| Forks | 1,996 |
-
----
-
-## 4. [github-linguist/linguist](https://github.com/github-linguist/linguist)
-
-Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 13,911 |
-| Forks | 5,585 |
-| Stars today | 4 |
-
----
-
-## 5. [mastodon/mastodon](https://github.com/mastodon/mastodon) 🆕
+## 1. [mastodon/mastodon](https://github.com/mastodon/mastodon)
 
 Your self-hosted, globally interconnected microblogging community
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,895 |
-| Forks | 7,585 |
-| Stars today | 23 |
+| Stars | 50,941 |
+| Forks | 7,592 |
+| Stars today | 45 |
 
 ---
 
-## 6. [sidekiq/sidekiq](https://github.com/sidekiq/sidekiq) 🆕
+## 2. [ruby/ruby](https://github.com/ruby/ruby)
 
-Simple, efficient background processing for Ruby
+The Ruby Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 13,575 |
-| Forks | 2,478 |
+| Stars | 23,949 |
+| Forks | 5,750 |
+| Stars today | 9 |
 
 ---
 
-## 7. [rubocop/rubocop](https://github.com/rubocop/rubocop)
+## 3. [rails/rails](https://github.com/rails/rails)
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,275 |
+| Forks | 22,391 |
+| Stars today | 46 |
+
+---
+
+## 4. [rubocop/rubocop](https://github.com/rubocop/rubocop)
 
 A Ruby static code analyzer and formatter, based on the community Ruby style guide.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 12,935 |
-| Forks | 3,189 |
+| Stars | 12,934 |
+| Forks | 3,192 |
 | Stars today | 1 |
 
 ---
 
-## 8. [fastlane/fastlane](https://github.com/fastlane/fastlane)
+## 5. [we-promise/sure](https://github.com/we-promise/sure) 🆕
 
-🚀 The easiest way to automate building and releasing your iOS and Android apps
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 42,706 |
-| Forks | 6,089 |
-| Stars today | 7 |
-
----
-
-## 9. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) 🆕
-
-Metasploit Framework
+The personal finance app for everyone (by everyone)
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 39,892 |
-| Forks | 15,126 |
-| Stars today | 9 |
+| Stars | 19,762 |
+| Forks | 1,763 |
+| Stars today | 22 |
 
 ---
 
-## 10. [spree/spree](https://github.com/spree/spree)
-
-Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 15,904 |
-| Forks | 5,340 |
-
----
-
-## 11. [solidusio/solidus](https://github.com/solidusio/solidus) 🆕
-
-🛒 Solidus, the open-source eCommerce framework for industry trailblazers.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,353 |
-| Forks | 1,407 |
-
----
-
-## 12. [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-
-🤖 Dependabot's core logic for creating update PRs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 5,924 |
-| Forks | 1,653 |
-| Stars today | 4 |
-
----
-
-## 13. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
+## 6. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core)
 
 🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 15,741 |
-| Forks | 14,030 |
+| Stars | 15,743 |
+| Forks | 14,031 |
 | Stars today | 2 |
 
 ---
 
-## 14. [fluent/fluentd](https://github.com/fluent/fluentd) 🆕
+## 7. [community/community](https://github.com/community/community) 🆕
+
+Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 9,050 |
+| Forks | 4,959 |
+| Stars today | 5 |
+
+---
+
+## 8. [Homebrew/brew](https://github.com/Homebrew/brew) 🆕
+
+🍺 The Package Manager for Everywhere
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 50,648 |
+| Forks | 11,477 |
+| Stars today | 9 |
+
+---
+
+## 9. [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) 🆕
+
+The Rails application that powers OpenStreetMap
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 2,934 |
+| Forks | 1,153 |
+| Stars today | 3 |
+
+---
+
+## 10. [fluent/fluentd](https://github.com/fluent/fluentd)
 
 Fluentd: Unified Logging Layer (project under CNCF)
 
@@ -181,62 +133,99 @@ Fluentd: Unified Logging Layer (project under CNCF)
 |--------|-------|
 | Language | Ruby |
 | Stars | 13,652 |
-| Forks | 1,437 |
-| Stars today | 1 |
+| Forks | 1,439 |
 
 ---
 
-## 15. [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db) 🆕
+## 11. [discourse/discourse](https://github.com/discourse/discourse)
 
-A database of vulnerable Ruby Gems
+A platform for community discussion. Free, open, simple.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 1,085 |
-| Forks | 267 |
-| Stars today | 1 |
+| Stars | 48,233 |
+| Forks | 9,068 |
+| Stars today | 7 |
 
 ---
 
-## 16. [ruby/ruby](https://github.com/ruby/ruby) 🆕
+## 12. [antiwork/gumroad](https://github.com/antiwork/gumroad) 🆕
 
-The Ruby Programming Language
+See what sticks
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 23,940 |
-| Forks | 5,746 |
+| Stars | 10,342 |
+| Forks | 2,155 |
+| Stars today | 4 |
 
 ---
 
-## 17. [github/explore](https://github.com/github/explore)
+## 13. [spree/spree](https://github.com/spree/spree)
 
-Community-curated topic and collection pages on GitHub
+Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 5,001 |
-| Forks | 14,835 |
-| Stars today | 1 |
+| Stars | 15,906 |
+| Forks | 5,342 |
+| Stars today | 2 |
 
 ---
 
-## 18. [rubyzip/rubyzip](https://github.com/rubyzip/rubyzip) 🆕
+## 14. [rspec/rspec-rails](https://github.com/rspec/rspec-rails) 🆕
 
-Official Rubyzip repository
+RSpec for Rails 7+
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 1,433 |
-| Forks | 356 |
+| Stars | 5,273 |
+| Forks | 1,047 |
 
 ---
 
-## 19. [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52) 🆕
+## 15. [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date) 🆕
+
+Informative site with EoL dates of everything
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 3,492 |
+| Forks | 1,394 |
+
+---
+
+## 16. [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework)
+
+Metasploit Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 39,899 |
+| Forks | 15,132 |
+| Stars today | 10 |
+
+---
+
+## 17. [yob/pdf-reader](https://github.com/yob/pdf-reader) 🆕
+
+The PDF::Reader library implements a PDF parser conforming as much as possible to the PDF specification from Adobe.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 1,933 |
+| Forks | 300 |
+
+---
+
+## 18. [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52)
 
 Welcome to my profile README. Participate in my community Connect4 game!
 
@@ -248,65 +237,52 @@ Welcome to my profile README. Participate in my community Connect4 game!
 
 ---
 
-## 20. [alexreisner/geocoder](https://github.com/alexreisner/geocoder) 🆕
+## 19. [envygeeks/jekyll-assets](https://github.com/envygeeks/jekyll-assets) 🆕
 
-Complete Ruby geocoding solution.
+🎨 Asset pipelines for Jekyll.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 6,451 |
-| Forks | 1,207 |
+| Stars | 1,120 |
+| Forks | 167 |
+
+---
+
+## 20. [Shopify/liquid](https://github.com/Shopify/liquid) 🆕
+
+Liquid markup language. Safe, customer facing template language for flexible web apps.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 11,987 |
+| Forks | 1,564 |
+| Stars today | 29 |
+
+---
+
+## 21. [hackclub/hcb](https://github.com/hackclub/hcb) 🆕
+
+🏦 Open source, transparency-orientated fiscal sponsorship platform for hackers & creatives.
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 888 |
+| Forks | 157 |
 | Stars today | 1 |
 
 ---
 
-## 21. [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) 🆕
+## 22. [demarche-numerique/demarche.numerique.gouv.fr](https://github.com/demarche-numerique/demarche.numerique.gouv.fr) 🆕
 
-Datadog's client library for Ruby
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 419 |
-| Forks | 433 |
-
----
-
-## 22. [basecamp/kamal](https://github.com/basecamp/kamal) 🆕
-
-Deploy web apps anywhere.
+Dématérialiser et simplifier les démarches administratives
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 14,829 |
-| Forks | 784 |
-
----
-
-## 23. [Freika/dawarich](https://github.com/Freika/dawarich)
-
-Your favorite self-hostable alternative to Google Timeline (Google Location History)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 11,241 |
-| Forks | 450 |
-| Stars today | 6 |
-
----
-
-## 24. [discourse/discourse](https://github.com/discourse/discourse)
-
-A platform for community discussion. Free, open, simple.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 48,228 |
-| Forks | 9,068 |
-| Stars today | 3 |
+| Stars | 291 |
+| Forks | 108 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-26T05:45:16Z
+**Snapshot Time:** 2026-12-27T05:36:06Z
 **Total Repositories:** 18
-**New Entries:** 4
+**New Entries:** 2
 **Quality Score:** 97.78/100
 
 ---
@@ -15,9 +15,9 @@ Rune: Native UI framework
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,717 |
-| Forks | 685 |
-| Stars this month | 6,660 |
+| Stars | 14,890 |
+| Forks | 698 |
+| Stars this month | 6,758 |
 
 ---
 
@@ -28,8 +28,8 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 137,618 |
-| Forks | 22,762 |
+| Stars | 137,798 |
+| Forks | 22,808 |
 | Stars this month | 6,529 |
 
 ---
@@ -41,9 +41,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 110,474 |
-| Forks | 14,216 |
-| Stars this month | 5,652 |
+| Stars | 110,527 |
+| Forks | 14,222 |
+| Stars this month | 5,593 |
 
 ---
 
@@ -54,74 +54,74 @@ Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,615 |
-| Forks | 495 |
-| Stars this month | 2,167 |
+| Stars | 5,652 |
+| Forks | 502 |
+| Stars this month | 2,138 |
 
 ---
 
-## 5. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
-
-Truly independent web browser
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 72,809 |
-| Forks | 3,515 |
-| Stars this month | 4,045 |
-
----
-
-## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
-
-现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 37,628 |
-| Forks | 1,227 |
-| Stars this month | 34,408 |
-
----
-
-## 7. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
-
-Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 25,272 |
-| Forks | 2,141 |
-| Stars this month | 16,931 |
-
----
-
-## 8. [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) 🆕
-
-Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,566 |
-| Forks | 584 |
-| Stars this month | 5,934 |
-
----
-
-## 9. [bevyengine/bevy](https://github.com/bevyengine/bevy)
+## 5. [bevyengine/bevy](https://github.com/bevyengine/bevy)
 
 A refreshingly simple data-driven game engine built in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 50,853 |
-| Forks | 5,262 |
-| Stars this month | 951 |
+| Stars | 50,882 |
+| Forks | 5,273 |
+| Stars this month | 952 |
+
+---
+
+## 6. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 25,525 |
+| Forks | 2,169 |
+| Stars this month | 16,699 |
+
+---
+
+## 7. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 38,940 |
+| Forks | 1,264 |
+| Stars this month | 35,580 |
+
+---
+
+## 8. [serde-rs/serde](https://github.com/serde-rs/serde) 🆕
+
+Serialization framework for Rust
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 11,304 |
+| Forks | 1,122 |
+| Stars this month | 394 |
+
+---
+
+## 9. [grapedjuice/aeri](https://github.com/grapedjuice/aeri) 🆕
+
+Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,680 |
+| Forks | 594 |
+| Stars this month | 6,035 |
 
 ---
 
@@ -132,9 +132,9 @@ Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 conn
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,009 |
-| Forks | 377 |
-| Stars this month | 5,428 |
+| Stars | 7,215 |
+| Forks | 395 |
+| Stars this month | 5,504 |
 
 ---
 
@@ -143,99 +143,99 @@ Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 conn
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 24,217 |
-| Forks | 3,408 |
-| Stars this month | 4,715 |
+| Stars | 24,231 |
+| Forks | 3,409 |
+| Stars this month | 4,709 |
 
 ---
 
-## 12. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
+## 12. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
 
-Open source Loom alternative. Beautiful, shareable screen recordings.
+Truly independent web browser
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 27,128 |
-| Forks | 2,718 |
-| Stars this month | 1,579 |
+| Stars | 72,856 |
+| Forks | 3,522 |
+| Stars this month | 3,830 |
 
 ---
 
-## 13. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 🆕
-
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 14,515 |
-| Forks | 1,068 |
-| Stars this month | 4,503 |
-
----
-
-## 14. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
-
-programmatic video rendering framework that is actually fast
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 7,818 |
-| Forks | 318 |
-| Stars this month | 4,864 |
-
----
-
-## 15. [ardia-browser/ardia](https://github.com/ardia-browser/ardia) 🆕
-
-Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,038 |
-| Forks | 752 |
-| Stars this month | 3,072 |
-
----
-
-## 16. [hyperium/hyper](https://github.com/hyperium/hyper)
-
-An HTTP library for Rust
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 16,604 |
-| Forks | 1,889 |
-| Stars this month | 278 |
-
----
-
-## 17. [1jehuang/jcode](https://github.com/1jehuang/jcode)
-
-High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,110 |
-| Forks | 2,815 |
-| Stars this month | 2,167 |
-
----
-
-## 18. [pydantic/monty](https://github.com/pydantic/monty) 🆕
+## 13. [pydantic/monty](https://github.com/pydantic/monty)
 
 A secure Python sandbox, written in Rust, for code written by AI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,293 |
-| Forks | 611 |
-| Stars this month | 1,116 |
+| Stars | 10,406 |
+| Forks | 624 |
+| Stars this month | 1,391 |
+
+---
+
+## 14. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 14,709 |
+| Forks | 1,079 |
+| Stars this month | 4,692 |
+
+---
+
+## 15. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
+
+programmatic video rendering framework that is actually fast
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 7,886 |
+| Forks | 322 |
+| Stars this month | 4,910 |
+
+---
+
+## 16. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 24,154 |
+| Forks | 2,821 |
+| Stars this month | 2,221 |
+
+---
+
+## 17. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
+
+Open source Loom alternative. Beautiful, shareable screen recordings.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 27,158 |
+| Forks | 2,726 |
+| Stars this month | 1,573 |
+
+---
+
+## 18. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
+
+Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,134 |
+| Forks | 762 |
+| Stars this month | 3,070 |
 
 ---

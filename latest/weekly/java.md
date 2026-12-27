@@ -1,295 +1,282 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-26T05:45:02Z
-**Total Repositories:** 22
-**New Entries:** 1
+**Snapshot Time:** 2026-12-27T05:35:52Z
+**Total Repositories:** 21
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [keycloak/keycloak](https://github.com/keycloak/keycloak)
-
-Open Source Identity and Access Management For Modern Applications and Services
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 38,751 |
-| Forks | 9,435 |
-| Stars this week | 314 |
-
----
-
-## 2. [apache/kafka](https://github.com/apache/kafka)
+## 1. [apache/kafka](https://github.com/apache/kafka)
 
 Apache Kafka - A distributed event streaming platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,541 |
-| Forks | 15,802 |
-| Stars this week | 208 |
+| Stars | 34,551 |
+| Forks | 15,809 |
+| Stars this week | 213 |
 
 ---
 
-## 3. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
+## 2. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
 
 Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 82,091 |
+| Stars | 82,134 |
 | Forks | 41,972 |
-| Stars this week | 155 |
+| Stars this week | 168 |
 
 ---
 
-## 4. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
+## 3. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
 
 Open, Multi-modal Catalog for Data & AI
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,445 |
-| Forks | 817 |
-| Stars this week | 596 |
+| Stars | 4,460 |
+| Forks | 818 |
+| Stars this week | 258 |
 
 ---
 
-## 5. [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
+## 4. [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 
 PDF Parser for AI-ready data. Open-source.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,801 |
-| Forks | 2,944 |
-| Stars this week | 353 |
+| Stars | 30,804 |
+| Forks | 2,948 |
+| Stars this week | 238 |
 
 ---
 
-## 6. [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL)
+## 5. [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
-A Minecraft Launcher which is multi-functional, cross-platform and popular
+Open Source Identity and Access Management For Modern Applications and Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 11,306 |
-| Forks | 1,318 |
-| Stars this week | 77 |
+| Stars | 38,764 |
+| Forks | 9,445 |
+| Stars this week | 316 |
 
 ---
 
-## 7. [apache/cassandra](https://github.com/apache/cassandra)
-
-Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 10,203 |
-| Forks | 4,022 |
-| Stars this week | 31 |
-
----
-
-## 8. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
-
-Dual pane Android file manager with focus on APKs
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,195 |
-| Forks | 162 |
-| Stars this week | 185 |
-
----
-
-## 9. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair)
+## 6. [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair)
 
 No clever tagline needed.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 14,329 |
-| Forks | 1,973 |
-| Stars this week | 123 |
+| Stars | 14,342 |
+| Forks | 1,984 |
+| Stars this week | 128 |
 
 ---
 
-## 10. [neo4j/neo4j](https://github.com/neo4j/neo4j)
+## 7. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) 🆕
 
-Graphs for Everyone
+Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 17,624 |
-| Forks | 2,770 |
-| Stars this week | 58 |
+| Stars | 732 |
+| Forks | 135 |
+| Stars this week | 156 |
 
 ---
 
-## 11. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 8. [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL)
+
+A Minecraft Launcher which is multi-functional, cross-platform and popular
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 11,312 |
+| Forks | 1,317 |
+| Stars this week | 70 |
+
+---
+
+## 9. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
+
+Dual pane Android file manager with focus on APKs
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,200 |
+| Forks | 162 |
+| Stars this week | 176 |
+
+---
+
+## 10. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 
 Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,393 |
-| Forks | 39,834 |
-| Stars this week | 48 |
+| Stars | 60,395 |
+| Forks | 39,836 |
+| Stars this week | 53 |
 
 ---
 
-## 12. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
+## 11. [apache/cassandra](https://github.com/apache/cassandra)
 
-🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
+Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 930 |
-| Forks | 56 |
-| Stars this week | 180 |
+| Stars | 10,208 |
+| Forks | 4,022 |
+| Stars this week | 31 |
 
 ---
 
-## 13. [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)
-
-A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded byhttps://github.com/AngelAuraMC/Amethyst-Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 9,612 |
-| Forks | 2,894 |
-| Stars this week | 32 |
-
----
-
-## 14. [comet-ml/opik](https://github.com/comet-ml/opik)
+## 12. [comet-ml/opik](https://github.com/comet-ml/opik)
 
 Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 23,721 |
-| Forks | 2,084 |
-| Stars this week | 72 |
+| Stars | 23,726 |
+| Forks | 2,091 |
+| Stars this week | 68 |
 
 ---
 
-## 15. [apache/camel](https://github.com/apache/camel)
-
-Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,457 |
-| Forks | 5,226 |
-| Stars this week | 13 |
-
----
-
-## 16. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
-
-All Algorithms implemented in Java
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 67,644 |
-| Forks | 21,586 |
-| Stars this week | 110 |
-
----
-
-## 17. [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-
-The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 16,184 |
-| Forks | 2,604 |
-| Stars this week | 82 |
-
----
-
-## 18. [libgdx/libgdx](https://github.com/libgdx/libgdx)
-
-Desktop/Android/HTML5/iOS Java game development framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,678 |
-| Forks | 6,549 |
-| Stars this week | 53 |
-
----
-
-## 19. [apache/nifi](https://github.com/apache/nifi)
-
-Apache NiFi
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,381 |
-| Forks | 3,029 |
-| Stars this week | 8 |
-
----
-
-## 20. [apache/skywalking](https://github.com/apache/skywalking) 🆕
-
-APM, Application Performance Monitoring System
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,053 |
-| Forks | 6,637 |
-| Stars this week | 11 |
-
----
-
-## 21. [apache/hadoop](https://github.com/apache/hadoop)
-
-Apache Hadoop
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 15,745 |
-| Forks | 9,256 |
-| Stars this week | 11 |
-
----
-
-## 22. [quarkusio/quarkus](https://github.com/quarkusio/quarkus)
+## 13. [quarkusio/quarkus](https://github.com/quarkusio/quarkus)
 
 Quarkus: Supersonic Subatomic Java.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,063 |
-| Forks | 3,467 |
+| Stars | 16,068 |
+| Forks | 3,469 |
 | Stars this week | 31 |
+
+---
+
+## 14. [neo4j/neo4j](https://github.com/neo4j/neo4j)
+
+Graphs for Everyone
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 17,637 |
+| Forks | 2,768 |
+| Stars this week | 58 |
+
+---
+
+## 15. [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) 🆕
+
+Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 9,698 |
+| Forks | 4,512 |
+| Stars this week | 15 |
+
+---
+
+## 16. [libgdx/libgdx](https://github.com/libgdx/libgdx)
+
+Desktop/Android/HTML5/iOS Java game development framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 25,693 |
+| Forks | 6,552 |
+| Stars this week | 57 |
+
+---
+
+## 17. [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) 🆕
+
+OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 325 |
+| Forks | 755 |
+| Stars this week | 13 |
+
+---
+
+## 18. [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)
+
+A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded byhttps://github.com/AngelAuraMC/Amethyst-Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 9,613 |
+| Forks | 2,911 |
+| Stars this week | 30 |
+
+---
+
+## 19. [apache/camel](https://github.com/apache/camel)
+
+Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,458 |
+| Forks | 5,226 |
+| Stars this week | 13 |
+
+---
+
+## 20. [apache/druid](https://github.com/apache/druid) 🆕
+
+Apache Druid: a high performance real-time analytics database.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 14,109 |
+| Forks | 3,856 |
+| Stars this week | 5 |
+
+---
+
+## 21. [apache/seatunnel](https://github.com/apache/seatunnel) 🆕
+
+SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 9,911 |
+| Forks | 2,526 |
+| Stars this week | 22 |
 
 ---

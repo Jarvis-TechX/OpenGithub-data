@@ -1,36 +1,36 @@
 # GitHub Trending - All
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-26T05:44:50Z
+**Snapshot Time:** 2026-12-27T05:35:38Z
 **Total Repositories:** 15
-**New Entries:** 2
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 1. [google/GNM](https://github.com/google/GNM) 🆕
+
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 10,255 |
+| Forks | 948 |
+| Stars this week | 7,764 |
+
+---
+
+## 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,107 |
-| Forks | 815 |
-| Stars this week | 9,306 |
-
----
-
-## 2. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
-
-A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 12,823 |
-| Forks | 1,344 |
-| Stars this week | 2,137 |
+| Stars | 13,840 |
+| Forks | 871 |
+| Stars this week | 8,807 |
 
 ---
 
@@ -41,35 +41,35 @@ Reverse engineer any website into a typed API client. Works with Claude Code, Co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,810 |
-| Forks | 1,093 |
-| Stars this week | 4,978 |
+| Stars | 13,190 |
+| Forks | 1,206 |
+| Stars this week | 6,164 |
 
 ---
 
-## 4. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+## 4. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 12,901 |
+| Forks | 1,351 |
+| Stars this week | 2,021 |
+
+---
+
+## 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,515 |
-| Forks | 1,068 |
-| Stars this week | 4,169 |
-
----
-
-## 5. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-
-from vibe coding to agentic engineering - practice makes claude perfect
-
-| Metric | Value |
-|--------|-------|
-| Language | HTML |
-| Stars | 75,952 |
-| Forks | 7,339 |
-| Stars this week | 2,788 |
+| Stars | 14,709 |
+| Forks | 1,079 |
+| Stars this week | 3,827 |
 
 ---
 
@@ -80,9 +80,9 @@ the LLM vulnerability scanner
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,269 |
-| Forks | 1,945 |
-| Stars this week | 2,675 |
+| Stars | 13,389 |
+| Forks | 1,961 |
+| Stars this week | 2,811 |
 
 ---
 
@@ -93,35 +93,35 @@ the LLM vulnerability scanner
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 43,769 |
-| Forks | 6,870 |
-| Stars this week | 3,482 |
+| Stars | 44,026 |
+| Forks | 6,913 |
+| Stars this week | 3,586 |
 
 ---
 
 ## 8. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 55,088 |
-| Forks | 7,884 |
-| Stars this week | 3,351 |
+| Stars | 55,249 |
+| Forks | 7,914 |
+| Stars this week | 3,392 |
 
 ---
 
-## 9. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 9. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) 🆕
 
-现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 
 | Metric | Value |
 |--------|-------|
-| Language | Rust |
-| Stars | 37,628 |
-| Forks | 1,227 |
-| Stars this week | 11,506 |
+| Language | Python |
+| Stars | 19,886 |
+| Forks | 2,739 |
+| Stars this week | 2,691 |
 
 ---
 
@@ -132,73 +132,73 @@ High performance self-hosted photo and video management solution.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 124,144 |
-| Forks | 8,094 |
-| Stars this week | 2,295 |
+| Stars | 124,336 |
+| Forks | 8,111 |
+| Stars this week | 2,331 |
 
 ---
 
-## 11. [anomalyco/rune](https://github.com/anomalyco/rune)
+## 11. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
-Rune: Native UI framework
+from vibe coding to agentic engineering - practice makes claude perfect
+
+| Metric | Value |
+|--------|-------|
+| Language | HTML |
+| Stars | 76,214 |
+| Forks | 7,358 |
+| Stars this week | 2,180 |
+
+---
+
+## 12. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,717 |
-| Forks | 685 |
-| Stars this week | 2,885 |
+| Stars | 38,940 |
+| Forks | 1,264 |
+| Stars this week | 11,333 |
 
 ---
 
-## 12. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 13. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🆕
 
-Skills for the Gemini API, SDK and model/agent interactions
+real time face swap and one-click video deepfake with only a single image
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,240 |
-| Forks | 812 |
-| Stars this week | 1,810 |
+| Stars | 102,495 |
+| Forks | 14,890 |
+| Stars this week | 2,782 |
 
 ---
 
-## 13. [1jehuang/jcode](https://github.com/1jehuang/jcode) 🆕
+## 14. [mlflow/mlflow](https://github.com/mlflow/mlflow) 🆕
 
-High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,110 |
-| Forks | 2,815 |
-| Stars this week | 1,435 |
-
----
-
-## 14. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
-
-HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,889 |
-| Forks | 3,417 |
-| Stars this week | 1,690 |
+| Stars | 30,553 |
+| Forks | 6,864 |
+| Stars this week | 1,207 |
 
 ---
 
-## 15. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) 🆕
+## 15. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
 
 UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.
 
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 8,074 |
-| Forks | 375 |
-| Stars this week | 1,047 |
+| Stars | 8,216 |
+| Forks | 383 |
+| Stars this week | 1,165 |
 
 ---

@@ -1,10 +1,10 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-26T05:45:03Z
-**Total Repositories:** 16
-**New Entries:** 4
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-27T05:35:53Z
+**Total Repositories:** 15
+**New Entries:** 3
+**Quality Score:** 97.33/100
 
 ---
 
@@ -15,9 +15,9 @@ Turn a private Telegram channel into your personal cloud drive. Android, Windows
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,378 |
-| Forks | 154 |
-| Stars this week | 474 |
+| Stars | 1,400 |
+| Forks | 157 |
+| Stars this week | 333 |
 
 ---
 
@@ -28,9 +28,9 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,013 |
-| Forks | 384 |
-| Stars this week | 2,157 |
+| Stars | 11,311 |
+| Forks | 388 |
+| Stars this week | 2,165 |
 
 ---
 
@@ -41,74 +41,74 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 560 |
-| Forks | 85 |
-| Stars this week | 142 |
+| Stars | 577 |
+| Forks | 89 |
+| Stars this week | 151 |
 
 ---
 
-## 4. [ktorio/ktor](https://github.com/ktorio/ktor)
+## 4. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
+
+Headunit App for displaying Android Auto and Apple CarPlay
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,016 |
+| Forks | 422 |
+| Stars this week | 186 |
+
+---
+
+## 5. [ktorio/ktor](https://github.com/ktorio/ktor)
 
 Framework for quickly creating connected applications in Kotlin with minimal effort
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 14,629 |
-| Forks | 1,358 |
-| Stars this week | 34 |
+| Stars | 14,631 |
+| Forks | 1,361 |
+| Stars this week | 36 |
 
 ---
 
-## 5. [JetBrains/kotlin](https://github.com/JetBrains/kotlin)
-
-The Kotlin Programming Language.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 53,701 |
-| Forks | 6,537 |
-| Stars this week | 53 |
-
----
-
-## 6. [prototux/AARE](https://github.com/prototux/AARE) 🆕
-
-An open-source reimplementation of the phone side of Android Auto
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 962 |
-| Forks | 106 |
-| Stars this week | 146 |
-
----
-
-## 7. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) 🆕
+## 6. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis)
 
 Full-featured audio/video downloader for Android using yt-dlp
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,838 |
-| Forks | 592 |
-| Stars this week | 180 |
+| Stars | 11,874 |
+| Forks | 594 |
+| Stars this week | 203 |
 
 ---
 
-## 8. [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid)
+## 7. [JetBrains/kotlin](https://github.com/JetBrains/kotlin)
 
-Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
+The Kotlin Programming Language.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,047 |
-| Forks | 478 |
-| Stars this week | 966 |
+| Stars | 53,706 |
+| Forks | 6,538 |
+| Stars this week | 55 |
+
+---
+
+## 8. [prototux/AARE](https://github.com/prototux/AARE)
+
+An open-source reimplementation of the phone side of Android Auto
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 986 |
+| Forks | 107 |
+| Stars this week | 164 |
 
 ---
 
@@ -117,9 +117,9 @@ Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with ha
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 356 |
+| Stars | 359 |
 | Forks | 31 |
-| Stars this week | 118 |
+| Stars this week | 105 |
 
 ---
 
@@ -130,22 +130,22 @@ The SMS Gateway for Android™ app enables sending and receiving SMS messages th
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 6,285 |
-| Forks | 1,132 |
-| Stars this week | 150 |
+| Stars | 6,298 |
+| Forks | 1,133 |
+| Stars this week | 160 |
 
 ---
 
-## 11. [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) 🆕
+## 11. [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA)
 
 Auto-battle app for F/GO Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,537 |
-| Forks | 401 |
-| Stars this week | 30 |
+| Stars | 2,544 |
+| Forks | 403 |
+| Stars this week | 36 |
 
 ---
 
@@ -156,60 +156,47 @@ Auto-battle app for F/GO Android
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 31,990 |
-| Forks | 1,685 |
-| Stars this week | 280 |
+| Stars | 32,039 |
+| Forks | 1,687 |
+| Stars this week | 286 |
 
 ---
 
-## 13. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
+## 13. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic) 🆕
 
-Headunit App for displaying Android Auto and Apple CarPlay
+A cross-platform music app using YouTube Music for backend
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 3,995 |
-| Forks | 416 |
-| Stars this week | 170 |
+| Stars | 15,220 |
+| Forks | 933 |
+| Stars this week | 305 |
 
 ---
 
-## 14. [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)
+## 14. [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) 🆕
 
-An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library
+Infinitely customisable Android launcher.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 170 |
-| Forks | 144 |
-| Stars this week | 10 |
+| Stars | 926 |
+| Forks | 83 |
+| Stars this week | 191 |
 
 ---
 
-## 15. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
+## 15. [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) 🆕
 
-Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
+A private messenger for Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,290 |
-| Forks | 129 |
-| Stars this week | 109 |
-
----
-
-## 16. [subhra74/xdm](https://github.com/subhra74/xdm) 🆕
-
-Fast, reliable download accelerator and video downloader since 2013
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 9,443 |
-| Forks | 1,263 |
-| Stars this week | 163 |
+| Stars | 29,858 |
+| Forks | 7,004 |
+| Stars this week | 44 |
 
 ---

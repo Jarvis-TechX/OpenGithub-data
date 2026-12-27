@@ -1,200 +1,204 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-26T05:44:47Z
+**Snapshot Time:** 2026-12-27T05:35:35Z
 **Total Repositories:** 15
-**New Entries:** 11
-**Quality Score:** 94.67/100
+**New Entries:** 9
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [prototux/AARE](https://github.com/prototux/AARE)
-
-An open-source reimplementation of the phone side of Android Auto
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 962 |
-| Forks | 106 |
-| Stars today | 48 |
-
----
-
-## 2. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) 🆕
-
-Full-featured audio/video downloader for Android using yt-dlp
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 11,838 |
-| Forks | 592 |
-| Stars today | 35 |
-
----
-
-## 3. [ahXN00/OwnTV](https://github.com/ahXN00/OwnTV) 🆕
-
-Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,061 |
-| Forks | 246 |
-| Stars today | 27 |
-
----
-
-## 4. [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay)
-
-Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 14,998 |
-| Forks | 1,931 |
-| Stars today | 41 |
-
----
-
-## 5. [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) 🆕
-
-Auto-battle app for F/GO Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,537 |
-| Forks | 401 |
-| Stars today | 7 |
-
----
-
-## 6. [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) 🆕
-
-Infinitely customisable Android launcher.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 909 |
-| Forks | 78 |
-| Stars today | 31 |
-
----
-
-## 7. [jay3-yy/BiliPai](https://github.com/jay3-yy/BiliPai)
-
-原生、纯净、可扩展 —— 重新定义你的 B 站体验
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 6,018 |
-| Forks | 485 |
-| Stars today | 45 |
-
----
-
-## 8. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic) 🆕
-
-A cross-platform music app using YouTube Music for backend
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 15,183 |
-| Forks | 929 |
-| Stars today | 32 |
-
----
-
-## 9. [android/skills](https://github.com/android/skills) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 11,176 |
-| Forks | 764 |
-| Stars today | 25 |
-
----
-
-## 10. [ymusic-io/YMusicV4](https://github.com/ymusic-io/YMusicV4) 🆕
-
-Multiplatform music player.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 462 |
-| Forks | 111 |
-| Stars today | 4 |
-
----
-
-## 11. [kota-zo/Orpheon](https://github.com/kota-zo/Orpheon) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,601 |
-| Forks | 217 |
-| Stars today | 7 |
-
----
-
-## 12. [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) 🆕
-
-A free, open-source YouTube Music client for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,444 |
-| Forks | 385 |
-| Stars today | 20 |
-
----
-
-## 13. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) 🆕
+## 1. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher)
 
 Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,699 |
-| Forks | 279 |
-| Stars today | 43 |
+| Stars | 1,769 |
+| Forks | 287 |
+| Stars today | 72 |
 
 ---
 
-## 14. [tasks/tasks](https://github.com/tasks/tasks) 🆕
+## 2. [macedonga/visor](https://github.com/macedonga/visor) 🆕
 
-Bringing Astrid Tasks back from the dead
+A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,909 |
-| Forks | 702 |
-| Stars today | 4 |
+| Stars | 374 |
+| Forks | 88 |
+| Stars today | 10 |
 
 ---
 
-## 15. [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer)
+## 3. [vivizzz007/vivi-music](https://github.com/vivizzz007/vivi-music) 🆕
+
+Vivi-Music is an expressive Material 3–based YouTube Music client for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,493 |
+| Forks | 187 |
+| Stars today | 14 |
+
+---
+
+## 4. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis)
+
+Full-featured audio/video downloader for Android using yt-dlp
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,874 |
+| Forks | 594 |
+| Stars today | 39 |
+
+---
+
+## 5. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS) 🆕
+
+Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,083 |
+| Forks | 190 |
+| Stars today | 7 |
+
+---
+
+## 6. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) 🆕
+
+Morphe app patcher for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 12,101 |
+| Forks | 352 |
+| Stars today | 69 |
+
+---
+
+## 7. [open-ani/animeko](https://github.com/open-ani/animeko) 🆕
+
+集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 22,873 |
+| Forks | 704 |
+| Stars today | 35 |
+
+---
+
+## 8. [ahXN00/OwnTV](https://github.com/ahXN00/OwnTV)
+
+Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,101 |
+| Forks | 248 |
+| Stars today | 24 |
+
+---
+
+## 9. [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music)
+
+A free, open-source YouTube Music client for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,460 |
+| Forks | 385 |
+| Stars today | 22 |
+
+---
+
+## 10. [2dust/v2rayNG](https://github.com/2dust/v2rayNG) 🆕
+
+A V2Ray client for Android, support Xray core and v2fly core
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 68,590 |
+| Forks | 8,994 |
+| Stars today | 84 |
+
+---
+
+## 11. [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova)
+
+Infinitely customisable Android launcher.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 926 |
+| Forks | 83 |
+| Stars today | 22 |
+
+---
+
+## 12. [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer)
 
 🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,687 |
-| Forks | 84 |
-| Stars today | 22 |
+| Stars | 1,701 |
+| Forks | 87 |
+| Stars today | 14 |
+
+---
+
+## 13. [Amitk2108/tiviate](https://github.com/Amitk2108/tiviate) 🆕
+
+Free, open-source IPTV player for Android TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, XMLTV TV guide, remote and touch, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 259 |
+| Forks | 41 |
+| Stars today | 12 |
+
+---
+
+## 14. [JingMatrix/Vector](https://github.com/JingMatrix/Vector) 🆕
+
+Modern Xposed Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 13,708 |
+| Forks | 955 |
+| Stars today | 9 |
+
+---
+
+## 15. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
+
+Android app for streaming and downloading media.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,759 |
+| Forks | 1,331 |
+| Stars today | 13 |
 
 ---

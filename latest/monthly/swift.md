@@ -1,10 +1,10 @@
 # GitHub Trending - Swift
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-26T05:45:22Z
-**Total Repositories:** 16
-**New Entries:** 1
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-27T05:36:14Z
+**Total Repositories:** 17
+**New Entries:** 2
+**Quality Score:** 97.65/100
 
 ---
 
@@ -15,9 +15,9 @@ The Swift Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 70,756 |
+| Stars | 70,767 |
 | Forks | 10,969 |
-| Stars this month | 266 |
+| Stars this month | 267 |
 
 ---
 
@@ -28,9 +28,9 @@ The Swift Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 121,749 |
-| Forks | 11,837 |
-| Stars this month | 2,625 |
+| Stars | 121,844 |
+| Forks | 11,902 |
+| Stars this month | 2,630 |
 
 ---
 
@@ -39,22 +39,22 @@ The Swift Programming Language
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 289 |
-| Forks | 382 |
-| Stars this month | 161 |
+| Stars | 295 |
+| Forks | 394 |
+| Stars this month | 170 |
 
 ---
 
 ## 4. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller)
 
-An an app that installs Sidestore on iOS 27, fully on-device
+An an app similar to iLoader, but fully on-device on iOS 27
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,209 |
-| Forks | 254 |
-| Stars this month | 1,444 |
+| Stars | 3,253 |
+| Forks | 258 |
+| Stars this month | 1,194 |
 
 ---
 
@@ -65,9 +65,9 @@ Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth d
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,339 |
-| Forks | 802 |
-| Stars this month | 1,099 |
+| Stars | 15,363 |
+| Forks | 808 |
+| Stars this month | 1,113 |
 
 ---
 
@@ -78,8 +78,8 @@ Telegram-iOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,754 |
-| Forks | 3,649 |
+| Stars | 9,763 |
+| Forks | 3,658 |
 | Stars this month | 301 |
 
 ---
@@ -91,35 +91,35 @@ A tool for creating and running Linux containers using lightweight virtual machi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 52,814 |
-| Forks | 1,821 |
-| Stars this month | 862 |
+| Stars | 52,825 |
+| Forks | 1,820 |
+| Stars this month | 864 |
 
 ---
 
-## 8. [exelban/stats](https://github.com/exelban/stats)
+## 8. [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
 
-macOS system monitor in your menu bar
+Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 44,244 |
-| Forks | 1,724 |
-| Stars this month | 689 |
+| Stars | 8,942 |
+| Forks | 512 |
+| Stars this month | 1,005 |
 
 ---
 
-## 9. [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
+## 9. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
 
-Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
+Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,343 |
-| Forks | 513 |
-| Stars this month | 167 |
+| Stars | 3,470 |
+| Forks | 587 |
+| Stars this month | 140 |
 
 ---
 
@@ -130,86 +130,99 @@ Run iOS apps without actually installing them!
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,923 |
-| Forks | 1,511 |
-| Stars this month | 1,347 |
+| Stars | 15,975 |
+| Forks | 1,516 |
+| Stars this month | 1,352 |
 
 ---
 
-## 11. [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio)
-
-Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 3,467 |
-| Forks | 587 |
-| Stars this month | 139 |
-
----
-
-## 12. [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle)
-
-Move and resize windows on macOS with keyboard shortcuts and snap areas
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 30,568 |
-| Forks | 1,082 |
-| Stars this month | 269 |
-
----
-
-## 13. [yonaskolb/XcodeGen](https://github.com/yonaskolb/XcodeGen) 🆕
+## 11. [yonaskolb/XcodeGen](https://github.com/yonaskolb/XcodeGen)
 
 A Swift command line tool for generating your Xcode project
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,065 |
-| Forks | 928 |
-| Stars this month | 97 |
+| Stars | 9,066 |
+| Forks | 930 |
+| Stars this month | 95 |
 
 ---
 
-## 14. [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
+## 12. [exelban/stats](https://github.com/exelban/stats)
 
-Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
+macOS system monitor in your menu bar
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,918 |
-| Forks | 511 |
-| Stars this month | 989 |
+| Stars | 44,263 |
+| Forks | 1,729 |
+| Stars this month | 674 |
 
 ---
 
-## 15. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit)
+## 13. [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle)
+
+Move and resize windows on macOS with keyboard shortcuts and snap areas
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 30,570 |
+| Forks | 1,083 |
+| Stars this month | 263 |
+
+---
+
+## 14. [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)
+
+Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,344 |
+| Forks | 514 |
+| Stars this month | 168 |
+
+---
+
+## 15. [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) 🆕
+
+A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 54,442 |
+| Forks | 7,032 |
+| Stars this month | 384 |
+
+---
+
+## 16. [apple/swift-nio](https://github.com/apple/swift-nio) 🆕
+
+Event-driven network application framework for high performance protocol servers & clients, non-blocking.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 8,574 |
+| Forks | 855 |
+| Stars this month | 23 |
+
+---
+
+## 17. [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit)
 
 Conduit — native SwiftUI iOS client for Hermes Agent
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 937 |
-| Forks | 145 |
-| Stars this month | 245 |
-
----
-
-## 16. [ob-f/OpenBot](https://github.com/ob-f/OpenBot)
-
-OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 3,993 |
-| Forks | 724 |
-| Stars this month | 306 |
+| Stars | 943 |
+| Forks | 147 |
+| Stars this month | 240 |
 
 ---

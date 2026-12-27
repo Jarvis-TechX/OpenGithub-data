@@ -1,191 +1,202 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-26T05:44:35Z
-**Total Repositories:** 14
-**New Entries:** 7
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-27T05:35:22Z
+**Total Repositories:** 15
+**New Entries:** 9
+**Quality Score:** 97.33/100
 
 ---
 
-## 1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 🆕
+## 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) 🆕
 
-dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-
-| Metric | Value |
-|--------|-------|
-| Language | Dart |
-| Stars | 78,218 |
-| Forks | 3,259 |
-| Stars today | 2,375 |
-
----
-
-## 2. [google-gemini/demolab](https://github.com/google-gemini/demolab)
-
-Skills, prompts, and scripts used to build and reproduce Gemini model demos
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 10,311 |
-| Forks | 641 |
-| Stars today | 870 |
-
----
-
-## 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-
-Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 61,350 |
-| Forks | 4,747 |
-| Stars today | 469 |
-
----
-
-## 4. [mlflow/mlflow](https://github.com/mlflow/mlflow) 🆕
-
-The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,386 |
-| Forks | 6,851 |
-| Stars today | 69 |
+| Stars | 19,886 |
+| Forks | 2,739 |
+| Stars today | 1,276 |
 
 ---
 
-## 5. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 171,998 |
-| Forks | 17,887 |
-| Stars today | 1,962 |
-
----
-
-## 6. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-
-Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 11,810 |
-| Forks | 1,093 |
-| Stars today | 1,504 |
-
----
-
-## 7. [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) 🆕
-
-Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,834 |
-| Forks | 348 |
-| Stars today | 281 |
-
----
-
-## 8. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) 🆕
-
-DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 9,728 |
-| Forks | 477 |
-| Stars today | 83 |
-
----
-
-## 9. [pydantic/monty](https://github.com/pydantic/monty)
-
-A secure Python sandbox, written in Rust, for code written by AI.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 10,292 |
-| Forks | 611 |
-| Stars today | 294 |
-
----
-
-## 10. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) 🆕
-
-Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 2,581 |
-| Forks | 164 |
-| Stars today | 340 |
-
----
-
-## 11. [thesysdev/openui](https://github.com/thesysdev/openui) 🆕
-
-The Open Standard for Generative UI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 26,187 |
-| Forks | 1,720 |
-| Stars today | 354 |
-
----
-
-## 12. [BerriAI/litellm](https://github.com/BerriAI/litellm)
-
-The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 66,097 |
-| Forks | 14,426 |
-| Stars today | 271 |
-
----
-
-## 13. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) 🆕
+## 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 7,530 |
-| Forks | 741 |
-| Stars today | 142 |
+| Stars | 8,206 |
+| Forks | 775 |
+| Stars today | 512 |
 
 ---
 
-## 14. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+## 3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
-The best way to control Claude Code, Codex and more from any computer or phone
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 173,237 |
+| Forks | 17,972 |
+| Stars today | 1,299 |
+
+---
+
+## 4. [google/or-tools](https://github.com/google/or-tools) 🆕
+
+Google's Operations Research tools:
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 15,442 |
+| Forks | 2,693 |
+| Stars today | 207 |
+
+---
+
+## 5. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 13,190 |
+| Forks | 1,206 |
+| Stars today | 1,380 |
+
+---
+
+## 6. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 112,487 |
-| Forks | 18,525 |
-| Stars today | 1,281 |
+| Stars | 11,069 |
+| Forks | 2,422 |
+| Stars today | 253 |
+
+---
+
+## 7. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+The Open Standard for Generative UI
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 26,954 |
+| Forks | 1,755 |
+| Stars today | 938 |
+
+---
+
+## 8. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 61,976 |
+| Forks | 4,802 |
+| Stars today | 433 |
+
+---
+
+## 9. [google-gemini/demolab](https://github.com/google-gemini/demolab)
+
+Skills, prompts, and scripts used to build and reproduce Gemini model demos
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 10,880 |
+| Forks | 668 |
+| Stars today | 740 |
+
+---
+
+## 10. [future-agi/future-agi](https://github.com/future-agi/future-agi) 🆕
+
+Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 6,595 |
+| Forks | 804 |
+| Stars today | 906 |
+
+---
+
+## 11. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) 🆕
+
+Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 7,390 |
+| Forks | 1,125 |
+| Stars today | 71 |
+
+---
+
+## 12. [meta/astryx](https://github.com/meta/astryx) 🆕
+
+An open source design system that's fully customizable and agent ready
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 37,900 |
+| Forks | 2,878 |
+| Stars today | 183 |
+
+---
+
+## 13. [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) 🆕
+
+收录某些奇怪的视频。
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 6,422 |
+| Forks | 395 |
+| Stars today | 930 |
+
+---
+
+## 14. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) 🆕
+
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 86,506 |
+| Forks | 7,071 |
+| Stars today | 71 |
+
+---
+
+## 15. [agegr/pi-web](https://github.com/agegr/pi-web) 🆕
+
+Web UI for the pi coding agent
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 9,362 |
+| Forks | 1,422 |
+| Stars today | 157 |
 
 ---
