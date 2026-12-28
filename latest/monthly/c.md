@@ -1,10 +1,10 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-27T05:36:08Z
-**Total Repositories:** 16
-**New Entries:** 4
-**Quality Score:** 97.50/100
+**Snapshot Time:** 2026-12-28T06:11:57Z
+**Total Repositories:** 15
+**New Entries:** 1
+**Quality Score:** 100.00/100
 
 ---
 
@@ -15,9 +15,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 159,280 |
-| Forks | 14,559 |
-| Stars this month | 3,749 |
+| Stars | 159,389 |
+| Forks | 14,574 |
+| Stars this month | 3,716 |
 
 ---
 
@@ -28,22 +28,22 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 143,060 |
-| Forks | 8,803 |
-| Stars this month | 1,985 |
+| Stars | 143,124 |
+| Forks | 8,807 |
+| Stars this month | 2,006 |
 
 ---
 
-## 3. [openwrt/openwrt](https://github.com/openwrt/openwrt)
+## 3. [libsdl-org/SDL](https://github.com/libsdl-org/SDL)
 
-This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
+Simple DirectMedia Layer
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 29,912 |
-| Forks | 13,804 |
-| Stars this month | 601 |
+| Stars | 17,300 |
+| Forks | 3,275 |
+| Stars this month | 266 |
 
 ---
 
@@ -54,48 +54,48 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,095 |
-| Forks | 364 |
-| Stars this month | 2,460 |
+| Stars | 4,248 |
+| Forks | 386 |
+| Stars this month | 2,643 |
 
 ---
 
-## 5. [libsdl-org/SDL](https://github.com/libsdl-org/SDL)
-
-Simple DirectMedia Layer
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 17,298 |
-| Forks | 3,271 |
-| Stars this month | 268 |
-
----
-
-## 6. [VirtualBox/virtualbox](https://github.com/VirtualBox/virtualbox)
+## 5. [VirtualBox/virtualbox](https://github.com/VirtualBox/virtualbox)
 
 Source code for Oracle VirtualBox
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,772 |
-| Forks | 436 |
-| Stars this month | 266 |
+| Stars | 1,776 |
+| Forks | 440 |
+| Stars this month | 267 |
 
 ---
 
-## 7. [valkey-io/valkey](https://github.com/valkey-io/valkey)
+## 6. [valkey-io/valkey](https://github.com/valkey-io/valkey)
 
 A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,175 |
-| Forks | 1,630 |
-| Stars this month | 412 |
+| Stars | 28,179 |
+| Forks | 1,633 |
+| Stars this month | 413 |
+
+---
+
+## 7. [git/git](https://github.com/git/git)
+
+Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 64,994 |
+| Forks | 28,791 |
+| Stars this month | 661 |
 
 ---
 
@@ -106,110 +106,99 @@ Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 797 |
-| Forks | 115 |
-| Stars this month | 257 |
+| Stars | 809 |
+| Forks | 116 |
+| Stars this month | 269 |
 
 ---
 
-## 9. [git/git](https://github.com/git/git)
+## 9. [openwrt/openwrt](https://github.com/openwrt/openwrt)
 
-Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 64,976 |
-| Forks | 28,786 |
-| Stars this month | 651 |
+| Stars | 29,934 |
+| Forks | 13,823 |
+| Stars this month | 607 |
 
 ---
 
-## 10. [madler/zlib](https://github.com/madler/zlib)
-
-A massively spiffy yet delicately unobtrusive compression library.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,463 |
-| Forks | 2,966 |
-| Stars this month | 216 |
-
----
-
-## 11. [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext)
+## 10. [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext)
 
 Standalone implementation of Zygisk
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 11,816 |
-| Forks | 654 |
-| Stars this month | 667 |
+| Stars | 11,841 |
+| Forks | 653 |
+| Stars this month | 688 |
 
 ---
 
-## 12. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
+## 11. [madler/zlib](https://github.com/madler/zlib)
 
-HandBrake's development repository
+A massively spiffy yet delicately unobtrusive compression library.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 25,584 |
-| Forks | 1,807 |
-| Stars this month | 493 |
+| Stars | 7,468 |
+| Forks | 2,969 |
+| Stars this month | 216 |
 
 ---
 
-## 13. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) 🆕
-
-An advanced Kernel based root solution for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 5,351 |
-| Forks | 1,400 |
-| Stars this month | 385 |
-
----
-
-## 14. [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr) 🆕
+## 12. [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr)
 
 ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,112 |
-| Forks | 315 |
-| Stars this month | 721 |
+| Stars | 2,145 |
+| Forks | 327 |
+| Stars this month | 758 |
 
 ---
 
-## 15. [tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass) 🆕
+## 13. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
 
-Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).
+HandBrake's development repository
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,004 |
-| Forks | 502 |
-| Stars this month | 434 |
+| Stars | 25,609 |
+| Forks | 1,812 |
+| Stars this month | 505 |
 
 ---
 
-## 16. [effekseer/Effekseer](https://github.com/effekseer/Effekseer) 🆕
+## 14. [libuv/libuv](https://github.com/libuv/libuv) 🆕
+
+Cross-platform asynchronous I/O
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,917 |
-| Forks | 486 |
-| Stars this month | 719 |
+| Stars | 27,417 |
+| Forks | 4,064 |
+| Stars this month | 77 |
+
+---
+
+## 15. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)
+
+An advanced Kernel based root solution for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 5,362 |
+| Forks | 1,401 |
+| Stars this month | 390 |
 
 ---

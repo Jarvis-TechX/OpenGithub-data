@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-27T05:35:29Z
-**Total Repositories:** 15
-**New Entries:** 8
+**Snapshot Time:** 2026-12-28T06:11:19Z
+**Total Repositories:** 20
+**New Entries:** 17
 **Quality Score:** 100.00/100
 
 ---
@@ -15,190 +15,254 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 61,976 |
-| Forks | 4,802 |
-| Stars today | 433 |
+| Stars | 62,168 |
+| Forks | 4,818 |
+| Stars today | 534 |
 
 ---
 
-## 2. [yetone/magpie](https://github.com/yetone/magpie)
+## 2. [gin-gonic/gin](https://github.com/gin-gonic/gin) 🆕
 
-Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 52,610 |
-| Forks | 5,026 |
-| Stars today | 307 |
+| Stars | 89,867 |
+| Forks | 8,913 |
+| Stars today | 20 |
 
 ---
 
-## 3. [multica-ai/multica](https://github.com/multica-ai/multica)
-
-The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 61,896 |
-| Forks | 8,137 |
-| Stars today | 90 |
-
----
-
-## 4. [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) 🆕
-
-Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 2,015 |
-| Forks | 317 |
-| Stars today | 12 |
-
----
-
-## 5. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+## 3. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
 
 Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,832 |
-| Forks | 170 |
-| Stars today | 468 |
+| Stars | 2,958 |
+| Forks | 174 |
+| Stars today | 172 |
 
 ---
 
-## 6. [89luca89/distrobox](https://github.com/89luca89/distrobox) 🆕
+## 4. [junegunn/fzf](https://github.com/junegunn/fzf) 🆕
+
+🌸 A command-line fuzzy finder
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 85,076 |
+| Forks | 3,127 |
+| Stars today | 28 |
+
+---
+
+## 5. [rancher/rancher](https://github.com/rancher/rancher) 🆕
+
+Complete container management platform
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 26,504 |
+| Forks | 3,277 |
+| Stars today | 8 |
+
+---
+
+## 6. [netbirdio/netbird](https://github.com/netbirdio/netbird) 🆕
+
+NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 32,267 |
+| Forks | 1,982 |
+| Stars today | 111 |
+
+---
+
+## 7. [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) 🆕
+
+Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 10,129 |
+| Forks | 928 |
+| Stars today | 5 |
+
+---
+
+## 8. [helm/helm](https://github.com/helm/helm) 🆕
+
+The Kubernetes Package Manager
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,838 |
+| Forks | 8,028 |
+| Stars today | 10 |
+
+---
+
+## 9. [prometheus/prometheus](https://github.com/prometheus/prometheus) 🆕
+
+The Prometheus monitoring system and time series database.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 68,485 |
+| Forks | 11,218 |
+| Stars today | 28 |
+
+---
+
+## 10. [opencost/opencost](https://github.com/opencost/opencost) 🆕
+
+Cost monitoring for Kubernetes workloads and cloud costs
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 6,877 |
+| Forks | 1,009 |
+| Stars today | 1 |
+
+---
+
+## 11. [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) 🆕
+
+Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 45,034 |
+| Forks | 4,459 |
+| Stars today | 10 |
+
+---
+
+## 12. [89luca89/distrobox](https://github.com/89luca89/distrobox)
 
 Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at:https://gitlab.com/89luca89/distrobox
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,321 |
-| Forks | 577 |
-| Stars today | 47 |
+| Stars | 13,363 |
+| Forks | 581 |
+| Stars today | 46 |
 
 ---
 
-## 7. [strelov1/freehire](https://github.com/strelov1/freehire)
+## 13. [margbug01/OpenBar](https://github.com/margbug01/OpenBar) 🆕
 
-Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.
+OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,200 |
-| Forks | 451 |
-| Stars today | 34 |
+| Stars | 1,119 |
+| Forks | 207 |
+| Stars today | 120 |
 
 ---
 
-## 8. [egoist/mygo](https://github.com/egoist/mygo) 🆕
+## 14. [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry) 🆕
 
-Develop desktop apps with native UI or web frontend in Go
+BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,945 |
-| Forks | 665 |
-| Stars today | 67 |
+| Stars | 2,880 |
+| Forks | 257 |
+| Stars today | 68 |
 
 ---
 
-## 9. [miniflux/v2](https://github.com/miniflux/v2)
+## 15. [go-git/go-git](https://github.com/go-git/go-git) 🆕
 
-Minimalist and opinionated feed reader
+A highly extensible Git implementation in pure Go.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 10,082 |
-| Forks | 1,016 |
-| Stars today | 6 |
+| Stars | 7,886 |
+| Forks | 1,130 |
 
 ---
 
-## 10. [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) 🆕
+## 16. [dagucloud/dagu](https://github.com/dagucloud/dagu) 🆕
 
-MCP for xiaohongshu.com
+Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,003 |
-| Forks | 2,635 |
-| Stars today | 50 |
+| Stars | 4,967 |
+| Forks | 507 |
+| Stars today | 24 |
 
 ---
 
-## 11. [dexidp/dex](https://github.com/dexidp/dex) 🆕
+## 17. [gastownhall/gascity](https://github.com/gastownhall/gascity) 🆕
 
-OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors
+Orchestration-builder SDK for multi-agent coding workflows
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 11,349 |
-| Forks | 2,077 |
+| Stars | 1,722 |
+| Forks | 524 |
+| Stars today | 3 |
+
+---
+
+## 18. [karmada-io/karmada](https://github.com/karmada-io/karmada) 🆕
+
+Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,802 |
+| Forks | 1,307 |
+| Stars today | 1 |
+
+---
+
+## 19. [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc) 🆕
+
+Generate type-safe code from SQL
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 18,687 |
+| Forks | 1,163 |
+| Stars today | 8 |
+
+---
+
+## 20. [vllm-project/aibrix](https://github.com/vllm-project/aibrix) 🆕
+
+Cost-efficient and pluggable Infrastructure components for GenAI inference
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,279 |
+| Forks | 845 |
 | Stars today | 2 |
-
----
-
-## 12. [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) 🆕
-
-把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 2,408 |
-| Forks | 579 |
-| Stars today | 70 |
-
----
-
-## 13. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
-
-ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 54,107 |
-| Forks | 19,403 |
-| Stars today | 1,148 |
-
----
-
-## 14. [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) 🆕
-
-Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 52,271 |
-| Forks | 13,189 |
-| Stars today | 40 |
-
----
-
-## 15. [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
-
-Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 40,079 |
-| Forks | 5,773 |
-| Stars today | 35 |
 
 ---

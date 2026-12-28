@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-27T05:36:12Z
-**Total Repositories:** 17
-**New Entries:** 3
+**Snapshot Time:** 2026-12-28T06:12:01Z
+**Total Repositories:** 16
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,311 |
-| Forks | 388 |
-| Stars this month | 8,675 |
+| Stars | 11,659 |
+| Forks | 405 |
+| Stars this month | 8,943 |
 
 ---
 
@@ -28,9 +28,9 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 37,973 |
-| Forks | 4,186 |
-| Stars this month | 3,378 |
+| Stars | 38,083 |
+| Forks | 4,204 |
+| Stars this month | 3,396 |
 
 ---
 
@@ -41,9 +41,9 @@ A free, open-source Android music app with no ads, synced lyrics, background pla
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,682 |
-| Forks | 150 |
-| Stars this month | 1,235 |
+| Stars | 1,713 |
+| Forks | 152 |
+| Stars this month | 1,247 |
 
 ---
 
@@ -54,9 +54,9 @@ Turn a private Telegram channel into your personal cloud drive. Android, Windows
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,400 |
-| Forks | 157 |
-| Stars this month | 815 |
+| Stars | 1,418 |
+| Forks | 162 |
+| Stars this month | 837 |
 
 ---
 
@@ -67,100 +67,100 @@ The ultimate home for Open Source and Cleaned apps. OrionStore offers instant ac
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,080 |
-| Forks | 193 |
-| Stars this month | 683 |
+| Stars | 5,103 |
+| Forks | 194 |
+| Stars this month | 699 |
 
 ---
 
-## 6. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
-
-A feature-rich weather app with good visualizations and more than 50 sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 12,564 |
-| Forks | 475 |
-| Stars this month | 475 |
-
----
-
-## 7. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+## 6. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
 A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,326 |
-| Forks | 165 |
-| Stars this month | 1,944 |
+| Stars | 4,378 |
+| Forks | 170 |
+| Stars this month | 1,950 |
 
 ---
 
-## 8. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
+## 7. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
 
-A cross-platform music app using YouTube Music for backend
+A feature-rich weather app with good visualizations and more than 50 sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 15,220 |
-| Forks | 933 |
-| Stars this month | 1,399 |
+| Stars | 12,581 |
+| Forks | 476 |
+| Stars this month | 478 |
 
 ---
 
-## 9. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
-
-Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,303 |
-| Forks | 130 |
-| Stars this month | 422 |
-
----
-
-## 10. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis)
+## 8. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis)
 
 Full-featured audio/video downloader for Android using yt-dlp
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,874 |
-| Forks | 594 |
-| Stars this month | 597 |
+| Stars | 11,898 |
+| Forks | 596 |
+| Stars this month | 608 |
 
 ---
 
-## 11. [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)
+## 9. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 
-Compose Multiplatform Liquid Glass effect
+A cross-platform music app using YouTube Music for backend
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,313 |
-| Forks | 442 |
-| Stars this month | 517 |
+| Stars | 15,255 |
+| Forks | 941 |
+| Stars this month | 1,379 |
 
 ---
 
-## 12. [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) 🆕
+## 10. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
+
+Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,317 |
+| Forks | 132 |
+| Stars this month | 429 |
+
+---
+
+## 11. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) 🆕
+
+Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,214 |
+| Forks | 166 |
+| Stars this month | 2,497 |
+
+---
+
+## 12. [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)
 
 The Magic Mask for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 65,140 |
-| Forks | 20,005 |
-| Stars this month | 939 |
+| Stars | 65,167 |
+| Forks | 20,015 |
+| Stars this month | 941 |
 
 ---
 
@@ -171,60 +171,47 @@ Morphe app patcher for Android
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,101 |
-| Forks | 352 |
-| Stars this month | 1,262 |
+| Stars | 12,153 |
+| Forks | 356 |
+| Stars this month | 1,274 |
 
 ---
 
-## 14. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
-
-Android app for streaming and downloading media.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 11,759 |
-| Forks | 1,331 |
-| Stars this month | 372 |
-
----
-
-## 15. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
+## 14. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
 
 Android GUI proxy utility (Empowered by sing-box)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,499 |
-| Forks | 124 |
-| Stars this month | 576 |
+| Stars | 1,510 |
+| Forks | 125 |
+| Stars this month | 546 |
 
 ---
 
-## 16. [NihilDigit/piko](https://github.com/NihilDigit/piko) 🆕
+## 15. [NihilDigit/piko](https://github.com/NihilDigit/piko)
 
 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,021 |
-| Forks | 109 |
-| Stars this month | 933 |
+| Stars | 2,037 |
+| Forks | 114 |
+| Stars this month | 937 |
 
 ---
 
-## 17. [aquamarine5/ChaoxingSignFaker](https://github.com/aquamarine5/ChaoxingSignFaker) 🆕
+## 16. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) 🆕
 
-伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device
+Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,041 |
-| Forks | 140 |
-| Stars this month | 809 |
+| Stars | 1,801 |
+| Forks | 293 |
+| Stars this month | 1,085 |
 
 ---

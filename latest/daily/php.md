@@ -1,9 +1,9 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-27T05:35:28Z
+**Snapshot Time:** 2026-12-28T06:11:18Z
 **Total Repositories:** 24
-**New Entries:** 15
+**New Entries:** 17
 **Quality Score:** 100.00/100
 
 ---
@@ -15,220 +15,153 @@ Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 28,665 |
+| Stars | 28,681 |
 | Forks | 3,456 |
-| Stars today | 21 |
+| Stars today | 12 |
 
 ---
 
-## 2. [laravel/framework](https://github.com/laravel/framework)
+## 2. [coollabsio/coolify](https://github.com/coollabsio/coolify) 🆕
 
-Laravel is a web application framework with expressive, elegant syntax.
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 35,434 |
-| Forks | 12,139 |
-| Stars today | 3 |
+| Stars | 68,776 |
+| Forks | 6,351 |
+| Stars today | 69 |
 
 ---
 
-## 3. [mautic/mautic](https://github.com/mautic/mautic) 🆕
+## 3. [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) 🆕
 
-Mautic: Open Source Marketing Automation Software.
+Free and Open Source ERP software
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 11,289 |
-| Forks | 3,634 |
-| Stars today | 5 |
-
----
-
-## 4. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) 🆕
-
-A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 10,647 |
-| Forks | 10,674 |
+| Stars | 12,559 |
+| Forks | 676 |
 | Stars today | 2 |
 
 ---
 
-## 5. [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) 🆕
+## 4. [symfony/symfony](https://github.com/symfony/symfony) 🆕
 
-The RSS feed for websites missing it
+The Symfony PHP framework
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,428 |
-| Forks | 1,293 |
+| Stars | 31,519 |
+| Forks | 10,049 |
 | Stars today | 2 |
 
 ---
 
-## 6. [yiisoft/yii2](https://github.com/yiisoft/yii2)
+## 5. [Leantime/leantime](https://github.com/Leantime/leantime) 🆕
 
-Yii 2: The Fast, Secure and Professional PHP Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 14,272 |
-| Forks | 6,743 |
-| Stars today | 2 |
-
----
-
-## 7. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
-
-A free, self-hostable news aggregator…
+Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 16,890 |
-| Forks | 1,449 |
-| Stars today | 14 |
-
----
-
-## 8. [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer) 🆕
-
-The classic email sending library for PHP
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 22,363 |
-| Forks | 9,755 |
-| Stars today | 1 |
-
----
-
-## 9. [openemr/openemr](https://github.com/openemr/openemr)
-
-The most popular open source electronic health records and medical practice management solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 5,729 |
-| Forks | 3,200 |
-| Stars today | 5 |
-
----
-
-## 10. [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) 🆕
-
-Firefly III: a personal finances manager
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 25,589 |
-| Forks | 2,420 |
-| Stars today | 8 |
-
----
-
-## 11. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop)
-
-PrestaShop is the universal open-source software platform to build your e-commerce solution.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 9,305 |
-| Forks | 5,083 |
+| Stars | 12,271 |
+| Forks | 1,216 |
 | Stars today | 6 |
 
 ---
 
-## 12. [Submitty/Submitty](https://github.com/Submitty/Submitty) 🆕
+## 6. [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) 🆕
 
-Homework Submission, Automated Grading, and TA grading system.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 826 |
-| Forks | 1,195 |
-
----
-
-## 13. [ZoneMinder/zoneminder](https://github.com/ZoneMinder/zoneminder) 🆕
-
-ZoneMinder is a free, open source Closed-circuit television software application developed for Linux which supports IP, USB and Analog cameras.
+Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,010 |
-| Forks | 1,322 |
-| Stars today | 1 |
+| Stars | 1,029 |
+| Forks | 722 |
 
 ---
 
-## 14. [karatektus/pl_mail](https://github.com/karatektus/pl_mail) 🆕
+## 7. [briannesbitt/Carbon](https://github.com/briannesbitt/Carbon)
 
-Self-hosted, Gmail-style mail client. Multi-account IMAP, threaded conversations, real-time push via IMAP IDLE + Mercure. Built with Symfony, FrankenPHP, Hotwire Turbo. Clone and docker compose up.
+A simple PHP API extension for DateTime.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 819 |
-| Forks | 76 |
-| Stars today | 7 |
+| Stars | 16,574 |
+| Forks | 1,300 |
 
 ---
 
-## 15. [metadist/synaplan](https://github.com/metadist/synaplan) 🆕
+## 8. [metadist/synaplan](https://github.com/metadist/synaplan)
 
 Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,631 |
+| Stars | 1,639 |
 | Forks | 182 |
-| Stars today | 36 |
+| Stars today | 13 |
 
 ---
 
-## 16. [opnsense/plugins](https://github.com/opnsense/plugins) 🆕
+## 9. [matomo-org/matomo](https://github.com/matomo-org/matomo) 🆕
 
-OPNsense plugin collection
+Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo.org/jobsMatomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,231 |
-| Forks | 960 |
-| Stars today | 1 |
+| Stars | 22,134 |
+| Forks | 2,959 |
+| Stars today | 4 |
 
 ---
 
-## 17. [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) 🆕
+## 10. [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) 🆕
 
-The PHP Unit Testing framework.
+The Roundcube Webmail suite
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 20,070 |
-| Forks | 2,208 |
-| Stars today | 2 |
+| Stars | 7,352 |
+| Forks | 1,848 |
 
 ---
 
-## 18. [statamic/cms](https://github.com/statamic/cms)
+## 11. [composer/composer](https://github.com/composer/composer) 🆕
+
+Dependency Manager for PHP
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 29,602 |
+| Forks | 4,894 |
+| Stars today | 3 |
+
+---
+
+## 12. [ellite/Wallos](https://github.com/ellite/Wallos) 🆕
+
+Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 9,070 |
+| Forks | 501 |
+| Stars today | 9 |
+
+---
+
+## 13. [statamic/cms](https://github.com/statamic/cms)
 
 The core Laravel CMS Composer package
 
@@ -236,33 +169,96 @@ The core Laravel CMS Composer package
 |--------|-------|
 | Language | PHP |
 | Stars | 4,939 |
-| Forks | 679 |
+| Forks | 680 |
 
 ---
 
-## 19. [koel/koel](https://github.com/koel/koel) 🆕
+## 14. [filamentphp/filament](https://github.com/filamentphp/filament) 🆕
 
-Music streaming solution that works.
+An open-source framework for building polished, maintainable business software with Laravel.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 17,399 |
-| Forks | 2,132 |
-| Stars today | 2 |
+| Stars | 32,797 |
+| Forks | 4,284 |
+| Stars today | 11 |
 
 ---
 
-## 20. [easychen/opc-methodology](https://github.com/easychen/opc-methodology) 🆕
+## 15. [craftcms/cms](https://github.com/craftcms/cms) 🆕
 
-《一人企业方法论》第二版，也适合做其他副业（比如自媒体、电商、数字商品）的非技术人群。
+Build bespoke content experiences with Craft.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 17,221 |
-| Forks | 1,939 |
+| Stars | 3,637 |
+| Forks | 729 |
+
+---
+
+## 16. [Bubka/2FAuth](https://github.com/Bubka/2FAuth) 🆕
+
+A Web app to manage your Two-Factor Authentication (2FA) accounts and generate their security codes
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 4,489 |
+| Forks | 349 |
+| Stars today | 7 |
+
+---
+
+## 17. [openemr/openemr](https://github.com/openemr/openemr)
+
+The most popular open source electronic health records and medical practice management solution.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 5,733 |
+| Forks | 3,205 |
 | Stars today | 3 |
+
+---
+
+## 18. [phpstan/phpstan](https://github.com/phpstan/phpstan) 🆕
+
+PHP Static Analysis Tool - discover bugs in your code without running it!
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 14,189 |
+| Forks | 975 |
+| Stars today | 5 |
+
+---
+
+## 19. [predis/predis](https://github.com/predis/predis) 🆕
+
+A flexible and feature-complete Redis/Valkey client for PHP.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 7,783 |
+| Forks | 1,011 |
+
+---
+
+## 20. [nextcloud/server](https://github.com/nextcloud/server) 🆕
+
+☁️ Nextcloud server, a safe home for all your data
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 38,070 |
+| Forks | 5,552 |
+| Stars today | 18 |
 
 ---
 
@@ -274,44 +270,44 @@ A free shopping cart system. OpenCart is an open source PHP-based online e-comme
 |--------|-------|
 | Language | PHP |
 | Stars | 8,255 |
-| Forks | 5,084 |
+| Forks | 5,081 |
+
+---
+
+## 22. [opnsense/core](https://github.com/opnsense/core) 🆕
+
+OPNsense GUI, API and systems backend
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 4,944 |
+| Forks | 1,060 |
+| Stars today | 2 |
+
+---
+
+## 23. [koel/koel](https://github.com/koel/koel)
+
+Music streaming solution that works.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 17,400 |
+| Forks | 2,134 |
 | Stars today | 1 |
 
 ---
 
-## 22. [briannesbitt/Carbon](https://github.com/briannesbitt/Carbon) 🆕
+## 24. [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin) 🆕
 
-A simple PHP API extension for DateTime.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 16,575 |
-| Forks | 1,299 |
-
----
-
-## 23. [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) 🆕
-
-个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
+A web interface for MySQL and MariaDB
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,207 |
-| Forks | 1,175 |
-| Stars today | 12 |
-
----
-
-## 24. [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout)
-
-FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 4,744 |
-| Forks | 791 |
+| Stars | 7,997 |
+| Forks | 3,638 |
 
 ---

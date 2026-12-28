@@ -1,23 +1,23 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-27T05:35:23Z
-**Total Repositories:** 19
-**New Entries:** 13
+**Snapshot Time:** 2026-12-28T06:11:12Z
+**Total Repositories:** 17
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) 🆕
+## 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
-📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 19,886 |
-| Forks | 2,739 |
-| Stars today | 1,276 |
+| Stars | 21,573 |
+| Forks | 2,879 |
+| Stars today | 1,579 |
 
 ---
 
@@ -28,229 +28,203 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,206 |
-| Forks | 775 |
-| Stars today | 512 |
+| Stars | 9,491 |
+| Forks | 854 |
+| Stars today | 770 |
 
 ---
 
-## 3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+## 3. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) 🆕
 
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 173,237 |
-| Forks | 17,972 |
-| Stars today | 1,299 |
+| Stars | 127,351 |
+| Forks | 11,530 |
+| Stars today | 1,913 |
 
 ---
 
-## 4. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-
-Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 13,190 |
-| Forks | 1,206 |
-| Stars today | 1,380 |
-
----
-
-## 5. [future-agi/future-agi](https://github.com/future-agi/future-agi)
-
-Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 6,595 |
-| Forks | 804 |
-| Stars today | 906 |
-
----
-
-## 6. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+## 4. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 
 Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 7,390 |
-| Forks | 1,125 |
-| Stars today | 71 |
+| Stars | 8,280 |
+| Forks | 1,165 |
+| Stars today | 675 |
 
 ---
 
-## 7. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) 🆕
+## 5. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
 
 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 86,506 |
-| Forks | 7,071 |
-| Stars today | 71 |
+| Stars | 87,497 |
+| Forks | 7,124 |
+| Stars today | 963 |
 
 ---
 
-## 8. [microsoft/graphrag](https://github.com/microsoft/graphrag) 🆕
+## 6. [openai/whisper](https://github.com/openai/whisper) 🆕
 
-A modular graph-based Retrieval-Augmented Generation (RAG) system
+Robust Speech Recognition via Large-Scale Weak Supervision
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 37,510 |
-| Forks | 3,997 |
-| Stars today | 239 |
+| Stars | 116,494 |
+| Forks | 14,129 |
+| Stars today | 204 |
 
 ---
 
-## 9. [mattprusak/autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) 🆕
-
-Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 1,701 |
-| Forks | 182 |
-| Stars today | 51 |
-
----
-
-## 10. [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) 🆕
-
-Inspect: A framework for large language model evaluations
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,677 |
-| Forks | 1,200 |
-| Stars today | 18 |
-
----
-
-## 11. [mlflow/mlflow](https://github.com/mlflow/mlflow)
-
-The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 30,553 |
-| Forks | 6,864 |
-| Stars today | 299 |
-
----
-
-## 12. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 🆕
-
-Learn AI Engineering! Learn it. Build it. Ship it for others.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 84,343 |
-| Forks | 15,258 |
-| Stars today | 167 |
-
----
-
-## 13. [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) 🆕
-
-🚀 The fast, Pythonic way to build MCP servers and clients.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 29,137 |
-| Forks | 2,828 |
-| Stars today | 11 |
-
----
-
-## 14. [dgunning/edgartools](https://github.com/dgunning/edgartools) 🆕
-
-Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,077 |
-| Forks | 588 |
-| Stars today | 10 |
-
----
-
-## 15. [googlecolab/colab-mcp](https://github.com/googlecolab/colab-mcp) 🆕
-
-An MCP server for interacting with Google Colab
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 2,181 |
-| Forks | 352 |
-| Stars today | 37 |
-
----
-
-## 16. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) 🆕
+## 7. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 901 |
-| Forks | 193 |
-| Stars today | 370 |
+| Stars | 1,364 |
+| Forks | 247 |
+| Stars today | 227 |
 
 ---
 
-## 17. [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) 🆕
+## 8. [NVIDIA/warp](https://github.com/NVIDIA/warp) 🆕
 
-Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
+A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,849 |
-| Forks | 3,075 |
-| Stars today | 188 |
+| Stars | 8,214 |
+| Forks | 843 |
+| Stars today | 230 |
 
 ---
 
-## 18. [gptme/gptme](https://github.com/gptme/gptme) 🆕
+## 9. [future-agi/future-agi](https://github.com/future-agi/future-agi)
 
-Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
+Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 4,593 |
-| Forks | 552 |
-| Stars today | 18 |
+| Stars | 7,083 |
+| Forks | 820 |
+| Stars today | 628 |
 
 ---
 
-## 19. [frappe/lms](https://github.com/frappe/lms) 🆕
+## 10. [microsoft/graphrag](https://github.com/microsoft/graphrag)
 
-Easy to Use, 100% Open Source Learning Management System
+A modular graph-based Retrieval-Augmented Generation (RAG) system
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,566 |
-| Forks | 1,659 |
-| Stars today | 23 |
+| Stars | 37,547 |
+| Forks | 3,999 |
+| Stars today | 69 |
+
+---
+
+## 11. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 14,129 |
+| Forks | 1,315 |
+| Stars today | 1,242 |
+
+---
+
+## 12. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 174,047 |
+| Forks | 18,051 |
+| Stars today | 1,120 |
+
+---
+
+## 13. [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) 🆕
+
+The absolute trainer to light up AI agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 19,356 |
+| Forks | 1,774 |
+| Stars today | 68 |
+
+---
+
+## 14. [fastapi/fastapi](https://github.com/fastapi/fastapi) 🆕
+
+FastAPI framework, high performance, easy to learn, fast to code, ready for production
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 105,814 |
+| Forks | 10,379 |
+| Stars today | 65 |
+
+---
+
+## 15. [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant) 🆕
+
+Python toolkit for quantitative finance
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 15,203 |
+| Forks | 2,153 |
+| Stars today | 156 |
+
+---
+
+## 16. [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) 🆕
+
+Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 3,651 |
+| Forks | 386 |
+| Stars today | 88 |
+
+---
+
+## 17. [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) 🆕
+
+DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 43,527 |
+| Forks | 5,168 |
+| Stars today | 10 |
 
 ---

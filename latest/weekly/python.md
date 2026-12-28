@@ -1,10 +1,10 @@
 # GitHub Trending - Python
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-27T05:35:40Z
-**Total Repositories:** 20
-**New Entries:** 2
-**Quality Score:** 98.00/100
+**Snapshot Time:** 2026-12-28T06:11:29Z
+**Total Repositories:** 21
+**New Entries:** 5
+**Quality Score:** 98.10/100
 
 ---
 
@@ -15,74 +15,74 @@ An open ecosystem of parametric human models and perception stacks, starting wit
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 10,255 |
-| Forks | 948 |
-| Stars this week | 7,764 |
+| Stars | 10,750 |
+| Forks | 990 |
+| Stars this week | 6,797 |
 
 ---
 
-## 2. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+## 2. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+
+📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 21,573 |
+| Forks | 2,879 |
+| Stars this week | 4,365 |
+
+---
+
+## 3. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 
 Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,190 |
-| Forks | 1,206 |
-| Stars this week | 6,164 |
+| Stars | 14,129 |
+| Forks | 1,315 |
+| Stars this week | 7,331 |
 
 ---
 
-## 3. [NVIDIA/garak](https://github.com/NVIDIA/garak)
+## 4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-the LLM vulnerability scanner
+4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,389 |
-| Forks | 1,961 |
-| Stars this week | 2,811 |
+| Stars | 55,522 |
+| Forks | 7,954 |
+| Stars this week | 2,930 |
 
 ---
 
-## 4. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+## 5. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 "Vibe-Trading: Your Personal Trading Agent"
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 44,026 |
-| Forks | 6,913 |
-| Stars this week | 3,586 |
+| Stars | 44,374 |
+| Forks | 6,953 |
+| Stars this week | 3,217 |
 
 ---
 
-## 5. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+## 6. [mlflow/mlflow](https://github.com/mlflow/mlflow)
 
-3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 55,249 |
-| Forks | 7,914 |
-| Stars this week | 3,392 |
-
----
-
-## 6. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) 🆕
-
-📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 19,886 |
-| Forks | 2,739 |
-| Stars this week | 2,691 |
+| Stars | 30,661 |
+| Forks | 6,871 |
+| Stars this week | 1,320 |
 
 ---
 
@@ -93,22 +93,22 @@ real time face swap and one-click video deepfake with only a single image
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 102,495 |
-| Forks | 14,890 |
-| Stars this week | 2,782 |
+| Stars | 102,726 |
+| Forks | 14,921 |
+| Stars this week | 2,940 |
 
 ---
 
-## 8. [mlflow/mlflow](https://github.com/mlflow/mlflow)
+## 8. [NVIDIA/garak](https://github.com/NVIDIA/garak)
 
-The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+the LLM vulnerability scanner
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,553 |
-| Forks | 6,864 |
-| Stars this week | 1,207 |
+| Stars | 13,529 |
+| Forks | 1,973 |
+| Stars this week | 2,921 |
 
 ---
 
@@ -119,9 +119,9 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 173,237 |
-| Forks | 17,972 |
-| Stars this week | 7,219 |
+| Stars | 174,047 |
+| Forks | 18,051 |
+| Stars this week | 7,935 |
 
 ---
 
@@ -130,138 +130,151 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 33,617 |
-| Forks | 3,294 |
-| Stars this week | 3,219 |
+| Stars | 33,802 |
+| Forks | 3,310 |
+| Stars this week | 3,131 |
 
 ---
 
-## 11. [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) 🆕
-
-Open-source voice-and-screen agent. Say it, your Mac does it.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 4,938 |
-| Forks | 782 |
-| Stars this week | 716 |
-
----
-
-## 12. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
-
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 136,167 |
-| Forks | 15,282 |
-| Stars this week | 5,950 |
-
----
-
-## 13. [google/skills](https://github.com/google/skills)
-
-Agent Skills for Google products and technologies
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 27,745 |
-| Forks | 2,297 |
-| Stars this week | 1,462 |
-
----
-
-## 14. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
-
-Wan: Open and Advanced Large-Scale Video Generative Models
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 20,931 |
-| Forks | 3,019 |
-| Stars this week | 601 |
-
----
-
-## 15. [pydantic/pydantic](https://github.com/pydantic/pydantic)
+## 11. [pydantic/pydantic](https://github.com/pydantic/pydantic)
 
 Data validation using Python type hints
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,497 |
-| Forks | 3,435 |
-| Stars this week | 532 |
+| Stars | 30,522 |
+| Forks | 3,443 |
+| Stars this week | 557 |
 
 ---
 
-## 16. [pytorch/pytorch](https://github.com/pytorch/pytorch)
+## 12. [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) 🆕
+
+Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 3,651 |
+| Forks | 386 |
+| Stars this week | 438 |
+
+---
+
+## 13. [pytorch/pytorch](https://github.com/pytorch/pytorch)
 
 Tensors and Dynamic neural networks in Python with strong GPU acceleration
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 106,435 |
-| Forks | 30,383 |
-| Stars this week | 338 |
+| Stars | 106,482 |
+| Forks | 30,392 |
+| Stars this week | 354 |
 
 ---
 
-## 17. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 14. [google/skills](https://github.com/google/skills)
 
-Skills for the Gemini API, SDK and model/agent interactions
+Agent Skills for Google products and technologies
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,339 |
-| Forks | 819 |
-| Stars this week | 1,373 |
+| Stars | 27,860 |
+| Forks | 2,318 |
+| Stars this week | 1,472 |
 
 ---
 
-## 18. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## 15. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-Autonomous Hacking Agent for Red Team
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 24,747 |
-| Forks | 4,256 |
-| Stars this week | 3,921 |
+| Stars | 136,692 |
+| Forks | 15,354 |
+| Stars this week | 5,709 |
 
 ---
 
-## 19. [django/django](https://github.com/django/django)
+## 16. [wagtail/wagtail](https://github.com/wagtail/wagtail) 🆕
 
-The Web framework for perfectionists with deadlines.
+A Django content management system focused on flexibility and user experience
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 90,366 |
-| Forks | 34,483 |
-| Stars this week | 303 |
+| Stars | 20,992 |
+| Forks | 4,807 |
+| Stars this week | 151 |
 
 ---
 
-## 20. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
+## 17. [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) 🆕
 
-Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
+A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 41,658 |
-| Forks | 3,949 |
-| Stars this week | 1,531 |
+| Stars | 31,867 |
+| Forks | 4,723 |
+| Stars this week | 404 |
+
+---
+
+## 18. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) 🆕
+
+Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,493 |
+| Forks | 854 |
+| Stars this week | 1,780 |
+
+---
+
+## 19. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
+
+Wan: Open and Advanced Large-Scale Video Generative Models
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 21,132 |
+| Forks | 3,044 |
+| Stars this week | 648 |
+
+---
+
+## 20. [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive)
+
+Open-source voice-and-screen agent. Say it, your Mac does it.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 4,982 |
+| Forks | 787 |
+| Stars this week | 574 |
+
+---
+
+## 21. [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) 🆕
+
+DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 43,527 |
+| Forks | 5,168 |
+| Stars this week | 74 |
 
 ---

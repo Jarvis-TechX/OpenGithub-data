@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-27T05:36:09Z
+**Snapshot Time:** 2026-12-28T06:11:58Z
 **Total Repositories:** 22
-**New Entries:** 1
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 10,290 |
-| Forks | 1,781 |
-| Stars this month | 8,035 |
+| Stars | 10,553 |
+| Forks | 1,827 |
+| Stars this month | 8,194 |
 
 ---
 
@@ -28,9 +28,9 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,552 |
+| Stars | 92,568 |
 | Forks | 39,607 |
-| Stars this month | 1,996 |
+| Stars this month | 1,999 |
 
 ---
 
@@ -41,9 +41,9 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,674 |
-| Forks | 1,204 |
-| Stars this month | 1,220 |
+| Stars | 13,765 |
+| Forks | 1,222 |
+| Stars this month | 1,275 |
 
 ---
 
@@ -54,9 +54,9 @@ Mesh optimization library that makes meshes smaller and faster to render
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,708 |
-| Forks | 820 |
-| Stars this month | 761 |
+| Stars | 9,732 |
+| Forks | 827 |
+| Stars this month | 780 |
 
 ---
 
@@ -67,9 +67,9 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,080 |
-| Forks | 568 |
-| Stars this month | 2,226 |
+| Stars | 5,174 |
+| Forks | 575 |
+| Stars this month | 2,202 |
 
 ---
 
@@ -80,9 +80,9 @@ Port of OpenAI's Whisper model in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 56,495 |
-| Forks | 6,468 |
-| Stars this month | 1,159 |
+| Stars | 56,522 |
+| Forks | 6,473 |
+| Stars this month | 1,146 |
 
 ---
 
@@ -93,9 +93,9 @@ ClickHouse® is a real-time analytics database management system
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,788 |
-| Forks | 9,548 |
-| Stars this month | 807 |
+| Stars | 51,805 |
+| Forks | 9,553 |
+| Stars this month | 790 |
 
 ---
 
@@ -106,9 +106,9 @@ A free and strong UCI chess engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,017 |
-| Forks | 3,309 |
-| Stars this month | 538 |
+| Stars | 18,036 |
+| Forks | 3,313 |
+| Stars this month | 551 |
 
 ---
 
@@ -119,9 +119,9 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 69,881 |
-| Forks | 7,858 |
-| Stars this month | 21,632 |
+| Stars | 70,502 |
+| Forks | 7,915 |
+| Stars this month | 22,038 |
 
 ---
 
@@ -132,9 +132,9 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 140,889 |
-| Forks | 27,939 |
-| Stars this month | 5,234 |
+| Stars | 141,008 |
+| Forks | 28,013 |
+| Stars this month | 5,243 |
 
 ---
 
@@ -145,35 +145,35 @@ A lightweight, cross-platform remote desktop software with support for Web Clien
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 14,943 |
-| Forks | 1,625 |
-| Stars this month | 6,674 |
+| Stars | 15,014 |
+| Forks | 1,634 |
+| Stars this month | 6,376 |
 
 ---
 
-## 12. [throneproj/Throne](https://github.com/throneproj/Throne)
-
-Cross-platform GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 9,331 |
-| Forks | 689 |
-| Stars this month | 1,309 |
-
----
-
-## 13. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
+## 12. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
 
 qBittorrent BitTorrent client
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 43,140 |
-| Forks | 5,126 |
-| Stars this month | 1,267 |
+| Stars | 43,195 |
+| Forks | 5,134 |
+| Stars this month | 1,290 |
+
+---
+
+## 13. [throneproj/Throne](https://github.com/throneproj/Throne)
+
+Cross-platform GUI proxy utility (Empowered by sing-box)
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 9,361 |
+| Forks | 695 |
+| Stars this month | 1,309 |
 
 ---
 
@@ -184,9 +184,9 @@ Telegram Desktop messaging app
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,049 |
-| Forks | 7,999 |
-| Stars this month | 462 |
+| Stars | 34,054 |
+| Forks | 8,015 |
+| Stars this month | 459 |
 
 ---
 
@@ -197,9 +197,9 @@ Godot Engine – Multi-platform 2D and 3D game engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 122,934 |
-| Forks | 28,141 |
-| Stars this month | 2,483 |
+| Stars | 123,034 |
+| Forks | 28,170 |
+| Stars this month | 2,533 |
 
 ---
 
@@ -210,9 +210,9 @@ Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, B
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,041 |
-| Forks | 581 |
-| Stars this month | 621 |
+| Stars | 2,046 |
+| Forks | 583 |
+| Stars this month | 588 |
 
 ---
 
@@ -223,61 +223,61 @@ A high performance, editable terrain system for Godot 4.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,602 |
-| Forks | 523 |
-| Stars this month | 745 |
+| Stars | 5,666 |
+| Forks | 532 |
+| Stars this month | 765 |
 
 ---
 
-## 18. [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
+## 18. [google/or-tools](https://github.com/google/or-tools) 🆕
 
-Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.
+Google's Operations Research tools:
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 1,729 |
-| Forks | 179 |
-| Stars this month | 573 |
+| Stars | 16,121 |
+| Forks | 2,768 |
+| Stars this month | 1,405 |
 
 ---
 
-## 19. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 🆕
+## 19. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) 🆕
+
+Self-hosted game stream host for Moonlight.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 45,558 |
+| Forks | 2,637 |
+| Stars this month | 1,696 |
+
+---
+
+## 20. [imputnet/helium](https://github.com/imputnet/helium) 🆕
+
+Private, fast, and honest web browser
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 24,389 |
+| Forks | 802 |
+| Stars this month | 1,397 |
+
+---
+
+## 21. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
 
 Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,913 |
-| Forks | 2,078 |
-| Stars this month | 687 |
-
----
-
-## 20. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)
-
-G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 17,079 |
-| Forks | 3,781 |
-| Stars this month | 451 |
-
----
-
-## 21. [ClassicOldSong/Apollo](https://github.com/ClassicOldSong/Apollo)
-
-Sunshine fork - The easiest way to stream with the native resolution of your client device
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 12,211 |
-| Forks | 672 |
-| Stars this month | 544 |
+| Stars | 16,940 |
+| Forks | 2,088 |
+| Stars this month | 680 |
 
 ---
 
@@ -288,8 +288,8 @@ Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,502 |
-| Forks | 1,096 |
-| Stars this month | 384 |
+| Stars | 8,511 |
+| Forks | 1,098 |
+| Stars this month | 387 |
 
 ---

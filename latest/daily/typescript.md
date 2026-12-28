@@ -1,254 +1,254 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-27T05:35:25Z
+**Snapshot Time:** 2026-12-28T06:11:15Z
 **Total Repositories:** 19
-**New Entries:** 9
+**New Entries:** 12
 **Quality Score:** 97.89/100
 
 ---
 
-## 1. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 11,069 |
-| Forks | 2,422 |
-| Stars today | 253 |
-
----
-
-## 2. [thesysdev/openui](https://github.com/thesysdev/openui)
-
-The Open Standard for Generative UI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 26,954 |
-| Forks | 1,755 |
-| Stars today | 938 |
-
----
-
-## 3. [meta/astryx](https://github.com/meta/astryx)
-
-An open source design system that's fully customizable and agent ready
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 37,900 |
-| Forks | 2,878 |
-| Stars today | 183 |
-
----
-
-## 4. [agegr/pi-web](https://github.com/agegr/pi-web) 🆕
+## 1. [agegr/pi-web](https://github.com/agegr/pi-web)
 
 Web UI for the pi coding agent
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 9,362 |
-| Forks | 1,422 |
-| Stars today | 157 |
+| Stars | 9,623 |
+| Forks | 1,456 |
+| Stars today | 200 |
 
 ---
 
-## 5. [TanStack/table](https://github.com/TanStack/table)
+## 2. [lusor-ai/lusor](https://github.com/lusor-ai/lusor) 🆕
 
-🤖 Headless UI for building powerful tables & datagrids for TS/JS - React-Table, Vue-Table, Solid-Table, Svelte-Table
+Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 28,903 |
-| Forks | 3,638 |
-| Stars today | 27 |
+| Stars | 1,974 |
+| Forks | 257 |
+| Stars today | 58 |
 
 ---
 
-## 6. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
+## 3. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) 🆕
 
-DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
+Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 9,800 |
-| Forks | 482 |
-| Stars today | 235 |
+| Stars | 12,226 |
+| Forks | 3,138 |
+| Stars today | 492 |
 
 ---
 
-## 7. [Dokploy/dokploy](https://github.com/Dokploy/dokploy) 🆕
+## 4. [thesysdev/openui](https://github.com/thesysdev/openui)
 
-Open Source Alternative to Vercel, Netlify and Heroku.
+The Open Standard for Generative UI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 39,224 |
-| Forks | 3,297 |
-| Stars today | 10 |
+| Stars | 27,494 |
+| Forks | 1,791 |
+| Stars today | 783 |
 
 ---
 
-## 8. [stablyai/orca](https://github.com/stablyai/orca)
-
-Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 215,609 |
-| Forks | 14,067 |
-| Stars today | 1,969 |
-
----
-
-## 9. [makecindy/cindy](https://github.com/makecindy/cindy)
-
-Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 11,629 |
-| Forks | 1,640 |
-| Stars today | 45 |
-
----
-
-## 10. [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA)
-
-Free, Open Source, Self-Hosted WhatsApp API Gateway
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 18,104 |
-| Forks | 4,206 |
-| Stars today | 31 |
-
----
-
-## 11. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) 🆕
-
-An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 2,461 |
-| Forks | 578 |
-| Stars today | 106 |
-
----
-
-## 12. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-
-The best way to control Claude Code, Codex and more from any computer or phone
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 113,506 |
-| Forks | 18,653 |
-| Stars today | 1,219 |
-
----
-
-## 13. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+## 5. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 
 ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 96,794 |
-| Forks | 15,504 |
-| Stars today | 332 |
+| Stars | 97,078 |
+| Forks | 15,573 |
+| Stars today | 318 |
 
 ---
 
-## 14. [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) 🆕
+## 6. [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys) 🆕
 
-Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.
+Socket-based TS/JavaScript API for WhatsApp Web
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 28,907 |
-| Forks | 3,174 |
-| Stars today | 36 |
+| Stars | 12,131 |
+| Forks | 3,643 |
+| Stars today | 35 |
 
 ---
 
-## 15. [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) 🆕
+## 7. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🆕
 
-📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.
+Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,414 |
-| Forks | 599 |
-| Stars today | 4 |
+| Stars | 115,150 |
+| Forks | 11,042 |
+| Stars today | 606 |
 
 ---
 
-## 16. [emilkowalski/sonner](https://github.com/emilkowalski/sonner)
+## 8. [microsoft/playwright](https://github.com/microsoft/playwright) 🆕
 
-An opinionated toast component for React.
+Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,826 |
-| Forks | 545 |
-| Stars today | 59 |
+| Stars | 103,664 |
+| Forks | 7,340 |
+| Stars today | 99 |
 
 ---
 
-## 17. [FxEmbed/FxEmbed](https://github.com/FxEmbed/FxEmbed) 🆕
+## 9. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
 
-Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others
+DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,751 |
-| Forks | 377 |
-| Stars today | 27 |
+| Stars | 9,836 |
+| Forks | 484 |
+| Stars today | 40 |
 
 ---
 
-## 18. [LodyAI/Lody](https://github.com/LodyAI/Lody) 🆕
+## 10. [TanStack/query](https://github.com/TanStack/query) 🆕
+
+🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 50,904 |
+| Forks | 4,230 |
+| Stars today | 26 |
+
+---
+
+## 11. [paperclipai/paperclip](https://github.com/paperclipai/paperclip) 🆕
+
+The open-source app everyone uses to manage agents at work
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 124,853 |
+| Forks | 20,829 |
+| Stars today | 212 |
+
+---
+
+## 12. [meta/astryx](https://github.com/meta/astryx)
+
+An open source design system that's fully customizable and agent ready
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 38,089 |
+| Forks | 2,895 |
+| Stars today | 366 |
+
+---
+
+## 13. [LodyAI/Lody](https://github.com/LodyAI/Lody)
 
 Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 2,212 |
-| Forks | 251 |
-| Stars today | 73 |
+| Stars | 2,234 |
+| Forks | 256 |
+| Stars today | 26 |
 
 ---
 
-## 19. [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) 🆕
-
-A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
+## 14. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 46,982 |
-| Forks | 5,072 |
-| Stars today | 18 |
+| Stars | 11,228 |
+| Forks | 2,438 |
+| Stars today | 287 |
+
+---
+
+## 15. [morluto/rea](https://github.com/morluto/rea) 🆕
+
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:https://discord.gg/reatools
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 513,025 |
+| Forks | 121,675 |
+| Stars today | 1,019 |
+
+---
+
+## 16. [garrytan/gbrain](https://github.com/garrytan/gbrain) 🆕
+
+Garry's Opinionated OpenClaw/Hermes Agent Brain
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 34,908 |
+| Forks | 5,152 |
+| Stars today | 178 |
+
+---
+
+## 17. [typeorm/typeorm](https://github.com/typeorm/typeorm) 🆕
+
+TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 36,742 |
+| Forks | 6,757 |
+| Stars today | 10 |
+
+---
+
+## 18. [seerr-team/seerr](https://github.com/seerr-team/seerr) 🆕
+
+Open-source media request and discovery manager for Jellyfin, Plex, and Emby.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 13,650 |
+| Forks | 1,205 |
+| Stars today | 15 |
+
+---
+
+## 19. [ant-design/ant-design](https://github.com/ant-design/ant-design) 🆕
+
+An enterprise-class UI design language and React UI library
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 100,813 |
+| Forks | 54,653 |
+| Stars today | 26 |
 
 ---

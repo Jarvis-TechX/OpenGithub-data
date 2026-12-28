@@ -1,10 +1,10 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-27T05:35:57Z
-**Total Repositories:** 20
-**New Entries:** 2
-**Quality Score:** 98.50/100
+**Snapshot Time:** 2026-12-28T06:11:46Z
+**Total Repositories:** 21
+**New Entries:** 3
+**Quality Score:** 98.57/100
 
 ---
 
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 54,108 |
-| Forks | 19,403 |
-| Stars this month | 32,184 |
+| Stars | 55,380 |
+| Forks | 19,808 |
+| Stars this month | 31,941 |
 
 ---
 
@@ -28,61 +28,61 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 10,290 |
-| Forks | 1,781 |
-| Stars this month | 8,035 |
+| Stars | 10,553 |
+| Forks | 1,827 |
+| Stars this month | 8,194 |
 
 ---
 
-## 3. [p-e-w/heretic](https://github.com/p-e-w/heretic)
-
-Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 50,030 |
-| Forks | 11,422 |
-| Stars this month | 6,959 |
-
----
-
-## 4. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+## 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
 AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 27,323 |
-| Forks | 2,579 |
-| Stars this month | 8,146 |
+| Stars | 27,527 |
+| Forks | 2,596 |
+| Stars this month | 8,307 |
 
 ---
 
-## 5. [openai/plugins](https://github.com/openai/plugins)
+## 4. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
-OpenAI Plugins
+Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 | Metric | Value |
 |--------|-------|
-| Language | JavaScript |
-| Stars | 13,287 |
-| Forks | 1,542 |
-| Stars this month | 4,980 |
+| Language | Python |
+| Stars | 50,127 |
+| Forks | 11,461 |
+| Stars this month | 6,906 |
 
 ---
 
-## 6. [stablyai/orca](https://github.com/stablyai/orca)
+## 5. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 215,610 |
-| Forks | 14,067 |
-| Stars this month | 76,151 |
+| Stars | 217,999 |
+| Forks | 14,224 |
+| Stars this month | 75,708 |
+
+---
+
+## 6. [openai/plugins](https://github.com/openai/plugins)
+
+OpenAI Plugins
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 13,368 |
+| Forks | 1,549 |
+| Stars this month | 5,056 |
 
 ---
 
@@ -92,9 +92,9 @@ A collection of DESIGN.md files analysis by popular brand design systems. Drop o
 
 | Metric | Value |
 |--------|-------|
-| Stars | 146,898 |
-| Forks | 15,652 |
-| Stars this month | 17,967 |
+| Stars | 147,402 |
+| Forks | 15,691 |
+| Stars this month | 18,300 |
 
 ---
 
@@ -105,9 +105,9 @@ Skills for the Gemini API, SDK and model/agent interactions
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,339 |
-| Forks | 819 |
-| Stars this month | 3,548 |
+| Stars | 8,468 |
+| Forks | 831 |
+| Stars this month | 3,641 |
 
 ---
 
@@ -118,9 +118,9 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 44,713 |
-| Forks | 2,946 |
-| Stars this month | 10,371 |
+| Stars | 44,909 |
+| Forks | 2,959 |
+| Stars this month | 10,519 |
 
 ---
 
@@ -131,138 +131,151 @@ Agent skills for designers and builders using Codex, Claude, Cursor, and other A
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 14,231 |
-| Forks | 1,471 |
-| Stars this month | 5,835 |
+| Stars | 14,397 |
+| Forks | 1,480 |
+| Stars this month | 5,889 |
 
 ---
 
-## 11. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 87,899 |
-| Forks | 7,810 |
-| Stars this month | 12,685 |
-
----
-
-## 12. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+## 11. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 
 dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 
 | Metric | Value |
 |--------|-------|
 | Language | Dart |
-| Stars | 80,401 |
-| Forks | 3,358 |
-| Stars this month | 48,794 |
+| Stars | 82,252 |
+| Forks | 3,414 |
+| Stars this month | 50,250 |
 
 ---
 
-## 13. [cursor/plugins](https://github.com/cursor/plugins)
+## 12. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-Cursor plugin specification and official plugins
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
-| Language | TypeScript |
-| Stars | 27,982 |
-| Forks | 3,061 |
-| Stars this month | 8,366 |
+| Language | Python |
+| Stars | 88,204 |
+| Forks | 7,842 |
+| Stars this month | 12,262 |
 
 ---
 
-## 14. [thesysdev/openui](https://github.com/thesysdev/openui)
+## 13. [thesysdev/openui](https://github.com/thesysdev/openui)
 
 The Open Standard for Generative UI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,954 |
-| Forks | 1,755 |
-| Stars this month | 10,996 |
+| Stars | 27,495 |
+| Forks | 1,791 |
+| Stars this month | 11,767 |
 
 ---
 
-## 15. [wondelai/skills](https://github.com/wondelai/skills)
+## 14. [wondelai/skills](https://github.com/wondelai/skills)
 
 Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 4,162 |
-| Forks | 406 |
-| Stars this month | 1,270 |
+| Stars | 4,342 |
+| Forks | 418 |
+| Stars this month | 1,411 |
 
 ---
 
-## 16. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+## 15. [cursor/plugins](https://github.com/cursor/plugins)
 
-A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 41,107 |
-| Forks | 3,547 |
-| Stars this month | 17,677 |
+| Language | TypeScript |
+| Stars | 28,157 |
+| Forks | 3,081 |
+| Stars this month | 8,280 |
 
 ---
 
-## 17. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 16. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 85,375 |
-| Forks | 8,019 |
-| Stars this month | 5,253 |
+| Stars | 85,488 |
+| Forks | 8,032 |
+| Stars this month | 5,318 |
 
 ---
 
-## 18. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) 🆕
-
-AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 25,319 |
-| Forks | 3,109 |
-| Stars this month | 8,704 |
-
----
-
-## 19. [jundot/omlx](https://github.com/jundot/omlx)
-
-LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 26,376 |
-| Forks | 2,546 |
-| Stars this month | 2,463 |
-
----
-
-## 20. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) 🆕
+## 17. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
 from vibe coding to agentic engineering - practice makes claude perfect
 
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 76,214 |
-| Forks | 7,358 |
-| Stars this month | 6,823 |
+| Stars | 76,479 |
+| Forks | 7,378 |
+| Stars this month | 7,088 |
+
+---
+
+## 18. [jundot/omlx](https://github.com/jundot/omlx)
+
+LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 26,440 |
+| Forks | 2,555 |
+| Stars this month | 2,458 |
+
+---
+
+## 19. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 🆕
+
+4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 55,522 |
+| Forks | 7,954 |
+| Stars this month | 5,057 |
+
+---
+
+## 20. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) 🆕
+
+Wan: Open and Advanced Large-Scale Video Generative Models
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 21,132 |
+| Forks | 3,044 |
+| Stars this month | 2,057 |
+
+---
+
+## 21. [mrdoob/three.js](https://github.com/mrdoob/three.js) 🆕
+
+JavaScript 3D Library.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 123,102 |
+| Forks | 37,570 |
+| Stars this month | 3,584 |
 
 ---

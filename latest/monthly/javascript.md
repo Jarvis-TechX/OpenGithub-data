@@ -1,8 +1,8 @@
 # GitHub Trending - Javascript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-27T05:35:59Z
-**Total Repositories:** 15
+**Snapshot Time:** 2026-12-28T06:11:48Z
+**Total Repositories:** 16
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 13,287 |
-| Forks | 1,542 |
-| Stars this month | 4,980 |
+| Stars | 13,368 |
+| Forks | 1,549 |
+| Stars this month | 5,056 |
 
 ---
 
@@ -28,9 +28,9 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 44,713 |
-| Forks | 2,946 |
-| Stars this month | 10,371 |
+| Stars | 44,909 |
+| Forks | 2,959 |
+| Stars this month | 10,519 |
 
 ---
 
@@ -41,9 +41,9 @@ JavaScript 3D Library.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 122,853 |
-| Forks | 37,545 |
-| Stars this month | 3,514 |
+| Stars | 123,102 |
+| Forks | 37,570 |
+| Stars this month | 3,584 |
 
 ---
 
@@ -54,9 +54,9 @@ A toolbox of film styles made in code for Claude Code: 99 ready to use, and your
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,655 |
-| Forks | 4,443 |
-| Stars this month | 12,209 |
+| Stars | 33,941 |
+| Forks | 4,496 |
+| Stars this month | 12,110 |
 
 ---
 
@@ -67,9 +67,9 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 114,445 |
-| Forks | 7,872 |
-| Stars this month | 14,313 |
+| Stars | 114,756 |
+| Forks | 7,903 |
+| Stars this month | 14,155 |
 
 ---
 
@@ -80,113 +80,113 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,843 |
-| Forks | 3,300 |
-| Stars this month | 2,650 |
+| Stars | 33,884 |
+| Forks | 3,307 |
+| Stars this month | 2,645 |
 
 ---
 
-## 7. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
-
-The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 29,943 |
-| Forks | 1,701 |
-| Stars this month | 5,411 |
-
----
-
-## 8. [prettier/prettier](https://github.com/prettier/prettier) 🆕
-
-Prettier is an opinionated code formatter.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 52,862 |
-| Forks | 5,092 |
-| Stars this month | 511 |
-
----
-
-## 9. [eslint/eslint](https://github.com/eslint/eslint)
-
-Find and fix problems in your JavaScript code.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 27,826 |
-| Forks | 5,250 |
-| Stars this month | 254 |
-
----
-
-## 10. [affaan-m/ECC](https://github.com/affaan-m/ECC)
-
-The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 329,867 |
-| Forks | 48,065 |
-| Stars this month | 19,657 |
-
----
-
-## 11. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+## 7. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
 Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 68,694 |
-| Forks | 10,292 |
-| Stars this month | 6,012 |
+| Stars | 68,888 |
+| Forks | 10,327 |
+| Stars this month | 6,029 |
 
 ---
 
-## 12. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+## 8. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 220,158 |
-| Forks | 13,062 |
-| Stars this month | 21,634 |
+| Stars | 220,691 |
+| Forks | 13,130 |
+| Stars this month | 21,388 |
 
 ---
 
-## 13. [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)
+## 9. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 330,568 |
+| Forks | 48,140 |
+| Stars this month | 19,886 |
+
+---
+
+## 10. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
+
+The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 30,077 |
+| Forks | 1,707 |
+| Stars this month | 5,383 |
+
+---
+
+## 11. [prettier/prettier](https://github.com/prettier/prettier)
+
+Prettier is an opinionated code formatter.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 52,871 |
+| Forks | 5,100 |
+| Stars this month | 511 |
+
+---
+
+## 12. [eslint/eslint](https://github.com/eslint/eslint)
+
+Find and fix problems in your JavaScript code.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 27,834 |
+| Forks | 5,249 |
+| Stars this month | 264 |
+
+---
+
+## 13. [google-gemini/demolab](https://github.com/google-gemini/demolab) 🆕
+
+Skills, prompts, and scripts used to build and reproduce Gemini model demos
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 11,449 |
+| Forks | 705 |
+| Stars this month | 10,441 |
+
+---
+
+## 14. [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)
 
 Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 40,337 |
-| Forks | 7,724 |
-| Stars this month | 4,002 |
-
----
-
-## 14. [unkwsr/open-aim](https://github.com/unkwsr/open-aim) 🆕
-
-VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 727 |
-| Forks | 163 |
-| Stars this month | 581 |
+| Stars | 40,462 |
+| Forks | 7,754 |
+| Stars this month | 4,024 |
 
 ---
 
@@ -197,8 +197,21 @@ GSAP (GreenSock Animation Platform): high-performance JavaScript animation for a
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,116 |
-| Forks | 2,699 |
-| Stars this month | 1,857 |
+| Stars | 33,210 |
+| Forks | 2,709 |
+| Stars this month | 1,867 |
+
+---
+
+## 16. [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) 🆕
+
+dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 22,509 |
+| Forks | 6,460 |
+| Stars this month | 9,426 |
 
 ---
