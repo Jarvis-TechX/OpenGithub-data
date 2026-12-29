@@ -1,288 +1,278 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-28T06:11:23Z
-**Total Repositories:** 22
+**Snapshot Time:** 2026-12-29T06:59:00Z
+**Total Repositories:** 21
 **New Entries:** 15
-**Quality Score:** 96.36/100
+**Quality Score:** 96.19/100
 
 ---
 
-## 1. [apache/pulsar](https://github.com/apache/pulsar)
+## 1. [apache/hertzbeat](https://github.com/apache/hertzbeat) 🆕
 
-Apache Pulsar - distributed pub-sub messaging system
+An AI-powered next-generation open source real-time observability system.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 15,425 |
-| Forks | 3,830 |
-| Stars today | 5 |
+| Stars | 7,698 |
+| Forks | 1,406 |
+| Stars today | 58 |
 
 ---
 
-## 2. [MostafaXS1/artcraft-android](https://github.com/MostafaXS1/artcraft-android) 🆕
+## 2. [Leviidev/Husk](https://github.com/Leviidev/Husk) 🆕
+
+Run Android on iOS. Natively or Emulated.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,448 |
-| Forks | 133 |
-| Stars today | 12 |
+| Stars | 3,913 |
+| Forks | 310 |
+| Stars today | 27 |
 
 ---
 
-## 3. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-
-Morphe Patches
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,919 |
-| Forks | 559 |
-| Stars today | 35 |
-
----
-
-## 4. [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) 🆕
+## 3. [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins)
 
 Jenkins automation server
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 26,871 |
-| Forks | 9,887 |
-| Stars today | 2 |
+| Stars | 26,879 |
+| Forks | 9,895 |
+| Stars today | 8 |
 
 ---
 
-## 5. [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) 🆕
+## 4. [apache/pulsar](https://github.com/apache/pulsar)
 
-Style and Grammar Checker for 25+ Languages
+Apache Pulsar - distributed pub-sub messaging system
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 15,419 |
-| Forks | 1,630 |
+| Stars | 15,433 |
+| Forks | 3,829 |
+| Stars today | 11 |
+
+---
+
+## 5. [tlaplus/tlaplus](https://github.com/tlaplus/tlaplus) 🆕
+
+TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,554 |
+| Forks | 323 |
+| Stars today | 14 |
+
+---
+
+## 6. [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) 🆕
+
+This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 24,339 |
+| Forks | 13,631 |
+| Stars today | 5 |
+
+---
+
+## 7. [AndreyPavlenko/Fermata](https://github.com/AndreyPavlenko/Fermata) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,664 |
+| Forks | 296 |
 | Stars today | 6 |
 
 ---
 
-## 6. [FCL-Team/FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) 🆕
+## 8. [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) 🆕
 
-Fold Craft Launcher, an Android Minecraft : Java Edition launcher.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 5,462 |
-| Forks | 431 |
-| Stars today | 10 |
-
----
-
-## 7. [AndroidIDEOfficial/AndroidIDE](https://github.com/AndroidIDEOfficial/AndroidIDE) 🆕
-
-AndroidIDE is an IDE for Android to develop full featured Android apps.
+Learn Low Level Design (LLD) and prepare for interviews using free resources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 3,623 |
-| Forks | 834 |
-| Stars today | 9 |
+| Stars | 28,691 |
+| Forks | 6,798 |
+| Stars today | 17 |
 
 ---
 
-## 8. [microsoft/typespec](https://github.com/microsoft/typespec) 🆕
+## 9. [RikkaApps/Sui](https://github.com/RikkaApps/Sui) 🆕
+
+Modern super user interface implementation on Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,993 |
-| Forks | 467 |
-| Stars today | 1 |
+| Stars | 4,538 |
+| Forks | 535 |
+| Stars today | 3 |
 
 ---
 
-## 9. [apache/skywalking](https://github.com/apache/skywalking)
-
-APM, Application Performance Monitoring System
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,053 |
-| Forks | 6,637 |
-| Stars today | 1 |
-
----
-
-## 10. [crimera/piko](https://github.com/crimera/piko) 🆕
+## 10. [crimera/piko](https://github.com/crimera/piko)
 
 morphe patches for twitter and instagram
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,488 |
-| Forks | 331 |
-| Stars today | 53 |
+| Stars | 6,511 |
+| Forks | 335 |
+| Stars today | 25 |
 
 ---
 
-## 11. [apache/shenyu](https://github.com/apache/shenyu) 🆕
+## 11. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) 🆕
+
+A libre lightweight streaming front-end for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 41,693 |
+| Forks | 4,174 |
+| Stars today | 36 |
+
+---
+
+## 12. [JabRef/jabref](https://github.com/JabRef/jabref) 🆕
+
+Desktop app for managing BibTeX and BibLaTeX (.bib) libraries
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,996 |
+| Forks | 3,786 |
+| Stars today | 4 |
+
+---
+
+## 13. [apache/druid](https://github.com/apache/druid) 🆕
+
+Apache Druid: a high performance real-time analytics database.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 14,112 |
+| Forks | 3,864 |
+| Stars today | 3 |
+
+---
+
+## 14. [woheller69/FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,017 |
+| Forks | 161 |
+| Stars today | 4 |
+
+---
+
+## 15. [apache/shenyu](https://github.com/apache/shenyu)
 
 Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,964 |
-| Forks | 3,148 |
+| Stars | 8,968 |
+| Forks | 3,151 |
+| Stars today | 3 |
 
 ---
 
-## 12. [apache/seatunnel](https://github.com/apache/seatunnel)
-
-SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 9,915 |
-| Forks | 2,527 |
-| Stars today | 6 |
-
----
-
-## 13. [libgdx/libgdx](https://github.com/libgdx/libgdx) 🆕
-
-Desktop/Android/HTML5/iOS Java game development framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,694 |
-| Forks | 6,553 |
-| Stars today | 13 |
-
----
-
-## 14. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) 🆕
-
-Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 82,156 |
-| Forks | 41,981 |
-| Stars today | 41 |
-
----
-
-## 15. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+## 16. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
 
 Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 763 |
-| Forks | 139 |
-| Stars today | 37 |
+| Stars | 773 |
+| Forks | 142 |
+| Stars today | 25 |
 
 ---
 
-## 16. [apache/paimon](https://github.com/apache/paimon) 🆕
+## 17. [bazelbuild/bazel](https://github.com/bazelbuild/bazel) 🆕
 
-Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.
+a fast, scalable, multi-language and extensible build system
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 3,480 |
-| Forks | 1,484 |
-| Stars today | 1 |
+| Stars | 26,268 |
+| Forks | 4,754 |
+| Stars today | 8 |
 
 ---
 
-## 17. [openhab/openhab-addons](https://github.com/openhab/openhab-addons)
+## 18. [apache/fineract](https://github.com/apache/fineract) 🆕
 
-Add-ons for openHAB
+Apache Fineract
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,065 |
-| Forks | 3,744 |
+| Stars | 2,778 |
+| Forks | 3,187 |
+| Stars today | 12 |
 
 ---
 
-## 18. [Graylog2/graylog2-server](https://github.com/Graylog2/graylog2-server) 🆕
+## 19. [Anuken/Mindustry](https://github.com/Anuken/Mindustry) 🆕
 
-Free and open log management
+The automation tower defense RTS
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,201 |
-| Forks | 1,145 |
+| Stars | 30,272 |
+| Forks | 3,860 |
+| Stars today | 14 |
 
 ---
 
-## 19. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 🆕
+## 20. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)
 
 HyperOS enhancement module - Make HyperOS Great Again!
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,058 |
-| Forks | 529 |
-| Stars today | 9 |
+| Stars | 6,068 |
+| Forks | 531 |
+| Stars today | 10 |
 
 ---
 
-## 20. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) 🆕
+## 21. [MojoLauncher/MojoLauncher](https://github.com/MojoLauncher/MojoLauncher) 🆕
 
-Spring Framework
+A Minecraft: Java Edition launcher, based on PojavLauncher
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,396 |
-| Forks | 39,893 |
-| Stars today | 7 |
-
----
-
-## 21. [adityatandon15/Low-Level-Design-Course](https://github.com/adityatandon15/Low-Level-Design-Course) 🆕
-
-All Code of LLD Playlist
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,546 |
-| Forks | 1,013 |
-| Stars today | 1 |
-
----
-
-## 22. [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator)
-
-OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 26,948 |
-| Forks | 7,846 |
-| Stars today | 9 |
+| Stars | 1,158 |
+| Forks | 783 |
+| Stars today | 3 |
 
 ---

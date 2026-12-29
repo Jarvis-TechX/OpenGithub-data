@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-28T06:11:41Z
-**Total Repositories:** 22
-**New Entries:** 5
+**Snapshot Time:** 2026-12-29T06:59:18Z
+**Total Repositories:** 21
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,35 +15,35 @@ Apache Kafka - A distributed event streaming platform
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,563 |
-| Forks | 15,811 |
+| Stars | 34,574 |
+| Forks | 15,826 |
 | Stars this week | 220 |
 
 ---
 
-## 2. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
-
-Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 82,156 |
-| Forks | 41,981 |
-| Stars this week | 197 |
-
----
-
-## 3. [keycloak/keycloak](https://github.com/keycloak/keycloak)
+## 2. [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 Open Source Identity and Access Management For Modern Applications and Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,778 |
-| Forks | 9,452 |
-| Stars this week | 321 |
+| Stars | 38,802 |
+| Forks | 9,459 |
+| Stars this week | 323 |
+
+---
+
+## 3. [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot)
+
+Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 82,159 |
+| Forks | 41,979 |
+| Stars this week | 202 |
 
 ---
 
@@ -54,241 +54,229 @@ No clever tagline needed.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 14,354 |
-| Forks | 1,989 |
-| Stars this week | 139 |
+| Stars | 14,365 |
+| Forks | 1,991 |
+| Stars this week | 146 |
 
 ---
 
-## 5. [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
-
-PDF Parser for AI-ready data. Open-source.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 30,808 |
-| Forks | 2,948 |
-| Stars this week | 132 |
-
----
-
-## 6. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+## 5. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
 
 Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 763 |
-| Forks | 139 |
-| Stars this week | 190 |
+| Stars | 773 |
+| Forks | 142 |
+| Stars this week | 200 |
 
 ---
 
-## 7. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
+## 6. [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 
 Spring Framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,396 |
-| Forks | 39,893 |
+| Stars | 60,395 |
+| Forks | 39,897 |
 | Stars this week | 59 |
 
 ---
 
-## 8. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
-
-Open, Multi-modal Catalog for Data & AI
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 4,469 |
-| Forks | 818 |
-| Stars this week | 150 |
-
----
-
-## 9. [apache/cassandra](https://github.com/apache/cassandra)
-
-Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 10,210 |
-| Forks | 4,023 |
-| Stars this week | 37 |
-
----
-
-## 10. [apache/seatunnel](https://github.com/apache/seatunnel)
-
-SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 9,915 |
-| Forks | 2,527 |
-| Stars this week | 26 |
-
----
-
-## 11. [quarkusio/quarkus](https://github.com/quarkusio/quarkus)
+## 7. [quarkusio/quarkus](https://github.com/quarkusio/quarkus)
 
 Quarkus: Supersonic Subatomic Java.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,067 |
+| Stars | 16,072 |
 | Forks | 3,471 |
-| Stars this week | 33 |
+| Stars this week | 37 |
 
 ---
 
-## 12. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
+## 8. [apache/seatunnel](https://github.com/apache/seatunnel)
 
-Dual pane Android file manager with focus on APKs
+SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,212 |
-| Forks | 162 |
-| Stars this week | 154 |
+| Stars | 9,922 |
+| Forks | 2,530 |
+| Stars this week | 29 |
 
 ---
 
-## 13. [apache/skywalking](https://github.com/apache/skywalking) 🆕
-
-APM, Application Performance Monitoring System
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,053 |
-| Forks | 6,637 |
-| Stars this week | 12 |
-
----
-
-## 14. [libgdx/libgdx](https://github.com/libgdx/libgdx)
-
-Desktop/Android/HTML5/iOS Java game development framework
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 25,694 |
-| Forks | 6,553 |
-| Stars this week | 65 |
-
----
-
-## 15. [neo4j/neo4j](https://github.com/neo4j/neo4j)
-
-Graphs for Everyone
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 17,639 |
-| Forks | 2,768 |
-| Stars this week | 64 |
-
----
-
-## 16. [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle)
-
-Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 9,699 |
-| Forks | 4,523 |
-| Stars this week | 15 |
-
----
-
-## 17. [comet-ml/opik](https://github.com/comet-ml/opik)
-
-Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 23,737 |
-| Forks | 2,097 |
-| Stars this week | 57 |
-
----
-
-## 18. [apache/pulsar](https://github.com/apache/pulsar) 🆕
-
-Apache Pulsar - distributed pub-sub messaging system
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 15,425 |
-| Forks | 3,830 |
-| Stars this week | 33 |
-
----
-
-## 19. [apache/hertzbeat](https://github.com/apache/hertzbeat) 🆕
+## 9. [apache/hertzbeat](https://github.com/apache/hertzbeat)
 
 An AI-powered next-generation open source real-time observability system.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 7,666 |
-| Forks | 1,404 |
-| Stars this week | 151 |
+| Stars | 7,698 |
+| Forks | 1,406 |
+| Stars this week | 174 |
 
 ---
 
-## 20. [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) 🆕
+## 10. [apache/cassandra](https://github.com/apache/cassandra)
 
-Free universal database tool and SQL client
+Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 52,827 |
-| Forks | 4,530 |
-| Stars this week | 96 |
+| Stars | 10,213 |
+| Forks | 4,024 |
+| Stars this week | 35 |
 
 ---
 
-## 21. [apache/druid](https://github.com/apache/druid)
+## 11. [apache/skywalking](https://github.com/apache/skywalking)
+
+APM, Application Performance Monitoring System
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 25,054 |
+| Forks | 6,641 |
+| Stars this week | 10 |
+
+---
+
+## 12. [neo4j/neo4j](https://github.com/neo4j/neo4j)
+
+Graphs for Everyone
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 17,640 |
+| Forks | 2,766 |
+| Stars this week | 63 |
+
+---
+
+## 13. [libgdx/libgdx](https://github.com/libgdx/libgdx)
+
+Desktop/Android/HTML5/iOS Java game development framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 25,701 |
+| Forks | 6,554 |
+| Stars this week | 65 |
+
+---
+
+## 14. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
+
+Dual pane Android file manager with focus on APKs
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,232 |
+| Forks | 167 |
+| Stars this week | 124 |
+
+---
+
+## 15. [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle)
+
+Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 9,702 |
+| Forks | 4,533 |
+| Stars this week | 11 |
+
+---
+
+## 16. [apache/pulsar](https://github.com/apache/pulsar)
+
+Apache Pulsar - distributed pub-sub messaging system
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 15,433 |
+| Forks | 3,829 |
+| Stars this week | 38 |
+
+---
+
+## 17. [apache/druid](https://github.com/apache/druid)
 
 Apache Druid: a high performance real-time analytics database.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 14,108 |
-| Forks | 3,860 |
-| Stars this week | 5 |
+| Stars | 14,112 |
+| Forks | 3,864 |
+| Stars this week | 8 |
 
 ---
 
-## 22. [apache/struts](https://github.com/apache/struts) 🆕
+## 18. [crimera/piko](https://github.com/crimera/piko) 🆕
 
-Apache Struts is a free, open-source, MVC framework for creating elegant, modern Java web applications
+morphe patches for twitter and instagram
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,373 |
-| Forks | 913 |
+| Stars | 6,511 |
+| Forks | 335 |
+| Stars this week | 136 |
+
+---
+
+## 19. [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
+
+PDF Parser for AI-ready data. Open-source.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 30,818 |
+| Forks | 2,949 |
+| Stars this week | 101 |
+
+---
+
+## 20. [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) 🆕
+
+OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 328 |
+| Forks | 768 |
+| Stars this week | 11 |
+
+---
+
+## 21. [apache/paimon](https://github.com/apache/paimon) 🆕
+
+Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,480 |
+| Forks | 1,490 |
+| Stars this week | 4 |
 
 ---

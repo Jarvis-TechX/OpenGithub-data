@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-28T06:11:37Z
+**Snapshot Time:** 2026-12-29T06:59:14Z
 **Total Repositories:** 14
-**New Entries:** 2
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 14,990 |
-| Forks | 1,100 |
-| Stars this week | 3,474 |
+| Stars | 15,219 |
+| Forks | 1,108 |
+| Stars this week | 2,923 |
 
 ---
 
@@ -28,35 +28,35 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 40,421 |
-| Forks | 1,309 |
-| Stars this week | 11,111 |
+| Stars | 42,426 |
+| Forks | 1,365 |
+| Stars this week | 10,904 |
 
 ---
 
-## 3. [1jehuang/jcode](https://github.com/1jehuang/jcode)
-
-High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,187 |
-| Forks | 2,824 |
-| Stars this week | 1,350 |
-
----
-
-## 4. [pydantic/monty](https://github.com/pydantic/monty)
+## 3. [pydantic/monty](https://github.com/pydantic/monty)
 
 A secure Python sandbox, written in Rust, for code written by AI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,474 |
-| Forks | 629 |
-| Stars this week | 1,082 |
+| Stars | 10,495 |
+| Forks | 631 |
+| Stars this week | 1,132 |
+
+---
+
+## 4. [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) 🆕
+
+OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 8,138 |
+| Forks | 701 |
+| Stars this week | 335 |
 
 ---
 
@@ -67,125 +67,125 @@ Empowering everyone to build reliable and efficient software.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 122,308 |
-| Forks | 16,259 |
-| Stars this week | 708 |
+| Stars | 122,415 |
+| Forks | 16,273 |
+| Stars this week | 717 |
 
 ---
 
-## 6. [oven-sh/bun](https://github.com/oven-sh/bun)
+## 6. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+
+High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 24,236 |
+| Forks | 2,834 |
+| Stars this week | 935 |
+
+---
+
+## 7. [oven-sh/bun](https://github.com/oven-sh/bun)
 
 Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 97,600 |
-| Forks | 5,302 |
-| Stars this week | 316 |
+| Stars | 97,639 |
+| Forks | 5,307 |
+| Stars this week | 289 |
 
 ---
 
-## 7. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
+## 8. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
 
 Production-grade Rust-native trading engine with deterministic event-driven architecture
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 32,914 |
-| Forks | 4,595 |
-| Stars this week | 425 |
+| Stars | 32,948 |
+| Forks | 4,599 |
+| Stars this week | 426 |
 
 ---
 
-## 8. [anomalyco/opencode](https://github.com/anomalyco/opencode)
+## 9. [anomalyco/rune](https://github.com/anomalyco/rune) 🆕
 
-The open source coding agent.
+Rune: Native UI framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 236,984 |
-| Forks | 32,835 |
-| Stars this week | 2,324 |
+| Stars | 15,258 |
+| Forks | 720 |
+| Stars this week | 1,708 |
 
 ---
 
-## 9. [pnpm/pnpm](https://github.com/pnpm/pnpm) 🆕
+## 10. [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) 🆕
 
-Fast, disk space efficient package manager
+Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 37,388 |
-| Forks | 2,073 |
-| Stars this week | 102 |
+| Stars | 3,614 |
+| Forks | 411 |
+| Stars this week | 205 |
 
 ---
 
-## 10. [ruvnet/RuView](https://github.com/ruvnet/RuView)
-
-π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 110,626 |
-| Forks | 14,239 |
-| Stars this week | 2,856 |
-
----
-
-## 11. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) 🆕
+## 11. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
 
 Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 2,596 |
-| Forks | 1,232 |
-| Stars this week | 1,581 |
+| Stars | 4,282 |
+| Forks | 1,843 |
+| Stars this week | 2,478 |
 
 ---
 
-## 12. [opengeos/RustGIS](https://github.com/opengeos/RustGIS)
+## 12. [ruvnet/RuView](https://github.com/ruvnet/RuView)
+
+π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 110,745 |
+| Forks | 14,253 |
+| Stars this week | 2,819 |
+
+---
+
+## 13. [opengeos/RustGIS](https://github.com/opengeos/RustGIS)
 
 A fast, free and open-source GIS in pure Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 3,742 |
-| Forks | 579 |
-| Stars this week | 349 |
+| Stars | 3,773 |
+| Forks | 580 |
+| Stars this week | 371 |
 
 ---
 
-## 13. [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence)
+## 14. [pnpm/pnpm](https://github.com/pnpm/pnpm)
 
-A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.
+Fast, disk space efficient package manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 2,250 |
-| Forks | 142 |
-| Stars this week | 610 |
-
----
-
-## 14. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
-
-Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,233 |
-| Forks | 783 |
-| Stars this week | 1,200 |
+| Stars | 37,400 |
+| Forks | 2,072 |
+| Stars this week | 109 |
 
 ---

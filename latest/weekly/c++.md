@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-28T06:11:40Z
-**Total Repositories:** 16
-**New Entries:** 2
+**Snapshot Time:** 2026-12-29T06:59:16Z
+**Total Repositories:** 18
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,87 +15,87 @@ A high-performance distributed file system designed to address the challenges of
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 12,990 |
-| Forks | 1,361 |
-| Stars this week | 2,004 |
+| Stars | 13,067 |
+| Forks | 1,369 |
+| Stars this week | 1,672 |
 
 ---
 
-## 2. [google/or-tools](https://github.com/google/or-tools) 🆕
+## 2. [google/or-tools](https://github.com/google/or-tools)
 
 Google's Operations Research tools:
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,121 |
-| Forks | 2,768 |
-| Stars this week | 1,032 |
+| Stars | 16,709 |
+| Forks | 2,802 |
+| Stars this week | 1,609 |
 
 ---
 
-## 3. [incoai/splash](https://github.com/incoai/splash)
+## 3. [electron/electron](https://github.com/electron/electron)
 
-A local inference engine for Apple silicon, built around the model.
+Build cross-platform desktop apps with JavaScript, HTML, and CSS
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,174 |
-| Forks | 575 |
-| Stars this week | 556 |
+| Stars | 124,702 |
+| Forks | 18,027 |
+| Stars this week | 302 |
 
 ---
 
-## 4. [dmlc/xgboost](https://github.com/dmlc/xgboost)
-
-Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 29,260 |
-| Forks | 9,060 |
-| Stars this week | 164 |
-
----
-
-## 5. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
-
-A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,765 |
-| Forks | 1,222 |
-| Stars this week | 370 |
-
----
-
-## 6. [godotengine/godot](https://github.com/godotengine/godot)
+## 4. [godotengine/godot](https://github.com/godotengine/godot)
 
 Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 123,034 |
-| Forks | 28,170 |
-| Stars this week | 650 |
+| Stars | 123,120 |
+| Forks | 28,185 |
+| Stars this week | 664 |
 
 ---
 
-## 7. [villevu/UnhobbleX](https://github.com/villevu/UnhobbleX)
+## 5. [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
-Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.
+Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 2,729 |
-| Forks | 80 |
-| Stars this week | 973 |
+| Stars | 29,266 |
+| Forks | 9,065 |
+| Stars this week | 167 |
+
+---
+
+## 6. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+
+A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 13,834 |
+| Forks | 1,237 |
+| Stars this week | 412 |
+
+---
+
+## 7. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
+
+An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 5,205 |
+| Forks | 703 |
+| Stars this week | 247 |
 
 ---
 
@@ -106,26 +106,13 @@ ClickHouse® is a real-time analytics database management system
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,805 |
-| Forks | 9,553 |
-| Stars this week | 186 |
+| Stars | 51,823 |
+| Forks | 9,565 |
+| Stars this week | 185 |
 
 ---
 
-## 9. [electron/electron](https://github.com/electron/electron)
-
-Build cross-platform desktop apps with JavaScript, HTML, and CSS
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 124,695 |
-| Forks | 18,025 |
-| Stars this week | 301 |
-
----
-
-## 10. [mongodb/mongo](https://github.com/mongodb/mongo)
+## 9. [mongodb/mongo](https://github.com/mongodb/mongo)
 
 The MongoDB Database
 
@@ -133,34 +120,47 @@ The MongoDB Database
 |--------|-------|
 | Language | C++ |
 | Stars | 28,864 |
-| Forks | 5,879 |
-| Stars this week | 144 |
+| Forks | 5,878 |
+| Stars this week | 143 |
 
 ---
 
-## 11. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
+## 10. [villevu/UnhobbleX](https://github.com/villevu/UnhobbleX)
 
-An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
+Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,177 |
-| Forks | 694 |
-| Stars this week | 247 |
+| Stars | 2,764 |
+| Forks | 81 |
+| Stars this week | 682 |
 
 ---
 
-## 12. [MariaDB/server](https://github.com/MariaDB/server)
+## 11. [google/filament](https://github.com/google/filament) 🆕
 
-MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.
+Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 8,873 |
-| Forks | 2,328 |
-| Stars this week | 87 |
+| Stars | 21,418 |
+| Forks | 2,388 |
+| Stars this week | 429 |
+
+---
+
+## 12. [react/react-native](https://github.com/react/react-native) 🆕
+
+A framework for building native applications using React
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 127,263 |
+| Forks | 25,541 |
+| Stars this week | 107 |
 
 ---
 
@@ -171,22 +171,22 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 337 |
-| Forks | 221 |
-| Stars this week | 98 |
+| Stars | 345 |
+| Forks | 229 |
+| Stars this week | 103 |
 
 ---
 
-## 14. [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract)
+## 14. [incoai/splash](https://github.com/incoai/splash)
 
-Tesseract Open Source OCR Engine (main repository)
+A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 78,131 |
-| Forks | 10,979 |
-| Stars this week | 150 |
+| Stars | 5,254 |
+| Forks | 588 |
+| Stars this week | 557 |
 
 ---
 
@@ -197,21 +197,47 @@ A free and strong UCI chess engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,036 |
-| Forks | 3,313 |
-| Stars this week | 163 |
+| Stars | 18,055 |
+| Forks | 3,319 |
+| Stars this week | 164 |
 
 ---
 
-## 16. [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) 🆕
+## 16. [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)
 
 An Open Source Machine Learning Framework for Everyone
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 200,383 |
-| Forks | 76,816 |
-| Stars this week | 320 |
+| Stars | 200,434 |
+| Forks | 76,826 |
+| Stars this week | 348 |
+
+---
+
+## 17. [grpc/grpc](https://github.com/grpc/grpc) 🆕
+
+C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 45,566 |
+| Forks | 11,347 |
+| Stars this week | 70 |
+
+---
+
+## 18. [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) 🆕
+
+Emscripten: An LLVM-to-WebAssembly Compiler
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 27,852 |
+| Forks | 3,606 |
+| Stars this week | 17 |
 
 ---

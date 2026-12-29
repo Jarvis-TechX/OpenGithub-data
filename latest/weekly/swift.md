@@ -1,10 +1,10 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-28T06:11:44Z
-**Total Repositories:** 14
-**New Entries:** 3
-**Quality Score:** 97.14/100
+**Snapshot Time:** 2026-12-29T06:59:21Z
+**Total Repositories:** 10
+**New Entries:** 2
+**Quality Score:** 96.00/100
 
 ---
 
@@ -14,7 +14,7 @@
 |--------|-------|
 | Language | Swift |
 | Stars | 302 |
-| Forks | 401 |
+| Forks | 416 |
 | Stars this week | 61 |
 
 ---
@@ -26,9 +26,9 @@ A tool for creating and running Linux containers using lightweight virtual machi
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 52,832 |
-| Forks | 1,825 |
-| Stars this week | 412 |
+| Stars | 52,846 |
+| Forks | 1,826 |
+| Stars this week | 404 |
 
 ---
 
@@ -39,52 +39,13 @@ Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Nat
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 8,966 |
-| Forks | 513 |
-| Stars this week | 331 |
+| Stars | 9,001 |
+| Forks | 514 |
+| Stars this week | 325 |
 
 ---
 
-## 4. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
-
-Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,377 |
-| Forks | 810 |
-| Stars this week | 162 |
-
----
-
-## 5. [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)
-
-Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 7,005 |
-| Forks | 201 |
-| Stars this week | 208 |
-
----
-
-## 6. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
-
- This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 121,925 |
-| Forks | 11,963 |
-| Stars this week | 592 |
-
----
-
-## 7. [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios)
+## 4. [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios)
 
 Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.
 
@@ -92,98 +53,85 @@ Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-s
 |--------|-------|
 | Language | Swift |
 | Stars | 990 |
-| Forks | 438 |
-| Stars this week | 6 |
+| Forks | 439 |
+| Stars this week | 5 |
 
 ---
 
-## 8. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
-
-Agent S: the state-of-the-art open source computer use agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 13,361 |
-| Forks | 1,572 |
-| Stars this week | 107 |
-
----
-
-## 9. [utmapp/UTM](https://github.com/utmapp/UTM)
+## 5. [utmapp/UTM](https://github.com/utmapp/UTM)
 
 Virtual machines for iOS and macOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,657 |
-| Forks | 1,962 |
-| Stars this week | 253 |
+| Stars | 37,677 |
+| Forks | 1,963 |
+| Stars this week | 260 |
 
 ---
 
-## 10. [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) 🆕
+## 6. [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S)
 
-RSS reader for macOS and iOS.
+Agent S: the state-of-the-art open source computer use agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 10,646 |
-| Forks | 802 |
-| Stars this week | 23 |
+| Stars | 13,368 |
+| Forks | 1,574 |
+| Stars this week | 102 |
 
 ---
 
-## 11. [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school)
+## 7. [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school)
 
 给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 2,022 |
-| Forks | 520 |
-| Stars this week | 461 |
+| Stars | 2,040 |
+| Forks | 522 |
+| Stars this week | 474 |
 
 ---
 
-## 12. [xtool-org/xtool](https://github.com/xtool-org/xtool)
+## 8. [iina/iina](https://github.com/iina/iina) 🆕
 
-Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+The modern video player for macOS.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 19,965 |
-| Forks | 1,456 |
-| Stars this week | 865 |
+| Stars | 47,751 |
+| Forks | 3,051 |
+| Stars this week | 129 |
 
 ---
 
-## 13. [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) 🆕
+## 9. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
 
-Run a virtual iPhone on an Apple Silicon Mac.
+ This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 17,747 |
-| Forks | 2,080 |
-| Stars this week | 229 |
+| Stars | 122,005 |
+| Forks | 12,028 |
+| Stars this week | 603 |
 
 ---
 
-## 14. [nightscout/Trio](https://github.com/nightscout/Trio) 🆕
+## 10. [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) 🆕
 
-Trio - an automated insulin delivery system for iOS based on the OpenAPS algorithm with adaptations.
+The mouse and trackpad utility for Mac.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 458 |
-| Forks | 2,902 |
-| Stars this week | 6 |
+| Stars | 7,404 |
+| Forks | 227 |
+| Stars this week | 43 |
 
 ---

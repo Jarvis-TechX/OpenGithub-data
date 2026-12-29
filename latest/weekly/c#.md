@@ -1,9 +1,9 @@
 # GitHub Trending - C#
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-28T06:11:43Z
-**Total Repositories:** 22
-**New Entries:** 3
+**Snapshot Time:** 2026-12-29T06:59:20Z
+**Total Repositories:** 21
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 38,617 |
-| Forks | 10,891 |
-| Stars this week | 50 |
+| Stars | 38,619 |
+| Forks | 10,890 |
+| Stars this week | 52 |
 
 ---
 
@@ -28,9 +28,9 @@ Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 591 |
-| Forks | 107 |
-| Stars this week | 134 |
+| Stars | 604 |
+| Forks | 109 |
+| Stars this week | 129 |
 
 ---
 
@@ -41,8 +41,8 @@ Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,575 |
-| Forks | 5,873 |
+| Stars | 18,579 |
+| Forks | 5,879 |
 | Stars this week | 65 |
 
 ---
@@ -54,9 +54,9 @@ Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 19,289 |
-| Forks | 1,471 |
-| Stars this week | 310 |
+| Stars | 19,314 |
+| Forks | 1,473 |
+| Stars this week | 288 |
 
 ---
 
@@ -67,22 +67,22 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 17,085 |
-| Forks | 1,745 |
-| Stars this week | 249 |
+| Stars | 17,151 |
+| Forks | 1,755 |
+| Stars this week | 278 |
 
 ---
 
-## 6. [builtbybel/Bloatynosy](https://github.com/builtbybel/Bloatynosy)
+## 6. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
 
-The Windows debloater.
+The Free Software Media System - Server Backend & API
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 6,388 |
-| Forks | 229 |
-| Stars this week | 141 |
+| Stars | 61,055 |
+| Forks | 6,080 |
+| Stars this week | 297 |
 
 ---
 
@@ -93,165 +93,165 @@ Fast, free and customizable picture viewer
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,050 |
-| Forks | 235 |
-| Stars this week | 102 |
+| Stars | 4,056 |
+| Forks | 236 |
+| Stars this week | 99 |
 
 ---
 
-## 8. [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)
+## 8. [builtbybel/Bloatynosy](https://github.com/builtbybel/Bloatynosy)
 
-Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
+The Windows debloater.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 40,134 |
-| Forks | 2,266 |
-| Stars this week | 2,143 |
+| Stars | 6,399 |
+| Forks | 231 |
+| Stars this week | 127 |
 
 ---
 
-## 9. [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14)
-
-A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 3,950 |
-| Forks | 5,988 |
-| Stars this week | 14 |
-
----
-
-## 10. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr)
-
-Smart PVR for newsgroup and bittorrent users.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 18,170 |
-| Forks | 2,159 |
-| Stars this week | 67 |
-
----
-
-## 11. [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer)
-
-Advanced UX and interoperability extension for Wand (WeMod) app
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 33,822 |
-| Forks | 3,873 |
-| Stars this week | 137 |
-
----
-
-## 12. [bulaofen0036-coder/TIA_Portal_Openness_MCP](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP)
-
-Drive Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) from any MCP client — create projects, generate PLC & HMI, compile & diagnose. Prebuilt runtime, no Openness coding required.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 567 |
-| Forks | 149 |
-| Stars this week | 37 |
-
----
-
-## 13. [bitwarden/server](https://github.com/bitwarden/server)
-
-Bitwarden infrastructure/backend (API, database, Docker, etc).
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 20,924 |
-| Forks | 1,896 |
-| Stars this week | 58 |
-
----
-
-## 14. [Azure/azure-powershell](https://github.com/Azure/azure-powershell) 🆕
-
-Microsoft Azure PowerShell
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 4,821 |
-| Forks | 4,303 |
-| Stars this week | 3 |
-
----
-
-## 15. [dotnet/efcore](https://github.com/dotnet/efcore)
+## 9. [dotnet/efcore](https://github.com/dotnet/efcore)
 
 EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 14,829 |
-| Forks | 3,500 |
+| Stars | 14,830 |
+| Forks | 3,501 |
 | Stars this week | 6 |
 
 ---
 
-## 16. [Kareadita/Kavita](https://github.com/Kareadita/Kavita)
+## 10. [QuantConnect/Lean](https://github.com/QuantConnect/Lean) 🆕
 
-Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 12,407 |
-| Forks | 728 |
-| Stars this week | 66 |
-
----
-
-## 17. [d2phap/ImageGlass](https://github.com/d2phap/ImageGlass) 🆕
-
-🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux.
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,494 |
-| Forks | 786 |
-| Stars this week | 151 |
+| Stars | 23,213 |
+| Forks | 5,586 |
+| Stars this week | 95 |
 
 ---
 
-## 18. [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)
+## 11. [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)
 
-the subtitle editor :)
+Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,483 |
-| Forks | 1,465 |
-| Stars this week | 92 |
+| Stars | 40,616 |
+| Forks | 2,300 |
+| Stars this week | 2,260 |
 
 ---
 
-## 19. [Radarr/Radarr](https://github.com/Radarr/Radarr) 🆕
+## 12. [Azure/azure-powershell](https://github.com/Azure/azure-powershell)
+
+Microsoft Azure PowerShell
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 4,820 |
+| Forks | 4,303 |
+| Stars this week | 6 |
+
+---
+
+## 13. [openutau/OpenUtau](https://github.com/openutau/OpenUtau) 🆕
+
+Open singing synthesis platform / Open source UTAU successor
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 4,816 |
+| Forks | 655 |
+| Stars this week | 43 |
+
+---
+
+## 14. [bitwarden/server](https://github.com/bitwarden/server)
+
+Bitwarden infrastructure/backend (API, database, Docker, etc).
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 20,938 |
+| Forks | 1,897 |
+| Stars this week | 62 |
+
+---
+
+## 15. [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14)
+
+A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 3,951 |
+| Forks | 5,993 |
+| Stars this week | 13 |
+
+---
+
+## 16. [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) 🆕
+
+🔍 Quick file search & app launcher for Windows with community-made plugins
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 16,488 |
+| Forks | 737 |
+| Stars this week | 112 |
+
+---
+
+## 17. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
+
+s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 6,778 |
+| Forks | 767 |
+| Stars this week | 44 |
+
+---
+
+## 18. [MUnique/OpenMU](https://github.com/MUnique/OpenMU) 🆕
+
+This project aims to create an easy to use, extendable and customizable server for a MMORPG called "MU Online".
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,373 |
+| Forks | 742 |
+| Stars this week | 19 |
+
+---
+
+## 19. [Radarr/Radarr](https://github.com/Radarr/Radarr)
 
 Movie organizer/manager for usenet and torrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,082 |
-| Forks | 1,316 |
-| Stars this week | 44 |
+| Stars | 15,091 |
+| Forks | 1,315 |
+| Stars this week | 55 |
 
 ---
 
@@ -262,34 +262,21 @@ A manager for game achievements in Steam.
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 9,667 |
-| Forks | 949 |
-| Stars this week | 52 |
-
----
-
-## 21. [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public)
-
-s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 6,775 |
-| Forks | 760 |
+| Stars | 9,672 |
+| Forks | 950 |
 | Stars this week | 46 |
 
 ---
 
-## 22. [microsoft/microsoft-ui-reactor](https://github.com/microsoft/microsoft-ui-reactor)
+## 21. [Jackett/Jackett](https://github.com/Jackett/Jackett) 🆕
 
-Reactor is an experimental set of extensions to WinUI
+API Support for your favorite torrent trackers
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,029 |
-| Forks | 81 |
-| Stars this week | 42 |
+| Stars | 16,552 |
+| Forks | 1,645 |
+| Stars this week | 35 |
 
 ---

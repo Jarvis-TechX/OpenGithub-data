@@ -1,191 +1,165 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-28T06:11:24Z
-**Total Repositories:** 14
-**New Entries:** 12
+**Snapshot Time:** 2026-12-29T06:59:01Z
+**Total Repositories:** 12
+**New Entries:** 6
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [macedonga/visor](https://github.com/macedonga/visor)
-
-A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 385 |
-| Forks | 91 |
-| Stars today | 12 |
-
----
-
-## 2. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher)
+## 1. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher)
 
 Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,801 |
-| Forks | 293 |
-| Stars today | 49 |
+| Stars | 1,823 |
+| Forks | 296 |
+| Stars today | 18 |
 
 ---
 
-## 3. [kuafuai/andee](https://github.com/kuafuai/andee) 🆕
-
-Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,730 |
-| Forks | 311 |
-| Stars today | 20 |
-
----
-
-## 4. [kotlalipopus/Expressive-Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) 🆕
-
-Material 3 Expressive keyboard for Android: glide typing, themes, and JavaScript plugins
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 406 |
-| Forks | 51 |
-| Stars today | 8 |
-
----
-
-## 5. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) 🆕
-
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 38,083 |
-| Forks | 4,204 |
-| Stars today | 119 |
-
----
-
-## 6. [feice11/mochi-compose](https://github.com/feice11/mochi-compose) 🆕
+## 2. [feice11/mochi-compose](https://github.com/feice11/mochi-compose)
 
 Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 442 |
-| Forks | 38 |
-| Stars today | 63 |
+| Stars | 474 |
+| Forks | 42 |
+| Stars today | 35 |
 
 ---
 
-## 7. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 🆕
+## 3. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
 
-A Minecraft: Java Edition Launcher for Android
+Android app for streaming and downloading media.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,530 |
-| Forks | 849 |
-| Stars today | 11 |
+| Stars | 11,796 |
+| Forks | 1,342 |
+| Stars today | 20 |
 
 ---
 
-## 8. [T31n/Geto](https://github.com/T31n/Geto) 🆕
+## 4. [ShuiGongYU/Melodia](https://github.com/ShuiGongYU/Melodia) 🆕
 
-Apply device settings to your apps.
+Spotify ui的第三方音乐客户端，支持网易云、酷狗、QQ 音乐账号，逐字歌词，适用于 Android / Windows / Linux / macOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,479 |
-| Forks | 54 |
-| Stars today | 4 |
+| Stars | 730 |
+| Forks | 41 |
+| Stars today | 8 |
 
 ---
 
-## 9. [carlelieser/shizzi](https://github.com/carlelieser/shizzi) 🆕
-
-Rootless wifi-tethering bypass for Android with Shizuku.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 494 |
-| Forks | 55 |
-| Stars today | 11 |
-
----
-
-## 10. [orailnoor/DroidDesk](https://github.com/orailnoor/DroidDesk) 🆕
-
-DroidDesk turns your Android phone into a real Linux desktop using Termux, Termux X11, TUR, and Proot. Run VS Code, Firefox, LibreOffice, Blender, and more with X11 or VNC support for monitor setup.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 5,151 |
-| Forks | 464 |
-| Stars today | 16 |
-
----
-
-## 11. [kododake/AABrowser](https://github.com/kododake/AABrowser) 🆕
-
-Android Auto WEB Browser
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 868 |
-| Forks | 242 |
-| Stars today | 10 |
-
----
-
-## 12. [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative) 🆕
+## 5. [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative)
 
 Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,587 |
-| Forks | 582 |
-| Stars today | 34 |
+| Stars | 12,604 |
+| Forks | 584 |
+| Stars today | 21 |
 
 ---
 
-## 13. [gkd-kit/gkd](https://github.com/gkd-kit/gkd) 🆕
+## 6. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
 
-基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
+A Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 46,940 |
-| Forks | 2,205 |
-| Stars today | 42 |
+| Stars | 22,792 |
+| Forks | 5,836 |
+| Stars today | 60 |
 
 ---
 
-## 14. [romanvht/ByeByeDPI](https://github.com/romanvht/ByeByeDPI) 🆕
+## 7. [romanvht/ByeByeDPI](https://github.com/romanvht/ByeByeDPI)
 
 Приложение локально запускает ByeDPI и перенаправляет весь трафик через него
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,706 |
-| Forks | 380 |
-| Stars today | 14 |
+| Stars | 7,711 |
+| Forks | 381 |
+| Stars today | 15 |
+
+---
+
+## 8. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) 🆕
+
+Morphe app patcher for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 12,183 |
+| Forks | 356 |
+| Stars today | 40 |
+
+---
+
+## 9. [wingedpanther/cleanmytv](https://github.com/wingedpanther/cleanmytv) 🆕
+
+Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,152 |
+| Forks | 82 |
+| Stars today | 10 |
+
+---
+
+## 10. [Varun7009/Obsidian-Music](https://github.com/Varun7009/Obsidian-Music) 🆕
+
+🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 660 |
+| Forks | 39 |
+| Stars today | 10 |
+
+---
+
+## 11. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2)
+
+A Minecraft: Java Edition Launcher for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,532 |
+| Forks | 860 |
+| Stars today | 5 |
+
+---
+
+## 12. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+
+Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 38,184 |
+| Forks | 4,217 |
+| Stars today | 109 |
 
 ---
