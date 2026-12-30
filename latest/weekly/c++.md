@@ -1,166 +1,166 @@
 # GitHub Trending - C++
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-29T06:59:16Z
-**Total Repositories:** 18
-**New Entries:** 4
+**Snapshot Time:** 2026-12-30T06:09:11Z
+**Total Repositories:** 16
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
-
-A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 13,067 |
-| Forks | 1,369 |
-| Stars this week | 1,672 |
-
----
-
-## 2. [google/or-tools](https://github.com/google/or-tools)
+## 1. [google/or-tools](https://github.com/google/or-tools)
 
 Google's Operations Research tools:
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,709 |
-| Forks | 2,802 |
-| Stars this week | 1,609 |
+| Stars | 16,927 |
+| Forks | 2,812 |
+| Stars this week | 2,132 |
 
 ---
 
-## 3. [electron/electron](https://github.com/electron/electron)
+## 2. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
-Build cross-platform desktop apps with JavaScript, HTML, and CSS
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 124,702 |
-| Forks | 18,027 |
-| Stars this week | 302 |
+| Stars | 13,089 |
+| Forks | 1,376 |
+| Stars this week | 1,095 |
 
 ---
 
-## 4. [godotengine/godot](https://github.com/godotengine/godot)
+## 3. [godotengine/godot](https://github.com/godotengine/godot)
 
 Godot Engine – Multi-platform 2D and 3D game engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 123,120 |
-| Forks | 28,185 |
-| Stars this week | 664 |
+| Stars | 123,197 |
+| Forks | 28,203 |
+| Stars this week | 670 |
 
 ---
 
-## 5. [dmlc/xgboost](https://github.com/dmlc/xgboost)
+## 4. [electron/electron](https://github.com/electron/electron)
 
-Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+Build cross-platform desktop apps with JavaScript, HTML, and CSS
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 29,266 |
-| Forks | 9,065 |
-| Stars this week | 167 |
+| Stars | 124,706 |
+| Forks | 18,021 |
+| Stars this week | 271 |
 
 ---
 
-## 6. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+## 5. [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 
 A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,834 |
-| Forks | 1,237 |
-| Stars this week | 412 |
+| Stars | 13,908 |
+| Forks | 1,255 |
+| Stars this week | 444 |
 
 ---
 
-## 7. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
-
-An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 5,205 |
-| Forks | 703 |
-| Stars this week | 247 |
-
----
-
-## 8. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
-
-ClickHouse® is a real-time analytics database management system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 51,823 |
-| Forks | 9,565 |
-| Stars this week | 185 |
-
----
-
-## 9. [mongodb/mongo](https://github.com/mongodb/mongo)
-
-The MongoDB Database
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 28,864 |
-| Forks | 5,878 |
-| Stars this week | 143 |
-
----
-
-## 10. [villevu/UnhobbleX](https://github.com/villevu/UnhobbleX)
-
-Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 2,764 |
-| Forks | 81 |
-| Stars this week | 682 |
-
----
-
-## 11. [google/filament](https://github.com/google/filament) 🆕
+## 6. [google/filament](https://github.com/google/filament)
 
 Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 21,418 |
-| Forks | 2,388 |
-| Stars this week | 429 |
+| Stars | 21,473 |
+| Forks | 2,393 |
+| Stars this week | 533 |
 
 ---
 
-## 12. [react/react-native](https://github.com/react/react-native) 🆕
+## 7. [mongodb/mongo](https://github.com/mongodb/mongo)
+
+The MongoDB Database
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 28,856 |
+| Forks | 5,877 |
+| Stars this week | 127 |
+
+---
+
+## 8. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
+
+An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 5,225 |
+| Forks | 714 |
+| Stars this week | 258 |
+
+---
+
+## 9. [dmlc/xgboost](https://github.com/dmlc/xgboost)
+
+Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 29,258 |
+| Forks | 9,068 |
+| Stars this week | 136 |
+
+---
+
+## 10. [IPADS-SAI/Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) 🆕
+
+An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 1,424 |
+| Forks | 157 |
+| Stars this week | 496 |
+
+---
+
+## 11. [react/react-native](https://github.com/react/react-native)
 
 A framework for building native applications using React
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 127,263 |
-| Forks | 25,541 |
-| Stars this week | 107 |
+| Stars | 127,262 |
+| Forks | 25,538 |
+| Stars this week | 77 |
+
+---
+
+## 12. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+
+ClickHouse® is a real-time analytics database management system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 51,825 |
+| Forks | 9,564 |
+| Stars this week | 156 |
 
 ---
 
@@ -171,9 +171,9 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 345 |
-| Forks | 229 |
-| Stars this week | 103 |
+| Stars | 360 |
+| Forks | 234 |
+| Stars this week | 94 |
 
 ---
 
@@ -184,60 +184,34 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,254 |
-| Forks | 588 |
-| Stars this week | 557 |
+| Stars | 5,330 |
+| Forks | 597 |
+| Stars this week | 569 |
 
 ---
 
-## 15. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
+## 15. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 🆕
 
-A free and strong UCI chess engine
+Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,055 |
-| Forks | 3,319 |
-| Stars this week | 164 |
+| Stars | 17,010 |
+| Forks | 2,100 |
+| Stars this week | 199 |
 
 ---
 
-## 16. [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)
+## 16. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop) 🆕
 
-An Open Source Machine Learning Framework for Everyone
+Telegram Desktop messaging app
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 200,434 |
-| Forks | 76,826 |
-| Stars this week | 348 |
-
----
-
-## 17. [grpc/grpc](https://github.com/grpc/grpc) 🆕
-
-C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 45,566 |
-| Forks | 11,347 |
-| Stars this week | 70 |
-
----
-
-## 18. [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) 🆕
-
-Emscripten: An LLVM-to-WebAssembly Compiler
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 27,852 |
-| Forks | 3,606 |
-| Stars this week | 17 |
+| Stars | 34,075 |
+| Forks | 8,038 |
+| Stars this week | 94 |
 
 ---

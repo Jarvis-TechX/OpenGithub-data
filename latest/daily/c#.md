@@ -1,176 +1,217 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-29T06:59:02Z
-**Total Repositories:** 13
-**New Entries:** 9
-**Quality Score:** 96.92/100
+**Snapshot Time:** 2026-12-30T06:08:57Z
+**Total Repositories:** 16
+**New Entries:** 11
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
-
-The Free Software Media System - Server Backend & API
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 61,055 |
-| Forks | 6,080 |
-| Stars today | 56 |
-
----
-
-## 2. [tModLoader/tModLoader](https://github.com/tModLoader/tModLoader) 🆕
-
-A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 5,914 |
-| Forks | 2,223 |
-| Stars today | 4 |
-
----
-
-## 3. [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 12,401 |
-| Forks | 503 |
-| Stars today | 24 |
-
----
-
-## 4. [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) 🆕
-
-Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 18,044 |
-| Forks | 3,163 |
-| Stars today | 8 |
-
----
-
-## 5. [Radarr/Radarr](https://github.com/Radarr/Radarr) 🆕
-
-Movie organizer/manager for usenet and torrent users.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 15,091 |
-| Forks | 1,315 |
-| Stars today | 15 |
-
----
-
-## 6. [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) 🆕
-
-One framework for creating powerful cross-platform games.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 14,767 |
-| Forks | 3,128 |
-| Stars today | 5 |
-
----
-
-## 7. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
+## 1. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
 
 Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 17,151 |
-| Forks | 1,755 |
-| Stars today | 59 |
+| Stars | 17,199 |
+| Forks | 1,762 |
+| Stars today | 57 |
 
 ---
 
-## 8. [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
+## 2. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) 🆕
+
+PowerShell for every system!
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 56,718 |
+| Forks | 8,611 |
+| Stars today | 16 |
+
+---
+
+## 3. [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
 
 Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,223 |
+| Stars | 5,245 |
 | Forks | 163 |
-| Stars today | 23 |
+| Stars today | 20 |
 
 ---
 
-## 9. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
+## 4. [FPNDev/wpods](https://github.com/FPNDev/wpods) 🆕
 
-Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
+A free, open-source app that brings your AirPods' features to Windows 10 and 11.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 604 |
-| Forks | 109 |
+| Stars | 396 |
+| Forks | 46 |
+| Stars today | 10 |
+
+---
+
+## 5. [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) 🆕
+
+Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 32,012 |
+| Forks | 2,959 |
+| Stars today | 11 |
+
+---
+
+## 6. [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 🆕
+
+Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,786 |
+| Forks | 1,101 |
 | Stars today | 14 |
 
 ---
 
-## 10. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) 🆕
+## 7. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr)
 
 Smart PVR for newsgroup and bittorrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,192 |
-| Forks | 2,162 |
-| Stars today | 18 |
+| Stars | 18,214 |
+| Forks | 2,163 |
+| Stars today | 24 |
 
 ---
 
-## 11. [Fable2Recomp/Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) 🆕
+## 8. [Radarr/Radarr](https://github.com/Radarr/Radarr)
 
-A Fable 2 & 3 Remake
+Movie organizer/manager for usenet and torrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 782 |
-| Forks | 44 |
-| Stars today | 2 |
+| Stars | 15,102 |
+| Forks | 1,314 |
+| Stars today | 10 |
 
 ---
 
-## 12. [Scighost/Starward](https://github.com/Scighost/Starward)
+## 9. [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) 🆕
 
-Game Launcher for miHoYo - 米家游戏启动器
+Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,676 |
-| Forks | 272 |
-| Stars today | 2 |
+| Stars | 40,930 |
+| Forks | 2,323 |
+| Stars today | 444 |
 
 ---
 
-## 13. [SplitScreen-Me/splitscreenme-nucleus](https://github.com/SplitScreen-Me/splitscreenme-nucleus) 🆕
+## 10. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) 🆕
 
-Nucleus Co-op is an application that starts multiple instances of a game for split-screen multiplayer gaming!
+Bring macOS “Quick Look” feature to Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 2,238 |
-| Forks | 103 |
-| Stars today | 6 |
+| Stars | 26,554 |
+| Forks | 1,413 |
+| Stars today | 22 |
+
+---
+
+## 11. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+
+The Free Software Media System - Server Backend & API
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 61,105 |
+| Forks | 6,086 |
+| Stars today | 52 |
+
+---
+
+## 12. [2dust/v2rayN](https://github.com/2dust/v2rayN) 🆕
+
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 124,088 |
+| Forks | 16,601 |
+| Stars today | 127 |
+
+---
+
+## 13. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) 🆕
+
+UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 28,234 |
+| Forks | 1,052 |
+| Stars today | 51 |
+
+---
+
+## 14. [memstechtips/Winhance](https://github.com/memstechtips/Winhance) 🆕
+
+Application designed to optimize, customize and enhance your Windows experience.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 16,066 |
+| Forks | 742 |
+| Stars today | 26 |
+
+---
+
+## 15. [snownico0722/PaperTodo](https://github.com/snownico0722/PaperTodo) 🆕
+
+A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown.——极简 Windows 桌面便签工具。让桌面上有几张安静、可用、不会打扰人的纸。WPF 原生，支持待办与 Markdown。
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 3,018 |
+| Forks | 158 |
+| Stars today | 15 |
+
+---
+
+## 16. [RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) 🆕
+
+Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 2,934 |
+| Forks | 229 |
+| Stars today | 24 |
 
 ---

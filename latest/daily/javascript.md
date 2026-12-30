@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-29T06:58:52Z
-**Total Repositories:** 8
-**New Entries:** 5
+**Snapshot Time:** 2026-12-30T06:08:44Z
+**Total Repositories:** 9
+**New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
@@ -15,99 +15,112 @@ We're rebuilding and open-sourcing the world’s software from scratch.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 16,211 |
-| Forks | 1,610 |
-| Stars today | 2,380 |
+| Stars | 17,989 |
+| Forks | 1,721 |
+| Stars today | 692 |
 
 ---
 
-## 2. [google-gemini/demolab](https://github.com/google-gemini/demolab)
+## 2. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🆕
 
-Skills, prompts, and scripts used to build and reproduce Gemini model demos
+Production-grade engineering skills for AI coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 11,721 |
-| Forks | 727 |
-| Stars today | 501 |
+| Stars | 127,471 |
+| Forks | 13,272 |
+| Stars today | 256 |
 
 ---
 
-## 3. [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
+## 3. [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) 🆕
 
-🚀 Awesome list of open source applications for macOS.https://serhii-londar.github.io/open-source-mac-os-appshttps://t.me/s/opensourcemacosapps
+dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 52,689 |
-| Forks | 4,038 |
-| Stars today | 26 |
+| Stars | 23,152 |
+| Forks | 6,544 |
+| Stars today | 331 |
 
 ---
 
-## 4. [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) 🆕
+## 4. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) 🆕
+
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 69,484 |
+| Forks | 10,429 |
+| Stars today | 375 |
+
+---
+
+## 5. [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp)
 
 MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,452 |
+| Stars | 1,473 |
 | Forks | 209 |
-| Stars today | 297 |
+| Stars today | 46 |
 
 ---
 
-## 5. [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) 🆕
+## 6. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) 🆕
 
-Music Blocks -- A musical microworld
+A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 979 |
-| Forks | 2,127 |
-| Stars today | 3 |
+| Stars | 91,208 |
+| Forks | 6,310 |
+| Stars today | 293 |
 
 ---
 
-## 6. [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) 🆕
+## 7. [affaan-m/ECC](https://github.com/affaan-m/ECC) 🆕
 
-One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 2,733 |
-| Forks | 295 |
-| Stars today | 8 |
+| Stars | 331,849 |
+| Forks | 48,278 |
+| Stars today | 774 |
 
 ---
 
-## 7. [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) 🆕
+## 8. [jgraph/drawio](https://github.com/jgraph/drawio) 🆕
 
-MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant.
+draw.io is a JavaScript, client-side editor for general diagramming.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 24,339 |
-| Forks | 4,598 |
-| Stars today | 11 |
+| Stars | 10,118 |
+| Forks | 1,463 |
+| Stars today | 21 |
 
 ---
 
-## 8. [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) 🆕
+## 9. [liabru/matter-js](https://github.com/liabru/matter-js) 🆕
 
-A post processing library for three.js.
+a 2D rigid body physics engine for the web ▲● ■
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 3,234 |
-| Forks | 305 |
-| Stars today | 19 |
+| Stars | 18,903 |
+| Forks | 2,045 |
+| Stars today | 14 |
 
 ---

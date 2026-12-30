@@ -1,9 +1,9 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-29T06:58:51Z
+**Snapshot Time:** 2026-12-30T06:08:43Z
 **Total Repositories:** 15
-**New Entries:** 4
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
@@ -15,190 +15,190 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,481 |
-| Forks | 959 |
-| Stars today | 1,492 |
+| Stars | 13,602 |
+| Forks | 1,107 |
+| Stars today | 2,086 |
 
 ---
 
-## 2. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-
-📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 23,011 |
-| Forks | 2,993 |
-| Stars today | 1,853 |
-
----
-
-## 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕
+## 2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 28,785 |
-| Forks | 5,066 |
-| Stars today | 1,546 |
+| Stars | 30,811 |
+| Forks | 5,422 |
+| Stars today | 2,508 |
 
 ---
 
-## 4. [NVIDIA/warp](https://github.com/NVIDIA/warp)
+## 3. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
-A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,832 |
-| Forks | 875 |
-| Stars today | 680 |
+| Stars | 24,078 |
+| Forks | 3,106 |
+| Stars today | 1,197 |
 
 ---
 
-## 5. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
-
-Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 1,875 |
-| Forks | 296 |
-| Stars today | 532 |
-
----
-
-## 6. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+## 4. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 129,156 |
-| Forks | 11,632 |
-| Stars today | 2,232 |
+| Stars | 130,638 |
+| Forks | 11,722 |
+| Stars today | 1,676 |
 
 ---
 
-## 7. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+## 5. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) 🆕
 
-Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+The agent that grows with you
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 88,643 |
-| Forks | 7,175 |
-| Stars today | 1,071 |
+| Stars | 277,690 |
+| Forks | 63,859 |
+| Stars today | 390 |
 
 ---
 
-## 8. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+## 6. [bytedance/deer-flow](https://github.com/bytedance/deer-flow) 🆕
 
-Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,147 |
-| Forks | 1,206 |
-| Stars today | 910 |
+| Stars | 87,562 |
+| Forks | 12,540 |
+| Stars today | 401 |
 
 ---
 
-## 9. [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) 🆕
+## 7. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) 🆕
 
-Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
+Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 12,330 |
-| Forks | 3,184 |
-| Stars today | 259 |
+| Stars | 82,810 |
+| Forks | 12,792 |
+| Stars today | 216 |
 
 ---
 
-## 10. [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant)
-
-Python toolkit for quantitative finance
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 15,265 |
-| Forks | 2,164 |
-| Stars today | 52 |
-
----
-
-## 11. [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) 🆕
-
-Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 48,916 |
-| Forks | 3,274 |
-| Stars today | 99 |
-
----
-
-## 12. [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
-
-Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 3,743 |
-| Forks | 393 |
-| Stars today | 126 |
-
----
-
-## 13. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-
-Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 14,891 |
-| Forks | 1,401 |
-| Stars today | 843 |
-
----
-
-## 14. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) 🆕
+## 8. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
 
 VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 45,688 |
-| Forks | 5,199 |
-| Stars today | 345 |
+| Stars | 46,252 |
+| Forks | 5,243 |
+| Stars today | 864 |
 
 ---
 
-## 15. [openai/whisper](https://github.com/openai/whisper)
+## 9. [google/langextract](https://github.com/google/langextract) 🆕
 
-Robust Speech Recognition via Large-Scale Weak Supervision
+A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 116,733 |
-| Forks | 14,175 |
-| Stars today | 683 |
+| Stars | 40,123 |
+| Forks | 2,848 |
+| Stars today | 103 |
+
+---
+
+## 10. [usestrix/strix](https://github.com/usestrix/strix) 🆕
+
+Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 83,316 |
+| Forks | 9,882 |
+| Stars today | 268 |
+
+---
+
+## 11. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+
+Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 2,338 |
+| Forks | 378 |
+| Stars today | 480 |
+
+---
+
+## 12. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 89,144 |
+| Forks | 7,202 |
+| Stars today | 1,025 |
+
+---
+
+## 13. [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) 🆕
+
+A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 82,483 |
+| Forks | 10,653 |
+| Stars today | 62 |
+
+---
+
+## 14. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) 🆕
+
+HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 17,350 |
+| Forks | 3,502 |
+| Stars today | 161 |
+
+---
+
+## 15. [MatthewPDingle/GTOpen](https://github.com/MatthewPDingle/GTOpen) 🆕
+
+GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 248 |
+| Forks | 73 |
+| Stars today | 24 |
 
 ---

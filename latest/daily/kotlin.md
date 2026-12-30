@@ -1,165 +1,137 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-29T06:59:01Z
-**Total Repositories:** 12
-**New Entries:** 6
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-30T06:08:56Z
+**Total Repositories:** 10
+**New Entries:** 9
+**Quality Score:** 96.00/100
 
 ---
 
-## 1. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher)
+## 1. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS) 🆕
 
-Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root
+Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,823 |
-| Forks | 296 |
-| Stars today | 18 |
+| Stars | 1,196 |
+| Forks | 200 |
+| Stars today | 71 |
 
 ---
 
-## 2. [feice11/mochi-compose](https://github.com/feice11/mochi-compose)
-
-Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.
+## 2. [benbishop028-arch/Horizon-Maps](https://github.com/benbishop028-arch/Horizon-Maps) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 474 |
-| Forks | 42 |
-| Stars today | 35 |
+| Stars | 421 |
+| Forks | 47 |
+| Stars today | 17 |
 
 ---
 
-## 3. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
+## 3. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
 
 Android app for streaming and downloading media.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,796 |
-| Forks | 1,342 |
-| Stars today | 20 |
+| Stars | 11,811 |
+| Forks | 1,349 |
+| Stars today | 17 |
 
 ---
 
-## 4. [ShuiGongYU/Melodia](https://github.com/ShuiGongYU/Melodia) 🆕
+## 4. [MatsuriDayo/NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid) 🆕
 
-Spotify ui的第三方音乐客户端，支持网易云、酷狗、QQ 音乐账号，逐字歌词，适用于 Android / Windows / Linux / macOS
+NekoBox for Android / sing-box / universal proxy toolchain for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 730 |
-| Forks | 41 |
-| Stars today | 8 |
+| Stars | 23,801 |
+| Forks | 2,057 |
+| Stars today | 9 |
 
 ---
 
-## 5. [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative)
+## 5. [AbrahamPaulJ/nightmare-mobile](https://github.com/AbrahamPaulJ/nightmare-mobile) 🆕
 
-Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android
+Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image and Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,604 |
-| Forks | 584 |
-| Stars today | 21 |
+| Stars | 583 |
+| Forks | 61 |
+| Stars today | 14 |
 
 ---
 
-## 6. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
+## 6. [komikku-app/komikku](https://github.com/komikku-app/komikku) 🆕
 
-A Kernel based root solution for Android
+Free and open source manga reader for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 22,792 |
-| Forks | 5,836 |
-| Stars today | 60 |
+| Stars | 5,244 |
+| Forks | 394 |
+| Stars today | 13 |
 
 ---
 
-## 7. [romanvht/ByeByeDPI](https://github.com/romanvht/ByeByeDPI)
+## 7. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) 🆕
 
-Приложение локально запускает ByeDPI и перенаправляет весь трафик через него
+Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 7,711 |
-| Forks | 381 |
-| Stars today | 15 |
+| Stars | 2,409 |
+| Forks | 154 |
+| Stars today | 108 |
 
 ---
 
-## 8. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) 🆕
+## 8. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
 
-Morphe app patcher for Android
+The Kotlin Programming Language.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,183 |
-| Forks | 356 |
-| Stars today | 40 |
+| Stars | 53,710 |
+| Forks | 6,538 |
+| Stars today | 6 |
 
 ---
 
-## 9. [wingedpanther/cleanmytv](https://github.com/wingedpanther/cleanmytv) 🆕
+## 9. [weenas/castbay](https://github.com/weenas/castbay) 🆕
 
-Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.
+CastBay 映湾投屏: a free, open-source AirPlay, MiPlay and DLNA receiver for Android big screens — TVs, TV boxes, car displays and tablets. Screen mirroring, music with lyrics, video casting.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,152 |
-| Forks | 82 |
-| Stars today | 10 |
+| Stars | 306 |
+| Forks | 33 |
+| Stars today | 71 |
 
 ---
 
-## 10. [Varun7009/Obsidian-Music](https://github.com/Varun7009/Obsidian-Music) 🆕
+## 10. [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink) 🆕
 
-🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨
+CarPlay and Android Auto in one app for car head units: auto-detects iPhone or Android phone (based on DiPlay and DiAuto)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 660 |
-| Forks | 39 |
-| Stars today | 10 |
-
----
-
-## 11. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2)
-
-A Minecraft: Java Edition Launcher for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,532 |
-| Forks | 860 |
-| Stars today | 5 |
-
----
-
-## 12. [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
-
-Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 38,184 |
-| Forks | 4,217 |
-| Stars today | 109 |
+| Stars | 416 |
+| Forks | 64 |
+| Stars today | 4 |
 
 ---

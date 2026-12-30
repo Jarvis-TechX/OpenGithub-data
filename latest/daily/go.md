@@ -1,217 +1,243 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-29T06:58:56Z
-**Total Repositories:** 16
-**New Entries:** 14
+**Snapshot Time:** 2026-12-30T06:08:50Z
+**Total Repositories:** 18
+**New Entries:** 16
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [meshery/meshery](https://github.com/meshery/meshery) 🆕
+## 1. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) 🆕
 
-Meshery, the cloud native manager
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 12,749 |
-| Forks | 4,701 |
-| Stars today | 15 |
-
----
-
-## 2. [2hjaito/davish](https://github.com/2hjaito/davish) 🆕
-
-Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
+RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 972 |
-| Forks | 84 |
-| Stars today | 26 |
+| Stars | 96,833 |
+| Forks | 11,874 |
+| Stars today | 280 |
 
 ---
 
-## 3. [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric)
-
-Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 45,042 |
-| Forks | 4,469 |
-| Stars today | 15 |
-
----
-
-## 4. [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
-
-OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,200 |
-| Forks | 222 |
-| Stars today | 82 |
-
----
-
-## 5. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
+## 2. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 
 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 56,871 |
-| Forks | 20,373 |
-| Stars today | 1,411 |
+| Stars | 58,578 |
+| Forks | 21,035 |
+| Stars today | 1,666 |
 
 ---
 
-## 6. [bettercap/bettercap](https://github.com/bettercap/bettercap) 🆕
+## 3. [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) 🆕
 
-The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
+Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 20,532 |
-| Forks | 1,781 |
+| Stars | 13,777 |
+| Forks | 1,293 |
 | Stars today | 9 |
 
 ---
 
-## 7. [zzet/gortex](https://github.com/zzet/gortex) 🆕
+## 4. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) 🆕
 
-Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 more agents at once: exact source, callers and blast radius in one call. 258 languages. MCP + CLI. 100% local.
+Fully autonomous AI Agents system capable of performing complex penetration testing tasks
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,083 |
-| Forks | 442 |
-| Stars today | 11 |
+| Stars | 37,236 |
+| Forks | 6,230 |
+| Stars today | 92 |
 
 ---
 
-## 8. [strelov1/freehire](https://github.com/strelov1/freehire) 🆕
+## 5. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) 🆕
 
-Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.
+Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,256 |
-| Forks | 451 |
-| Stars today | 23 |
+| Stars | 4,588 |
+| Forks | 2,635 |
+| Stars today | 71 |
 
 ---
 
-## 9. [projectdiscovery/katana](https://github.com/projectdiscovery/katana) 🆕
+## 6. [t8y2/motty](https://github.com/t8y2/motty) 🆕
 
-A next-generation crawling and spidering framework.
+SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 18,064 |
-| Forks | 1,293 |
+| Stars | 6,070 |
+| Forks | 574 |
+| Stars today | 151 |
+
+---
+
+## 7. [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc) 🆕
+
+Generate type-safe code from SQL
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 18,700 |
+| Forks | 1,167 |
+| Stars today | 4 |
+
+---
+
+## 8. [runkids/skillshare](https://github.com/runkids/skillshare) 🆕
+
+📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 3,906 |
+| Forks | 292 |
 | Stars today | 12 |
 
 ---
 
-## 10. [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) 🆕
+## 9. [meshery/meshery](https://github.com/meshery/meshery)
 
-Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
+Meshery, the cloud native manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,619 |
-| Forks | 159 |
-| Stars today | 18 |
+| Stars | 12,785 |
+| Forks | 4,715 |
+| Stars today | 43 |
 
 ---
 
-## 11. [charmbracelet/vhs](https://github.com/charmbracelet/vhs) 🆕
+## 10. [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) 🆕
 
-Your CLI home video recorder 📼
+Send push notifications to your phone or desktop using PUT/POST
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 21,701 |
-| Forks | 528 |
-| Stars today | 15 |
+| Stars | 36,441 |
+| Forks | 1,854 |
+| Stars today | 37 |
 
 ---
 
-## 12. [charmbracelet/gum](https://github.com/charmbracelet/gum) 🆕
+## 11. [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) 🆕
 
-A tool for glamorous shell scripts 🎀
+simple terminal UI for git commands
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 24,827 |
-| Forks | 673 |
-| Stars today | 3 |
+| Stars | 84,827 |
+| Forks | 3,262 |
+| Stars today | 35 |
 
 ---
 
-## 13. [zts212653/clowder-ai](https://github.com/zts212653/clowder-ai) 🆕
+## 12. [Tencent/WeKnora](https://github.com/Tencent/WeKnora) 🆕
 
-Build AI teams, not just agents. Hard rails, soft power, shared mission.
+Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,530 |
-| Forks | 997 |
-| Stars today | 26 |
+| Stars | 40,270 |
+| Forks | 5,814 |
+| Stars today | 54 |
 
 ---
 
-## 14. [kubeflow/pipelines](https://github.com/kubeflow/pipelines) 🆕
+## 13. [gastownhall/beads](https://github.com/gastownhall/beads) 🆕
 
-Machine Learning Pipelines for Kubeflow
+Beads - A memory upgrade for your coding agent
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,306 |
-| Forks | 2,306 |
-| Stars today | 2 |
+| Stars | 29,956 |
+| Forks | 2,023 |
+| Stars today | 28 |
 
 ---
 
-## 15. [oapi-codegen/oapi-codegen](https://github.com/oapi-codegen/oapi-codegen) 🆕
+## 14. [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) 🆕
 
-Generate Go client and server boilerplate from OpenAPI 3 specifications
+Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,718 |
-| Forks | 1,093 |
-| Stars today | 2 |
+| Stars | 34,132 |
+| Forks | 4,127 |
+| Stars today | 29 |
 
 ---
 
-## 16. [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) 🆕
+## 15. [schollz/croc](https://github.com/schollz/croc) 🆕
 
-A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.
+Easily and securely send things from one computer to another 🐊 📦
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,863 |
-| Forks | 933 |
-| Stars today | 3 |
+| Stars | 41,297 |
+| Forks | 1,700 |
+| Stars today | 5 |
+
+---
+
+## 16. [netbirdio/netbird](https://github.com/netbirdio/netbird) 🆕
+
+NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 32,343 |
+| Forks | 1,994 |
+| Stars today | 45 |
+
+---
+
+## 17. [egoist/mygo](https://github.com/egoist/mygo) 🆕
+
+Develop desktop apps with native UI or web frontend in Go
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 9,096 |
+| Forks | 688 |
+| Stars today | 65 |
+
+---
+
+## 18. [chu0119/Pojun](https://github.com/chu0119/Pojun) 🆕
+
+AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 1,018 |
+| Forks | 555 |
+| Stars today | 12 |
 
 ---

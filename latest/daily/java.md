@@ -1,40 +1,66 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-29T06:59:00Z
-**Total Repositories:** 21
-**New Entries:** 15
-**Quality Score:** 96.19/100
+**Snapshot Time:** 2026-12-30T06:08:55Z
+**Total Repositories:** 20
+**New Entries:** 13
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [apache/hertzbeat](https://github.com/apache/hertzbeat) 🆕
+## 1. [floci-io/floci](https://github.com/floci-io/floci) 🆕
 
-An AI-powered next-generation open source real-time observability system.
+Light, fluffy, and always free - The AWS Local Emulator alternative
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 7,698 |
-| Forks | 1,406 |
-| Stars today | 58 |
+| Stars | 32,764 |
+| Forks | 3,697 |
+| Stars today | 18 |
 
 ---
 
-## 2. [Leviidev/Husk](https://github.com/Leviidev/Husk) 🆕
+## 2. [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) 🆕
 
-Run Android on iOS. Natively or Emulated.
+Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 3,913 |
-| Forks | 310 |
-| Stars today | 27 |
+| Stars | 9,705 |
+| Forks | 4,542 |
+| Stars today | 4 |
 
 ---
 
-## 3. [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins)
+## 3. [apache/fineract](https://github.com/apache/fineract)
+
+Apache Fineract
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 2,783 |
+| Forks | 3,203 |
+| Stars today | 3 |
+
+---
+
+## 4. [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) 🆕
+
+OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 331 |
+| Forks | 776 |
+| Stars today | 2 |
+
+---
+
+## 5. [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins)
 
 Jenkins automation server
 
@@ -42,237 +68,201 @@ Jenkins automation server
 |--------|-------|
 | Language | Java |
 | Stars | 26,879 |
-| Forks | 9,895 |
-| Stars today | 8 |
+| Forks | 9,905 |
+| Stars today | 6 |
 
 ---
 
-## 4. [apache/pulsar](https://github.com/apache/pulsar)
+## 6. [apache/pulsar](https://github.com/apache/pulsar)
 
 Apache Pulsar - distributed pub-sub messaging system
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 15,433 |
-| Forks | 3,829 |
-| Stars today | 11 |
-
----
-
-## 5. [tlaplus/tlaplus](https://github.com/tlaplus/tlaplus) 🆕
-
-TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 3,554 |
-| Forks | 323 |
-| Stars today | 14 |
-
----
-
-## 6. [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) 🆕
-
-This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 24,339 |
-| Forks | 13,631 |
-| Stars today | 5 |
-
----
-
-## 7. [AndreyPavlenko/Fermata](https://github.com/AndreyPavlenko/Fermata) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,664 |
-| Forks | 296 |
+| Stars | 15,432 |
+| Forks | 3,831 |
 | Stars today | 6 |
 
 ---
 
-## 8. [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) 🆕
+## 7. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) 🆕
 
-Learn Low Level Design (LLD) and prepare for interviews using free resources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 28,691 |
-| Forks | 6,798 |
-| Stars today | 17 |
-
----
-
-## 9. [RikkaApps/Sui](https://github.com/RikkaApps/Sui) 🆕
-
-Modern super user interface implementation on Android.
+All Algorithms implemented in Java
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,538 |
-| Forks | 535 |
-| Stars today | 3 |
+| Stars | 67,675 |
+| Forks | 21,583 |
+| Stars today | 7 |
 
 ---
 
-## 10. [crimera/piko](https://github.com/crimera/piko)
+## 8. [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) 🆕
 
-morphe patches for twitter and instagram
+Build distributed, production-grade, long-running agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,511 |
-| Forks | 335 |
-| Stars today | 25 |
+| Stars | 6,764 |
+| Forks | 1,785 |
+| Stars today | 5 |
 
 ---
 
-## 11. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) 🆕
+## 9. [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL) 🆕
 
-A libre lightweight streaming front-end for Android.
+A Minecraft Launcher which is multi-functional, cross-platform and popular
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,693 |
-| Forks | 4,174 |
-| Stars today | 36 |
+| Stars | 11,341 |
+| Forks | 1,322 |
+| Stars today | 10 |
 
 ---
 
-## 12. [JabRef/jabref](https://github.com/JabRef/jabref) 🆕
+## 10. [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) 🆕
 
-Desktop app for managing BibTeX and BibLaTeX (.bib) libraries
+Jetbrains Claude Code and Codex GUI Plugin
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,996 |
-| Forks | 3,786 |
-| Stars today | 4 |
+| Stars | 8,139 |
+| Forks | 738 |
+| Stars today | 11 |
 
 ---
 
-## 13. [apache/druid](https://github.com/apache/druid) 🆕
+## 11. [apache/paimon](https://github.com/apache/paimon) 🆕
 
-Apache Druid: a high performance real-time analytics database.
+Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 14,112 |
-| Forks | 3,864 |
-| Stars today | 3 |
+| Stars | 3,480 |
+| Forks | 1,492 |
 
 ---
 
-## 14. [woheller69/FreeDroidWarn](https://github.com/woheller69/FreeDroidWarn) 🆕
+## 12. [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) 🆕
+
+LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,017 |
-| Forks | 161 |
-| Stars today | 4 |
+| Stars | 13,581 |
+| Forks | 2,806 |
+| Stars today | 9 |
 
 ---
 
-## 15. [apache/shenyu](https://github.com/apache/shenyu)
+## 13. [apache/tomcat](https://github.com/apache/tomcat) 🆕
+
+Apache Tomcat
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 8,301 |
+| Forks | 7,323 |
+| Stars today | 2 |
+
+---
+
+## 14. [Leviidev/Husk](https://github.com/Leviidev/Husk)
+
+Run Android on iOS. Natively or Emulated.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,935 |
+| Forks | 312 |
+| Stars today | 22 |
+
+---
+
+## 15. [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) 🆕
+
+一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 48,932 |
+| Forks | 16,206 |
+| Stars today | 28 |
+
+---
+
+## 16. [adityatandon15/Low-Level-Design-Course](https://github.com/adityatandon15/Low-Level-Design-Course) 🆕
+
+All Code of LLD Playlist
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,549 |
+| Forks | 1,017 |
+| Stars today | 1 |
+
+---
+
+## 17. [alibaba/nacos](https://github.com/alibaba/nacos) 🆕
+
+an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 33,623 |
+| Forks | 13,279 |
+| Stars today | 8 |
+
+---
+
+## 18. [apache/shenyu](https://github.com/apache/shenyu)
 
 Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,968 |
+| Stars | 8,969 |
 | Forks | 3,151 |
-| Stars today | 3 |
+| Stars today | 1 |
 
 ---
 
-## 16. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+## 19. [crimera/piko](https://github.com/crimera/piko)
 
-Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.
+morphe patches for twitter and instagram
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 773 |
-| Forks | 142 |
-| Stars today | 25 |
+| Stars | 6,517 |
+| Forks | 336 |
+| Stars today | 19 |
 
 ---
 
-## 17. [bazelbuild/bazel](https://github.com/bazelbuild/bazel) 🆕
+## 20. [apache/druid](https://github.com/apache/druid)
 
-a fast, scalable, multi-language and extensible build system
+Apache Druid: a high performance real-time analytics database.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 26,268 |
-| Forks | 4,754 |
-| Stars today | 8 |
-
----
-
-## 18. [apache/fineract](https://github.com/apache/fineract) 🆕
-
-Apache Fineract
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 2,778 |
-| Forks | 3,187 |
-| Stars today | 12 |
-
----
-
-## 19. [Anuken/Mindustry](https://github.com/Anuken/Mindustry) 🆕
-
-The automation tower defense RTS
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 30,272 |
-| Forks | 3,860 |
-| Stars today | 14 |
-
----
-
-## 20. [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)
-
-HyperOS enhancement module - Make HyperOS Great Again!
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,068 |
-| Forks | 531 |
-| Stars today | 10 |
-
----
-
-## 21. [MojoLauncher/MojoLauncher](https://github.com/MojoLauncher/MojoLauncher) 🆕
-
-A Minecraft: Java Edition launcher, based on PojavLauncher
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,158 |
-| Forks | 783 |
-| Stars today | 3 |
+| Stars | 14,111 |
+| Forks | 3,866 |
+| Stars today | 1 |
 
 ---

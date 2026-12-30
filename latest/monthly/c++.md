@@ -1,8 +1,8 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-29T06:59:35Z
-**Total Repositories:** 23
+**Snapshot Time:** 2026-12-30T06:09:31Z
+**Total Repositories:** 22
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 10,839 |
-| Forks | 1,884 |
-| Stars this month | 8,430 |
+| Stars | 11,065 |
+| Forks | 1,930 |
+| Stars this month | 8,607 |
 
 ---
 
@@ -28,9 +28,9 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,584 |
-| Forks | 39,607 |
-| Stars this month | 2,007 |
+| Stars | 92,585 |
+| Forks | 39,619 |
+| Stars this month | 2,016 |
 
 ---
 
@@ -41,113 +41,113 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,834 |
-| Forks | 1,237 |
-| Stars this month | 1,323 |
+| Stars | 13,908 |
+| Forks | 1,255 |
+| Stars this month | 1,373 |
 
 ---
 
-## 4. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
-
-Mesh optimization library that makes meshes smaller and faster to render
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 9,757 |
-| Forks | 832 |
-| Stars this month | 789 |
-
----
-
-## 5. [incoai/splash](https://github.com/incoai/splash)
+## 4. [incoai/splash](https://github.com/incoai/splash)
 
 A local inference engine for Apple silicon, built around the model.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,254 |
-| Forks | 588 |
-| Stars this month | 2,223 |
+| Stars | 5,330 |
+| Forks | 597 |
+| Stars this month | 2,292 |
 
 ---
 
-## 6. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
-
-Port of OpenAI's Whisper model in C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 56,556 |
-| Forks | 6,481 |
-| Stars this month | 1,151 |
-
----
-
-## 7. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
-
-ClickHouse® is a real-time analytics database management system
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 51,823 |
-| Forks | 9,565 |
-| Stars this month | 787 |
-
----
-
-## 8. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+## 5. [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
 Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 71,077 |
-| Forks | 7,978 |
-| Stars this month | 22,305 |
+| Stars | 71,625 |
+| Forks | 8,026 |
+| Stars this month | 22,742 |
 
 ---
 
-## 9. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
+## 6. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+
+ClickHouse® is a real-time analytics database management system
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 51,825 |
+| Forks | 9,564 |
+| Stars this month | 787 |
+
+---
+
+## 7. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+
+Port of OpenAI's Whisper model in C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 56,582 |
+| Forks | 6,482 |
+| Stars this month | 1,127 |
+
+---
+
+## 8. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
 
 A free and strong UCI chess engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,055 |
-| Forks | 3,319 |
+| Stars | 18,073 |
+| Forks | 3,322 |
 | Stars this month | 562 |
 
 ---
 
-## 10. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
-
-qBittorrent BitTorrent client
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 43,231 |
-| Forks | 5,137 |
-| Stars this month | 1,293 |
-
----
-
-## 11. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
+## 9. [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 
 LLM inference in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 141,119 |
-| Forks | 28,059 |
-| Stars this month | 5,200 |
+| Stars | 141,237 |
+| Forks | 28,121 |
+| Stars this month | 5,214 |
+
+---
+
+## 10. [google/or-tools](https://github.com/google/or-tools)
+
+Google's Operations Research tools:
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 16,927 |
+| Forks | 2,812 |
+| Stars this month | 2,446 |
+
+---
+
+## 11. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
+
+qBittorrent BitTorrent client
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 43,261 |
+| Forks | 5,138 |
+| Stars this month | 1,299 |
 
 ---
 
@@ -158,48 +158,48 @@ A lightweight, cross-platform remote desktop software with support for Web Clien
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 15,070 |
-| Forks | 1,642 |
-| Stars this month | 6,315 |
+| Stars | 15,103 |
+| Forks | 1,650 |
+| Stars this month | 6,010 |
 
 ---
 
-## 13. [google/or-tools](https://github.com/google/or-tools)
-
-Google's Operations Research tools:
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 16,709 |
-| Forks | 2,802 |
-| Stars this month | 1,860 |
-
----
-
-## 14. [throneproj/Throne](https://github.com/throneproj/Throne)
-
-Cross-platform GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 9,394 |
-| Forks | 699 |
-| Stars this month | 1,326 |
-
----
-
-## 15. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
+## 13. [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
 
 Telegram Desktop messaging app
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,067 |
-| Forks | 8,031 |
-| Stars this month | 453 |
+| Stars | 34,075 |
+| Forks | 8,038 |
+| Stars this month | 450 |
+
+---
+
+## 14. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+
+Mesh optimization library that makes meshes smaller and faster to render
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 9,770 |
+| Forks | 837 |
+| Stars this month | 808 |
+
+---
+
+## 15. [throneproj/Throne](https://github.com/throneproj/Throne)
+
+Cross-platform GUI proxy utility (Empowered by sing-box)
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 9,443 |
+| Forks | 701 |
+| Stars this month | 1,352 |
 
 ---
 
@@ -210,9 +210,9 @@ Godot Engine – Multi-platform 2D and 3D game engine
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 123,120 |
-| Forks | 28,185 |
-| Stars this month | 2,503 |
+| Stars | 123,197 |
+| Forks | 28,203 |
+| Stars this month | 2,456 |
 
 ---
 
@@ -223,48 +223,48 @@ A high performance, editable terrain system for Godot 4.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,734 |
-| Forks | 543 |
-| Stars this month | 827 |
+| Stars | 5,782 |
+| Forks | 560 |
+| Stars this month | 886 |
 
 ---
 
-## 18. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
-
-Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 2,049 |
-| Forks | 583 |
-| Stars this month | 577 |
-
----
-
-## 19. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
+## 18. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
 
 Self-hosted game stream host for Moonlight.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 45,612 |
-| Forks | 2,646 |
-| Stars this month | 1,705 |
+| Stars | 45,660 |
+| Forks | 2,650 |
+| Stars this month | 1,698 |
 
 ---
 
-## 20. [imputnet/helium](https://github.com/imputnet/helium)
+## 19. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) 🆕
 
-Private, fast, and honest web browser
+An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 24,430 |
-| Forks | 805 |
-| Stars this month | 1,405 |
+| Stars | 5,225 |
+| Forks | 714 |
+| Stars this month | 722 |
+
+---
+
+## 20. [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp) 🆕
+
+A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 15,432 |
+| Forks | 2,918 |
+| Stars this month | 447 |
 
 ---
 
@@ -275,34 +275,21 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,970 |
-| Forks | 2,094 |
-| Stars this month | 689 |
+| Stars | 17,010 |
+| Forks | 2,100 |
+| Stars this month | 712 |
 
 ---
 
-## 22. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) 🆕
+## 22. [imputnet/helium](https://github.com/imputnet/helium)
 
-G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
+Private, fast, and honest web browser
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,123 |
-| Forks | 3,795 |
-| Stars this month | 465 |
-
----
-
-## 23. [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) 🆕
-
-LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 7,300 |
-| Forks | 856 |
-| Stars this month | 366 |
+| Stars | 24,467 |
+| Forks | 806 |
+| Stars this month | 1,407 |
 
 ---

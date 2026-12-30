@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-29T06:59:32Z
+**Snapshot Time:** 2026-12-30T06:09:27Z
 **Total Repositories:** 17
-**New Entries:** 3
+**New Entries:** 4
 **Quality Score:** 97.65/100
 
 ---
@@ -15,22 +15,22 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 138,268 |
-| Forks | 22,873 |
-| Stars this month | 6,630 |
+| Stars | 138,502 |
+| Forks | 22,908 |
+| Stars this month | 6,753 |
 
 ---
 
-## 2. [anomalyco/rune](https://github.com/anomalyco/rune) 🆕
+## 2. [anomalyco/rune](https://github.com/anomalyco/rune)
 
 Rune: Native UI framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,258 |
-| Forks | 720 |
-| Stars this month | 6,784 |
+| Stars | 15,386 |
+| Forks | 733 |
+| Stars this month | 6,659 |
 
 ---
 
@@ -41,188 +41,188 @@ Rune: Native UI framework
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 110,745 |
-| Forks | 14,253 |
-| Stars this month | 5,656 |
+| Stars | 110,837 |
+| Forks | 14,262 |
+| Stars this month | 5,671 |
 
 ---
 
-## 4. [longbridge/nsh](https://github.com/longbridge/nsh)
+## 4. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) 🆕
+
+Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 19,188 |
+| Forks | 1,496 |
+| Stars this month | 6,650 |
+
+---
+
+## 5. [ardia-browser/ardia](https://github.com/ardia-browser/ardia) 🆕
+
+Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,333 |
+| Forks | 813 |
+| Stars this month | 3,045 |
+
+---
+
+## 6. [longbridge/nsh](https://github.com/longbridge/nsh)
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 5,839 |
-| Forks | 516 |
-| Stars this month | 2,147 |
+| Stars | 5,982 |
+| Forks | 523 |
+| Stars this month | 2,287 |
 
 ---
 
-## 5. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 7. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 42,427 |
-| Forks | 1,365 |
-| Stars this month | 38,386 |
+| Stars | 44,153 |
+| Forks | 1,406 |
+| Stars this month | 40,045 |
 
 ---
 
-## 6. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 8. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 25,968 |
-| Forks | 2,223 |
-| Stars this month | 16,846 |
+| Stars | 26,148 |
+| Forks | 2,235 |
+| Stars this month | 16,987 |
 
 ---
 
-## 7. [1jehuang/jcode](https://github.com/1jehuang/jcode)
+## 9. [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
 High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 24,236 |
-| Forks | 2,834 |
-| Stars this month | 2,235 |
+| Stars | 24,273 |
+| Forks | 2,844 |
+| Stars this month | 2,259 |
 
 ---
 
-## 8. [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 9,156 |
-| Forks | 630 |
-| Stars this month | 6,514 |
-
----
-
-## 9. [bevyengine/bevy](https://github.com/bevyengine/bevy)
+## 10. [bevyengine/bevy](https://github.com/bevyengine/bevy)
 
 A refreshingly simple data-driven game engine built in Rust
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 50,966 |
-| Forks | 5,287 |
-| Stars this month | 972 |
+| Stars | 51,002 |
+| Forks | 5,288 |
+| Stars this month | 998 |
 
 ---
 
-## 10. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
+## 11. [zed-industries/gpui](https://github.com/zed-industries/gpui)
 
-Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
+A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 7,668 |
-| Forks | 416 |
-| Stars this month | 5,222 |
+| Stars | 9,240 |
+| Forks | 652 |
+| Stars this month | 6,550 |
 
 ---
 
-## 11. [andrewyng/openworker](https://github.com/andrewyng/openworker)
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 24,282 |
-| Forks | 3,417 |
-| Stars this month | 4,711 |
-
----
-
-## 12. [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
-
-Open source Loom alternative. Beautiful, shareable screen recordings.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 27,242 |
-| Forks | 2,740 |
-| Stars this month | 1,557 |
-
----
-
-## 13. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+## 12. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,219 |
-| Forks | 1,108 |
-| Stars this month | 5,138 |
+| Stars | 15,383 |
+| Forks | 1,117 |
+| Stars this month | 5,334 |
 
 ---
 
-## 14. [grapedjuice/aeri](https://github.com/grapedjuice/aeri)
-
-Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 6,981 |
-| Forks | 631 |
-| Stars this month | 5,521 |
-
----
-
-## 15. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
-
-Hundreds of models & providers. One command to find what runs on your hardware.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 42,088 |
-| Forks | 2,780 |
-| Stars this month | 2,750 |
-
----
-
-## 16. [cube-js/cube](https://github.com/cube-js/cube) 🆕
+## 13. [cube-js/cube](https://github.com/cube-js/cube)
 
 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 21,819 |
-| Forks | 2,279 |
-| Stars this month | 533 |
+| Stars | 21,835 |
+| Forks | 2,281 |
+| Stars this month | 547 |
 
 ---
 
-## 17. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) 🆕
+## 14. [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
 
-programmatic video rendering framework that is actually fast
+Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 8,134 |
-| Forks | 341 |
-| Stars this month | 5,010 |
+| Stars | 7,950 |
+| Forks | 422 |
+| Stars this month | 5,282 |
+
+---
+
+## 15. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 24,294 |
+| Forks | 3,418 |
+| Stars this month | 4,719 |
+
+---
+
+## 16. [pydantic/monty](https://github.com/pydantic/monty) 🆕
+
+A secure Python sandbox, written in Rust, for code written by AI.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 10,513 |
+| Forks | 633 |
+| Stars this month | 1,351 |
+
+---
+
+## 17. [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) 🆕
+
+A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 168,866 |
+| Forks | 12,040 |
+| Stars this month | 7,789 |
 
 ---

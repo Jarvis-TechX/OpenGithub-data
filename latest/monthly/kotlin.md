@@ -1,9 +1,9 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-29T06:59:37Z
-**Total Repositories:** 18
-**New Entries:** 2
+**Snapshot Time:** 2026-12-30T06:09:33Z
+**Total Repositories:** 16
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ A modern, cool, sleek music player. made with <3
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,017 |
-| Forks | 413 |
-| Stars this month | 9,203 |
+| Stars | 12,278 |
+| Forks | 424 |
+| Stars this month | 9,333 |
 
 ---
 
@@ -28,9 +28,9 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 38,184 |
-| Forks | 4,217 |
-| Stars this month | 3,402 |
+| Stars | 38,264 |
+| Forks | 4,229 |
+| Stars this month | 3,375 |
 
 ---
 
@@ -41,9 +41,9 @@ A free, open-source Android music app with no ads, synced lyrics, background pla
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,735 |
-| Forks | 153 |
-| Stars this month | 1,251 |
+| Stars | 1,758 |
+| Forks | 154 |
+| Stars this month | 1,245 |
 
 ---
 
@@ -54,190 +54,164 @@ Turn a private Telegram channel into your personal cloud drive. Android, Windows
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,433 |
-| Forks | 163 |
-| Stars this month | 846 |
+| Stars | 1,446 |
+| Forks | 166 |
+| Stars this month | 857 |
 
 ---
 
-## 5. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
-
-Android GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,520 |
-| Forks | 127 |
-| Stars this month | 539 |
-
----
-
-## 6. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+## 5. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
 A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,422 |
+| Stars | 4,480 |
 | Forks | 171 |
-| Stars this month | 1,954 |
+| Stars this month | 1,917 |
 
 ---
 
-## 7. [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store)
+## 6. [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store)
 
 The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 5,111 |
+| Stars | 5,128 |
 | Forks | 196 |
-| Stars this month | 690 |
+| Stars this month | 673 |
 
 ---
 
-## 8. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis)
+## 7. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis)
 
 Full-featured audio/video downloader for Android using yt-dlp
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,927 |
-| Forks | 598 |
-| Stars this month | 624 |
+| Stars | 11,943 |
+| Forks | 601 |
+| Stars this month | 632 |
 
 ---
 
-## 9. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
+## 8. [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
 
 A feature-rich weather app with good visualizations and more than 50 sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 12,599 |
-| Forks | 478 |
-| Stars this month | 487 |
+| Stars | 12,615 |
+| Forks | 480 |
+| Stars this month | 497 |
 
 ---
 
-## 10. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
+## 9. [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 
 A cross-platform music app using YouTube Music for backend
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 15,307 |
-| Forks | 921 |
-| Stars this month | 1,376 |
+| Stars | 15,340 |
+| Forks | 922 |
+| Stars this month | 1,381 |
 
 ---
 
-## 11. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager)
-
-Morphe app patcher for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 12,183 |
-| Forks | 356 |
-| Stars this month | 1,274 |
-
----
-
-## 12. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
+## 10. [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
 
 Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,336 |
+| Stars | 2,345 |
 | Forks | 132 |
-| Stars this month | 433 |
+| Stars this month | 428 |
 
 ---
 
-## 13. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
+## 11. [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) 🆕
+
+短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 29,892 |
+| Forks | 3,651 |
+| Stars this month | 865 |
+
+---
+
+## 12. [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager)
+
+Morphe app patcher for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 12,220 |
+| Forks | 358 |
+| Stars this month | 1,274 |
+
+---
+
+## 13. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) 🆕
+
+Android app for streaming and downloading media.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 11,811 |
+| Forks | 1,349 |
+| Stars this month | 395 |
+
+---
+
+## 14. [JunkFood02/Seal](https://github.com/JunkFood02/Seal) 🆕
+
+🦭 Video/Audio Downloader for Android, based on yt-dlp
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 32,138 |
+| Forks | 1,694 |
+| Stars this month | 1,119 |
+
+---
+
+## 15. [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
 
 Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,219 |
-| Forks | 165 |
-| Stars this month | 2,359 |
+| Stars | 4,229 |
+| Forks | 167 |
+| Stars this month | 2,226 |
 
 ---
 
-## 14. [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)
+## 16. [tiann/KernelSU](https://github.com/tiann/KernelSU) 🆕
 
-The Magic Mask for Android
+A Kernel based root solution for Android
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 65,202 |
-| Forks | 20,028 |
-| Stars this month | 947 |
-
----
-
-## 15. [wxxsfxyzm/InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) 🆕
-
-More Expressive InstallerX !
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 8,316 |
-| Forks | 311 |
-| Stars this month | 624 |
-
----
-
-## 16. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 🆕
-
-A Minecraft: Java Edition Launcher for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,532 |
-| Forks | 860 |
-| Stars this month | 230 |
-
----
-
-## 17. [NihilDigit/piko](https://github.com/NihilDigit/piko)
-
-优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,045 |
-| Forks | 114 |
-| Stars this month | 933 |
-
----
-
-## 18. [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher)
-
-Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,824 |
-| Forks | 296 |
-| Stars this month | 1,099 |
+| Stars | 22,841 |
+| Forks | 5,857 |
+| Stars this month | 1,705 |
 
 ---
