@@ -1,139 +1,191 @@
 # GitHub Trending - Rust
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-30T06:08:51Z
-**Total Repositories:** 10
-**New Entries:** 8
+**Snapshot Time:** 2026-12-31T06:08:01Z
+**Total Repositories:** 14
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-
-Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 5,428 |
-| Forks | 2,215 |
-| Stars today | 1,877 |
-
----
-
-## 2. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 🆕
+## 1. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 133,251 |
-| Forks | 8,163 |
-| Stars today | 561 |
+| Stars | 134,229 |
+| Forks | 8,209 |
+| Stars today | 1,065 |
 
 ---
 
-## 3. [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) 🆕
+## 2. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
 
-Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.
+Paused. Updates: thisnick.me/updates
+
+| Metric | Value |
+|--------|-------|
+| Language | HTML |
+| Stars | 5,808 |
+| Forks | 2,350 |
+| Stars today | 1,024 |
+
+---
+
+## 3. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
+
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 8,074 |
-| Forks | 540 |
-| Stars today | 155 |
+| Stars | 6,343 |
+| Forks | 479 |
+| Stars today | 1,170 |
 
 ---
 
-## 4. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) 🆕
+## 4. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) 🆕
 
-UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+programmatic video rendering framework that is actually fast
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,743 |
-| Forks | 397 |
-| Stars today | 541 |
+| Stars | 8,595 |
+| Forks | 359 |
+| Stars today | 248 |
 
 ---
 
-## 5. [t8y2/dbx](https://github.com/t8y2/dbx) 🆕
+## 5. [zerx-lab/FluxDown](https://github.com/zerx-lab/FluxDown) 🆕
 
-lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 35,091 |
-| Forks | 3,153 |
-| Stars today | 186 |
+| Stars | 7,226 |
+| Forks | 388 |
+| Stars today | 119 |
 
 ---
 
-## 6. [flectar/mail](https://github.com/flectar/mail)
+## 6. [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) 🆕
+
+A Datacenter Scale Distributed Inference Serving Framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 8,804 |
+| Forks | 2,102 |
+| Stars today | 10 |
+
+---
+
+## 7. [flectar/mail](https://github.com/flectar/mail)
 
 Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,024 |
-| Forks | 386 |
-| Stars today | 187 |
+| Stars | 6,138 |
+| Forks | 395 |
+| Stars today | 139 |
 
 ---
 
-## 7. [zalify/offdesk](https://github.com/zalify/offdesk) 🆕
+## 8. [jub0t/Concat](https://github.com/jub0t/Concat) 🆕
 
-Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.
+The open-source CapCut alternative (with MCP).
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 651 |
-| Forks | 188 |
-| Stars today | 94 |
+| Stars | 30,910 |
+| Forks | 3,773 |
+| Stars today | 308 |
 
 ---
 
-## 8. [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) 🆕
+## 9. [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) 🆕
 
-herdr desktop app
+Comfortably monitor your network traffic 🕵️‍♂️
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 4,467 |
-| Forks | 1,117 |
-| Stars today | 29 |
+| Stars | 44,484 |
+| Forks | 2,016 |
+| Stars today | 70 |
 
 ---
 
-## 9. [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) 🆕
+## 10. [t8y2/dbx](https://github.com/t8y2/dbx)
 
-⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.
+lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 28,048 |
-| Forks | 1,160 |
-| Stars today | 114 |
+| Stars | 35,408 |
+| Forks | 3,175 |
+| Stars today | 254 |
 
 ---
 
-## 10. [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) 🆕
+## 11. [thtbee/nectarlink](https://github.com/thtbee/nectarlink) 🆕
 
-Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
+Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 17,442 |
-| Forks | 1,399 |
-| Stars today | 35 |
+| Stars | 11,478 |
+| Forks | 886 |
+| Stars today | 144 |
+
+---
+
+## 12. [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence) 🆕
+
+A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 2,663 |
+| Forks | 158 |
+| Stars today | 117 |
+
+---
+
+## 13. [longbridge/nsh](https://github.com/longbridge/nsh) 🆕
+
+Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,089 |
+| Forks | 536 |
+| Stars today | 131 |
+
+---
+
+## 14. [huanfeng/WindInput](https://github.com/huanfeng/WindInput) 🆕
+
+清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 2,268 |
+| Forks | 150 |
+| Stars today | 86 |
 
 ---

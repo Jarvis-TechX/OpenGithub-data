@@ -1,161 +1,139 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-30T06:08:52Z
-**Total Repositories:** 12
-**New Entries:** 10
-**Quality Score:** 93.33/100
+**Snapshot Time:** 2026-12-31T06:08:02Z
+**Total Repositories:** 10
+**New Entries:** 7
+**Quality Score:** 100.00/100
 
 ---
 
-## 1. [JustVugg/colibri](https://github.com/JustVugg/colibri) 🆕
-
-A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 57,985 |
-| Forks | 6,979 |
-| Stars today | 84 |
-
----
-
-## 2. [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)
-
-A free Windows-compatible Operating System
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 3,557 |
-| Forks | 270 |
-| Stars today | 64 |
-
----
-
-## 3. [EchoStretch/ps5-app-dumper](https://github.com/EchoStretch/ps5-app-dumper) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 258 |
-| Forks | 47 |
-| Stars today | 3 |
-
----
-
-## 4. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) 🆕
-
-Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 857 |
-| Forks | 120 |
-| Stars today | 23 |
-
----
-
-## 5. [curl/curl](https://github.com/curl/curl)
+## 1. [curl/curl](https://github.com/curl/curl)
 
 A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 43,936 |
-| Forks | 7,626 |
-| Stars today | 14 |
+| Stars | 43,948 |
+| Forks | 7,628 |
+| Stars today | 21 |
 
 ---
 
-## 6. [vladelaina/BongoCat](https://github.com/vladelaina/BongoCat) 🆕
+## 2. [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) 🆕
 
-🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸:https://discord.gg/vf8jqnattk
+FreeRDP is a free remote desktop protocol library and clients
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,462 |
-| Forks | 134 |
-| Stars today | 30 |
+| Stars | 14,229 |
+| Forks | 15,660 |
+| Stars today | 4 |
 
 ---
 
-## 7. [espressif/esp-idf](https://github.com/espressif/esp-idf) 🆕
+## 3. [nothings/stb](https://github.com/nothings/stb) 🆕
 
-Espressif IoT Development Framework. Official development framework for Espressif SoCs.
+stb single-file public domain libraries for C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 19,880 |
-| Forks | 8,716 |
-| Stars today | 15 |
+| Stars | 35,322 |
+| Forks | 8,135 |
+| Stars today | 11 |
 
 ---
 
-## 8. [effekseer/Effekseer](https://github.com/effekseer/Effekseer) 🆕
+## 4. [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) 🆕
+
+Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 3,004 |
-| Forks | 514 |
-| Stars today | 33 |
+| Stars | 25,357 |
+| Forks | 2,592 |
+| Stars today | 79 |
 
 ---
 
-## 9. [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) 🆕
+## 5. [matz/spinel](https://github.com/matz/spinel) 🆕
 
-Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.
+Ruby AOT compiler
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 6,338 |
-| Forks | 371 |
-| Stars today | 28 |
+| Stars | 2,435 |
+| Forks | 203 |
+| Stars today | 3 |
 
 ---
 
-## 10. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) 🆕
+## 6. [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr)
 
 Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,459 |
-| Forks | 10,869 |
-| Stars today | 13 |
+| Stars | 17,463 |
+| Forks | 10,880 |
+| Stars today | 9 |
 
 ---
 
-## 11. [drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) 🆕
+## 7. [apache/nuttx](https://github.com/apache/nuttx) 🆕
 
-Playstation 4/5 DNS proxy server
+Apache NuttX is a mature, real-time embedded operating system (RTOS)
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 937 |
-| Forks | 45 |
-| Stars today | 21 |
+| Stars | 4,195 |
+| Forks | 1,869 |
+| Stars today | 2 |
 
 ---
 
-## 12. [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware) 🆕
+## 8. [pjsip/pjproject](https://github.com/pjsip/pjproject) 🆕
 
-Flipper Zero firmware source code
+PJSIP project
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,303 |
-| Forks | 3,614 |
-| Stars today | 17 |
+| Stars | 2,730 |
+| Forks | 1,044 |
+| Stars today | 3 |
+
+---
+
+## 9. [FRRouting/frr](https://github.com/FRRouting/frr) 🆕
+
+The FRRouting Protocol Suite
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 4,445 |
+| Forks | 1,750 |
+| Stars today | 1 |
+
+---
+
+## 10. [vladelaina/BongoCat](https://github.com/vladelaina/BongoCat)
+
+🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸:https://discord.gg/vf8jqnattk
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 4,482 |
+| Forks | 136 |
+| Stars today | 22 |
 
 ---

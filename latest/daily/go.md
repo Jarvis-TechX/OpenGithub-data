@@ -1,23 +1,23 @@
 # GitHub Trending - Go
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-30T06:08:50Z
-**Total Repositories:** 18
-**New Entries:** 16
+**Snapshot Time:** 2026-12-31T06:08:00Z
+**Total Repositories:** 19
+**New Entries:** 13
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) 🆕
+## 1. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
 
 RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 96,833 |
-| Forks | 11,874 |
-| Stars today | 280 |
+| Stars | 97,338 |
+| Forks | 11,924 |
+| Stars today | 635 |
 
 ---
 
@@ -28,216 +28,229 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 58,578 |
-| Forks | 21,035 |
-| Stars today | 1,666 |
+| Stars | 60,119 |
+| Forks | 21,638 |
+| Stars today | 1,678 |
 
 ---
 
-## 3. [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) 🆕
+## 3. [superplanehq/superplane](https://github.com/superplanehq/superplane) 🆕
 
-Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
+Open source workflow engine for building your software factory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,777 |
-| Forks | 1,293 |
-| Stars today | 9 |
+| Stars | 11,209 |
+| Forks | 795 |
+| Stars today | 167 |
 
 ---
 
-## 4. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) 🆕
-
-Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 37,236 |
-| Forks | 6,230 |
-| Stars today | 92 |
-
----
-
-## 5. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) 🆕
-
-Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 4,588 |
-| Forks | 2,635 |
-| Stars today | 71 |
-
----
-
-## 6. [t8y2/motty](https://github.com/t8y2/motty) 🆕
-
-SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 6,070 |
-| Forks | 574 |
-| Stars today | 151 |
-
----
-
-## 7. [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc) 🆕
-
-Generate type-safe code from SQL
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 18,700 |
-| Forks | 1,167 |
-| Stars today | 4 |
-
----
-
-## 8. [runkids/skillshare](https://github.com/runkids/skillshare) 🆕
+## 4. [runkids/skillshare](https://github.com/runkids/skillshare)
 
 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,906 |
-| Forks | 292 |
-| Stars today | 12 |
+| Stars | 3,940 |
+| Forks | 299 |
+| Stars today | 30 |
 
 ---
 
-## 9. [meshery/meshery](https://github.com/meshery/meshery)
+## 5. [Tencent/LoopForge](https://github.com/Tencent/LoopForge) 🆕
 
-Meshery, the cloud native manager
+Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 12,785 |
-| Forks | 4,715 |
-| Stars today | 43 |
+| Stars | 7,386 |
+| Forks | 1,076 |
+| Stars today | 48 |
 
 ---
 
-## 10. [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) 🆕
-
-Send push notifications to your phone or desktop using PUT/POST
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 36,441 |
-| Forks | 1,854 |
-| Stars today | 37 |
-
----
-
-## 11. [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) 🆕
-
-simple terminal UI for git commands
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 84,827 |
-| Forks | 3,262 |
-| Stars today | 35 |
-
----
-
-## 12. [Tencent/WeKnora](https://github.com/Tencent/WeKnora) 🆕
-
-Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 40,270 |
-| Forks | 5,814 |
-| Stars today | 54 |
-
----
-
-## 13. [gastownhall/beads](https://github.com/gastownhall/beads) 🆕
-
-Beads - A memory upgrade for your coding agent
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 29,956 |
-| Forks | 2,023 |
-| Stars today | 28 |
-
----
-
-## 14. [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) 🆕
-
-Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 34,132 |
-| Forks | 4,127 |
-| Stars today | 29 |
-
----
-
-## 15. [schollz/croc](https://github.com/schollz/croc) 🆕
-
-Easily and securely send things from one computer to another 🐊 📦
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 41,297 |
-| Forks | 1,700 |
-| Stars today | 5 |
-
----
-
-## 16. [netbirdio/netbird](https://github.com/netbirdio/netbird) 🆕
-
-NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 32,343 |
-| Forks | 1,994 |
-| Stars today | 45 |
-
----
-
-## 17. [egoist/mygo](https://github.com/egoist/mygo) 🆕
+## 6. [egoist/mygo](https://github.com/egoist/mygo)
 
 Develop desktop apps with native UI or web frontend in Go
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 9,096 |
-| Forks | 688 |
-| Stars today | 65 |
+| Stars | 9,156 |
+| Forks | 695 |
+| Stars today | 57 |
 
 ---
 
-## 18. [chu0119/Pojun](https://github.com/chu0119/Pojun) 🆕
+## 7. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
 
-AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版
+Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,018 |
-| Forks | 555 |
-| Stars today | 12 |
+| Stars | 4,652 |
+| Forks | 2,679 |
+| Stars today | 75 |
+
+---
+
+## 8. [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) 🆕
+
+Style definitions for nice terminal layouts 👄
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 12,185 |
+| Forks | 497 |
+| Stars today | 4 |
+
+---
+
+## 9. [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) 🆕
+
+Contrib repository for the OpenTelemetry Collector
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 5,128 |
+| Forks | 4,302 |
+| Stars today | 4 |
+
+---
+
+## 10. [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram) 🆕
+
+Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,771 |
+| Forks | 864 |
+| Stars today | 19 |
+
+---
+
+## 11. [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) 🆕
+
+Find, verify, and analyze leaked credentials
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,450 |
+| Forks | 2,933 |
+| Stars today | 17 |
+
+---
+
+## 12. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) 🆕
+
+Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 7,046 |
+| Forks | 4,949 |
+| Stars today | 82 |
+
+---
+
+## 13. [multica-ai/multica](https://github.com/multica-ai/multica) 🆕
+
+The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 62,521 |
+| Forks | 8,209 |
+| Stars today | 213 |
+
+---
+
+## 14. [usememos/memos](https://github.com/usememos/memos) 🆕
+
+Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 65,397 |
+| Forks | 5,152 |
+| Stars today | 25 |
+
+---
+
+## 15. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) 🆕
+
+why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 129,657 |
+| Forks | 7,610 |
+| Stars today | 197 |
+
+---
+
+## 16. [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) 🆕
+
+This repository is for active development of the Azure SDK for Go. For consumers of the SDK we recommend visiting our public developer docs at:
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 1,863 |
+| Forks | 1,040 |
+| Stars today | 2 |
+
+---
+
+## 17. [go-gost/gost](https://github.com/go-gost/gost) 🆕
+
+GO Simple Tunnel - a simple tunnel written in golang
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 8,142 |
+| Forks | 882 |
+| Stars today | 10 |
+
+---
+
+## 18. [gastownhall/beads](https://github.com/gastownhall/beads)
+
+Beads - A memory upgrade for your coding agent
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 29,974 |
+| Forks | 2,028 |
+| Stars today | 32 |
+
+---
+
+## 19. [skyhook-io/radar](https://github.com/skyhook-io/radar) 🆕
+
+The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 4,603 |
+| Forks | 316 |
+| Stars today | 15 |
 
 ---

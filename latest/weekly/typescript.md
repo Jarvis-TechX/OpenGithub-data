@@ -1,280 +1,241 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-30T06:09:03Z
-**Total Repositories:** 21
-**New Entries:** 3
-**Quality Score:** 98.10/100
+**Snapshot Time:** 2026-12-31T06:08:11Z
+**Total Repositories:** 18
+**New Entries:** 7
+**Quality Score:** 97.78/100
 
 ---
 
-## 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
-
-Cinematic launch films and motion design from code, directed by your coding agent.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 15,921 |
-| Forks | 1,020 |
-| Stars this week | 5,743 |
-
----
-
-## 2. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
-
-A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 8,778 |
-| Forks | 782 |
-| Stars this week | 1,075 |
-
----
-
-## 3. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
-
-The #1 Open Source Pentest Harness
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 6,634 |
-| Forks | 989 |
-| Stars this week | 1,899 |
-
----
-
-## 4. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
+## 1. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
 
 Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,136 |
-| Forks | 3,357 |
-| Stars this week | 2,195 |
+| Stars | 13,473 |
+| Forks | 3,411 |
+| Stars this week | 2,377 |
 
 ---
 
-## 5. [immich-app/immich](https://github.com/immich-app/immich)
+## 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
-High performance self-hosted photo and video management solution.
+Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 124,773 |
-| Forks | 8,139 |
-| Stars this week | 1,230 |
+| Stars | 16,517 |
+| Forks | 1,063 |
+| Stars this week | 5,078 |
 
 ---
 
-## 6. [earendil-works/pi](https://github.com/earendil-works/pi)
+## 3. [shinyobjectz/raea](https://github.com/shinyobjectz/raea) 🆕
 
-AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 130,559 |
-| Forks | 17,022 |
-| Stars this week | 2,224 |
+| Stars | 8,838 |
+| Forks | 650 |
+| Stars this week | 2,202 |
 
 ---
 
-## 7. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
+## 4. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 11,314 |
-| Forks | 2,449 |
-| Stars this week | 913 |
+| Stars | 11,321 |
+| Forks | 2,452 |
+| Stars this week | 920 |
 
 ---
 
-## 8. [ant-design/ant-design](https://github.com/ant-design/ant-design)
-
-An enterprise-class UI design language and React UI library
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 100,834 |
-| Forks | 54,651 |
-| Stars this week | 141 |
-
----
-
-## 9. [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
+## 5. [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
 
 AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 7,617 |
-| Forks | 1,323 |
-| Stars this week | 889 |
+| Stars | 7,664 |
+| Forks | 1,326 |
+| Stars this week | 785 |
 
 ---
 
-## 10. [pixijs/pixijs](https://github.com/pixijs/pixijs)
+## 6. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) 🆕
 
-The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.
+~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 49,399 |
-| Forks | 5,296 |
-| Stars this week | 147 |
+| Stars | 98,160 |
+| Forks | 15,775 |
+| Stars this week | 2,275 |
 
 ---
 
-## 11. [solidjs/solid](https://github.com/solidjs/solid)
+## 7. [earendil-works/pi](https://github.com/earendil-works/pi)
 
-A declarative, efficient, and flexible JavaScript library for building user interfaces.
+AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 37,298 |
-| Forks | 1,278 |
-| Stars this week | 148 |
+| Stars | 130,778 |
+| Forks | 17,055 |
+| Stars this week | 1,979 |
 
 ---
 
-## 12. [pascalorg/editor](https://github.com/pascalorg/editor)
-
-Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 27,096 |
-| Forks | 3,394 |
-| Stars this week | 412 |
-
----
-
-## 13. [nestjs/nest](https://github.com/nestjs/nest)
-
-A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 77,521 |
-| Forks | 8,623 |
-| Stars this week | 221 |
-
----
-
-## 14. [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet)
-
-Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 30,525 |
-| Forks | 8,250 |
-| Stars this week | 56 |
-
----
-
-## 15. [Ikaleio/dubias](https://github.com/Ikaleio/dubias)
-
-Model fingerprint detection with a shared Web and Bun CLI reference bank
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 8,772 |
-| Forks | 242 |
-| Stars this week | 2,001 |
-
----
-
-## 16. [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) 🆕
-
-A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 52,899 |
-| Forks | 13,300 |
-| Stars this week | 43 |
-
----
-
-## 17. [agegr/pi-web](https://github.com/agegr/pi-web)
-
-Web UI for the pi coding agent
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 9,828 |
-| Forks | 1,485 |
-| Stars this week | 1,025 |
-
----
-
-## 18. [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) 🆕
-
-Chakra UI is a component system for building SaaS products with speed ⚡️
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 40,844 |
-| Forks | 3,682 |
-| Stars this week | 27 |
-
----
-
-## 19. [stablyai/orca](https://github.com/stablyai/orca)
+## 8. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 223,866 |
-| Forks | 14,637 |
-| Stars this week | 18,635 |
+| Stars | 226,755 |
+| Forks | 14,807 |
+| Stars this week | 18,603 |
 
 ---
 
-## 20. [honojs/hono](https://github.com/honojs/hono)
+## 9. [Ikaleio/dubias](https://github.com/Ikaleio/dubias)
 
-Web framework built on Web Standards
+Model fingerprint detection with a shared Web and Bun CLI reference bank
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,721 |
-| Forks | 1,668 |
-| Stars this week | 166 |
+| Stars | 9,034 |
+| Forks | 248 |
+| Stars this week | 1,981 |
 
 ---
 
-## 21. [nocodb/nocodb](https://github.com/nocodb/nocodb) 🆕
+## 10. [pascalorg/editor](https://github.com/pascalorg/editor)
 
-🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
+Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 65,868 |
-| Forks | 5,191 |
-| Stars this week | 84 |
+| Stars | 27,128 |
+| Forks | 3,402 |
+| Stars this week | 355 |
+
+---
+
+## 11. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) 🆕
+
+DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 9,988 |
+| Forks | 495 |
+| Stars this week | 691 |
+
+---
+
+## 12. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+
+The #1 Open Source Pentest Harness
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 6,678 |
+| Forks | 1,004 |
+| Stars this week | 1,142 |
+
+---
+
+## 13. [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
+
+A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 8,814 |
+| Forks | 786 |
+| Stars this week | 1,008 |
+
+---
+
+## 14. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) 🆕
+
+An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,153 |
+| Forks | 709 |
+| Stars this week | 830 |
+
+---
+
+## 15. [nab138/iloader](https://github.com/nab138/iloader) 🆕
+
+User friendly sideloader
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 6,525 |
+| Forks | 511 |
+| Stars this week | 342 |
+
+---
+
+## 16. [agegr/pi-web](https://github.com/agegr/pi-web)
+
+Web UI for the pi coding agent
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 9,905 |
+| Forks | 1,496 |
+| Stars this week | 1,098 |
+
+---
+
+## 17. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🆕
+
+Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 117,212 |
+| Forks | 11,425 |
+| Stars this week | 4,309 |
+
+---
+
+## 18. [meta/astryx](https://github.com/meta/astryx) 🆕
+
+An open source design system that's fully customizable and agent ready
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 38,367 |
+| Forks | 2,929 |
+| Stars this week | 1,301 |
 
 ---

@@ -1,9 +1,9 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-30T06:09:01Z
-**Total Repositories:** 14
-**New Entries:** 2
+**Snapshot Time:** 2026-12-31T06:08:10Z
+**Total Repositories:** 11
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
@@ -15,177 +15,138 @@ Skills, prompts, and scripts used to build and reproduce Gemini model demos
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 11,944 |
-| Forks | 742 |
-| Stars this week | 3,593 |
+| Stars | 12,153 |
+| Forks | 752 |
+| Stars this week | 3,561 |
 
 ---
 
-## 2. [mrdoob/three.js](https://github.com/mrdoob/three.js)
-
-JavaScript 3D Library.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 123,411 |
-| Forks | 37,618 |
-| Stars this week | 1,310 |
-
----
-
-## 3. [sveltejs/svelte](https://github.com/sveltejs/svelte)
-
-web development for the rest of us
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 90,552 |
-| Forks | 5,476 |
-| Stars this week | 393 |
-
----
-
-## 4. [webpack/webpack](https://github.com/webpack/webpack)
-
-A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through "loaders", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 66,019 |
-| Forks | 9,511 |
-| Stars this week | 33 |
-
----
-
-## 5. [mui/material-ui](https://github.com/mui/material-ui)
-
-Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 99,616 |
-| Forks | 32,464 |
-| Stars this week | 95 |
-
----
-
-## 6. [HeyPuter/everything](https://github.com/HeyPuter/everything)
+## 2. [HeyPuter/everything](https://github.com/HeyPuter/everything)
 
 We're rebuilding and open-sourcing the world’s software from scratch.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 17,989 |
-| Forks | 1,721 |
-| Stars this week | 5,631 |
+| Stars | 18,950 |
+| Forks | 1,797 |
+| Stars this week | 7,508 |
 
 ---
 
-## 7. [chartjs/Chart.js](https://github.com/chartjs/Chart.js)
-
-Simple HTML5 Charts using the <canvas> tag
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 67,931 |
-| Forks | 12,108 |
-| Stars this week | 46 |
-
----
-
-## 8. [vercel/next.js](https://github.com/vercel/next.js)
-
-The React Framework
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 144,190 |
-| Forks | 32,179 |
-| Stars this week | 287 |
-
----
-
-## 9. [axios/axios](https://github.com/axios/axios)
-
-Promise based HTTP client for the browser and node.js
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 109,629 |
-| Forks | 12,165 |
-| Stars this week | 174 |
-
----
-
-## 10. [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
+## 3. [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
 
 Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,712 |
-| Forks | 951 |
-| Stars this week | 236 |
+| Stars | 12,741 |
+| Forks | 957 |
+| Stars this week | 230 |
 
 ---
 
-## 11. [eslint/eslint](https://github.com/eslint/eslint)
+## 4. [mrdoob/three.js](https://github.com/mrdoob/three.js)
 
-Find and fix problems in your JavaScript code.
+JavaScript 3D Library.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 27,827 |
-| Forks | 5,256 |
-| Stars this week | 93 |
+| Stars | 123,566 |
+| Forks | 37,649 |
+| Stars this week | 1,331 |
 
 ---
 
-## 12. [playcanvas/engine](https://github.com/playcanvas/engine) 🆕
+## 5. [MyLuxy/overdrive](https://github.com/MyLuxy/overdrive) 🆕
 
-Open-source web graphics engine built on WebGPU and WebGL2
+Overdrive, a PS5 homebrew game store with 3,000+ games.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 17,650 |
-| Forks | 2,127 |
-| Stars this week | 101 |
+| Stars | 1,908 |
+| Forks | 340 |
+| Stars this week | 307 |
 
 ---
 
-## 13. [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) 🆕
+## 6. [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d)
 
 Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 823 |
-| Forks | 97 |
+| Stars | 840 |
+| Forks | 99 |
 | Stars this week | 152 |
 
 ---
 
-## 14. [greensock/GSAP](https://github.com/greensock/GSAP)
+## 7. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) 🆕
 
-GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
+All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,392 |
-| Forks | 2,719 |
-| Stars this week | 554 |
+| Stars | 8,618 |
+| Forks | 732 |
+| Stars this week | 944 |
+
+---
+
+## 8. [affaan-m/ECC](https://github.com/affaan-m/ECC) 🆕
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 332,363 |
+| Forks | 48,342 |
+| Stars this week | 5,160 |
+
+---
+
+## 9. [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) 🆕
+
+从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 160,099 |
+| Forks | 46,019 |
+| Stars this week | 190 |
+
+---
+
+## 10. [rorygallagher2024/glasshouse](https://github.com/rorygallagher2024/glasshouse) 🆕
+
+Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 3,144 |
+| Forks | 258 |
+| Stars this week | 315 |
+
+---
+
+## 11. [playcanvas/engine](https://github.com/playcanvas/engine)
+
+Open-source web graphics engine built on WebGPU and WebGL2
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 17,665 |
+| Forks | 2,132 |
+| Stars this week | 105 |
 
 ---

@@ -1,137 +1,111 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-30T06:08:56Z
-**Total Repositories:** 10
-**New Entries:** 9
-**Quality Score:** 96.00/100
+**Snapshot Time:** 2026-12-31T06:08:05Z
+**Total Repositories:** 8
+**New Entries:** 5
+**Quality Score:** 95.00/100
 
 ---
 
-## 1. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS) 🆕
-
-Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,196 |
-| Forks | 200 |
-| Stars today | 71 |
-
----
-
-## 2. [benbishop028-arch/Horizon-Maps](https://github.com/benbishop028-arch/Horizon-Maps) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 421 |
-| Forks | 47 |
-| Stars today | 17 |
-
----
-
-## 3. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
-
-Android app for streaming and downloading media.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 11,811 |
-| Forks | 1,349 |
-| Stars today | 17 |
-
----
-
-## 4. [MatsuriDayo/NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid) 🆕
-
-NekoBox for Android / sing-box / universal proxy toolchain for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 23,801 |
-| Forks | 2,057 |
-| Stars today | 9 |
-
----
-
-## 5. [AbrahamPaulJ/nightmare-mobile](https://github.com/AbrahamPaulJ/nightmare-mobile) 🆕
-
-Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image and Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 583 |
-| Forks | 61 |
-| Stars today | 14 |
-
----
-
-## 6. [komikku-app/komikku](https://github.com/komikku-app/komikku) 🆕
-
-Free and open source manga reader for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 5,244 |
-| Forks | 394 |
-| Stars today | 13 |
-
----
-
-## 7. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) 🆕
+## 1. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard)
 
 Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,409 |
-| Forks | 154 |
-| Stars today | 108 |
+| Stars | 2,445 |
+| Forks | 161 |
+| Stars today | 50 |
 
 ---
 
-## 8. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
-
-The Kotlin Programming Language.
+## 2. [benbishop028-arch/Horizon-Maps](https://github.com/benbishop028-arch/Horizon-Maps)
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 53,710 |
-| Forks | 6,538 |
-| Stars today | 6 |
+| Stars | 436 |
+| Forks | 47 |
+| Stars today | 22 |
 
 ---
 
-## 9. [weenas/castbay](https://github.com/weenas/castbay) 🆕
+## 3. [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer) 🆕
 
-CastBay 映湾投屏: a free, open-source AirPlay, MiPlay and DLNA receiver for Android big screens — TVs, TV boxes, car displays and tablets. Screen mirroring, music with lyrics, video casting.
+A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 306 |
-| Forks | 33 |
-| Stars today | 71 |
+| Stars | 5,369 |
+| Forks | 217 |
+| Stars today | 27 |
 
 ---
 
-## 10. [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink) 🆕
+## 4. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS)
 
-CarPlay and Android Auto in one app for car head units: auto-detects iPhone or Android phone (based on DiPlay and DiAuto)
+Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 416 |
-| Forks | 64 |
-| Stars today | 4 |
+| Stars | 1,358 |
+| Forks | 219 |
+| Stars today | 101 |
+
+---
+
+## 5. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) 🆕
+
+The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 7,762 |
+| Forks | 1,197 |
+| Stars today | 21 |
+
+---
+
+## 6. [PimpinPumpkin/Vela](https://github.com/PimpinPumpkin/Vela) 🆕
+
+Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 3,229 |
+| Forks | 197 |
+| Stars today | 15 |
+
+---
+
+## 7. [Davidona/StreamVault-IPTV](https://github.com/Davidona/StreamVault-IPTV) 🆕
+
+StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,209 |
+| Forks | 202 |
+| Stars today | 5 |
+
+---
+
+## 8. [ModinMobileSTS/SlayTheAmethystModded](https://github.com/ModinMobileSTS/SlayTheAmethystModded) 🆕
+
+A modded Slay the Spire I/II experience on Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 731 |
+| Forks | 19 |
+| Stars today | 26 |
 
 ---

@@ -1,152 +1,216 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-30T06:08:41Z
-**Total Repositories:** 11
-**New Entries:** 6
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2026-12-31T06:07:52Z
+**Total Repositories:** 16
+**New Entries:** 9
+**Quality Score:** 98.12/100
 
 ---
 
-## 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+## 1. [cursor/plugins](https://github.com/cursor/plugins) 🆕
+
+Cursor plugin specification and official plugins
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 33,173 |
+| Forks | 3,522 |
+| Stars today | 2,574 |
+
+---
+
+## 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,602 |
-| Forks | 1,107 |
-| Stars today | 2,086 |
+| Stars | 15,092 |
+| Forks | 1,211 |
+| Stars today | 2,326 |
 
 ---
 
-## 2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-Autonomous Hacking Agent for Red Team
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 30,810 |
-| Forks | 5,422 |
-| Stars today | 2,508 |
-
----
-
-## 3. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-
-📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 24,078 |
-| Forks | 3,106 |
-| Stars today | 1,197 |
-
----
-
-## 4. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-
-Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 5,428 |
-| Forks | 2,215 |
-| Stars today | 1,877 |
-
----
-
-## 5. [shinyobjectz/raea](https://github.com/shinyobjectz/raea) 🆕
-
-Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 8,215 |
-| Forks | 616 |
-| Stars today | 295 |
-
----
-
-## 6. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) 🆕
-
-RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 96,832 |
-| Forks | 11,874 |
-| Stars today | 280 |
-
----
-
-## 7. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-
-Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 130,638 |
-| Forks | 11,722 |
-| Stars today | 1,676 |
-
----
-
-## 8. [mattpocock/skills](https://github.com/mattpocock/skills) 🆕
+## 3. [mattpocock/skills](https://github.com/mattpocock/skills)
 
 Skills for Real Engineers. Straight from my .agents directory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 361,229 |
-| Forks | 30,563 |
-| Stars today | 1,134 |
+| Stars | 362,708 |
+| Forks | 30,670 |
+| Stars today | 1,689 |
 
 ---
 
-## 9. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 🆕
+## 4. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) 🆕
+
+VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 46,903 |
+| Forks | 5,301 |
+| Stars today | 495 |
+
+---
+
+## 5. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 133,251 |
-| Forks | 8,163 |
-| Stars today | 561 |
+| Stars | 134,229 |
+| Forks | 8,209 |
+| Stars today | 1,065 |
 
 ---
 
-## 10. [HeyPuter/everything](https://github.com/HeyPuter/everything) 🆕
+## 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-We're rebuilding and open-sourcing the world’s software from scratch.
+Autonomous Hacking Agent for Red Team
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 32,416 |
+| Forks | 5,698 |
+| Stars today | 2,052 |
+
+---
+
+## 7. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
+
+RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 97,336 |
+| Forks | 11,924 |
+| Stars today | 635 |
+
+---
+
+## 8. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
+
+Paused. Updates: thisnick.me/updates
+
+| Metric | Value |
+|--------|-------|
+| Language | HTML |
+| Stars | 5,808 |
+| Forks | 2,350 |
+| Stars today | 1,024 |
+
+---
+
+## 9. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) 🆕
+
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 17,989 |
-| Forks | 1,721 |
-| Stars today | 692 |
+| Stars | 70,107 |
+| Forks | 10,499 |
+| Stars today | 313 |
 
 ---
 
-## 11. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) 🆕
+## 10. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) 🆕
+
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 89,980 |
+| Forks | 7,242 |
+| Stars today | 403 |
+
+---
+
+## 11. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) 🆕
+
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 226,643 |
+| Forks | 11,817 |
+| Stars today | 515 |
+
+---
+
+## 12. [obra/superpowers](https://github.com/obra/superpowers) 🆕
+
+An agentic skills framework & software development methodology that works.
+
+| Metric | Value |
+|--------|-------|
+| Language | Shell |
+| Stars | 346,269 |
+| Forks | 30,678 |
+| Stars today | 541 |
+
+---
+
+## 13. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) 🆕
+
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,341 |
+| Forks | 479 |
+| Stars today | 1,170 |
+
+---
+
+## 14. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) 🆕
+
+Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 2,929 |
+| Forks | 437 |
+| Stars today | 520 |
+
+---
+
+## 15. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 The agent that grows with you
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 277,690 |
-| Forks | 63,859 |
-| Stars today | 390 |
+| Stars | 278,363 |
+| Forks | 63,968 |
+| Stars today | 776 |
+
+---
+
+## 16. [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) 🆕
+
+LIST OF ALL MY JAILBREAKS
+
+| Metric | Value |
+|--------|-------|
+| Stars | 33,270 |
+| Forks | 6,855 |
+| Stars today | 1,164 |
 
 ---

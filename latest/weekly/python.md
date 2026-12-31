@@ -1,9 +1,9 @@
 # GitHub Trending - Python
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-30T06:09:00Z
-**Total Repositories:** 21
-**New Entries:** 2
+**Snapshot Time:** 2026-12-31T06:08:09Z
+**Total Repositories:** 20
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
@@ -15,22 +15,22 @@
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 24,078 |
-| Forks | 3,106 |
-| Stars this week | 7,285 |
+| Stars | 24,678 |
+| Forks | 3,177 |
+| Stars this week | 8,288 |
 
 ---
 
-## 2. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) 🆕
+## 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
-NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 14,628 |
-| Forks | 1,314 |
-| Stars this week | 7,007 |
+| Stars | 15,093 |
+| Forks | 1,211 |
+| Stars this week | 7,338 |
 
 ---
 
@@ -41,191 +41,191 @@ Reverse engineer any website into a typed API client. Works with Claude Code, Co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,563 |
-| Forks | 1,451 |
-| Stars this week | 8,120 |
+| Stars | 16,244 |
+| Forks | 1,501 |
+| Stars this week | 7,506 |
 
 ---
 
-## 4. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+## 4. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 13,602 |
-| Forks | 1,107 |
-| Stars this week | 5,225 |
+| Stars | 15,047 |
+| Forks | 1,370 |
+| Stars this week | 4,788 |
 
 ---
 
-## 5. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
-
-real time face swap and one-click video deepfake with only a single image
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 103,309 |
-| Forks | 14,971 |
-| Stars this week | 2,906 |
-
----
-
-## 6. [google/GNM](https://github.com/google/GNM)
-
-An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 11,467 |
-| Forks | 1,057 |
-| Stars this week | 3,589 |
-
----
-
-## 7. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+## 5. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 176,006 |
-| Forks | 18,204 |
-| Stars this week | 8,920 |
+| Stars | 176,824 |
+| Forks | 18,265 |
+| Stars this week | 8,594 |
 
 ---
 
-## 8. [mlflow/mlflow](https://github.com/mlflow/mlflow)
-
-The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 30,886 |
-| Forks | 6,870 |
-| Stars this week | 1,505 |
-
----
-
-## 9. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+## 6. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 130,638 |
-| Forks | 11,722 |
-| Stars this week | 6,938 |
+| Stars | 131,406 |
+| Forks | 11,783 |
+| Stars this week | 8,092 |
 
 ---
 
-## 10. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
-
-Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 9,457 |
-| Forks | 1,217 |
-| Stars this week | 2,594 |
-
----
-
-## 11. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-
-"Vibe-Trading: Your Personal Trading Agent"
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 44,907 |
-| Forks | 6,999 |
-| Stars this week | 2,686 |
-
----
-
-## 12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-Autonomous Hacking Agent for Red Team
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 30,811 |
-| Forks | 5,422 |
-| Stars this week | 7,201 |
-
----
-
-## 13. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+## 7. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
 
 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 89,146 |
-| Forks | 7,202 |
-| Stars this week | 3,455 |
+| Stars | 89,981 |
+| Forks | 7,242 |
+| Stars this week | 3,770 |
 
 ---
 
-## 14. [pydantic/pydantic](https://github.com/pydantic/pydantic)
+## 8. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 
-Data validation using Python type hints
+Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 30,557 |
-| Forks | 3,447 |
-| Stars this week | 540 |
+| Stars | 9,650 |
+| Forks | 1,233 |
+| Stars this week | 2,790 |
 
 ---
 
-## 15. [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
+## 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 
-Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
+real time face swap and one-click video deepfake with only a single image
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,872 |
-| Forks | 405 |
-| Stars this week | 603 |
+| Stars | 103,618 |
+| Forks | 14,993 |
+| Stars this week | 2,399 |
 
 ---
 
-## 16. [pytorch/pytorch](https://github.com/pytorch/pytorch)
+## 10. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-Tensors and Dynamic neural networks in Python with strong GPU acceleration
+Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 106,562 |
-| Forks | 30,418 |
-| Stars this week | 400 |
+| Stars | 32,418 |
+| Forks | 5,698 |
+| Stars this week | 8,483 |
 
 ---
 
-## 17. [wagtail/wagtail](https://github.com/wagtail/wagtail) 🆕
+## 11. [google/GNM](https://github.com/google/GNM)
 
-A Django content management system focused on flexibility and user experience
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 21,008 |
-| Forks | 4,803 |
-| Stars this week | 154 |
+| Stars | 11,684 |
+| Forks | 1,076 |
+| Stars this week | 2,832 |
+
+---
+
+## 12. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+
+"Vibe-Trading: Your Personal Trading Agent"
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 45,031 |
+| Forks | 7,007 |
+| Stars this week | 2,138 |
+
+---
+
+## 13. [mlflow/mlflow](https://github.com/mlflow/mlflow)
+
+The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 30,913 |
+| Forks | 6,875 |
+| Stars this week | 1,579 |
+
+---
+
+## 14. [bytedance/deer-flow](https://github.com/bytedance/deer-flow) 🆕
+
+An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 87,917 |
+| Forks | 12,600 |
+| Stars this week | 998 |
+
+---
+
+## 15. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) 🆕
+
+VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 46,903 |
+| Forks | 5,301 |
+| Stars this week | 1,958 |
+
+---
+
+## 16. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+
+4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 56,070 |
+| Forks | 8,044 |
+| Stars this week | 1,472 |
+
+---
+
+## 17. [HuskerMinion/techo5-dot](https://github.com/HuskerMinion/techo5-dot) 🆕
+
+Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 792 |
+| Forks | 78 |
+| Stars this week | 224 |
 
 ---
 
@@ -236,9 +236,9 @@ Agent Skills for Google products and technologies
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 27,962 |
-| Forks | 2,322 |
-| Stars this week | 1,349 |
+| Stars | 28,021 |
+| Forks | 2,326 |
+| Stars this week | 1,005 |
 
 ---
 
@@ -249,34 +249,21 @@ A Python framework for GPU-accelerated simulation, robotics, and machine learnin
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,959 |
-| Forks | 884 |
-| Stars this week | 1,438 |
+| Stars | 9,000 |
+| Forks | 890 |
+| Stars this week | 1,497 |
 
 ---
 
-## 20. [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator)
+## 20. [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) 🆕
 
-Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
+Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 1,517 |
-| Forks | 498 |
-| Stars this week | 209 |
-
----
-
-## 21. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 55,934 |
-| Forks | 8,019 |
-| Stars this week | 1,800 |
+| Stars | 12,681 |
+| Forks | 3,260 |
+| Stars this week | 1,444 |
 
 ---

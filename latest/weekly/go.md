@@ -1,9 +1,9 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-30T06:09:07Z
-**Total Repositories:** 21
-**New Entries:** 3
+**Snapshot Time:** 2026-12-31T06:08:16Z
+**Total Repositories:** 20
+**New Entries:** 13
 **Quality Score:** 100.00/100
 
 ---
@@ -15,268 +15,255 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 62,347 |
-| Forks | 4,851 |
-| Stars this week | 2,568 |
+| Stars | 62,408 |
+| Forks | 4,858 |
+| Stars this week | 2,204 |
 
 ---
 
-## 2. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
-
-Production-Grade Container Scheduling and Management
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 128,016 |
-| Forks | 44,651 |
-| Stars this week | 323 |
-
----
-
-## 3. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
+## 2. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
 
 Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,496 |
-| Forks | 286 |
-| Stars this week | 584 |
+| Stars | 2,532 |
+| Forks | 300 |
+| Stars this week | 574 |
 
 ---
 
-## 4. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+## 3. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
 
 Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,130 |
-| Forks | 179 |
-| Stars this week | 1,436 |
+| Stars | 3,205 |
+| Forks | 184 |
+| Stars this week | 1,496 |
 
 ---
 
-## 5. [gin-gonic/gin](https://github.com/gin-gonic/gin)
-
-Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 89,890 |
-| Forks | 8,915 |
-| Stars this week | 118 |
-
----
-
-## 6. [gohugoio/hugo](https://github.com/gohugoio/hugo)
-
-The world’s fastest framework for building websites.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 91,109 |
-| Forks | 8,496 |
-| Stars this week | 310 |
-
----
-
-## 7. [go-gitea/gitea](https://github.com/go-gitea/gitea) 🆕
-
-Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 59,924 |
-| Forks | 7,603 |
-| Stars this week | 161 |
-
----
-
-## 8. [pingcap/tidb](https://github.com/pingcap/tidb)
-
-TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 40,903 |
-| Forks | 6,370 |
-| Stars this week | 42 |
-
----
-
-## 9. [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
+## 4. [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
 
 OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,253 |
-| Forks | 233 |
-| Stars this week | 620 |
+| Stars | 1,291 |
+| Forks | 243 |
+| Stars this week | 646 |
 
 ---
 
-## 10. [hashicorp/terraform](https://github.com/hashicorp/terraform)
+## 5. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) 🆕
 
-Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
+RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 50,678 |
-| Forks | 10,608 |
-| Stars this week | 137 |
+| Stars | 97,338 |
+| Forks | 11,924 |
+| Stars this week | 1,363 |
 
 ---
 
-## 11. [etcd-io/etcd](https://github.com/etcd-io/etcd)
-
-Distributed reliable key-value store for the most critical data of a distributed system
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 52,905 |
-| Forks | 10,715 |
-| Stars this week | 91 |
-
----
-
-## 12. [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach)
-
-CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 32,754 |
-| Forks | 4,206 |
-| Stars this week | 34 |
-
----
-
-## 13. [golang/go](https://github.com/golang/go)
-
-The Go programming language
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 138,724 |
-| Forks | 19,619 |
-| Stars this week | 471 |
-
----
-
-## 14. [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)
+## 6. [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)
 
 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,522 |
-| Forks | 610 |
-| Stars this week | 318 |
+| Stars | 2,546 |
+| Forks | 616 |
+| Stars this week | 315 |
 
 ---
 
-## 15. [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger)
+## 7. [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) 🆕
 
-CNCF Jaeger, a Distributed Tracing Platform
+Go implementation of the Ethereum protocol
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 23,584 |
-| Forks | 3,438 |
-| Stars this week | 31 |
+| Stars | 51,527 |
+| Forks | 22,102 |
+| Stars this week | 34 |
 
 ---
 
-## 16. [go-gorm/gorm](https://github.com/go-gorm/gorm) 🆕
+## 8. [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) 🆕
 
-The fantastic ORM library for Golang, aims to be developer friendly
+Send push notifications to your phone or desktop using PUT/POST
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,066 |
-| Forks | 4,283 |
-| Stars this week | 20 |
+| Stars | 36,476 |
+| Forks | 1,861 |
+| Stars this week | 174 |
 
 ---
 
-## 17. [evanw/esbuild](https://github.com/evanw/esbuild) 🆕
+## 9. [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) 🆕
 
-An extremely fast bundler for the web
+Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 40,411 |
-| Forks | 1,447 |
-| Stars this week | 126 |
+| Stars | 16,454 |
+| Forks | 833 |
+| Stars this week | 156 |
 
 ---
 
-## 18. [podman-container-tools/podman](https://github.com/podman-container-tools/podman)
+## 10. [meshery/meshery](https://github.com/meshery/meshery) 🆕
 
-Podman: A tool for managing OCI containers and pods.
+Meshery, the cloud native manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 33,638 |
-| Forks | 3,548 |
-| Stars this week | 74 |
+| Stars | 12,811 |
+| Forks | 4,739 |
+| Stars this week | 164 |
 
 ---
 
-## 19. [rancher/rancher](https://github.com/rancher/rancher)
+## 11. [netbirdio/netbird](https://github.com/netbirdio/netbird) 🆕
 
-Complete container management platform
+NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,504 |
-| Forks | 3,272 |
-| Stars this week | 29 |
+| Stars | 32,431 |
+| Forks | 1,999 |
+| Stars this week | 372 |
 
 ---
 
-## 20. [pulumi/pulumi](https://github.com/pulumi/pulumi)
+## 12. [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) 🆕
 
-Pulumi - Infrastructure as Code in any programming language 🚀
+Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,055 |
-| Forks | 1,561 |
-| Stars this week | 25 |
+| Stars | 45,048 |
+| Forks | 4,478 |
+| Stars this week | 70 |
 
 ---
 
-## 21. [traefik/traefik](https://github.com/traefik/traefik)
+## 13. [glanceapp/glance](https://github.com/glanceapp/glance) 🆕
 
-The Cloud Native Application Proxy
+A self-hosted dashboard that puts all your feeds in one place
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 66,250 |
-| Forks | 6,446 |
-| Stars this week | 147 |
+| Stars | 38,883 |
+| Forks | 1,598 |
+| Stars this week | 150 |
+
+---
+
+## 14. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) 🆕
+
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 60,119 |
+| Forks | 21,638 |
+| Stars this week | 8,999 |
+
+---
+
+## 15. [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) 🆕
+
+Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 10,627 |
+| Forks | 1,571 |
+| Stars this week | 316 |
+
+---
+
+## 16. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
+
+Production-Grade Container Scheduling and Management
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 128,059 |
+| Forks | 44,659 |
+| Stars this week | 329 |
+
+---
+
+## 17. [superplanehq/superplane](https://github.com/superplanehq/superplane) 🆕
+
+Open source workflow engine for building your software factory.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 11,209 |
+| Forks | 795 |
+| Stars this week | 580 |
+
+---
+
+## 18. [gin-gonic/gin](https://github.com/gin-gonic/gin)
+
+Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 89,899 |
+| Forks | 8,916 |
+| Stars this week | 115 |
+
+---
+
+## 19. [gastownhall/gascity](https://github.com/gastownhall/gascity) 🆕
+
+Orchestration-builder SDK for multi-agent coding workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 1,749 |
+| Forks | 529 |
+| Stars this week | 47 |
+
+---
+
+## 20. [strelov1/freehire](https://github.com/strelov1/freehire) 🆕
+
+Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 4,308 |
+| Forks | 456 |
+| Stars this week | 205 |
 
 ---

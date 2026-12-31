@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-30T06:09:32Z
-**Total Repositories:** 20
-**New Entries:** 1
+**Snapshot Time:** 2026-12-31T06:08:40Z
+**Total Repositories:** 19
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Apache Kafka - A distributed event streaming platform
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,568 |
-| Forks | 15,828 |
-| Stars this month | 449 |
+| Stars | 34,574 |
+| Forks | 15,832 |
+| Stars this month | 461 |
 
 ---
 
@@ -28,9 +28,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,809 |
-| Forks | 9,461 |
-| Stars this month | 761 |
+| Stars | 38,826 |
+| Forks | 9,469 |
+| Stars this month | 776 |
 
 ---
 
@@ -41,9 +41,9 @@ Telegram for Android source
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,863 |
-| Forks | 11,289 |
-| Stars this month | 460 |
+| Stars | 30,895 |
+| Forks | 11,318 |
+| Stars this month | 486 |
 
 ---
 
@@ -54,22 +54,22 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 68,209 |
-| Forks | 8,915 |
-| Stars this month | 2,390 |
+| Stars | 68,289 |
+| Forks | 8,934 |
+| Stars this month | 2,447 |
 
 ---
 
-## 5. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
+## 5. [apache/cassandra](https://github.com/apache/cassandra)
 
-🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.
+Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 980 |
-| Forks | 62 |
-| Stars this month | 512 |
+| Stars | 10,206 |
+| Forks | 4,016 |
+| Stars this month | 88 |
 
 ---
 
@@ -80,9 +80,9 @@ MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 913 |
-| Forks | 93 |
-| Stars this month | 466 |
+| Stars | 951 |
+| Forks | 95 |
+| Stars this month | 509 |
 
 ---
 
@@ -93,9 +93,9 @@ Magic tool for pentest from your android device!
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,605 |
-| Forks | 389 |
-| Stars this month | 425 |
+| Stars | 2,609 |
+| Forks | 390 |
+| Stars this month | 435 |
 
 ---
 
@@ -106,9 +106,9 @@ Morphe Patches
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 5,954 |
-| Forks | 565 |
-| Stars this month | 732 |
+| Stars | 5,980 |
+| Forks | 569 |
+| Stars this month | 756 |
 
 ---
 
@@ -119,9 +119,9 @@ Open source GPS tracking platform - self-hosted or managed, 200+ device protocol
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,495 |
-| Forks | 3,590 |
-| Stars this month | 298 |
+| Stars | 8,504 |
+| Forks | 3,596 |
+| Stars this month | 312 |
 
 ---
 
@@ -132,9 +132,9 @@ Free implementation of Play Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,054 |
-| Forks | 3,523 |
-| Stars this month | 566 |
+| Stars | 16,063 |
+| Forks | 3,528 |
+| Stars this month | 583 |
 
 ---
 
@@ -145,9 +145,9 @@ A libre lightweight streaming front-end for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,710 |
-| Forks | 4,178 |
-| Stars this month | 793 |
+| Stars | 41,728 |
+| Forks | 4,181 |
+| Stars this month | 817 |
 
 ---
 
@@ -159,60 +159,60 @@ Desktop/Android/HTML5/iOS Java game development framework
 |--------|-------|
 | Language | Java |
 | Stars | 25,698 |
-| Forks | 6,552 |
-| Stars this month | 180 |
+| Forks | 6,551 |
+| Stars this month | 182 |
 
 ---
 
-## 13. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) 🆕
+## 13. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
 
 Open, Multi-modal Catalog for Data & AI
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,495 |
-| Forks | 821 |
-| Stars this month | 910 |
+| Stars | 4,503 |
+| Forks | 822 |
+| Stars this month | 919 |
 
 ---
 
-## 14. [crimera/piko](https://github.com/crimera/piko)
+## 14. [PaperMC/Paper](https://github.com/PaperMC/Paper) 🆕
 
-morphe patches for twitter and instagram
+The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,517 |
-| Forks | 336 |
-| Stars this month | 413 |
+| Stars | 12,921 |
+| Forks | 3,587 |
+| Stars this month | 107 |
 
 ---
 
-## 15. [termux/termux-api](https://github.com/termux/termux-api)
+## 15. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
 
-Termux add-on app which exposes device functionality as API to command line programs.
+Dual pane Android file manager with focus on APKs
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,967 |
-| Forks | 1,100 |
-| Stars this month | 237 |
+| Stars | 1,269 |
+| Forks | 171 |
+| Stars this month | 546 |
 
 ---
 
-## 16. [apache/cassandra](https://github.com/apache/cassandra)
+## 16. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
 
-Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
+The API and the developer guide for Shizuku and Sui.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 10,210 |
-| Forks | 4,020 |
-| Stars this month | 88 |
+| Stars | 3,041 |
+| Forks | 1,467 |
+| Stars this month | 196 |
 
 ---
 
@@ -223,47 +223,34 @@ Spring Framework
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 60,388 |
-| Forks | 39,896 |
-| Stars this month | 159 |
+| Stars | 60,387 |
+| Forks | 39,924 |
+| Stars this month | 165 |
 
 ---
 
-## 18. [quarkusio/quarkus](https://github.com/quarkusio/quarkus)
+## 18. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) 🆕
+
+Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 811 |
+| Forks | 148 |
+| Stars this month | 455 |
+
+---
+
+## 19. [quarkusio/quarkus](https://github.com/quarkusio/quarkus)
 
 Quarkus: Supersonic Subatomic Java.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,063 |
+| Stars | 16,060 |
 | Forks | 3,467 |
-| Stars this month | 101 |
-
----
-
-## 19. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
-
-The API and the developer guide for Shizuku and Sui.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 3,032 |
-| Forks | 1,463 |
-| Stars this month | 187 |
-
----
-
-## 20. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
-
-Dual pane Android file manager with focus on APKs
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,253 |
-| Forks | 168 |
-| Stars this month | 524 |
+| Stars this month | 102 |
 
 ---

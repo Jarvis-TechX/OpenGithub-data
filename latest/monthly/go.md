@@ -1,8 +1,8 @@
 # GitHub Trending - Go
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-30T06:09:26Z
-**Total Repositories:** 24
+**Snapshot Time:** 2026-12-31T06:08:35Z
+**Total Repositories:** 22
 **New Entries:** 2
 **Quality Score:** 100.00/100
 
@@ -15,9 +15,9 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 58,580 |
-| Forks | 21,035 |
-| Stars this month | 32,580 |
+| Stars | 60,119 |
+| Forks | 21,638 |
+| Stars this month | 34,314 |
 
 ---
 
@@ -28,9 +28,9 @@ The Cloud Native Application Proxy
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 66,250 |
+| Stars | 66,274 |
 | Forks | 6,446 |
-| Stars this month | 733 |
+| Stars this month | 769 |
 
 ---
 
@@ -41,9 +41,9 @@ A curated list of awesome Go frameworks, libraries and software
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 202,784 |
-| Forks | 13,921 |
-| Stars this month | 6,567 |
+| Stars | 203,014 |
+| Forks | 13,922 |
+| Stars this month | 6,827 |
 
 ---
 
@@ -54,9 +54,9 @@ The easiest, most secure way to use WireGuard and 2FA.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 42,029 |
-| Forks | 3,797 |
-| Stars this month | 2,463 |
+| Stars | 42,103 |
+| Forks | 3,807 |
+| Stars this month | 2,539 |
 
 ---
 
@@ -67,22 +67,22 @@ The easiest, most secure way to use WireGuard and 2FA.
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 41,241 |
-| Forks | 2,229 |
-| Stars this month | 1,074 |
+| Stars | 41,249 |
+| Forks | 2,231 |
+| Stars this month | 1,093 |
 
 ---
 
-## 6. [grafana/grafana](https://github.com/grafana/grafana)
+## 6. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
 
-The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
+RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 78,638 |
-| Forks | 15,137 |
-| Stars this month | 795 |
+| Stars | 97,338 |
+| Forks | 11,924 |
+| Stars this month | 2,458 |
 
 ---
 
@@ -93,22 +93,22 @@ The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, a
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 62,362 |
-| Forks | 8,190 |
-| Stars this month | 4,127 |
+| Stars | 62,521 |
+| Forks | 8,209 |
+| Stars this month | 4,347 |
 
 ---
 
-## 8. [syncthing/syncthing](https://github.com/syncthing/syncthing)
+## 8. [FiloSottile/age](https://github.com/FiloSottile/age) 🆕
 
-Open Source Continuous File Synchronization
+A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 92,318 |
-| Forks | 5,731 |
-| Stars this month | 1,676 |
+| Stars | 25,184 |
+| Forks | 722 |
+| Stars this month | 789 |
 
 ---
 
@@ -119,35 +119,35 @@ Lightweight Kubernetes
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 34,866 |
-| Forks | 2,848 |
-| Stars this month | 439 |
+| Stars | 34,867 |
+| Forks | 2,849 |
+| Stars this month | 447 |
 
 ---
 
-## 10. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
+## 10. [grafana/grafana](https://github.com/grafana/grafana)
 
-Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 4,588 |
-| Forks | 2,635 |
-| Stars this month | 1,834 |
+| Stars | 78,653 |
+| Forks | 15,147 |
+| Stars this month | 812 |
 
 ---
 
-## 11. [rancher/rancher](https://github.com/rancher/rancher)
+## 11. [syncthing/syncthing](https://github.com/syncthing/syncthing)
 
-Complete container management platform
+Open Source Continuous File Synchronization
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 26,504 |
-| Forks | 3,272 |
-| Stars this month | 476 |
+| Stars | 92,363 |
+| Forks | 5,730 |
+| Stars this month | 1,723 |
 
 ---
 
@@ -158,9 +158,9 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 41,503 |
-| Forks | 1,150 |
-| Stars this month | 1,701 |
+| Stars | 41,519 |
+| Forks | 1,155 |
+| Stars this month | 1,726 |
 
 ---
 
@@ -171,74 +171,74 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 62,042 |
-| Forks | 5,975 |
-| Stars this month | 858 |
+| Stars | 62,066 |
+| Forks | 5,980 |
+| Stars this month | 885 |
 
 ---
 
-## 14. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
+## 14. [rancher/rancher](https://github.com/rancher/rancher)
 
-A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+Complete container management platform
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 30,666 |
-| Forks | 2,010 |
-| Stars this month | 2,621 |
+| Stars | 26,499 |
+| Forks | 3,271 |
+| Stars this month | 481 |
 
 ---
 
-## 15. [istio/istio](https://github.com/istio/istio)
+## 15. [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
+
+Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 4,652 |
+| Forks | 2,679 |
+| Stars this month | 1,912 |
+
+---
+
+## 16. [istio/istio](https://github.com/istio/istio)
 
 Connect, secure, control, and observe services.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 38,646 |
-| Forks | 8,523 |
-| Stars this month | 155 |
+| Stars | 38,641 |
+| Forks | 8,529 |
+| Stars this month | 159 |
 
 ---
 
-## 16. [juanfont/headscale](https://github.com/juanfont/headscale)
+## 17. [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)
+
+A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 30,716 |
+| Forks | 2,012 |
+| Stars this month | 2,678 |
+
+---
+
+## 18. [juanfont/headscale](https://github.com/juanfont/headscale)
 
 An open source, self-hosted implementation of the Tailscale control server
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 47,539 |
-| Forks | 2,703 |
-| Stars this month | 1,402 |
-
----
-
-## 17. [restic/restic](https://github.com/restic/restic)
-
-Fast, secure, efficient backup program
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 38,370 |
-| Forks | 2,083 |
-| Stars this month | 950 |
-
----
-
-## 18. [navidrome/navidrome](https://github.com/navidrome/navidrome)
-
-🎧 Your Personal Streaming Service
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 25,659 |
-| Forks | 1,934 |
-| Stars this month | 680 |
+| Stars | 47,587 |
+| Forks | 2,705 |
+| Stars this month | 1,448 |
 
 ---
 
@@ -249,73 +249,47 @@ Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 191,894 |
-| Forks | 20,012 |
-| Stars this month | 4,139 |
+| Stars | 192,005 |
+| Forks | 20,030 |
+| Stars this month | 4,270 |
 
 ---
 
-## 20. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) 🆕
+## 20. [etcd-io/etcd](https://github.com/etcd-io/etcd) 🆕
 
-RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+Distributed reliable key-value store for the most critical data of a distributed system
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 96,833 |
-| Forks | 11,874 |
-| Stars this month | 1,815 |
+| Stars | 52,916 |
+| Forks | 10,720 |
+| Stars this month | 325 |
 
 ---
 
-## 21. [cli/cli](https://github.com/cli/cli)
-
-GitHub’s official command line tool
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 47,905 |
-| Forks | 9,507 |
-| Stars this month | 905 |
-
----
-
-## 22. [fluxcd/flux2](https://github.com/fluxcd/flux2)
-
-Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 8,879 |
-| Forks | 861 |
-| Stars this month | 362 |
-
----
-
-## 23. [gohugoio/hugo](https://github.com/gohugoio/hugo)
+## 21. [gohugoio/hugo](https://github.com/gohugoio/hugo)
 
 The world’s fastest framework for building websites.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 91,109 |
-| Forks | 8,496 |
-| Stars this month | 634 |
+| Stars | 91,113 |
+| Forks | 8,500 |
+| Stars this month | 649 |
 
 ---
 
-## 24. [prometheus/prometheus](https://github.com/prometheus/prometheus) 🆕
+## 22. [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
 The Prometheus monitoring system and time series database.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 68,533 |
-| Forks | 11,235 |
-| Stars this month | 1,032 |
+| Stars | 68,563 |
+| Forks | 11,243 |
+| Stars this month | 1,061 |
 
 ---

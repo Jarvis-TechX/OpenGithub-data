@@ -1,126 +1,152 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-30T06:08:44Z
-**Total Repositories:** 9
-**New Entries:** 7
+**Snapshot Time:** 2026-12-31T06:07:55Z
+**Total Repositories:** 11
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [HeyPuter/everything](https://github.com/HeyPuter/everything)
-
-We're rebuilding and open-sourcing the world’s software from scratch.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 17,989 |
-| Forks | 1,721 |
-| Stars today | 692 |
-
----
-
-## 2. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🆕
-
-Production-grade engineering skills for AI coding agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 127,471 |
-| Forks | 13,272 |
-| Stars today | 256 |
-
----
-
-## 3. [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) 🆕
-
-dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 23,152 |
-| Forks | 6,544 |
-| Stars today | 331 |
-
----
-
-## 4. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) 🆕
+## 1. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
 Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 69,484 |
-| Forks | 10,429 |
-| Stars today | 375 |
+| Stars | 70,110 |
+| Forks | 10,499 |
+| Stars today | 313 |
 
 ---
 
-## 5. [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp)
+## 2. [HeyPuter/everything](https://github.com/HeyPuter/everything)
 
-MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.
+We're rebuilding and open-sourcing the world’s software from scratch.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,473 |
-| Forks | 209 |
-| Stars today | 46 |
+| Stars | 18,950 |
+| Forks | 1,797 |
+| Stars today | 1,644 |
 
 ---
 
-## 6. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) 🆕
+## 3. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 
-A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+Production-grade engineering skills for AI coding agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 91,208 |
-| Forks | 6,310 |
-| Stars today | 293 |
+| Stars | 127,622 |
+| Forks | 13,288 |
+| Stars today | 201 |
 
 ---
 
-## 7. [affaan-m/ECC](https://github.com/affaan-m/ECC) 🆕
+## 4. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) 🆕
 
-The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 331,849 |
-| Forks | 48,278 |
-| Stars today | 774 |
+| Stars | 222,822 |
+| Forks | 13,285 |
+| Stars today | 832 |
 
 ---
 
-## 8. [jgraph/drawio](https://github.com/jgraph/drawio) 🆕
+## 5. [rorygallagher2024/glasshouse](https://github.com/rorygallagher2024/glasshouse) 🆕
 
-draw.io is a JavaScript, client-side editor for general diagramming.
+Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 10,118 |
-| Forks | 1,463 |
-| Stars today | 21 |
+| Stars | 3,144 |
+| Forks | 258 |
+| Stars today | 79 |
 
 ---
 
-## 9. [liabru/matter-js](https://github.com/liabru/matter-js) 🆕
+## 6. [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) 🆕
 
-a 2D rigid body physics engine for the web ▲● ■
+⭐️ Companies that don't have a broken hiring process
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 18,903 |
-| Forks | 2,045 |
-| Stars today | 14 |
+| Stars | 54,967 |
+| Forks | 4,058 |
+| Stars today | 120 |
+
+---
+
+## 7. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) 🆕
+
+Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 33,982 |
+| Forks | 3,326 |
+| Stars today | 40 |
+
+---
+
+## 8. [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) 🆕
+
+The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 55,613 |
+| Forks | 2,877 |
+| Stars today | 151 |
+
+---
+
+## 9. [heydamir/unslop](https://github.com/heydamir/unslop) 🆕
+
+A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 35,714 |
+| Forks | 2,414 |
+| Stars today | 403 |
+
+---
+
+## 10. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) 🆕
+
+All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 8,618 |
+| Forks | 732 |
+| Stars today | 137 |
+
+---
+
+## 11. [markedjs/marked](https://github.com/markedjs/marked) 🆕
+
+A markdown parser and compiler. Built for speed.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 37,389 |
+| Forks | 4,043 |
+| Stars today | 4 |
 
 ---
