@@ -1,9 +1,9 @@
 # GitHub Trending - All
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-31T06:08:08Z
-**Total Repositories:** 13
-**New Entries:** 1
+**Snapshot Time:** 2027-01-01T06:42:52Z
+**Total Repositories:** 14
+**New Entries:** 3
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 24,678 |
-| Forks | 3,177 |
-| Stars this week | 8,288 |
+| Stars | 25,048 |
+| Forks | 3,208 |
+| Stars this week | 8,402 |
 
 ---
 
@@ -28,9 +28,9 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,092 |
-| Forks | 1,211 |
-| Stars this week | 7,338 |
+| Stars | 16,171 |
+| Forks | 1,311 |
+| Stars this week | 8,531 |
 
 ---
 
@@ -41,100 +41,100 @@ Reverse engineer any website into a typed API client. Works with Claude Code, Co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,244 |
-| Forks | 1,501 |
-| Stars this week | 7,506 |
+| Stars | 17,542 |
+| Forks | 1,622 |
+| Stars this week | 7,424 |
 
 ---
 
-## 4. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-
-NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 15,046 |
-| Forks | 1,370 |
-| Stars this week | 4,788 |
-
----
-
-## 5. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-
-An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 176,821 |
-| Forks | 18,265 |
-| Stars this week | 8,594 |
-
----
-
-## 6. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-
-Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 131,406 |
-| Forks | 11,783 |
-| Stars this week | 8,092 |
-
----
-
-## 7. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+## 4. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
 
 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 89,980 |
-| Forks | 7,242 |
-| Stars this week | 3,770 |
+| Stars | 90,753 |
+| Forks | 7,283 |
+| Stars this week | 4,706 |
 
 ---
 
-## 8. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+## 5. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
-Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 9,650 |
-| Forks | 1,233 |
-| Stars this week | 2,790 |
+| Stars | 131,868 |
+| Forks | 11,838 |
+| Stars this week | 8,475 |
 
 ---
 
-## 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+## 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-real time face swap and one-click video deepfake with only a single image
+Autonomous Hacking Agent for Red Team
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 103,617 |
-| Forks | 14,993 |
-| Stars this week | 2,399 |
+| Stars | 33,361 |
+| Forks | 5,898 |
+| Stars this week | 9,499 |
 
 ---
 
-## 10. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) 🆕
+## 7. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 177,501 |
+| Forks | 18,319 |
+| Stars this week | 8,164 |
+
+---
+
+## 8. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
 
 Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,473 |
-| Forks | 3,411 |
-| Stars this week | 2,377 |
+| Stars | 13,802 |
+| Forks | 3,455 |
+| Stars this week | 2,643 |
+
+---
+
+## 9. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+
+Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 9,825 |
+| Forks | 1,243 |
+| Stars this week | 2,947 |
+
+---
+
+## 10. [shinyobjectz/raea](https://github.com/shinyobjectz/raea) 🆕
+
+Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 9,828 |
+| Forks | 702 |
+| Stars this week | 2,488 |
 
 ---
 
@@ -145,34 +145,47 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,725 |
-| Forks | 424 |
-| Stars this week | 1,662 |
+| Stars | 4,853 |
+| Forks | 431 |
+| Stars this week | 1,532 |
 
 ---
 
-## 12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## 12. [google/or-tools](https://github.com/google/or-tools) 🆕
 
-Autonomous Hacking Agent for Red Team
+Google's Operations Research tools:
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 32,416 |
-| Forks | 5,698 |
-| Stars this week | 8,483 |
+| Language | C++ |
+| Stars | 17,059 |
+| Forks | 2,823 |
+| Stars this week | 2,299 |
 
 ---
 
-## 13. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 13. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 🆕
+
+dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+
+| Metric | Value |
+|--------|-------|
+| Language | Dart |
+| Stars | 87,698 |
+| Forks | 3,615 |
+| Stars this week | 13,294 |
+
+---
+
+## 14. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,517 |
-| Forks | 1,063 |
-| Stars this week | 5,078 |
+| Stars | 17,049 |
+| Forks | 1,103 |
+| Stars this week | 4,689 |
 
 ---

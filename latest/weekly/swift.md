@@ -1,10 +1,10 @@
 # GitHub Trending - Swift
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-31T06:08:24Z
-**Total Repositories:** 11
-**New Entries:** 2
-**Quality Score:** 96.36/100
+**Snapshot Time:** 2027-01-01T06:43:06Z
+**Total Repositories:** 14
+**New Entries:** 6
+**Quality Score:** 97.14/100
 
 ---
 
@@ -15,20 +15,22 @@ Run iOS apps without actually installing them!
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 16,262 |
-| Forks | 1,564 |
-| Stars this week | 438 |
+| Stars | 16,305 |
+| Forks | 1,575 |
+| Stars this week | 445 |
 
 ---
 
-## 2. [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos)
+## 2. [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school) 🆕
+
+给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 312 |
-| Forks | 422 |
-| Stars this week | 38 |
+| Stars | 2,065 |
+| Forks | 530 |
+| Stars this week | 299 |
 
 ---
 
@@ -39,48 +41,48 @@ AltStore is an alternative app store for non-jailbroken iOS devices.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,453 |
-| Forks | 2,058 |
-| Stars this week | 136 |
+| Stars | 15,470 |
+| Forks | 2,077 |
+| Stars this week | 138 |
 
 ---
 
-## 4. [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
-
-Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 9,079 |
-| Forks | 518 |
-| Stars this week | 313 |
-
----
-
-## 5. [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)
-
- This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 122,135 |
-| Forks | 12,146 |
-| Stars this week | 604 |
-
----
-
-## 6. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) 🆕
+## 4. [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS)
 
 Telegram-iOS
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,786 |
-| Forks | 3,701 |
-| Stars this week | 103 |
+| Stars | 9,790 |
+| Forks | 3,713 |
+| Stars this week | 72 |
+
+---
+
+## 5. [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
+
+Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 9,093 |
+| Forks | 521 |
+| Stars this week | 314 |
+
+---
+
+## 6. [exelban/stats](https://github.com/exelban/stats)
+
+macOS system monitor in your menu bar
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 44,382 |
+| Forks | 1,748 |
+| Stars this week | 188 |
 
 ---
 
@@ -91,60 +93,97 @@ Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 806 |
+| Stars | 819 |
 | Forks | 86 |
-| Stars this week | 110 |
+| Stars this week | 115 |
 
 ---
 
-## 8. [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice)
+## 8. [qeude/Defi](https://github.com/qeude/Defi) 🆕
+
+Scrolling tiling window manager for macOS, inspired by Niri and PaperWM. Free, native, keeps SIP on.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 506 |
+| Forks | 42 |
+| Stars this week | 114 |
+
+---
+
+## 9. [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) 🆕
+
+Free open-source iPhone location teleport (MIT)
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 874 |
+| Forks | 159 |
+| Stars this week | 84 |
+
+---
+
+## 10. [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice)
 
 Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Followhttps://x.com/fluidvoiceappfor more
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 13,924 |
-| Forks | 1,082 |
-| Stars this week | 179 |
+| Stars | 13,946 |
+| Forks | 1,083 |
+| Stars this week | 180 |
 
 ---
 
-## 9. [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios)
+## 11. [sw33tLie/macshot](https://github.com/sw33tLie/macshot) 🆕
 
-Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.
+Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 991 |
-| Forks | 441 |
-| Stars this week | 4 |
+| Stars | 4,834 |
+| Forks | 356 |
+| Stars this week | 177 |
 
 ---
 
-## 10. [utmapp/UTM](https://github.com/utmapp/UTM)
-
-Virtual machines for iOS and macOS
+## 12. [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos)
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 37,704 |
-| Forks | 1,965 |
-| Stars this week | 157 |
+| Stars | 314 |
+| Forks | 423 |
+| Stars this week | 37 |
 
 ---
 
-## 11. [exelban/stats](https://github.com/exelban/stats) 🆕
+## 13. [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) 🆕
 
-macOS system monitor in your menu bar
+macOS video editor built for AI
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 44,360 |
-| Forks | 1,748 |
-| Stars this week | 187 |
+| Stars | 14,969 |
+| Forks | 1,177 |
+| Stars this week | 83 |
+
+---
+
+## 14. [rooootdev/lara](https://github.com/rooootdev/lara) 🆕
+
+iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 1,765 |
+| Forks | 269 |
+| Stars this week | 62 |
 
 ---

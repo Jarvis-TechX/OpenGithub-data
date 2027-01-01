@@ -1,256 +1,243 @@
 # GitHub Trending - C#
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-31T06:08:23Z
-**Total Repositories:** 19
-**New Entries:** 6
+**Snapshot Time:** 2027-01-01T06:43:05Z
+**Total Repositories:** 18
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
-
-Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 17,234 |
-| Forks | 1,767 |
-| Stars this week | 321 |
-
----
-
-## 2. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
+## 1. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
 
 The Free Software Media System - Server Backend & API
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 61,164 |
-| Forks | 6,096 |
-| Stars this week | 320 |
+| Stars | 61,204 |
+| Forks | 6,104 |
+| Stars this week | 337 |
 
 ---
 
-## 3. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
+## 2. [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
 
-Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
+Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 620 |
-| Forks | 115 |
-| Stars this week | 114 |
+| Stars | 17,265 |
+| Forks | 1,767 |
+| Stars this week | 332 |
 
 ---
 
-## 4. [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact)
-
-📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 19,365 |
-| Forks | 1,479 |
-| Stars this week | 263 |
-
----
-
-## 5. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) 🆕
+## 3. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr)
 
 Smart PVR for newsgroup and bittorrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,305 |
-| Forks | 2,168 |
-| Stars this week | 157 |
+| Stars | 18,337 |
+| Forks | 2,170 |
+| Stars this week | 204 |
 
 ---
 
-## 6. [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
+## 4. [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
 
-Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.
+Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 5,282 |
-| Forks | 163 |
-| Stars this week | 185 |
+| Stars | 633 |
+| Forks | 116 |
+| Stars this week | 108 |
 
 ---
 
-## 7. [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia)
-
-Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 32,014 |
-| Forks | 2,961 |
-| Stars this week | 54 |
-
----
-
-## 8. [2dust/v2rayN](https://github.com/2dust/v2rayN) 🆕
-
-A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 124,180 |
-| Forks | 16,613 |
-| Stars this week | 708 |
-
----
-
-## 9. [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)
+## 5. [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)
 
 Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 41,297 |
-| Forks | 2,344 |
-| Stars this week | 2,425 |
+| Stars | 41,563 |
+| Forks | 2,362 |
+| Stars this week | 2,453 |
 
 ---
 
-## 10. [Radarr/Radarr](https://github.com/Radarr/Radarr)
+## 6. [Radarr/Radarr](https://github.com/Radarr/Radarr)
 
 Movie organizer/manager for usenet and torrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 15,108 |
-| Forks | 1,318 |
-| Stars this week | 67 |
+| Stars | 15,114 |
+| Forks | 1,321 |
+| Stars this week | 71 |
 
 ---
 
-## 11. [Ruben2776/PicView](https://github.com/Ruben2776/PicView)
+## 7. [2dust/v2rayN](https://github.com/2dust/v2rayN)
 
-Fast, free and customizable picture viewer
+A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,069 |
-| Forks | 240 |
-| Stars this week | 67 |
+| Stars | 124,260 |
+| Forks | 16,624 |
+| Stars this week | 687 |
 
 ---
 
-## 12. [MUnique/OpenMU](https://github.com/MUnique/OpenMU)
+## 8. [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller)
+
+Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 5,303 |
+| Forks | 164 |
+| Stars this week | 195 |
+
+---
+
+## 9. [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia)
+
+Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 32,015 |
+| Forks | 2,964 |
+| Stars this week | 48 |
+
+---
+
+## 10. [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact)
+
+📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 19,389 |
+| Forks | 1,477 |
+| Stars this week | 249 |
+
+---
+
+## 11. [MUnique/OpenMU](https://github.com/MUnique/OpenMU)
 
 This project aims to create an easy to use, extendable and customizable server for a MMORPG called "MU Online".
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 1,379 |
+| Stars | 1,380 |
 | Forks | 746 |
 | Stars this week | 20 |
 
 ---
 
-## 13. [dafny-lang/dafny](https://github.com/dafny-lang/dafny) 🆕
+## 12. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) 🆕
 
-Dafny is a verification-aware programming language
+PowerShell for every system!
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,789 |
-| Forks | 364 |
-| Stars this week | 16 |
+| Stars | 56,769 |
+| Forks | 8,617 |
+| Stars this week | 147 |
 
 ---
 
-## 14. [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14)
+## 13. [microsoft/microsoft-ui-reactor](https://github.com/microsoft/microsoft-ui-reactor) 🆕
+
+Reactor is an experimental set of extensions to WinUI
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,037 |
+| Forks | 82 |
+| Stars this week | 19 |
+
+---
+
+## 14. [gibbed/SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager) 🆕
+
+A manager for game achievements in Steam.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 9,690 |
+| Forks | 949 |
+| Stars this week | 51 |
+
+---
+
+## 15. [space-wizards/space-station-14](https://github.com/space-wizards/space-station-14)
 
 A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 3,952 |
-| Forks | 5,992 |
-| Stars this week | 9 |
+| Stars | 3,954 |
+| Forks | 5,995 |
+| Stars this week | 6 |
 
 ---
 
-## 15. [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher)
+## 16. [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) 🆕
 
-🔍 Quick file search & app launcher for Windows with community-made plugins
+Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment processor.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 16,513 |
-| Forks | 740 |
-| Stars this week | 101 |
+| Stars | 7,997 |
+| Forks | 2,089 |
+| Stars this week | 13 |
 
 ---
 
-## 16. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
-
-ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 38,608 |
-| Forks | 10,891 |
-| Stars this week | 22 |
-
----
-
-## 17. [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) 🆕
-
-Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 18,058 |
-| Forks | 3,168 |
-| Stars this week | 52 |
-
----
-
-## 18. [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) 🆕
-
-One framework for creating powerful cross-platform games.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 14,770 |
-| Forks | 3,129 |
-| Stars this week | 30 |
-
----
-
-## 19. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) 🆕
+## 17. [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
 
 Integrate cutting-edge LLM technology quickly and easily into your apps
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 28,924 |
+| Stars | 28,928 |
 | Forks | 4,950 |
-| Stars this week | 36 |
+| Stars this week | 34 |
+
+---
+
+## 18. [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore)
+
+ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 38,607 |
+| Forks | 10,889 |
+| Stars this week | 20 |
 
 ---

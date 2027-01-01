@@ -1,7 +1,7 @@
 # GitHub Trending - Rust
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-31T06:08:36Z
+**Snapshot Time:** 2027-01-01T06:43:17Z
 **Total Repositories:** 16
 **New Entries:** 1
 **Quality Score:** 100.00/100
@@ -15,9 +15,9 @@ An open-source remote desktop application designed for self-hosting, as an alter
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 138,778 |
-| Forks | 22,933 |
-| Stars this month | 7,053 |
+| Stars | 138,994 |
+| Forks | 22,955 |
+| Stars this month | 7,124 |
 
 ---
 
@@ -28,35 +28,35 @@ Rune: Native UI framework
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,525 |
-| Forks | 741 |
-| Stars this month | 6,798 |
+| Stars | 15,649 |
+| Forks | 754 |
+| Stars this month | 6,736 |
 
 ---
 
-## 3. [ruvnet/RuView](https://github.com/ruvnet/RuView)
-
-π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 110,922 |
-| Forks | 14,269 |
-| Stars this month | 5,762 |
-
----
-
-## 4. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
+## 3. [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
 
 Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,400 |
-| Forks | 823 |
-| Stars this month | 3,099 |
+| Stars | 6,439 |
+| Forks | 835 |
+| Stars this month | 3,111 |
+
+---
+
+## 4. [ruvnet/RuView](https://github.com/ruvnet/RuView)
+
+π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 111,015 |
+| Forks | 14,275 |
+| Stars this month | 5,746 |
 
 ---
 
@@ -67,9 +67,9 @@ Video editing for AI agents: say what should change, one call makes it with FFmp
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 19,403 |
-| Forks | 1,532 |
-| Stars this month | 6,855 |
+| Stars | 19,875 |
+| Forks | 1,588 |
+| Stars this month | 6,808 |
 
 ---
 
@@ -80,9 +80,9 @@ Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux an
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,089 |
-| Forks | 536 |
-| Stars this month | 2,430 |
+| Stars | 6,191 |
+| Forks | 541 |
+| Stars this month | 2,479 |
 
 ---
 
@@ -93,22 +93,22 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 24,300 |
-| Forks | 2,849 |
-| Stars this month | 2,300 |
+| Stars | 24,328 |
+| Forks | 2,854 |
+| Stars this month | 2,292 |
 
 ---
 
-## 8. [cube-js/cube](https://github.com/cube-js/cube)
+## 8. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
-📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
+Hundreds of models & providers. One command to find what runs on your hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 21,841 |
-| Forks | 2,283 |
-| Stars this month | 561 |
+| Stars | 42,248 |
+| Forks | 2,800 |
+| Stars this month | 2,882 |
 
 ---
 
@@ -119,9 +119,9 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 45,676 |
-| Forks | 1,448 |
-| Stars this month | 42,073 |
+| Stars | 46,799 |
+| Forks | 1,491 |
+| Stars this month | 43,254 |
 
 ---
 
@@ -132,9 +132,9 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 26,288 |
-| Forks | 2,257 |
-| Stars this month | 17,164 |
+| Stars | 26,425 |
+| Forks | 2,271 |
+| Stars this month | 17,221 |
 
 ---
 
@@ -145,9 +145,9 @@ A refreshingly simple data-driven game engine built in Rust
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 51,021 |
-| Forks | 5,293 |
-| Stars this month | 1,025 |
+| Stars | 51,064 |
+| Forks | 5,294 |
+| Stars this month | 1,037 |
 
 ---
 
@@ -158,60 +158,60 @@ A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 169,213 |
-| Forks | 12,052 |
-| Stars this month | 8,239 |
+| Stars | 169,465 |
+| Forks | 12,064 |
+| Stars this month | 8,312 |
 
 ---
 
-## 13. [pydantic/monty](https://github.com/pydantic/monty)
-
-A secure Python sandbox, written in Rust, for code written by AI.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 10,530 |
-| Forks | 634 |
-| Stars this month | 1,365 |
-
----
-
-## 14. [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 9,342 |
-| Forks | 676 |
-| Stars this month | 6,639 |
-
----
-
-## 15. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+## 13. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,467 |
-| Forks | 1,123 |
-| Stars this month | 5,494 |
+| Stars | 15,510 |
+| Forks | 1,126 |
+| Stars this month | 5,549 |
 
 ---
 
-## 16. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) 🆕
+## 14. [pydantic/monty](https://github.com/pydantic/monty)
 
-Hundreds of models & providers. One command to find what runs on your hardware.
+A secure Python sandbox, written in Rust, for code written by AI.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 42,207 |
-| Forks | 2,794 |
-| Stars this month | 2,823 |
+| Stars | 10,550 |
+| Forks | 638 |
+| Stars this month | 1,365 |
+
+---
+
+## 15. [zed-industries/gpui](https://github.com/zed-industries/gpui)
+
+A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 9,460 |
+| Forks | 693 |
+| Stars this month | 6,686 |
+
+---
+
+## 16. [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) 🆕
+
+programmatic video rendering framework that is actually fast
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 8,813 |
+| Forks | 366 |
+| Stars this month | 5,685 |
 
 ---

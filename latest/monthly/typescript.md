@@ -1,23 +1,23 @@
 # GitHub Trending - Typescript
 
 **Time Range:** monthly
-**Snapshot Time:** 2026-12-31T06:08:30Z
+**Snapshot Time:** 2027-01-01T06:43:11Z
 **Total Repositories:** 21
 **New Entries:** 2
-**Quality Score:** 100.00/100
+**Quality Score:** 98.10/100
 
 ---
 
-## 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 🆕
+## 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 16,517 |
-| Forks | 1,063 |
-| Stars this month | 14,739 |
+| Stars | 17,049 |
+| Forks | 1,103 |
+| Stars this month | 15,206 |
 
 ---
 
@@ -28,35 +28,35 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 226,757 |
-| Forks | 14,807 |
-| Stars this month | 81,784 |
+| Stars | 228,662 |
+| Forks | 14,970 |
+| Stars this month | 82,420 |
 
 ---
 
-## 3. [thesysdev/openui](https://github.com/thesysdev/openui)
-
-The Open Standard for Generative UI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 28,905 |
-| Forks | 1,865 |
-| Stars this month | 13,209 |
-
----
-
-## 4. [cursor/plugins](https://github.com/cursor/plugins)
+## 3. [cursor/plugins](https://github.com/cursor/plugins)
 
 Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,178 |
-| Forks | 3,522 |
-| Stars this month | 11,475 |
+| Stars | 34,037 |
+| Forks | 3,629 |
+| Stars this month | 13,327 |
+
+---
+
+## 4. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+The Open Standard for Generative UI
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 29,246 |
+| Forks | 1,884 |
+| Stars this month | 13,544 |
 
 ---
 
@@ -67,9 +67,9 @@ Open-source AI video editor: edit your footage, create and remake any video with
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 117,212 |
-| Forks | 11,425 |
-| Stars this month | 24,984 |
+| Stars | 117,739 |
+| Forks | 11,532 |
+| Stars this month | 24,932 |
 
 ---
 
@@ -80,9 +80,9 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 96,599 |
-| Forks | 14,796 |
-| Stars this month | 5,575 |
+| Stars | 96,682 |
+| Forks | 14,819 |
+| Stars this month | 5,622 |
 
 ---
 
@@ -93,9 +93,9 @@ High performance self-hosted photo and video management solution.
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 124,896 |
-| Forks | 8,153 |
-| Stars this month | 4,793 |
+| Stars | 124,978 |
+| Forks | 8,171 |
+| Stars this month | 4,784 |
 
 ---
 
@@ -106,177 +106,175 @@ Web framework built on Web Standards
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,744 |
-| Forks | 1,672 |
-| Stars this month | 866 |
+| Stars | 33,775 |
+| Forks | 1,673 |
+| Stars this month | 886 |
 
 ---
 
-## 9. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
-
-Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 49,790 |
-| Forks | 7,634 |
-| Stars this month | 4,864 |
-
----
-
-## 10. [motiondivision/motion](https://github.com/motiondivision/motion)
+## 9. [motiondivision/motion](https://github.com/motiondivision/motion)
 
 A modern animation library for React and JavaScript
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 37,936 |
-| Forks | 1,868 |
-| Stars this month | 2,186 |
+| Stars | 38,023 |
+| Forks | 1,878 |
+| Stars this month | 2,233 |
 
 ---
 
-## 11. [vercel-labs/skills](https://github.com/vercel-labs/skills)
-
-The open agent skills tool - npx skills
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 45,855 |
-| Forks | 4,226 |
-| Stars this month | 4,584 |
-
----
-
-## 12. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+## 10. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
 The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 118,709 |
-| Forks | 19,303 |
-| Stars this month | 35,483 |
+| Stars | 119,731 |
+| Forks | 19,442 |
+| Stars this month | 35,426 |
 
 ---
 
-## 13. [trpc/trpc](https://github.com/trpc/trpc)
-
-🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 41,164 |
-| Forks | 1,829 |
-| Stars this month | 563 |
-
----
-
-## 14. [pascalorg/editor](https://github.com/pascalorg/editor)
-
-Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 27,128 |
-| Forks | 3,402 |
-| Stars this month | 1,321 |
-
----
-
-## 15. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+## 11. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
 
 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 55,694 |
-| Forks | 6,579 |
-| Stars this month | 3,350 |
+| Stars | 56,101 |
+| Forks | 6,623 |
+| Stars this month | 3,533 |
 
 ---
 
-## 16. [ant-design/ant-design](https://github.com/ant-design/ant-design)
+## 12. [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
 
-An enterprise-class UI design language and React UI library
+Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 100,849 |
-| Forks | 54,662 |
-| Stars this month | 555 |
+| Stars | 49,863 |
+| Forks | 7,641 |
+| Stars this month | 4,829 |
 
 ---
 
-## 17. [google-labs-code/design.md](https://github.com/google-labs-code/design.md)
+## 13. [pascalorg/editor](https://github.com/pascalorg/editor)
 
-A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.
+Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,400 |
-| Forks | 2,380 |
-| Stars this month | 1,269 |
+| Stars | 27,149 |
+| Forks | 3,407 |
+| Stars this month | 1,326 |
 
 ---
 
-## 18. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+## 14. [trpc/trpc](https://github.com/trpc/trpc)
+
+🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 41,174 |
+| Forks | 1,831 |
+| Stars this month | 569 |
+
+---
+
+## 15. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
 
 Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 54,993 |
-| Forks | 5,508 |
-| Stars this month | 1,255 |
+| Stars | 55,032 |
+| Forks | 5,516 |
+| Stars this month | 1,263 |
 
 ---
 
-## 19. [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) 🆕
+## 16. [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff)
 
 Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 15,278 |
-| Forks | 1,681 |
-| Stars this month | 980 |
+| Stars | 15,301 |
+| Forks | 1,686 |
+| Stars this month | 986 |
 
 ---
 
-## 20. [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+## 17. [ant-design/ant-design](https://github.com/ant-design/ant-design)
 
-Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.
+An enterprise-class UI design language and React UI library
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 6,399 |
-| Forks | 588 |
-| Stars this month | 1,969 |
+| Stars | 100,861 |
+| Forks | 54,664 |
+| Stars this month | 552 |
 
 ---
 
-## 21. [TanStack/query](https://github.com/TanStack/query)
+## 18. [vercel-labs/skills](https://github.com/vercel-labs/skills)
 
-🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.
+The open agent skills tool - npx skills
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 50,938 |
-| Forks | 4,238 |
-| Stars this month | 592 |
+| Stars | 45,988 |
+| Forks | 4,247 |
+| Stars this month | 4,629 |
+
+---
+
+## 19. [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) 🆕
+
+AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 7,680 |
+| Forks | 1,329 |
+| Stars this month | 1,370 |
+
+---
+
+## 20. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 11,332 |
+| Forks | 2,455 |
+| Stars this month | 1,229 |
+
+---
+
+## 21. [google-labs-code/design.md](https://github.com/google-labs-code/design.md)
+
+A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 30,440 |
+| Forks | 2,382 |
+| Stars this month | 1,307 |
 
 ---

@@ -1,23 +1,23 @@
 # GitHub Trending - Swift
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-31T06:08:07Z
-**Total Repositories:** 12
-**New Entries:** 6
+**Snapshot Time:** 2027-01-01T06:42:51Z
+**Total Repositories:** 8
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [sw33tLie/macshot](https://github.com/sw33tLie/macshot)
+## 1. [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) 🆕
 
-Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.
+Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 4,815 |
-| Forks | 354 |
-| Stars today | 34 |
+| Stars | 6,694 |
+| Forks | 923 |
+| Stars today | 117 |
 
 ---
 
@@ -28,138 +28,86 @@ AltStore is an alternative app store for non-jailbroken iOS devices.
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,453 |
-| Forks | 2,058 |
-| Stars today | 34 |
+| Stars | 15,470 |
+| Forks | 2,077 |
+| Stars today | 20 |
 
 ---
 
-## 3. [tisfeng/Easydict](https://github.com/tisfeng/Easydict) 🆕
+## 3. [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) 🆕
+
+Free open-source iPhone location teleport (MIT)
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 874 |
+| Forks | 159 |
+| Stars today | 26 |
+
+---
+
+## 4. [sw33tLie/macshot](https://github.com/sw33tLie/macshot)
+
+Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 4,834 |
+| Forks | 356 |
+| Stars today | 17 |
+
+---
+
+## 5. [p0deje/Maccy](https://github.com/p0deje/Maccy) 🆕
+
+Lightweight clipboard manager for macOS
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 22,846 |
+| Forks | 1,385 |
+| Stars today | 11 |
+
+---
+
+## 6. [tisfeng/Easydict](https://github.com/tisfeng/Easydict)
 
 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,845 |
-| Forks | 866 |
-| Stars today | 41 |
+| Stars | 15,863 |
+| Forks | 865 |
+| Stars today | 24 |
 
 ---
 
-## 4. [fxgl/steamac](https://github.com/fxgl/steamac)
+## 7. [swiftlang/swift](https://github.com/swiftlang/swift) 🆕
 
-Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound
+The Swift Programming Language
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,946 |
-| Forks | 178 |
-| Stars today | 48 |
+| Stars | 70,764 |
+| Forks | 10,966 |
+| Stars today | 4 |
 
 ---
 
-## 5. [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) 🆕
+## 8. [laogou717/dogsc](https://github.com/laogou717/dogsc) 🆕
 
-Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.
+DogSC — Smooth screen capture and lightweight editing for macOS.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 11,248 |
-| Forks | 1,319 |
-| Stars today | 55 |
-
----
-
-## 6. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)
-
-Run iOS apps without actually installing them!
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 16,262 |
-| Forks | 1,564 |
-| Stars today | 59 |
-
----
-
-## 7. [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) 🆕
-
-An iOS library to natively render After Effects vector animations
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 26,998 |
-| Forks | 3,858 |
-| Stars today | 1 |
-
----
-
-## 8. [rooootdev/lara](https://github.com/rooootdev/lara)
-
-iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 1,761 |
-| Forks | 269 |
-| Stars today | 11 |
-
----
-
-## 9. [omacom/try-omarchy](https://github.com/omacom/try-omarchy) 🆕
-
-Run Omarchy on MacOS without any setup.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 3,136 |
-| Forks | 193 |
-| Stars today | 6 |
-
----
-
-## 10. [lingyired/status-trio](https://github.com/lingyired/status-trio)
-
-Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,670 |
-| Forks | 144 |
-| Stars today | 20 |
-
----
-
-## 11. [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) 🆕
-
-Native Jellyfin Client for iOS and tvOS
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 4,365 |
-| Forks | 721 |
-| Stars today | 3 |
-
----
-
-## 12. [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser) 🆕
-
-A Gecko-based web browser for iOS 13+.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 2,207 |
-| Forks | 220 |
-| Stars today | 7 |
+| Stars | 1,364 |
+| Forks | 158 |
+| Stars today | 36 |
 
 ---

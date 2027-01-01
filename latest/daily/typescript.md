@@ -1,230 +1,204 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-31T06:07:56Z
-**Total Repositories:** 17
-**New Entries:** 12
+**Snapshot Time:** 2027-01-01T06:42:41Z
+**Total Repositories:** 15
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [cursor/plugins](https://github.com/cursor/plugins) 🆕
+## 1. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) 🆕
 
-Cursor plugin specification and official plugins
+Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 33,176 |
-| Forks | 3,522 |
-| Stars today | 2,574 |
+| Stars | 56,101 |
+| Forks | 6,623 |
+| Stars today | 207 |
 
 ---
 
-## 2. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) 🆕
+## 2. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 226,643 |
-| Forks | 11,817 |
-| Stars today | 515 |
+| Stars | 227,574 |
+| Forks | 11,870 |
+| Stars today | 1,189 |
 
 ---
 
-## 3. [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) 🆕
-
-The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 17,180 |
-| Forks | 2,204 |
-| Stars today | 190 |
-
----
-
-## 4. [flyhero/antumi](https://github.com/flyhero/antumi) 🆕
-
-多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 1,661 |
-| Forks | 235 |
-| Stars today | 73 |
-
----
-
-## 5. [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
+## 3. [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
 
 Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 8,838 |
-| Forks | 650 |
-| Stars today | 1,489 |
+| Stars | 9,828 |
+| Forks | 702 |
+| Stars today | 318 |
 
 ---
 
-## 6. [morluto/rea](https://github.com/morluto/rea) 🆕
-
-Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:https://discord.gg/reatools
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 517,518 |
-| Forks | 122,297 |
-| Stars today | 1,631 |
-
----
-
-## 7. [vercel-labs/skills](https://github.com/vercel-labs/skills) 🆕
-
-The open agent skills tool - npx skills
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 45,854 |
-| Forks | 4,225 |
-| Stars today | 127 |
-
----
-
-## 8. [motiondivision/motion](https://github.com/motiondivision/motion) 🆕
-
-A modern animation library for React and JavaScript
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 37,936 |
-| Forks | 1,868 |
-| Stars today | 191 |
-
----
-
-## 9. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 117,212 |
-| Forks | 11,425 |
-| Stars today | 715 |
-
----
-
-## 10. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS)
+## 4. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS)
 
 An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,153 |
-| Forks | 709 |
-| Stars today | 168 |
+| Stars | 3,314 |
+| Forks | 747 |
+| Stars today | 216 |
 
 ---
 
-## 11. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) 🆕
+## 5. [cursor/plugins](https://github.com/cursor/plugins)
 
-~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
+Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 98,160 |
-| Forks | 15,775 |
-| Stars today | 367 |
+| Stars | 34,037 |
+| Forks | 3,629 |
+| Stars today | 1,946 |
 
 ---
 
-## 12. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+## 6. [motiondivision/motion](https://github.com/motiondivision/motion)
 
-The best way to control Claude Code, Codex and more from any computer or phone
+A modern animation library for React and JavaScript
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 118,709 |
-| Forks | 19,303 |
-| Stars today | 1,488 |
+| Stars | 38,023 |
+| Forks | 1,878 |
+| Stars today | 105 |
 
 ---
 
-## 13. [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) 🆕
+## 7. [withastro/astro](https://github.com/withastro/astro) 🆕
 
-Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more
+The web framework for content-driven websites.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 26,595 |
-| Forks | 2,030 |
-| Stars today | 5 |
+| Stars | 65,125 |
+| Forks | 4,031 |
+| Stars today | 56 |
 
 ---
 
-## 14. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
-
-Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 13,473 |
-| Forks | 3,411 |
-| Stars today | 304 |
-
----
-
-## 15. [rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react) 🆕
-
-Apple's Liquid Glass effect for React
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 7,285 |
-| Forks | 485 |
-| Stars today | 116 |
-
----
-
-## 16. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) 🆕
+## 8. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
 
 Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,216 |
-| Forks | 1,833 |
-| Stars today | 270 |
+| Stars | 18,363 |
+| Forks | 1,848 |
+| Stars today | 220 |
 
 ---
 
-## 17. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) 🆕
+## 9. [nocobase/nocobase](https://github.com/nocobase/nocobase) 🆕
 
-Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 96,599 |
-| Forks | 14,796 |
-| Stars today | 113 |
+| Stars | 25,506 |
+| Forks | 3,022 |
+| Stars today | 21 |
+
+---
+
+## 10. [nexu-io/openmotion](https://github.com/nexu-io/openmotion) 🆕
+
+The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 21,892 |
+| Forks | 2,213 |
+| Stars today | 103 |
+
+---
+
+## 11. [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) 🆕
+
+书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 4,146 |
+| Forks | 463 |
+| Stars today | 97 |
+
+---
+
+## 12. [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) 🆕
+
+Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 3,388 |
+| Forks | 214 |
+| Stars today | 150 |
+
+---
+
+## 13. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) 🆕
+
+🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 85,877 |
+| Forks | 10,090 |
+| Stars today | 130 |
+
+---
+
+## 14. [mastra-ai/mastra](https://github.com/mastra-ai/mastra) 🆕
+
+Mastra is the modern TypeScript framework for AI-powered applications and agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 30,449 |
+| Forks | 3,281 |
+| Stars today | 14 |
+
+---
+
+## 15. [morluto/rea](https://github.com/morluto/rea)
+
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:https://discord.gg/reatools
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 518,584 |
+| Forks | 122,436 |
+| Stars today | 1,416 |
 
 ---

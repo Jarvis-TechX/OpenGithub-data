@@ -1,9 +1,9 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-31T06:07:54Z
-**Total Repositories:** 15
-**New Entries:** 6
+**Snapshot Time:** 2027-01-01T06:42:38Z
+**Total Repositories:** 16
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
@@ -15,190 +15,203 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 15,092 |
-| Forks | 1,211 |
-| Stars today | 2,326 |
+| Stars | 16,170 |
+| Forks | 1,311 |
+| Stars today | 1,260 |
 
 ---
 
-## 2. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
-
-VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 46,904 |
-| Forks | 5,301 |
-| Stars today | 495 |
-
----
-
-## 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-Autonomous Hacking Agent for Red Team
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 32,418 |
-| Forks | 5,698 |
-| Stars today | 2,052 |
-
----
-
-## 4. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+## 2. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
 
 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 89,981 |
-| Forks | 7,242 |
-| Stars today | 403 |
+| Stars | 90,753 |
+| Forks | 7,283 |
+| Stars today | 968 |
 
 ---
 
-## 5. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+## 3. [soxoj/maigret](https://github.com/soxoj/maigret) 🆕
 
-Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 2,932 |
-| Forks | 437 |
-| Stars today | 520 |
+| Stars | 43,111 |
+| Forks | 3,586 |
+| Stars today | 152 |
 
 ---
 
-## 6. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-The agent that grows with you
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 278,366 |
-| Forks | 63,968 |
-| Stars today | 776 |
-
----
-
-## 7. [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
+## 4. [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
 
 An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 87,917 |
-| Forks | 12,600 |
-| Stars today | 329 |
+| Stars | 88,409 |
+| Forks | 12,665 |
+| Stars today | 376 |
 
 ---
 
-## 8. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+## 5. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) 🆕
 
-HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+See, listen, and speak while thinking and acting.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,530 |
-| Forks | 3,554 |
-| Stars today | 201 |
+| Stars | 28,132 |
+| Forks | 2,214 |
+| Stars today | 213 |
 
 ---
 
-## 9. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+## 6. [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) 🆕
 
-Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 131,406 |
-| Forks | 11,783 |
-| Stars today | 1,318 |
+| Stars | 11,503 |
+| Forks | 1,899 |
+| Stars today | 27 |
 
 ---
 
-## 10. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) 🆕
+## 7. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
 
-Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,488 |
-| Forks | 1,604 |
-| Stars today | 59 |
+| Stars | 3,255 |
+| Forks | 493 |
+| Stars today | 503 |
 
 ---
 
-## 11. [unslothai/unsloth](https://github.com/unslothai/unsloth) 🆕
+## 8. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🆕
+
+LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 79,255 |
+| Forks | 60,584 |
+| Stars today | 196 |
+
+---
+
+## 9. [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) 🆕
+
+Build voice agents with open-source models
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 14,404 |
+| Forks | 1,789 |
+| Stars today | 258 |
+
+---
+
+## 10. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+The agent that grows with you
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 278,623 |
+| Forks | 64,063 |
+| Stars today | 619 |
+
+---
+
+## 11. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
+
+VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 47,158 |
+| Forks | 5,325 |
+| Stars today | 683 |
+
+---
+
+## 12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+Autonomous Hacking Agent for Red Team
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 33,361 |
+| Forks | 5,898 |
+| Stars today | 1,413 |
+
+---
+
+## 13. [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) 🆕
+
+Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 82,873 |
+| Forks | 6,605 |
+| Stars today | 54 |
+
+---
+
+## 14. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 86,082 |
-| Forks | 8,085 |
-| Stars today | 175 |
+| Stars | 86,292 |
+| Forks | 8,107 |
+| Stars today | 336 |
 
 ---
 
-## 12. [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) 🆕
+## 15. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) 🆕
 
-Design physical products with AI
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 29,642 |
-| Forks | 2,843 |
-| Stars today | 68 |
+| Stars | 89,216 |
+| Forks | 7,963 |
+| Stars today | 178 |
 
 ---
 
-## 13. [psf/black](https://github.com/psf/black) 🆕
+## 16. [Akkudoktor-EOS/EOS](https://github.com/Akkudoktor-EOS/EOS) 🆕
 
-The uncompromising Python code formatter
+This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps& household devices. It includes predictive models for electricity prices (planned), load forecasting& dynamic optimization to maximize energy efficiency & minimize costs. Founder Dr. Andreas Schmitz (YouTube @akkudoktor)
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 42,373 |
-| Forks | 3,177 |
-| Stars today | 5 |
-
----
-
-## 14. [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 🆕
-
-Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 31,280 |
-| Forks | 2,887 |
-| Stars today | 125 |
-
----
-
-## 15. [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) 🆕
-
-⚚ The coding agent, memory and desktop built for hermes
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 6,980 |
-| Forks | 599 |
-| Stars today | 26 |
+| Stars | 2,068 |
+| Forks | 204 |
+| Stars today | 15 |
 
 ---

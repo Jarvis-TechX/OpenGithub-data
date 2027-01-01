@@ -1,9 +1,9 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-31T06:08:17Z
-**Total Repositories:** 9
-**New Entries:** 2
+**Snapshot Time:** 2027-01-01T06:43:00Z
+**Total Repositories:** 8
+**New Entries:** 1
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 15,467 |
-| Forks | 1,123 |
-| Stars this week | 1,867 |
+| Stars | 15,510 |
+| Forks | 1,126 |
+| Stars this week | 1,564 |
 
 ---
 
@@ -28,9 +28,9 @@ A secure Python sandbox, written in Rust, for code written by AI.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 10,530 |
-| Forks | 634 |
-| Stars this week | 881 |
+| Stars | 10,550 |
+| Forks | 638 |
+| Stars this week | 796 |
 
 ---
 
@@ -41,9 +41,9 @@ A secure Python sandbox, written in Rust, for code written by AI.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 45,676 |
-| Forks | 1,448 |
-| Stars this week | 11,076 |
+| Stars | 46,799 |
+| Forks | 1,491 |
+| Stars this week | 10,673 |
 
 ---
 
@@ -54,73 +54,60 @@ Multi functional app to find duplicates, empty folders, similar images etc.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 36,895 |
-| Forks | 1,347 |
-| Stars this week | 391 |
+| Stars | 36,956 |
+| Forks | 1,350 |
+| Stars this week | 419 |
 
 ---
 
-## 5. [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) 🆕
-
-Turn your coding agents into research agents
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 9,742 |
-| Forks | 722 |
-| Stars this week | 641 |
-
----
-
-## 6. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
-
-Production-grade Rust-native trading engine with deterministic event-driven architecture
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 33,012 |
-| Forks | 4,614 |
-| Stars this week | 366 |
-
----
-
-## 7. [opengeos/RustGIS](https://github.com/opengeos/RustGIS)
-
-A fast, free and open-source GIS in pure Rust.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 3,835 |
-| Forks | 589 |
-| Stars this week | 279 |
-
----
-
-## 8. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-
-Paused. Updates: thisnick.me/updates
-
-| Metric | Value |
-|--------|-------|
-| Language | HTML |
-| Stars | 5,808 |
-| Forks | 2,350 |
-| Stars this week | 5,147 |
-
----
-
-## 9. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) 🆕
+## 5. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
 
 UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 6,343 |
-| Forks | 479 |
-| Stars this week | 1,864 |
+| Stars | 8,080 |
+| Forks | 567 |
+| Stars this week | 3,749 |
+
+---
+
+## 6. [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) 🆕
+
+Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 1,355 |
+| Forks | 170 |
+| Stars this week | 172 |
+
+---
+
+## 7. [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch)
+
+Turn your coding agents into research agents
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 9,888 |
+| Forks | 730 |
+| Stars this week | 807 |
+
+---
+
+## 8. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
+
+Production-grade Rust-native trading engine with deterministic event-driven architecture
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 33,037 |
+| Forks | 4,614 |
+| Stars this week | 297 |
 
 ---

@@ -1,23 +1,23 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2026-12-31T06:08:21Z
-**Total Repositories:** 14
-**New Entries:** 6
-**Quality Score:** 97.14/100
+**Snapshot Time:** 2027-01-01T06:43:03Z
+**Total Repositories:** 11
+**New Entries:** 2
+**Quality Score:** 96.36/100
 
 ---
 
-## 1. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
+## 1. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS)
 
-Headunit App for displaying Android Auto and Apple CarPlay
+Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,114 |
-| Forks | 437 |
-| Stars this week | 195 |
+| Stars | 1,460 |
+| Forks | 229 |
+| Stars this week | 351 |
 
 ---
 
@@ -28,111 +28,111 @@ Full-featured audio/video downloader for Android using yt-dlp
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,962 |
-| Forks | 604 |
-| Stars this week | 227 |
+| Stars | 11,985 |
+| Forks | 605 |
+| Stars this week | 206 |
 
 ---
 
-## 3. [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music)
-
-A modern, cool, sleek music player. made with <3
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 12,543 |
-| Forks | 432 |
-| Stars this week | 2,204 |
-
----
-
-## 4. [cx342662/CatTV](https://github.com/cx342662/CatTV) 🆕
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 955 |
-| Forks | 90 |
-| Stars this week | 275 |
-
----
-
-## 5. [fw867/hypercar](https://github.com/fw867/hypercar)
-
-安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 658 |
-| Forks | 107 |
-| Stars this week | 151 |
-
----
-
-## 6. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
+## 3. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
 
 Android app for streaming and downloading media.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,826 |
-| Forks | 1,353 |
-| Stars this week | 116 |
+| Stars | 11,844 |
+| Forks | 1,358 |
+| Stars this week | 120 |
 
 ---
 
-## 7. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS) 🆕
+## 4. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
 
-Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
+Headunit App for displaying Android Auto and Apple CarPlay
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,358 |
-| Forks | 219 |
-| Stars this week | 249 |
+| Stars | 4,122 |
+| Forks | 438 |
+| Stars this week | 179 |
 
 ---
 
-## 8. [ahXN00/OwnTV](https://github.com/ahXN00/OwnTV) 🆕
+## 5. [LegadoTeam/legado](https://github.com/LegadoTeam/legado) 🆕
 
-Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.
+Legado 3.0 Book Reader with powerful controls
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,172 |
-| Forks | 261 |
-| Stars this week | 176 |
+| Stars | 2,446 |
+| Forks | 556 |
+| Stars this week | 120 |
 
 ---
 
-## 9. [prototux/AARE](https://github.com/prototux/AARE) 🆕
+## 6. [fw867/hypercar](https://github.com/fw867/hypercar)
+
+安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 687 |
+| Forks | 113 |
+| Stars this week | 147 |
+
+---
+
+## 7. [cx342662/CatTV](https://github.com/cx342662/CatTV)
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 993 |
+| Forks | 91 |
+| Stars this week | 284 |
+
+---
+
+## 8. [prototux/AARE](https://github.com/prototux/AARE)
 
 An open-source reimplementation of the phone side of Android Auto
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,029 |
-| Forks | 110 |
-| Stars this week | 174 |
+| Stars | 1,034 |
+| Forks | 111 |
+| Stars this week | 141 |
 
 ---
 
-## 10. [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay) 🆕
+## 9. [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source)
 
-Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.
+Source code of extensions inhttps://github.com/keiyoushi/extensions
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 15,131 |
-| Forks | 1,952 |
-| Stars this week | 228 |
+| Stars | 5,039 |
+| Forks | 1,958 |
+| Stars this week | 30 |
+
+---
+
+## 10. [Varun7009/Obsidian-Music](https://github.com/Varun7009/Obsidian-Music) 🆕
+
+🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 673 |
+| Forks | 40 |
+| Stars this week | 73 |
 
 ---
 
@@ -143,47 +143,8 @@ Auto-battle app for F/GO Android
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,551 |
+| Stars | 2,556 |
 | Forks | 406 |
-| Stars this week | 31 |
-
----
-
-## 12. [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)
-
-The Magic Mask for Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 65,252 |
-| Forks | 20,054 |
-| Stars this week | 237 |
-
----
-
-## 13. [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway)
-
-The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 6,330 |
-| Forks | 1,139 |
-| Stars this week | 100 |
-
----
-
-## 14. [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source) 🆕
-
-Source code of extensions inhttps://github.com/keiyoushi/extensions
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 5,035 |
-| Forks | 1,956 |
-| Stars this week | 28 |
+| Stars this week | 25 |
 
 ---

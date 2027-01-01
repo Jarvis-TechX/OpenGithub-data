@@ -1,23 +1,23 @@
 # GitHub Trending - Ruby
 
 **Time Range:** daily
-**Snapshot Time:** 2026-12-31T06:07:57Z
-**Total Repositories:** 17
-**New Entries:** 8
+**Snapshot Time:** 2027-01-01T06:42:42Z
+**Total Repositories:** 19
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [community/community](https://github.com/community/community)
+## 1. [Homebrew/brew](https://github.com/Homebrew/brew) 🆕
 
-Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
+🍺 The Package Manager for Everywhere
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 9,062 |
-| Forks | 4,979 |
-| Stars today | 5 |
+| Stars | 50,702 |
+| Forks | 11,478 |
+| Stars today | 15 |
 
 ---
 
@@ -28,115 +28,220 @@ Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codes
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 22,375 |
-| Forks | 12,332 |
-| Stars today | 3 |
+| Stars | 22,377 |
+| Forks | 12,334 |
+| Stars today | 4 |
 
 ---
 
-## 3. [Freika/dawarich](https://github.com/Freika/dawarich)
+## 3. [github-linguist/linguist](https://github.com/github-linguist/linguist) 🆕
 
-Your favorite self-hostable alternative to Google Timeline (Google Location History)
+Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 11,317 |
-| Forks | 462 |
-| Stars today | 19 |
+| Stars | 13,933 |
+| Forks | 5,616 |
+| Stars today | 2 |
 
 ---
 
-## 4. [rails/rails](https://github.com/rails/rails)
+## 4. [rubocop/rubocop](https://github.com/rubocop/rubocop)
 
-Ruby on Rails
+A Ruby static code analyzer and formatter, based on the community Ruby style guide.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 59,302 |
-| Forks | 22,380 |
-| Stars today | 10 |
+| Stars | 12,934 |
+| Forks | 3,205 |
+| Stars today | 2 |
 
 ---
 
-## 5. [antiwork/gumroad](https://github.com/antiwork/gumroad) 🆕
-
-See what sticks
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 10,346 |
-| Forks | 2,157 |
-| Stars today | 1 |
-
----
-
-## 6. [discourse/discourse](https://github.com/discourse/discourse) 🆕
+## 5. [discourse/discourse](https://github.com/discourse/discourse)
 
 A platform for community discussion. Free, open, simple.
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 48,242 |
-| Forks | 9,067 |
-| Stars today | 4 |
+| Stars | 48,250 |
+| Forks | 9,066 |
+| Stars today | 12 |
 
 ---
 
-## 7. [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db)
+## 6. [huginn/huginn](https://github.com/huginn/huginn) 🆕
+
+Create agents that monitor and act on your behalf. Your agents are standing by!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 50,965 |
+| Forks | 4,422 |
+| Stars today | 10 |
+
+---
+
+## 7. [we-promise/sure](https://github.com/we-promise/sure)
+
+The personal finance app for everyone (by everyone)
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 19,851 |
+| Forks | 1,801 |
+| Stars today | 22 |
+
+---
+
+## 8. [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) 🆕
+
+🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 15,756 |
+| Forks | 14,042 |
+| Stars today | 6 |
+
+---
+
+## 9. [antiwork/gumroad](https://github.com/antiwork/gumroad)
+
+See what sticks
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 10,347 |
+| Forks | 2,157 |
+| Stars today | 2 |
+
+---
+
+## 10. [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) 🆕
+
+🌇 A collection of links for free stock photography, video and Illustration websites
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 14,976 |
+| Forks | 870 |
+| Stars today | 3 |
+
+---
+
+## 11. [ruby/ruby](https://github.com/ruby/ruby)
+
+The Ruby Programming Language
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 23,949 |
+| Forks | 5,761 |
+| Stars today | 2 |
+
+---
+
+## 12. [docusealco/docuseal](https://github.com/docusealco/docuseal) 🆕
+
+Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 19,444 |
+| Forks | 2,036 |
+| Stars today | 7 |
+
+---
+
+## 13. [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) 🆕
+
+Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 42,161 |
+| Forks | 10,297 |
+| Stars today | 30 |
+
+---
+
+## 14. [community/community](https://github.com/community/community)
+
+Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 9,067 |
+| Forks | 4,988 |
+| Stars today | 5 |
+
+---
+
+## 15. [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db)
 
 A database of vulnerable Ruby Gems
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 1,087 |
+| Stars | 1,089 |
 | Forks | 271 |
-
----
-
-## 8. [tmuxinator/tmuxinator](https://github.com/tmuxinator/tmuxinator)
-
-Manage complex tmux sessions easily
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 13,750 |
-| Forks | 648 |
 | Stars today | 1 |
 
 ---
 
-## 9. [fluent/fluentd](https://github.com/fluent/fluentd) 🆕
+## 16. [alphagov/govuk_publishing_components](https://github.com/alphagov/govuk_publishing_components) 🆕
 
-Fluentd: Unified Logging Layer (project under CNCF)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 13,658 |
-| Forks | 1,452 |
-
----
-
-## 10. [mastodon/mastodon](https://github.com/mastodon/mastodon) 🆕
-
-Your self-hosted, globally interconnected microblogging community
+A gem to document and distribute frontend components for GOV.UK applications
 
 | Metric | Value |
 |--------|-------|
 | Language | Ruby |
-| Stars | 50,979 |
-| Forks | 7,591 |
-| Stars today | 16 |
+| Stars | 97 |
+| Forks | 32 |
 
 ---
 
-## 11. [dependabot/demo](https://github.com/dependabot/demo) 🆕
+## 17. [rails/rails](https://github.com/rails/rails)
+
+Ruby on Rails
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 59,312 |
+| Forks | 22,381 |
+| Stars today | 7 |
+
+---
+
+## 18. [puma/puma](https://github.com/puma/puma) 🆕
+
+A Ruby/Rack web server built for parallelism
+
+| Metric | Value |
+|--------|-------|
+| Language | Ruby |
+| Stars | 7,940 |
+| Forks | 1,528 |
+| Stars today | 1 |
+
+---
+
+## 19. [dependabot/demo](https://github.com/dependabot/demo)
 
 🤖 Fork me to try out Dependabot
 
@@ -144,84 +249,6 @@ Your self-hosted, globally interconnected microblogging community
 |--------|-------|
 | Language | Ruby |
 | Stars | 359 |
-| Forks | 5,247 |
-| Stars today | 1 |
-
----
-
-## 12. [Maruno17/pokemon-essentials](https://github.com/Maruno17/pokemon-essentials)
-
-A heavily modified RPG Maker XP game project that makes the game play like a Pokémon game. Not a full project in itself; this repo is to be added into an existing RMXP game project.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 403 |
-| Forks | 751 |
-| Stars today | 2 |
-
----
-
-## 13. [ruby/ruby](https://github.com/ruby/ruby) 🆕
-
-The Ruby Programming Language
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 23,947 |
-| Forks | 5,755 |
-| Stars today | 5 |
-
----
-
-## 14. [we-promise/sure](https://github.com/we-promise/sure)
-
-The personal finance app for everyone (by everyone)
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 19,832 |
-| Forks | 1,795 |
-| Stars today | 16 |
-
----
-
-## 15. [fastlane/fastlane](https://github.com/fastlane/fastlane) 🆕
-
-🚀 The easiest way to automate building and releasing your iOS and Android apps
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 42,732 |
-| Forks | 6,098 |
-| Stars today | 4 |
-
----
-
-## 16. [rubocop/rubocop](https://github.com/rubocop/rubocop) 🆕
-
-A Ruby static code analyzer and formatter, based on the community Ruby style guide.
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 12,935 |
-| Forks | 3,204 |
-| Stars today | 1 |
-
----
-
-## 17. [DataDog/datadog-api-client-ruby](https://github.com/DataDog/datadog-api-client-ruby)
-
-Ruby client for the Datadog API
-
-| Metric | Value |
-|--------|-------|
-| Language | Ruby |
-| Stars | 46 |
-| Forks | 23 |
+| Forks | 5,246 |
 
 ---
