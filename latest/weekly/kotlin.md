@@ -1,10 +1,10 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** weekly
-**Snapshot Time:** 2027-01-01T06:43:03Z
-**Total Repositories:** 11
-**New Entries:** 2
-**Quality Score:** 96.36/100
+**Snapshot Time:** 2027-01-02T05:59:07Z
+**Total Repositories:** 12
+**New Entries:** 6
+**Quality Score:** 96.67/100
 
 ---
 
@@ -15,136 +15,149 @@ Another Android, next to One UI: switch a rooted Samsung Galaxy into another And
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,460 |
-| Forks | 229 |
-| Stars this week | 351 |
+| Stars | 1,524 |
+| Forks | 238 |
+| Stars this week | 444 |
 
 ---
 
-## 2. [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis)
-
-Full-featured audio/video downloader for Android using yt-dlp
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 11,985 |
-| Forks | 605 |
-| Stars this week | 206 |
-
----
-
-## 3. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
+## 2. [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)
 
 Android app for streaming and downloading media.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 11,844 |
-| Forks | 1,358 |
-| Stars this week | 120 |
+| Stars | 11,861 |
+| Forks | 1,364 |
+| Stars this week | 122 |
 
 ---
 
-## 4. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
+## 3. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) 🆕
 
-Headunit App for displaying Android Auto and Apple CarPlay
+Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,122 |
-| Forks | 438 |
-| Stars this week | 179 |
+| Stars | 2,559 |
+| Forks | 172 |
+| Stars this week | 299 |
 
 ---
 
-## 5. [LegadoTeam/legado](https://github.com/LegadoTeam/legado) 🆕
+## 4. [LegadoTeam/legado](https://github.com/LegadoTeam/legado)
 
 Legado 3.0 Book Reader with powerful controls
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,446 |
+| Stars | 2,457 |
 | Forks | 556 |
-| Stars this week | 120 |
+| Stars this week | 111 |
 
 ---
 
-## 6. [fw867/hypercar](https://github.com/fw867/hypercar)
+## 5. [2dust/v2rayNG](https://github.com/2dust/v2rayNG) 🆕
+
+A V2Ray client for Android, support Xray core and v2fly core
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 69,016 |
+| Forks | 9,065 |
+| Stars this week | 576 |
+
+---
+
+## 6. [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative) 🆕
+
+Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 12,689 |
+| Forks | 593 |
+| Stars this week | 174 |
+
+---
+
+## 7. [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit)
+
+Headunit App for displaying Android Auto and Apple CarPlay
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 4,138 |
+| Forks | 440 |
+| Stars this week | 152 |
+
+---
+
+## 8. [cx342662/CatTV](https://github.com/cx342662/CatTV)
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 1,025 |
+| Forks | 95 |
+| Stars this week | 287 |
+
+---
+
+## 9. [fw867/hypercar](https://github.com/fw867/hypercar)
 
 安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 687 |
-| Forks | 113 |
-| Stars this week | 147 |
+| Stars | 713 |
+| Forks | 115 |
+| Stars this week | 160 |
 
 ---
 
-## 7. [cx342662/CatTV](https://github.com/cx342662/CatTV)
+## 10. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
+
+The Kotlin Programming Language.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 993 |
-| Forks | 91 |
-| Stars this week | 284 |
+| Stars | 53,758 |
+| Forks | 6,539 |
+| Stars this week | 89 |
 
 ---
 
-## 8. [prototux/AARE](https://github.com/prototux/AARE)
+## 11. [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) 🆕
 
-An open-source reimplementation of the phone side of Android Auto
+The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 1,034 |
+| Stars | 7,788 |
+| Forks | 1,203 |
+| Stars this week | 113 |
+
+---
+
+## 12. [misaka10032w/Han1meViewer](https://github.com/misaka10032w/Han1meViewer) 🆕
+
+hanime1的三方客户端，提高了一些播放体验
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,327 |
 | Forks | 111 |
-| Stars this week | 141 |
-
----
-
-## 9. [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source)
-
-Source code of extensions inhttps://github.com/keiyoushi/extensions
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 5,039 |
-| Forks | 1,958 |
-| Stars this week | 30 |
-
----
-
-## 10. [Varun7009/Obsidian-Music](https://github.com/Varun7009/Obsidian-Music) 🆕
-
-🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 673 |
-| Forks | 40 |
-| Stars this week | 73 |
-
----
-
-## 11. [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA)
-
-Auto-battle app for F/GO Android
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 2,556 |
-| Forks | 406 |
-| Stars this week | 25 |
+| Stars this week | 190 |
 
 ---

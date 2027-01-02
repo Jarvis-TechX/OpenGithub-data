@@ -1,36 +1,36 @@
 # GitHub Trending - Typescript
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:41Z
-**Total Repositories:** 15
-**New Entries:** 8
+**Snapshot Time:** 2027-01-02T05:58:40Z
+**Total Repositories:** 18
+**New Entries:** 10
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) 🆕
-
-Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 56,101 |
-| Forks | 6,623 |
-| Stars today | 207 |
-
----
-
-## 2. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+## 1. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 227,574 |
-| Forks | 11,870 |
-| Stars today | 1,189 |
+| Stars | 228,583 |
+| Forks | 11,931 |
+| Stars today | 909 |
+
+---
+
+## 2. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+
+Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 56,554 |
+| Forks | 6,660 |
+| Stars today | 444 |
 
 ---
 
@@ -41,164 +41,203 @@ Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 9,828 |
-| Forks | 702 |
-| Stars today | 318 |
+| Stars | 10,392 |
+| Forks | 737 |
+| Stars today | 1,014 |
 
 ---
 
-## 4. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS)
-
-An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 3,314 |
-| Forks | 747 |
-| Stars today | 216 |
-
----
-
-## 5. [cursor/plugins](https://github.com/cursor/plugins)
+## 4. [cursor/plugins](https://github.com/cursor/plugins)
 
 Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 34,037 |
-| Forks | 3,629 |
-| Stars today | 1,946 |
+| Stars | 34,540 |
+| Forks | 3,680 |
+| Stars today | 497 |
 
 ---
 
-## 6. [motiondivision/motion](https://github.com/motiondivision/motion)
+## 5. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS)
 
-A modern animation library for React and JavaScript
+An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 38,023 |
-| Forks | 1,878 |
-| Stars today | 105 |
+| Stars | 3,564 |
+| Forks | 797 |
+| Stars today | 197 |
 
 ---
 
-## 7. [withastro/astro](https://github.com/withastro/astro) 🆕
+## 6. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🆕
 
-The web framework for content-driven websites.
+Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 65,125 |
-| Forks | 4,031 |
-| Stars today | 56 |
+| Stars | 118,368 |
+| Forks | 11,658 |
+| Stars today | 529 |
 
 ---
 
-## 8. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
+## 7. [paper-design/shaders](https://github.com/paper-design/shaders) 🆕
 
-Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
+Zero-dependency canvas shaders that can be installed from npm or designed in Paper
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 18,363 |
-| Forks | 1,848 |
-| Stars today | 220 |
+| Stars | 4,385 |
+| Forks | 211 |
+| Stars today | 17 |
 
 ---
 
-## 9. [nocobase/nocobase](https://github.com/nocobase/nocobase) 🆕
+## 8. [4gray/iptvnator](https://github.com/4gray/iptvnator) 🆕
 
-NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
+📺 Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 25,506 |
-| Forks | 3,022 |
-| Stars today | 21 |
+| Stars | 8,289 |
+| Forks | 1,163 |
+| Stars today | 17 |
 
 ---
 
-## 10. [nexu-io/openmotion](https://github.com/nexu-io/openmotion) 🆕
+## 9. [lucide-icons/lucide](https://github.com/lucide-icons/lucide) 🆕
 
-The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
+Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 21,892 |
-| Forks | 2,213 |
-| Stars today | 103 |
+| Stars | 26,948 |
+| Forks | 1,879 |
+| Stars today | 30 |
 
 ---
 
-## 11. [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) 🆕
+## 10. [Kaos599/Maglev](https://github.com/Kaos599/Maglev) 🆕
 
-书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.
+Download anything on Android: fastest and free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no account. Alternative to 1DM, Seal, BitTorrent, Flud
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 4,146 |
-| Forks | 463 |
+| Stars | 2,286 |
+| Forks | 125 |
+| Stars today | 82 |
+
+---
+
+## 11. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) 🆕
+
+Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 96,763 |
+| Forks | 14,830 |
 | Stars today | 97 |
 
 ---
 
-## 12. [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) 🆕
-
-Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 3,388 |
-| Forks | 214 |
-| Stars today | 150 |
-
----
-
-## 13. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) 🆕
+## 12. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
 
 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 85,877 |
-| Forks | 10,090 |
-| Stars today | 130 |
+| Stars | 85,965 |
+| Forks | 10,098 |
+| Stars today | 113 |
 
 ---
 
-## 14. [mastra-ai/mastra](https://github.com/mastra-ai/mastra) 🆕
+## 13. [motiondivision/motion](https://github.com/motiondivision/motion)
 
-Mastra is the modern TypeScript framework for AI-powered applications and agents.
+A modern animation library for React and JavaScript
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 30,449 |
-| Forks | 3,281 |
-| Stars today | 14 |
+| Stars | 38,082 |
+| Forks | 1,884 |
+| Stars today | 76 |
 
 ---
 
-## 15. [morluto/rea](https://github.com/morluto/rea)
+## 14. [iptv-org/iptv](https://github.com/iptv-org/iptv) 🆕
 
-Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:https://discord.gg/reatools
+Collection of publicly available IPTV channels from all over the world
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 518,584 |
-| Forks | 122,436 |
-| Stars today | 1,416 |
+| Stars | 148,526 |
+| Forks | 8,872 |
+| Stars today | 186 |
+
+---
+
+## 15. [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) 🆕
+
+Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 16,480 |
+| Forks | 2,180 |
+| Stars today | 80 |
+
+---
+
+## 16. [flyhero/antumi](https://github.com/flyhero/antumi) 🆕
+
+多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 1,721 |
+| Forks | 241 |
+| Stars today | 22 |
+
+---
+
+## 17. [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
+
+Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 18,439 |
+| Forks | 1,860 |
+| Stars today | 95 |
+
+---
+
+## 18. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) 🆕
+
+Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 55,068 |
+| Forks | 5,532 |
+| Stars today | 47 |
 
 ---

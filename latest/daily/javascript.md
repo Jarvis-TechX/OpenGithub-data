@@ -1,152 +1,178 @@
 # GitHub Trending - Javascript
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:39Z
-**Total Repositories:** 11
-**New Entries:** 8
+**Snapshot Time:** 2027-01-02T05:58:39Z
+**Total Repositories:** 13
+**New Entries:** 11
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) 🆕
+## 1. [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) 🆕
 
-A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 91,559 |
-| Forks | 6,342 |
-| Stars today | 182 |
-
----
-
-## 2. [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards)
-
-⭐️ Companies that don't have a broken hiring process
+The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 55,059 |
-| Forks | 4,059 |
-| Stars today | 117 |
+| Stars | 56,893 |
+| Forks | 2,968 |
+| Stars today | 397 |
 
 ---
 
-## 3. [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) 🆕
+## 2. [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) 🆕
 
-无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
+dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 103,916 |
-| Forks | 3,055 |
-| Stars today | 444 |
+| Stars | 23,987 |
+| Forks | 6,676 |
+| Stars today | 246 |
 
 ---
 
-## 4. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
-
-Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 70,432 |
-| Forks | 10,545 |
-| Stars today | 568 |
-
----
-
-## 5. [HeyPuter/everything](https://github.com/HeyPuter/everything)
-
-We're rebuilding and open-sourcing the world’s software from scratch.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 19,365 |
-| Forks | 1,837 |
-| Stars today | 513 |
-
----
-
-## 6. [decolua/9router](https://github.com/decolua/9router) 🆕
+## 3. [decolua/9router](https://github.com/decolua/9router)
 
 Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 33,831 |
-| Forks | 6,609 |
-| Stars today | 42 |
+| Stars | 33,865 |
+| Forks | 6,615 |
+| Stars today | 38 |
 
 ---
 
-## 7. [schlagmichdoch/PairDrop](https://github.com/schlagmichdoch/PairDrop) 🆕
+## 4. [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) 🆕
 
-PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.
+Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,153 |
-| Forks | 776 |
-| Stars today | 10 |
+| Stars | 5,996 |
+| Forks | 578 |
+| Stars today | 22 |
 
 ---
 
-## 8. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) 🆕
+## 5. [github/awesome-copilot](https://github.com/github/awesome-copilot) 🆕
 
-Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 136,001 |
-| Forks | 9,256 |
-| Stars today | 491 |
+| Stars | 42,623 |
+| Forks | 5,696 |
+| Stars today | 29 |
 
 ---
 
-## 9. [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) 🆕
+## 6. [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) 🆕
 
-God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
+A post processing library for three.js.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 70,953 |
-| Forks | 14,094 |
-| Stars today | 162 |
+| Stars | 3,467 |
+| Forks | 338 |
+| Stars today | 118 |
 
 ---
 
-## 10. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) 🆕
+## 7. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
-The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 30,825 |
-| Forks | 1,737 |
-| Stars today | 161 |
+| Stars | 70,630 |
+| Forks | 10,574 |
+| Stars today | 197 |
 
 ---
 
-## 11. [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) 🆕
+## 8. [truelockmc/streambert](https://github.com/truelockmc/streambert) 🆕
 
-A fancy self-hosted monitoring tool
+A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 96,141 |
-| Forks | 9,022 |
-| Stars today | 39 |
+| Stars | 7,776 |
+| Forks | 781 |
+| Stars today | 23 |
+
+---
+
+## 9. [dgreenheck/ez-tree](https://github.com/dgreenheck/ez-tree) 🆕
+
+Procedural tree generator written with JavaScript and Three.js
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 2,009 |
+| Forks | 268 |
+| Stars today | 48 |
+
+---
+
+## 10. [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) 🆕
+
+Play with fluids in your browser (works even on mobile)
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 17,181 |
+| Forks | 1,965 |
+| Stars today | 34 |
+
+---
+
+## 11. [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) 🆕
+
+Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 28,537 |
+| Forks | 3,959 |
+| Stars today | 116 |
+
+---
+
+## 12. [gorhill/uBlock](https://github.com/gorhill/uBlock) 🆕
+
+uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 70,741 |
+| Forks | 4,519 |
+| Stars today | 33 |
+
+---
+
+## 13. [tt-a1i/archify](https://github.com/tt-a1i/archify) 🆕
+
+Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 116,910 |
+| Forks | 8,025 |
+| Stars today | 469 |
 
 ---

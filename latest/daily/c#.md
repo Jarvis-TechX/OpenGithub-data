@@ -1,217 +1,253 @@
 # GitHub Trending - C#
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:50Z
-**Total Repositories:** 16
-**New Entries:** 12
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2027-01-02T05:58:51Z
+**Total Repositories:** 19
+**New Entries:** 15
+**Quality Score:** 97.89/100
 
 ---
 
-## 1. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr)
+## 1. [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox) 🆕
+
+一款面向安卓开发的多功能玩机工具箱
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 3,099 |
+| Forks | 276 |
+| Stars today | 51 |
+
+---
+
+## 2. [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr)
 
 Smart PVR for newsgroup and bittorrent users.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 18,337 |
+| Stars | 18,368 |
 | Forks | 2,170 |
-| Stars today | 82 |
+| Stars today | 23 |
 
 ---
 
-## 2. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell)
-
-PowerShell for every system!
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 56,769 |
-| Forks | 8,617 |
-| Stars today | 35 |
-
----
-
-## 3. [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) 🆕
-
-Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment processor.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 7,997 |
-| Forks | 2,089 |
-| Stars today | 4 |
-
----
-
-## 4. [Zaneris/passenger](https://github.com/Zaneris/passenger) 🆕
-
-A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 2,665 |
-| Forks | 191 |
-| Stars today | 15 |
-
----
-
-## 5. [2dust/v2rayN](https://github.com/2dust/v2rayN)
+## 3. [2dust/v2rayN](https://github.com/2dust/v2rayN)
 
 A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 124,260 |
-| Forks | 16,624 |
-| Stars today | 95 |
+| Stars | 124,337 |
+| Forks | 16,635 |
+| Stars today | 99 |
 
 ---
 
-## 6. [huynhsontung/Screenbox](https://github.com/huynhsontung/Screenbox) 🆕
+## 4. [Prowlarr/Prowlarr](https://github.com/Prowlarr/Prowlarr) 🆕
 
-LibVLC-based media player for the Universal Windows Platform
+Prowlarr is an indexer manager/proxy built on the popular *arr .net/reactjs base stack to integrate with your various PVR apps, supporting management of both Torrent Trackers and Usenet Indexers.
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 4,940 |
-| Forks | 242 |
-| Stars today | 9 |
+| Stars | 7,865 |
+| Forks | 470 |
+| Stars today | 7 |
 
 ---
 
-## 7. [git-ecosystem/git-credential-manager](https://github.com/git-ecosystem/git-credential-manager) 🆕
+## 5. [clockworklabs/BitCraftPublic](https://github.com/clockworklabs/BitCraftPublic) 🆕
 
-Secure, cross-platform Git credential storage with authentication to GitHub, Azure Repos, and other popular Git hosting services.
+The open source server code for the BitCraft MMORPG
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 9,567 |
-| Forks | 3,026 |
-| Stars today | 2 |
+| Stars | 748 |
+| Forks | 146 |
+| Stars today | 12 |
 
 ---
 
-## 8. [tModLoader/tModLoader](https://github.com/tModLoader/tModLoader) 🆕
-
-A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 5,925 |
-| Forks | 2,227 |
-| Stars today | 5 |
-
----
-
-## 9. [4sval/FModel](https://github.com/4sval/FModel) 🆕
-
-Unreal Engine Archives Explorer
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 3,560 |
-| Forks | 517 |
-| Stars today | 6 |
-
----
-
-## 10. [timschneeb/GalaxyBudsClient](https://github.com/timschneeb/GalaxyBudsClient) 🆕
-
-Unofficial Galaxy Buds Manager for Windows, macOS, Linux, and Android
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 5,466 |
-| Forks | 369 |
-| Stars today | 2 |
-
----
-
-## 11. [microsoft/garnet](https://github.com/microsoft/garnet) 🆕
-
-Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scalability, storage, recovery, cluster sharding, key migration, and replication features. Garnet can work with existing Redis clients.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 12,150 |
-| Forks | 752 |
-| Stars today | 1 |
-
----
-
-## 12. [tui-cs/Terminal.Gui](https://github.com/tui-cs/Terminal.Gui) 🆕
-
-Cross Platform Terminal UI toolkit for .NET
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 11,348 |
-| Forks | 801 |
-| Stars today | 1 |
-
----
-
-## 13. [unoplatform/uno](https://github.com/unoplatform/uno) 🆕
-
-Open-source platform for building cross-platform native Mobile, Web, Desktop, and Embedded apps from a single C#/XAML codebase. Work from any IDE/CLI with Hot Reload, Visual Designer, MCPs, and Skills built for modern .NET workflows. 200M+ NuGet downloads.
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 10,149 |
-| Forks | 967 |
-| Stars today | 3 |
-
----
-
-## 14. [patchzyy/Wiicompiled](https://github.com/patchzyy/Wiicompiled) 🆕
-
-Wiicompiled
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 1,559 |
-| Forks | 160 |
-| Stars today | 2 |
-
----
-
-## 15. [luolangaga/tubatools](https://github.com/luolangaga/tubatools)
-
-这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。
-
-| Metric | Value |
-|--------|-------|
-| Language | C# |
-| Stars | 7,319 |
-| Forks | 219 |
-| Stars today | 28 |
-
----
-
-## 16. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) 🆕
+## 6. [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
 
 Bring macOS “Quick Look” feature to Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C# |
-| Stars | 26,603 |
-| Forks | 1,425 |
+| Stars | 26,625 |
+| Forks | 1,427 |
+| Stars today | 17 |
+
+---
+
+## 7. [NickvisionApps/Parabolic](https://github.com/NickvisionApps/Parabolic) 🆕
+
+Download web video and audio
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 8,157 |
+| Forks | 407 |
+| Stars today | 52 |
+
+---
+
+## 8. [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) 🆕
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 12,509 |
+| Forks | 508 |
+| Stars today | 35 |
+
+---
+
+## 9. [dotnet/skills](https://github.com/dotnet/skills) 🆕
+
+Repository for skills to assist AI coding agents with .NET and C#
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 6,673 |
+| Forks | 546 |
+| Stars today | 3 |
+
+---
+
+## 10. [testinglol/plumbob-engine](https://github.com/testinglol/plumbob-engine) 🆕
+
+Play The Sims 1 natively on Mac, Windows and Linux, with taller houses, neighbor visits, seasons and safer saves.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 108 |
+| Forks | 12 |
+| Stars today | 11 |
+
+---
+
+## 11. [tModLoader/tModLoader](https://github.com/tModLoader/tModLoader)
+
+A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 5,929 |
+| Forks | 2,226 |
+| Stars today | 2 |
+
+---
+
+## 12. [QuantConnect/Lean](https://github.com/QuantConnect/Lean) 🆕
+
+Lean Algorithmic Trading Engine by QuantConnect (Python, C#)
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 23,270 |
+| Forks | 5,605 |
+| Stars today | 18 |
+
+---
+
+## 13. [atom0s/Steamless](https://github.com/atom0s/Steamless) 🆕
+
+Steamless is a DRM remover of the SteamStub variants. The goal of Steamless is to make a single solution for unpacking all Steam DRM-packed files. Steamless aims to support as many games as possible.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 5,326 |
+| Forks | 334 |
+| Stars today | 5 |
+
+---
+
+## 14. [ShareX/ShareX](https://github.com/ShareX/ShareX) 🆕
+
+ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 42,956 |
+| Forks | 4,219 |
 | Stars today | 36 |
+
+---
+
+## 15. [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) 🆕
+
+The Free Software Media System - Server Backend & API
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 61,249 |
+| Forks | 6,105 |
+| Stars today | 48 |
+
+---
+
+## 16. [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) 🆕
+
+OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 34,438 |
+| Forks | 2,374 |
+| Stars today | 18 |
+
+---
+
+## 17. [DataDog/dd-trace-dotnet](https://github.com/DataDog/dd-trace-dotnet) 🆕
+
+.NET Client Library for Datadog APM
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 578 |
+| Forks | 184 |
+
+---
+
+## 18. [dotnet/dotnet](https://github.com/dotnet/dotnet) 🆕
+
+Home of .NET's Virtual Monolithic Repository which includes all the code needed to build the .NET SDK.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 1,361 |
+| Forks | 368 |
+| Stars today | 2 |
+
+---
+
+## 19. [dotnet/roslyn](https://github.com/dotnet/roslyn) 🆕
+
+The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.
+
+| Metric | Value |
+|--------|-------|
+| Language | C# |
+| Stars | 20,827 |
+| Forks | 4,412 |
+| Stars today | 1 |
 
 ---

@@ -1,8 +1,8 @@
 # GitHub Trending - Go
 
 **Time Range:** weekly
-**Snapshot Time:** 2027-01-01T06:42:59Z
-**Total Repositories:** 20
+**Snapshot Time:** 2027-01-02T05:59:02Z
+**Total Repositories:** 19
 **New Entries:** 5
 **Quality Score:** 100.00/100
 
@@ -15,255 +15,242 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 62,449 |
-| Forks | 4,869 |
-| Stars this week | 1,872 |
+| Stars | 62,488 |
+| Forks | 4,871 |
+| Stars this week | 1,385 |
 
 ---
 
-## 2. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
-
-Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 2,581 |
-| Forks | 306 |
-| Stars this week | 475 |
-
----
-
-## 3. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+## 2. [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
 
 Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 3,469 |
-| Forks | 194 |
-| Stars this week | 1,377 |
+| Stars | 3,700 |
+| Forks | 208 |
+| Stars this week | 1,325 |
 
 ---
 
-## 4. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
+## 3. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
 
 RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 97,488 |
-| Forks | 11,958 |
-| Stars this week | 1,656 |
+| Stars | 97,544 |
+| Forks | 11,975 |
+| Stars this week | 1,707 |
 
 ---
 
-## 5. [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
-
-OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 1,348 |
-| Forks | 263 |
-| Stars this week | 610 |
-
----
-
-## 6. [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)
+## 4. [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)
 
 Send push notifications to your phone or desktop using PUT/POST
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 36,616 |
-| Forks | 1,871 |
-| Stars this week | 195 |
+| Stars | 36,833 |
+| Forks | 1,887 |
+| Stars this week | 349 |
 
 ---
 
-## 7. [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)
+## 5. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 
-把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
+Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 2,581 |
-| Forks | 628 |
-| Stars this week | 304 |
+| Stars | 62,035 |
+| Forks | 22,414 |
+| Stars this week | 9,295 |
 
 ---
 
-## 8. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-
-ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 61,181 |
-| Forks | 22,077 |
-| Stars this week | 9,366 |
-
----
-
-## 9. [meshery/meshery](https://github.com/meshery/meshery)
-
-Meshery, the cloud native manager
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 12,832 |
-| Forks | 4,749 |
-| Stars this week | 177 |
-
----
-
-## 10. [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) 🆕
+## 6. [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router)
 
 An open, programmable decision layer for models and compute.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 7,088 |
-| Forks | 1,311 |
-| Stars this week | 178 |
+| Stars | 7,108 |
+| Forks | 1,315 |
+| Stars this week | 177 |
 
 ---
 
-## 11. [89luca89/distrobox](https://github.com/89luca89/distrobox) 🆕
+## 7. [margbug01/OpenBar](https://github.com/margbug01/OpenBar)
 
-Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at:https://gitlab.com/89luca89/distrobox
+OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 13,407 |
-| Forks | 585 |
-| Stars this week | 215 |
+| Stars | 1,395 |
+| Forks | 276 |
+| Stars this week | 495 |
 
 ---
 
-## 12. [netbirdio/netbird](https://github.com/netbirdio/netbird)
+## 8. [meshery/meshery](https://github.com/meshery/meshery)
 
-NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
+Meshery, the cloud native manager
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 32,474 |
-| Forks | 2,003 |
-| Stars this week | 413 |
+| Stars | 12,849 |
+| Forks | 4,769 |
+| Stars this week | 181 |
 
 ---
 
-## 13. [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec)
+## 9. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
 
-Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
+Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 16,479 |
-| Forks | 835 |
-| Stars this week | 162 |
+| Stars | 2,613 |
+| Forks | 312 |
+| Stars this week | 391 |
 
 ---
 
-## 14. [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+## 10. [google/osv-scanner](https://github.com/google/osv-scanner) 🆕
 
-Go implementation of the Ethereum protocol
+Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 51,528 |
-| Forks | 22,102 |
-| Stars this week | 32 |
+| Stars | 12,722 |
+| Forks | 983 |
+| Stars this week | 507 |
 
 ---
 
-## 15. [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) 🆕
+## 11. [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)
+
+把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 2,609 |
+| Forks | 632 |
+| Stars this week | 274 |
+
+---
+
+## 12. [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server)
 
 Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,677 |
-| Forks | 168 |
-| Stars this week | 113 |
+| Stars | 1,708 |
+| Forks | 169 |
+| Stars this week | 140 |
 
 ---
 
-## 16. [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric)
+## 13. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) 🆕
+
+🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 9,213 |
+| Forks | 625 |
+| Stars this week | 538 |
+
+---
+
+## 14. [netbirdio/netbird](https://github.com/netbirdio/netbird)
+
+NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 32,508 |
+| Forks | 2,011 |
+| Stars this week | 421 |
+
+---
+
+## 15. [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) 🆕
+
+An (experimental) CLI for the Gemini API
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 6,468 |
+| Forks | 485 |
+| Stars this week | 661 |
+
+---
+
+## 16. [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+
+Go implementation of the Ethereum protocol
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 51,527 |
+| Forks | 22,102 |
+| Stars this week | 27 |
+
+---
+
+## 17. [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric)
 
 Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 45,052 |
-| Forks | 4,479 |
-| Stars this week | 70 |
+| Stars | 45,056 |
+| Forks | 4,486 |
+| Stars this week | 69 |
 
 ---
 
-## 17. [wailsapp/wails](https://github.com/wailsapp/wails) 🆕
+## 18. [gin-gonic/gin](https://github.com/gin-gonic/gin) 🆕
 
-Create beautiful applications using Go
+Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 37,475 |
-| Forks | 2,009 |
-| Stars this week | 88 |
+| Stars | 89,919 |
+| Forks | 8,930 |
+| Stars this week | 131 |
 
 ---
 
-## 18. [gastownhall/gascity](https://github.com/gastownhall/gascity)
+## 19. [superplanehq/superplane](https://github.com/superplanehq/superplane) 🆕
 
-Orchestration-builder SDK for multi-agent coding workflows
+Open source workflow engine for building your software factory.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 1,753 |
-| Forks | 530 |
-| Stars this week | 47 |
-
----
-
-## 19. [bex-co/bex](https://github.com/bex-co/bex) 🆕
-
-The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 3,071 |
-| Forks | 223 |
-| Stars this week | 917 |
-
----
-
-## 20. [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
-
-Production-Grade Container Scheduling and Management
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 128,099 |
-| Forks | 44,664 |
-| Stars this week | 314 |
+| Stars | 11,399 |
+| Forks | 810 |
+| Stars this week | 754 |
 
 ---

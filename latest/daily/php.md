@@ -1,249 +1,215 @@
 # GitHub Trending - Php
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:43Z
-**Total Repositories:** 19
-**New Entries:** 8
+**Snapshot Time:** 2027-01-02T05:58:43Z
+**Total Repositories:** 16
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)
+## 1. [MISP/MISP](https://github.com/MISP/MISP) 🆕
 
-SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 75,644 |
-| Forks | 25,203 |
-| Stars today | 16 |
-
----
-
-## 2. [glpi-project/glpi](https://github.com/glpi-project/glpi) 🆕
-
-GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
+MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 6,797 |
-| Forks | 1,943 |
+| Stars | 6,839 |
+| Forks | 1,729 |
 | Stars today | 3 |
 
 ---
 
-## 3. [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer)
-
-The classic email sending library for PHP
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 22,358 |
-| Forks | 9,761 |
-
----
-
-## 4. [livewire/livewire](https://github.com/livewire/livewire)
-
-A full-stack framework for Laravel that takes the pain out of building dynamic UIs.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 23,584 |
-| Forks | 1,776 |
-| Stars today | 1 |
-
----
-
-## 5. [metadist/synaplan](https://github.com/metadist/synaplan)
-
-Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 1,797 |
-| Forks | 182 |
-| Stars today | 1 |
-
----
-
-## 6. [Part-DB/Part-DB-server](https://github.com/Part-DB/Part-DB-server) 🆕
+## 2. [Part-DB/Part-DB-server](https://github.com/Part-DB/Part-DB-server)
 
 Part-DB is an Open source inventory management system for your electronic components
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 1,905 |
-| Forks | 287 |
+| Stars | 1,907 |
+| Forks | 289 |
+| Stars today | 4 |
 
 ---
 
-## 7. [filamentphp/filament](https://github.com/filamentphp/filament)
-
-An open-source framework for building polished, maintainable business software with Laravel.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 32,814 |
-| Forks | 4,295 |
-| Stars today | 6 |
-
----
-
-## 8. [aws/aws-sdk-php](https://github.com/aws/aws-sdk-php)
-
-Official repository of the AWS SDK for PHP (@awsforphp)
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 6,211 |
-| Forks | 1,257 |
-
----
-
-## 9. [matomo-org/matomo](https://github.com/matomo-org/matomo) 🆕
-
-Empowering People Ethically 🚀 — Matomo is hiring! Join us →https://matomo.org/jobsMatomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 22,143 |
-| Forks | 2,960 |
-
----
-
-## 10. [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
-
-Firefly III: a personal finances manager
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 25,629 |
-| Forks | 2,422 |
-| Stars today | 8 |
-
----
-
-## 11. [krayin/laravel-crm](https://github.com/krayin/laravel-crm) 🆕
-
-Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 24,474 |
-| Forks | 1,728 |
-| Stars today | 3 |
-
----
-
-## 12. [openemr/openemr](https://github.com/openemr/openemr) 🆕
+## 3. [openemr/openemr](https://github.com/openemr/openemr)
 
 The most popular open source electronic health records and medical practice management solution.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 5,742 |
-| Forks | 3,215 |
-| Stars today | 3 |
-
----
-
-## 13. [predis/predis](https://github.com/predis/predis)
-
-A flexible and feature-complete Redis/Valkey client for PHP.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 7,787 |
-| Forks | 1,019 |
-
----
-
-## 14. [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
-
-Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 8,028 |
-| Forks | 3,706 |
+| Stars | 5,749 |
+| Forks | 3,218 |
 | Stars today | 1 |
 
 ---
 
-## 15. [Qloapps/QloApps](https://github.com/Qloapps/QloApps) 🆕
-
-QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 14,751 |
-| Forks | 864 |
-| Stars today | 3 |
-
----
-
-## 16. [statamic/cms](https://github.com/statamic/cms) 🆕
-
-The core Laravel CMS Composer package
-
-| Metric | Value |
-|--------|-------|
-| Language | PHP |
-| Stars | 4,941 |
-| Forks | 683 |
-| Stars today | 1 |
-
----
-
-## 17. [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)
+## 4. [PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)
 
 A tool to automatically fix PHP Coding Standards issues
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 13,589 |
-| Forks | 1,679 |
+| Stars | 13,588 |
+| Forks | 1,683 |
+| Stars today | 2 |
+
+---
+
+## 5. [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) 🆕
+
+A free, self-hostable news aggregator…
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 16,936 |
+| Forks | 1,475 |
+| Stars today | 14 |
+
+---
+
+## 6. [craftcms/cms](https://github.com/craftcms/cms) 🆕
+
+Build bespoke content experiences with Craft.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 3,636 |
+| Forks | 729 |
+
+---
+
+## 7. [krayin/laravel-crm](https://github.com/krayin/laravel-crm)
+
+Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 24,478 |
+| Forks | 1,730 |
+| Stars today | 7 |
+
+---
+
+## 8. [filamentphp/filament](https://github.com/filamentphp/filament)
+
+An open-source framework for building polished, maintainable business software with Laravel.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 32,821 |
+| Forks | 4,298 |
+| Stars today | 8 |
+
+---
+
+## 9. [Leantime/leantime](https://github.com/Leantime/leantime) 🆕
+
+Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 12,296 |
+| Forks | 1,216 |
+| Stars today | 5 |
+
+---
+
+## 10. [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer)
+
+The classic email sending library for PHP
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 22,357 |
+| Forks | 9,760 |
 | Stars today | 1 |
 
 ---
 
-## 18. [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce)
+## 11. [glpi-project/glpi](https://github.com/glpi-project/glpi)
 
-A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
+GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 10,656 |
-| Forks | 10,687 |
+| Stars | 6,796 |
+| Forks | 1,943 |
+| Stars today | 4 |
 
 ---
 
-## 19. [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop) 🆕
+## 12. [api-platform/core](https://github.com/api-platform/core) 🆕
 
-PrestaShop is the universal open-source software platform to build your e-commerce solution.
+The server component of API Platform: hypermedia and GraphQL APIs in minutes
 
 | Metric | Value |
 |--------|-------|
 | Language | PHP |
-| Stars | 9,315 |
-| Forks | 5,104 |
+| Stars | 2,585 |
+| Forks | 997 |
+| Stars today | 1 |
+
+---
+
+## 13. [larastan/larastan](https://github.com/larastan/larastan) 🆕
+
+⚗️ Adds code analysis to Laravel improving developer productivity and code quality.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 6,572 |
+| Forks | 569 |
+
+---
+
+## 14. [monicahq/monica](https://github.com/monicahq/monica) 🆕
+
+Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 26,500 |
+| Forks | 2,719 |
+| Stars today | 149 |
+
+---
+
+## 15. [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) 🆕
+
+Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project.
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 4,585 |
+| Forks | 2,703 |
+| Stars today | 2 |
+
+---
+
+## 16. [aonez/Keka](https://github.com/aonez/Keka) 🆕
+
+The macOS & iOS file archiver
+
+| Metric | Value |
+|--------|-------|
+| Language | PHP |
+| Stars | 7,868 |
+| Forks | 313 |
+| Stars today | 7 |
 
 ---

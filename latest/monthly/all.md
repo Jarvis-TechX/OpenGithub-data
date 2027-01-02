@@ -1,10 +1,10 @@
 # GitHub Trending - All
 
 **Time Range:** monthly
-**Snapshot Time:** 2027-01-01T06:43:07Z
-**Total Repositories:** 24
+**Snapshot Time:** 2027-01-02T05:59:11Z
+**Total Repositories:** 25
 **New Entries:** 1
-**Quality Score:** 98.75/100
+**Quality Score:** 98.80/100
 
 ---
 
@@ -15,48 +15,48 @@ Autonomous Hacking Agent for Red Team
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 33,361 |
-| Forks | 5,898 |
-| Stars this month | 26,025 |
+| Stars | 34,457 |
+| Forks | 6,097 |
+| Stars this month | 26,819 |
 
 ---
 
-## 2. [jesdga95/basalt](https://github.com/jesdga95/basalt)
-
-Local inference engine optimized for NVIDIA Blackwell
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 11,488 |
-| Forks | 2,022 |
-| Stars this month | 8,937 |
-
----
-
-## 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,049 |
-| Forks | 1,103 |
-| Stars this month | 15,206 |
+| Stars | 17,424 |
+| Forks | 1,129 |
+| Stars this month | 15,627 |
+
+---
+
+## 3. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+
+Local inference engine optimized for NVIDIA Blackwell
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 11,696 |
+| Forks | 2,081 |
+| Stars this month | 9,088 |
 
 ---
 
 ## 4. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 16,171 |
-| Forks | 1,311 |
-| Stars this month | 9,413 |
+| Stars | 16,821 |
+| Forks | 1,358 |
+| Stars this month | 10,223 |
 
 ---
 
@@ -67,61 +67,61 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 28,334 |
-| Forks | 2,656 |
-| Stars this month | 9,119 |
+| Stars | 28,479 |
+| Forks | 2,666 |
+| Stars this month | 9,245 |
 
 ---
 
-## 6. [google-gemini/demolab](https://github.com/google-gemini/demolab)
-
-Skills, prompts, and scripts used to build and reproduce Gemini model demos
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 12,315 |
-| Forks | 760 |
-| Stars this month | 8,854 |
-
----
-
-## 7. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-
-ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-
-| Metric | Value |
-|--------|-------|
-| Language | Go |
-| Stars | 61,181 |
-| Forks | 22,077 |
-| Stars this month | 34,539 |
-
----
-
-## 8. [stablyai/orca](https://github.com/stablyai/orca)
+## 6. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 228,662 |
-| Forks | 14,970 |
-| Stars this month | 82,420 |
+| Stars | 230,293 |
+| Forks | 15,091 |
+| Stars this month | 81,861 |
 
 ---
 
-## 9. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+## 7. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+
+Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 62,035 |
+| Forks | 22,414 |
+| Stars this month | 34,058 |
+
+---
+
+## 8. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 25,048 |
-| Forks | 3,208 |
-| Stars this month | 9,553 |
+| Stars | 25,336 |
+| Forks | 3,244 |
+| Stars this month | 9,857 |
+
+---
+
+## 9. [google-gemini/demolab](https://github.com/google-gemini/demolab)
+
+Skills, prompts, and scripts used to build and reproduce Gemini model demos
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 12,523 |
+| Forks | 767 |
+| Stars this month | 8,586 |
 
 ---
 
@@ -132,22 +132,22 @@ OpenAI Plugins
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 13,771 |
-| Forks | 1,591 |
-| Stars this month | 5,392 |
+| Stars | 13,843 |
+| Forks | 1,598 |
+| Stars this month | 5,453 |
 
 ---
 
-## 11. [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) 🆕
+## 11. [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
 
 Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
 
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 4,820 |
-| Forks | 761 |
-| Stars this month | 3,224 |
+| Stars | 5,088 |
+| Forks | 784 |
+| Stars this month | 3,323 |
 
 ---
 
@@ -158,9 +158,9 @@ Reverse engineer any website into a typed API client. Works with Claude Code, Co
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 17,542 |
-| Forks | 1,622 |
-| Stars this month | 12,054 |
+| Stars | 18,556 |
+| Forks | 1,702 |
+| Stars this month | 13,093 |
 
 ---
 
@@ -171,21 +171,22 @@ Skills for the Gemini API, SDK and model/agent interactions
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 8,907 |
-| Forks | 862 |
-| Stars this month | 3,932 |
+| Stars | 8,998 |
+| Forks | 868 |
+| Stars this month | 3,993 |
 
 ---
 
-## 14. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+## 14. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 🆕
 
-A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 | Metric | Value |
 |--------|-------|
-| Stars | 149,999 |
-| Forks | 15,847 |
-| Stars this month | 20,367 |
+| Language | Rust |
+| Stars | 15,591 |
+| Forks | 1,135 |
+| Stars this month | 5,578 |
 
 ---
 
@@ -196,35 +197,34 @@ dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：
 | Metric | Value |
 |--------|-------|
 | Language | Dart |
-| Stars | 87,699 |
-| Forks | 3,615 |
-| Stars this month | 54,433 |
+| Stars | 89,080 |
+| Forks | 3,642 |
+| Stars this month | 54,919 |
 
 ---
 
-## 16. [mksglu/context-mode](https://github.com/mksglu/context-mode)
-
-Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 45,483 |
-| Forks | 2,990 |
-| Stars this month | 11,107 |
-
----
-
-## 17. [cursor/plugins](https://github.com/cursor/plugins)
+## 16. [cursor/plugins](https://github.com/cursor/plugins)
 
 Cursor plugin specification and official plugins
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 34,037 |
-| Forks | 3,629 |
-| Stars this month | 13,327 |
+| Stars | 34,540 |
+| Forks | 3,680 |
+| Stars this month | 13,642 |
+
+---
+
+## 17. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+
+A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+
+| Metric | Value |
+|--------|-------|
+| Stars | 150,455 |
+| Forks | 15,881 |
+| Stars this month | 20,557 |
 
 ---
 
@@ -235,35 +235,35 @@ Solve business, design and code problems with the methods of well-known books. 6
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 4,985 |
-| Forks | 447 |
-| Stars this month | 2,060 |
+| Stars | 5,132 |
+| Forks | 455 |
+| Stars this month | 2,209 |
 
 ---
 
-## 19. [MengTo/Skills](https://github.com/MengTo/Skills)
+## 19. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+
+Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 45,667 |
+| Forks | 3,005 |
+| Stars this month | 11,168 |
+
+---
+
+## 20. [MengTo/Skills](https://github.com/MengTo/Skills)
 
 Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 14,877 |
-| Forks | 1,503 |
-| Stars this month | 6,148 |
-
----
-
-## 20. [thesysdev/openui](https://github.com/thesysdev/openui)
-
-The Open Standard for Generative UI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 29,246 |
-| Forks | 1,884 |
-| Stars this month | 13,544 |
+| Stars | 15,030 |
+| Forks | 1,518 |
+| Stars this month | 6,186 |
 
 ---
 
@@ -274,47 +274,60 @@ from vibe coding to agentic engineering - practice makes claude perfect
 | Metric | Value |
 |--------|-------|
 | Language | HTML |
-| Stars | 77,423 |
-| Forks | 7,428 |
-| Stars this month | 8,042 |
+| Stars | 77,605 |
+| Forks | 7,437 |
+| Stars this month | 8,161 |
 
 ---
 
-## 22. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 22. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+The Open Standard for Generative UI
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 29,485 |
+| Forks | 1,903 |
+| Stars this month | 13,793 |
+
+---
+
+## 23. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 86,292 |
-| Forks | 8,107 |
-| Stars this month | 5,869 |
+| Stars | 86,678 |
+| Forks | 8,137 |
+| Stars this month | 6,034 |
 
 ---
 
-## 23. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
+## 24. [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
 
 Wan: Open and Advanced Large-Scale Video Generative Models
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 21,834 |
-| Forks | 3,120 |
-| Stars this month | 2,760 |
+| Stars | 21,961 |
+| Forks | 3,142 |
+| Stars this month | 2,867 |
 
 ---
 
-## 24. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+## 25. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 56,191 |
-| Forks | 8,063 |
-| Stars this month | 5,710 |
+| Stars | 56,271 |
+| Forks | 8,079 |
+| Stars this month | 5,753 |
 
 ---

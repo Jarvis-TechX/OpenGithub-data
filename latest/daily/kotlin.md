@@ -1,165 +1,178 @@
 # GitHub Trending - Kotlin
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:49Z
-**Total Repositories:** 12
-**New Entries:** 10
+**Snapshot Time:** 2027-01-02T05:58:50Z
+**Total Repositories:** 13
+**New Entries:** 7
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS)
-
-Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,460 |
-| Forks | 229 |
-| Stars today | 161 |
-
----
-
-## 2. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard)
+## 1. [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard)
 
 Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 2,478 |
-| Forks | 167 |
-| Stars today | 53 |
+| Stars | 2,559 |
+| Forks | 172 |
+| Stars today | 40 |
 
 ---
 
-## 3. [JetBrains/kotlin](https://github.com/JetBrains/kotlin) 🆕
+## 2. [fahadalijaved/OneOS](https://github.com/fahadalijaved/OneOS)
 
-The Kotlin Programming Language.
+Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 53,756 |
-| Forks | 6,538 |
-| Stars today | 6 |
+| Stars | 1,524 |
+| Forks | 238 |
+| Stars today | 81 |
 
 ---
 
-## 4. [wingedpanther/cleanmytv](https://github.com/wingedpanther/cleanmytv) 🆕
-
-Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,203 |
-| Forks | 85 |
-| Stars today | 14 |
-
----
-
-## 5. [wxxsfxyzm/InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) 🆕
+## 3. [wxxsfxyzm/InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
 
 More Expressive InstallerX !
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 8,415 |
-| Forks | 321 |
-| Stars today | 43 |
+| Stars | 8,433 |
+| Forks | 322 |
+| Stars today | 29 |
 
 ---
 
-## 6. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) 🆕
-
-A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 4,637 |
-| Forks | 177 |
-| Stars today | 98 |
-
----
-
-## 7. [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) 🆕
-
-Android GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 1,575 |
-| Forks | 129 |
-| Stars today | 12 |
-
----
-
-## 8. [udhaykumarbala/cleanyourtv-app](https://github.com/udhaykumarbala/cleanyourtv-app) 🆕
-
-A community-built phone app for Clean Your TV: clean up an Android TV from your phone. No laptop, no coding agent, nothing uninstalled.
-
-| Metric | Value |
-|--------|-------|
-| Language | Kotlin |
-| Stars | 3,012 |
-| Forks | 307 |
-| Stars today | 5 |
-
----
-
-## 9. [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) 🆕
+## 4. [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)
 
 给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 15,957 |
-| Forks | 1,365 |
-| Stars today | 149 |
+| Stars | 16,144 |
+| Forks | 1,382 |
+| Stars today | 136 |
 
 ---
 
-## 10. [hypery11/muse-gadget-everywhere](https://github.com/hypery11/muse-gadget-everywhere) 🆕
+## 5. [2dust/v2rayNG](https://github.com/2dust/v2rayNG) 🆕
 
-Turn the Android you already own into a gadget for Muse, Meta's personal assistant: phones, tablets and TVs that wake you up, show cards and ring when Muse calls. No root. Independent community project.
+A V2Ray client for Android, support Xray core and v2fly core
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 172 |
-| Forks | 56 |
-| Stars today | 5 |
+| Stars | 69,016 |
+| Forks | 9,065 |
+| Stars today | 71 |
 
 ---
 
-## 11. [The412Banner/DroidDeck](https://github.com/The412Banner/DroidDeck) 🆕
+## 6. [The412Banner/DroidDeck](https://github.com/The412Banner/DroidDeck)
 
 DroidDeck: Valve's native ARM64 Linux Steam client on Android - gamescope + proot + in-app Wayland compositor
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 162 |
+| Stars | 198 |
 | Forks | 15 |
-| Stars today | 43 |
+| Stars today | 32 |
 
 ---
 
-## 12. [sameerasw/essentials](https://github.com/sameerasw/essentials) 🆕
+## 7. [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
-Essential tools and mods for Android nerds
+A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.
 
 | Metric | Value |
 |--------|-------|
 | Language | Kotlin |
-| Stars | 4,423 |
-| Forks | 144 |
-| Stars today | 17 |
+| Stars | 4,715 |
+| Forks | 181 |
+| Stars today | 74 |
+
+---
+
+## 8. [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink) 🆕
+
+CarPlay and Android Auto in one app for car head units: auto-detects iPhone or Android phone (based on DiPlay and DiAuto)
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 439 |
+| Forks | 69 |
+| Stars today | 5 |
+
+---
+
+## 9. [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) 🆕
+
+Kernel-based Android Root Solution & KPM
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 8,177 |
+| Forks | 1,536 |
+| Stars today | 30 |
+
+---
+
+## 10. [ZalithLauncher/ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 🆕
+
+A Minecraft: Java Edition Launcher for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 2,567 |
+| Forks | 895 |
+| Stars today | 10 |
+
+---
+
+## 11. [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop) 🆕
+
+YunX（云析）的官方 windows 桌面端
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 10,952 |
+| Forks | 800 |
+| Stars today | 60 |
+
+---
+
+## 12. [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) 🆕
+
+The Magic Mask for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 65,310 |
+| Forks | 20,093 |
+| Stars today | 32 |
+
+---
+
+## 13. [AbrahamPaulJ/nightmare-mobile](https://github.com/AbrahamPaulJ/nightmare-mobile) 🆕
+
+Local AI image generation app for Android: run Stable Diffusion 1.5, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image, Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, image to 3D, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.
+
+| Metric | Value |
+|--------|-------|
+| Language | Kotlin |
+| Stars | 644 |
+| Forks | 64 |
+| Stars today | 23 |
 
 ---

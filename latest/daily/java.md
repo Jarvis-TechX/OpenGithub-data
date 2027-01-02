@@ -1,230 +1,217 @@
 # GitHub Trending - Java
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:48Z
-**Total Repositories:** 17
-**New Entries:** 13
+**Snapshot Time:** 2027-01-02T05:58:49Z
+**Total Repositories:** 16
+**New Entries:** 12
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources)
+## 1. [apache/doris](https://github.com/apache/doris) 🆕
 
-Learn System Design concepts and prepare for interviews using free resources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 44,311 |
-| Forks | 9,048 |
-| Stars today | 27 |
-
----
-
-## 2. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
-
-Telegram for Android source
+Apache Doris is a real-time analytics and hybrid search database for AI agents.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,906 |
-| Forks | 11,339 |
-| Stars today | 26 |
+| Stars | 16,400 |
+| Forks | 4,094 |
+| Stars today | 4 |
 
 ---
 
-## 3. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) 🆕
+## 2. [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) 🆕
 
-All Algorithms implemented in Java
+Browse media content with your own rules on Android TV
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 67,726 |
-| Forks | 21,591 |
-| Stars today | 19 |
+| Stars | 37,793 |
+| Forks | 2,491 |
+| Stars today | 32 |
 
 ---
 
-## 4. [debezium/debezium](https://github.com/debezium/debezium) 🆕
-
-Change data capture for a variety of databases. Please log issues athttps://github.com/debezium/dbz/issues.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 13,467 |
-| Forks | 3,188 |
-| Stars today | 6 |
-
----
-
-## 5. [apache/commons-lang](https://github.com/apache/commons-lang) 🆕
-
-Apache Commons Lang
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 3,017 |
-| Forks | 2,117 |
-| Stars today | 1 |
-
----
-
-## 6. [floci-io/floci](https://github.com/floci-io/floci)
-
-Light, fluffy, and always free - The AWS Local Emulator alternative
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 32,779 |
-| Forks | 3,719 |
-| Stars today | 11 |
-
----
-
-## 7. [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) 🆕
-
-The main repository of Telegram X — official alternative Telegram client for Android.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,414 |
-| Forks | 1,287 |
-| Stars today | 6 |
-
----
-
-## 8. [StarRocks/starrocks](https://github.com/StarRocks/starrocks) 🆕
-
-The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 12,387 |
-| Forks | 2,754 |
-| Stars today | 2 |
-
----
-
-## 9. [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) 🆕
-
-Build distributed, production-grade, long-running agents.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 6,781 |
-| Forks | 1,793 |
-| Stars today | 11 |
-
----
-
-## 10. [apache/gravitino](https://github.com/apache/gravitino) 🆕
-
-World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 3,536 |
-| Forks | 1,046 |
-| Stars today | 3 |
-
----
-
-## 11. [apache/fineract](https://github.com/apache/fineract)
-
-Apache Fineract
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 2,790 |
-| Forks | 3,220 |
-| Stars today | 2 |
-
----
-
-## 12. [MojoLauncher/MojoLauncher](https://github.com/MojoLauncher/MojoLauncher) 🆕
-
-A Minecraft: Java Edition launcher, based on PojavLauncher
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,173 |
-| Forks | 813 |
-| Stars today | 6 |
-
----
-
-## 13. [apache/shenyu](https://github.com/apache/shenyu) 🆕
-
-Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 8,971 |
-| Forks | 3,153 |
-| Stars today | 1 |
-
----
-
-## 14. [apache/cloudstack](https://github.com/apache/cloudstack) 🆕
-
-Apache CloudStack is an opensource Infrastructure as a Service (IaaS) cloud computing platform
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 3,176 |
-| Forks | 1,458 |
-| Stars today | 3 |
-
----
-
-## 15. [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) 🆕
+## 3. [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)
 
 Ghidra is a software reverse engineering (SRE) framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 104,570 |
-| Forks | 12,043 |
-| Stars today | 144 |
+| Stars | 104,673 |
+| Forks | 12,062 |
+| Stars today | 120 |
 
 ---
 
-## 16. [apache/beam](https://github.com/apache/beam) 🆕
+## 4. [freeok/so-novel](https://github.com/freeok/so-novel) 🆕
 
-Apache Beam is a unified programming model for Batch and Streaming data processing.
+小说下载｜网文下载 | 网络小说
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,765 |
-| Forks | 4,838 |
-| Stars today | 5 |
+| Stars | 9,533 |
+| Forks | 784 |
+| Stars today | 30 |
 
 ---
 
-## 17. [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) 🆕
+## 5. [termux/termux-app](https://github.com/termux/termux-app) 🆕
 
-Agentic AI Framework for Java Developers
+Termux - a terminal emulator application for Android OS extendible by variety of packages.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 11,301 |
-| Forks | 2,543 |
-| Stars today | 1 |
+| Stars | 68,439 |
+| Forks | 8,975 |
+| Stars today | 81 |
+
+---
+
+## 6. [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) 🆕
+
+A libre lightweight streaming front-end for Android.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 41,759 |
+| Forks | 4,186 |
+| Stars today | 22 |
+
+---
+
+## 7. [FCL-Team/FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) 🆕
+
+Fold Craft Launcher, an Android Minecraft : Java Edition launcher.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 5,511 |
+| Forks | 453 |
+| Stars today | 16 |
+
+---
+
+## 8. [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android)
+
+Telegram for Android source
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 30,926 |
+| Forks | 11,361 |
+| Stars today | 16 |
+
+---
+
+## 9. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) 🆕
+
+Dual pane Android file manager with focus on APKs
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 1,294 |
+| Forks | 174 |
+| Stars today | 15 |
+
+---
+
+## 10. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API) 🆕
+
+The API and the developer guide for Shizuku and Sui.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 3,050 |
+| Forks | 1,477 |
+| Stars today | 7 |
+
+---
+
+## 11. [floci-io/floci](https://github.com/floci-io/floci)
+
+Light, fluffy, and always free - The AWS Local Emulator alternative
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 32,790 |
+| Forks | 3,725 |
+| Stars today | 10 |
+
+---
+
+## 12. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) 🆕
+
+Free and Open Source, Distributed, RESTful Search Engine
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 79,746 |
+| Forks | 26,104 |
+| Stars today | 42 |
+
+---
+
+## 13. [google/guava](https://github.com/google/guava) 🆕
+
+Google core libraries for Java
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 51,945 |
+| Forks | 11,257 |
+| Stars today | 4 |
+
+---
+
+## 14. [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) 🆕
+
+Design patterns implemented in Java
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 95,032 |
+| Forks | 27,248 |
+| Stars today | 4 |
+
+---
+
+## 15. [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)
+
+All Algorithms implemented in Java
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 67,730 |
+| Forks | 21,590 |
+| Stars today | 7 |
+
+---
+
+## 16. [netty/netty](https://github.com/netty/netty) 🆕
+
+Netty project - an event-driven asynchronous network application framework
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 35,083 |
+| Forks | 16,862 |
+| Stars today | 2 |
 
 ---

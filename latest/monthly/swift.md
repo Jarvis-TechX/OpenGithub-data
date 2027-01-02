@@ -1,10 +1,10 @@
 # GitHub Trending - Swift
 
 **Time Range:** monthly
-**Snapshot Time:** 2027-01-01T06:43:24Z
-**Total Repositories:** 18
+**Snapshot Time:** 2027-01-02T05:59:32Z
+**Total Repositories:** 17
 **New Entries:** 2
-**Quality Score:** 97.78/100
+**Quality Score:** 97.65/100
 
 ---
 
@@ -15,9 +15,9 @@
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 122,194 |
-| Forks | 12,196 |
-| Stars this month | 2,533 |
+| Stars | 122,263 |
+| Forks | 12,238 |
+| Stars this month | 2,530 |
 
 ---
 
@@ -26,8 +26,8 @@
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 314 |
-| Forks | 423 |
+| Stars | 315 |
+| Forks | 427 |
 | Stars this month | 186 |
 
 ---
@@ -39,9 +39,9 @@ Telegram-iOS
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,790 |
-| Forks | 3,713 |
-| Stars this month | 316 |
+| Stars | 9,797 |
+| Forks | 3,722 |
+| Stars this month | 310 |
 
 ---
 
@@ -53,8 +53,8 @@ The Swift Programming Language
 |--------|-------|
 | Language | Swift |
 | Stars | 70,764 |
-| Forks | 10,966 |
-| Stars this month | 259 |
+| Forks | 10,965 |
+| Stars this month | 251 |
 
 ---
 
@@ -65,126 +65,126 @@ Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Nat
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,093 |
+| Stars | 9,108 |
 | Forks | 521 |
 | Stars this month | 1,107 |
 
 ---
 
-## 6. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
-
-Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 15,425 |
-| Forks | 813 |
-| Stars this month | 1,151 |
-
----
-
-## 7. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)
+## 6. [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)
 
 Run iOS apps without actually installing them!
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 16,305 |
-| Forks | 1,575 |
-| Stars this month | 1,478 |
+| Stars | 16,332 |
+| Forks | 1,577 |
+| Stars this month | 1,479 |
 
 ---
 
-## 8. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller)
+## 7. [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
 
-An iOS port of iLoader, but fully on-device on iOS 27
+Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,430 |
-| Forks | 271 |
-| Stars this month | 1,027 |
+| Stars | 15,495 |
+| Forks | 817 |
+| Stars this month | 1,168 |
 
 ---
 
-## 9. [altstoreio/AltStore](https://github.com/altstoreio/AltStore)
+## 8. [altstoreio/AltStore](https://github.com/altstoreio/AltStore)
 
 AltStore is an alternative app store for non-jailbroken iOS devices.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 15,470 |
-| Forks | 2,077 |
-| Stars this month | 392 |
+| Stars | 15,482 |
+| Forks | 2,094 |
+| Stars this month | 398 |
 
 ---
 
-## 10. [apple/swift-nio](https://github.com/apple/swift-nio)
-
-Event-driven network application framework for high performance protocol servers & clients, non-blocking.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 8,580 |
-| Forks | 869 |
-| Stars this month | 26 |
-
----
-
-## 11. [xtool-org/xtool](https://github.com/xtool-org/xtool)
+## 9. [xtool-org/xtool](https://github.com/xtool-org/xtool)
 
 Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 20,273 |
-| Forks | 1,485 |
-| Stars this month | 4,120 |
+| Stars | 20,345 |
+| Forks | 1,490 |
+| Stars this month | 4,129 |
 
 ---
 
-## 12. [ProjectClash/Clash-Client](https://github.com/ProjectClash/Clash-Client)
+## 10. [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller)
+
+An iOS port of iLoader, but fully on-device on iOS 27
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 3,458 |
+| Forks | 272 |
+| Stars this month | 1,016 |
+
+---
+
+## 11. [ProjectClash/Clash-Client](https://github.com/ProjectClash/Clash-Client)
 
 Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 819 |
-| Forks | 86 |
-| Stars this month | 300 |
+| Stars | 830 |
+| Forks | 88 |
+| Stars this month | 303 |
 
 ---
 
-## 13. [youshen2/MeloX](https://github.com/youshen2/MeloX) 🆕
+## 12. [rooootdev/lara](https://github.com/rooootdev/lara)
 
-专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。 / A native third-party NetEase Cloud Music client for iOS and macOS, built with SwiftUI and Liquid Glass, inspired by Apple Music on iOS 26.6 and macOS 26.6, with unique features of its own.
+iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 814 |
-| Forks | 84 |
-| Stars this month | 327 |
+| Stars | 1,774 |
+| Forks | 270 |
+| Stars this month | 113 |
 
 ---
 
-## 14. [yonaskolb/XcodeGen](https://github.com/yonaskolb/XcodeGen)
+## 13. [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) 🆕
 
-A Swift command line tool for generating your Xcode project
+Free open-source iPhone location teleport (MIT)
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 9,073 |
-| Forks | 941 |
-| Stars this month | 93 |
+| Stars | 877 |
+| Forks | 159 |
+| Stars this month | 181 |
+
+---
+
+## 14. [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school) 🆕
+
+给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。
+
+| Metric | Value |
+|--------|-------|
+| Language | Swift |
+| Stars | 2,075 |
+| Forks | 530 |
+| Stars this month | 631 |
 
 ---
 
@@ -195,47 +195,34 @@ Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, vo
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 3,503 |
-| Forks | 600 |
-| Stars this month | 159 |
+| Stars | 3,508 |
+| Forks | 601 |
+| Stars this month | 167 |
 
 ---
 
-## 16. [apple/container](https://github.com/apple/container)
+## 16. [apple/swift-nio](https://github.com/apple/swift-nio)
 
-A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+Event-driven network application framework for high performance protocol servers & clients, non-blocking.
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 52,868 |
-| Forks | 1,833 |
-| Stars this month | 820 |
+| Stars | 8,582 |
+| Forks | 871 |
+| Stars this month | 27 |
 
 ---
 
-## 17. [rooootdev/lara](https://github.com/rooootdev/lara) 🆕
-
-iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.
-
-| Metric | Value |
-|--------|-------|
-| Language | Swift |
-| Stars | 1,765 |
-| Forks | 269 |
-| Stars this month | 110 |
-
----
-
-## 18. [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle)
+## 17. [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle)
 
 Move and resize windows on macOS with keyboard shortcuts and snap areas
 
 | Metric | Value |
 |--------|-------|
 | Language | Swift |
-| Stars | 30,600 |
-| Forks | 1,088 |
-| Stars this month | 274 |
+| Stars | 30,609 |
+| Forks | 1,090 |
+| Stars this month | 273 |
 
 ---

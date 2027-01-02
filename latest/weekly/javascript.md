@@ -1,8 +1,8 @@
 # GitHub Trending - Javascript
 
 **Time Range:** weekly
-**Snapshot Time:** 2027-01-01T06:42:54Z
-**Total Repositories:** 12
+**Snapshot Time:** 2027-01-02T05:58:56Z
+**Total Repositories:** 14
 **New Entries:** 3
 **Quality Score:** 100.00/100
 
@@ -15,22 +15,22 @@ Skills, prompts, and scripts used to build and reproduce Gemini model demos
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,315 |
-| Forks | 760 |
-| Stars this week | 3,219 |
+| Stars | 12,523 |
+| Forks | 767 |
+| Stars this week | 2,525 |
 
 ---
 
-## 2. [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) 🆕
+## 2. [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader)
 
 AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 23,899 |
-| Forks | 3,579 |
-| Stars this week | 186 |
+| Stars | 23,909 |
+| Forks | 3,582 |
+| Stars this week | 165 |
 
 ---
 
@@ -41,35 +41,35 @@ We're rebuilding and open-sourcing the world’s software from scratch.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 19,365 |
-| Forks | 1,837 |
-| Stars this week | 7,817 |
+| Stars | 19,681 |
+| Forks | 1,867 |
+| Stars this week | 8,177 |
 
 ---
 
-## 4. [rorygallagher2024/glasshouse](https://github.com/rorygallagher2024/glasshouse)
+## 4. [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) 🆕
 
-Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.
+收录某些奇怪的视频。
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 3,165 |
-| Forks | 263 |
-| Stars this week | 325 |
+| Stars | 8,205 |
+| Forks | 468 |
+| Stars this week | 2,975 |
 
 ---
 
-## 5. [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
+## 5. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
-Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 12,767 |
-| Forks | 960 |
-| Stars this week | 225 |
+| Stars | 70,630 |
+| Forks | 10,574 |
+| Stars this week | 2,148 |
 
 ---
 
@@ -80,86 +80,112 @@ Overdrive, a PS5 homebrew game store with 3,000+ games.
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 1,928 |
-| Forks | 341 |
-| Stars this week | 290 |
+| Stars | 1,946 |
+| Forks | 343 |
+| Stars this week | 272 |
 
 ---
 
-## 7. [mrdoob/three.js](https://github.com/mrdoob/three.js)
+## 7. [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) 🆕
+
+The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 56,893 |
+| Forks | 2,968 |
+| Stars this week | 1,285 |
+
+---
+
+## 8. [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
+
+Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 12,797 |
+| Forks | 962 |
+| Stars this week | 209 |
+
+---
+
+## 9. [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) 🆕
+
+One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 2,804 |
+| Forks | 307 |
+| Stars this week | 89 |
+
+---
+
+## 10. [mrdoob/three.js](https://github.com/mrdoob/three.js)
 
 JavaScript 3D Library.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 123,725 |
-| Forks | 37,689 |
-| Stars this week | 1,169 |
+| Stars | 123,888 |
+| Forks | 37,725 |
+| Stars this week | 1,220 |
 
 ---
 
-## 8. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk)
+## 11. [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk)
 
 All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 
 | Metric | Value |
 |--------|-------|
-| Language | JavaScript |
-| Stars | 8,727 |
-| Forks | 739 |
-| Stars this week | 968 |
+| Language | C++ |
+| Stars | 8,783 |
+| Forks | 746 |
+| Stars this week | 947 |
 
 ---
 
-## 9. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) 🆕
-
-Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-
-| Metric | Value |
-|--------|-------|
-| Language | JavaScript |
-| Stars | 70,432 |
-| Forks | 10,545 |
-| Stars this week | 2,127 |
-
----
-
-## 10. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+## 12. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 332,802 |
-| Forks | 48,410 |
-| Stars this week | 5,193 |
+| Stars | 333,255 |
+| Forks | 48,488 |
+| Stars this week | 4,717 |
 
 ---
 
-## 11. [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d)
+## 13. [rorygallagher2024/glasshouse](https://github.com/rorygallagher2024/glasshouse)
 
-Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs
+Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 860 |
-| Forks | 101 |
-| Stars this week | 144 |
+| Stars | 3,191 |
+| Forks | 267 |
+| Stars this week | 324 |
 
 ---
 
-## 12. [hexgrad/kokoro](https://github.com/hexgrad/kokoro) 🆕
+## 14. [hexgrad/kokoro](https://github.com/hexgrad/kokoro)
 
 https://hf.co/hexgrad/Kokoro-82M
 
 | Metric | Value |
 |--------|-------|
 | Language | JavaScript |
-| Stars | 11,292 |
-| Forks | 1,333 |
-| Stars this week | 279 |
+| Stars | 11,319 |
+| Forks | 1,338 |
+| Stars this week | 283 |
 
 ---

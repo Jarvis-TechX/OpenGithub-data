@@ -1,165 +1,139 @@
 # GitHub Trending - C++
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:47Z
-**Total Repositories:** 12
-**New Entries:** 11
+**Snapshot Time:** 2027-01-02T05:58:47Z
+**Total Repositories:** 10
+**New Entries:** 9
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [lemonade-sdk/lemonade](https://github.com/lemonade-sdk/lemonade) 🆕
+## 1. [islandmed/SculptForge](https://github.com/islandmed/SculptForge) 🆕
 
-Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord:https://discord.gg/5xXzkMu8Zk
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 6,572 |
-| Forks | 622 |
-| Stars today | 12 |
-
----
-
-## 2. [opencv/opencv](https://github.com/opencv/opencv) 🆕
-
-Open Source Computer Vision Library
+The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian splats, Python scripting and macros, straight to Blender and Unreal. No subscription, no account. Free on Windows, macOS and Linux. Now on Google Play. Coming to iPad.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,416 |
-| Forks | 57,259 |
-| Stars today | 67 |
+| Stars | 1,004 |
+| Forks | 136 |
+| Stars today | 35 |
 
 ---
 
-## 3. [apache/arrow](https://github.com/apache/arrow) 🆕
+## 2. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) 🆕
 
-Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics
+Mesh optimization library that makes meshes smaller and faster to render
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,485 |
-| Forks | 4,633 |
-| Stars today | 2 |
+| Stars | 9,841 |
+| Forks | 854 |
+| Stars today | 24 |
 
 ---
 
-## 4. [alibaba/MNN](https://github.com/alibaba/MNN) 🆕
+## 3. [Niko1221/Strata](https://github.com/Niko1221/Strata) 🆕
 
-MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.
+Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 16,893 |
-| Forks | 2,623 |
-| Stars today | 9 |
+| Stars | 72,997 |
+| Forks | 8,223 |
+| Stars today | 394 |
 
 ---
 
-## 5. [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) 🆕
+## 4. [saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond](https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond) 🆕
 
-G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)
+Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,171 |
-| Forks | 3,831 |
-| Stars today | 13 |
+| Stars | 229 |
+| Forks | 19 |
+| Stars today | 49 |
 
 ---
 
-## 6. [nlohmann/json](https://github.com/nlohmann/json) 🆕
-
-JSON for Modern C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 51,214 |
-| Forks | 7,647 |
-| Stars today | 8 |
-
----
-
-## 7. [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)
+## 5. [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)
 
 XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 35,529 |
-| Forks | 8,763 |
-| Stars today | 86 |
+| Stars | 35,587 |
+| Forks | 8,784 |
+| Stars today | 56 |
 
 ---
 
-## 8. [7h30th3r0n3/Evil-M5Project](https://github.com/7h30th3r0n3/Evil-M5Project) 🆕
+## 6. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 🆕
 
-Open-source offensive and defensive security firmware for M5Stack and ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck and more). One modular firmware for WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. For CTFs, labs and authorized testing.
+Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,177 |
-| Forks | 293 |
-| Stars today | 17 |
+| Stars | 17,095 |
+| Forks | 2,128 |
+| Stars today | 27 |
 
 ---
 
-## 9. [orailnoor/cross-platform-llm-client](https://github.com/orailnoor/cross-platform-llm-client) 🆕
+## 7. [mw00/MayaEngine](https://github.com/mw00/MayaEngine) 🆕
 
-A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.
+An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 3,051 |
-| Forks | 579 |
-| Stars today | 10 |
+| Stars | 4,642 |
+| Forks | 724 |
+| Stars today | 14 |
 
 ---
 
-## 10. [jomjol/AI-on-the-edge-device](https://github.com/jomjol/AI-on-the-edge-device) 🆕
+## 8. [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) 🆕
 
-Easy to use device for connecting "old" measuring units (water, power, gas, ...) to the digital world
+Fast and local neural text-to-speech engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,142 |
-| Forks | 989 |
-| Stars today | 10 |
+| Stars | 6,879 |
+| Forks | 765 |
+| Stars today | 18 |
 
 ---
 
-## 11. [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) 🆕
+## 9. [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) 🆕
 
-A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
+ClickHouse® is a real-time analytics database management system
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,660 |
-| Forks | 1,671 |
-| Stars today | 23 |
+| Stars | 51,878 |
+| Forks | 9,576 |
+| Stars today | 22 |
 
 ---
 
-## 12. [jesdga95/basalt](https://github.com/jesdga95/basalt) 🆕
+## 10. [colmap/colmap](https://github.com/colmap/colmap) 🆕
 
-Local inference engine optimized for NVIDIA Blackwell
+COLMAP - Structure-from-Motion and Multi-View Stereo
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 11,488 |
-| Forks | 2,022 |
-| Stars today | 234 |
+| Stars | 13,605 |
+| Forks | 2,294 |
+| Stars today | 6 |
 
 ---

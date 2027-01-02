@@ -1,9 +1,9 @@
 # GitHub Trending - C
 
 **Time Range:** monthly
-**Snapshot Time:** 2027-01-01T06:43:18Z
-**Total Repositories:** 18
-**New Entries:** 2
+**Snapshot Time:** 2027-01-02T05:59:26Z
+**Total Repositories:** 14
+**New Entries:** 0
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,853 |
-| Forks | 431 |
-| Stars this month | 3,230 |
+| Stars | 4,967 |
+| Forks | 441 |
+| Stars this month | 3,311 |
 
 ---
 
@@ -28,9 +28,9 @@ Display and control your Android device
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 159,853 |
-| Forks | 14,621 |
-| Stars this month | 3,925 |
+| Stars | 159,967 |
+| Forks | 14,634 |
+| Stars this month | 3,926 |
 
 ---
 
@@ -41,9 +41,9 @@ DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 25,399 |
-| Forks | 2,491 |
-| Stars this month | 991 |
+| Stars | 25,481 |
+| Forks | 2,497 |
+| Stars this month | 1,020 |
 
 ---
 
@@ -54,9 +54,9 @@ Simple DirectMedia Layer
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 17,343 |
-| Forks | 3,288 |
-| Stars this month | 282 |
+| Stars | 17,350 |
+| Forks | 3,291 |
+| Stars this month | 288 |
 
 ---
 
@@ -67,9 +67,9 @@ A flexible distributed key-value database that is optimized for caching and othe
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,212 |
-| Forks | 1,656 |
-| Stars this month | 423 |
+| Stars | 28,217 |
+| Forks | 1,661 |
+| Stars this month | 419 |
 
 ---
 
@@ -80,9 +80,9 @@ ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chip
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,291 |
-| Forks | 353 |
-| Stars this month | 901 |
+| Stars | 2,318 |
+| Forks | 361 |
+| Stars this month | 912 |
 
 ---
 
@@ -93,8 +93,8 @@ Source code for Oracle VirtualBox
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 1,787 |
-| Forks | 450 |
+| Stars | 1,790 |
+| Forks | 451 |
 | Stars this month | 274 |
 
 ---
@@ -106,78 +106,65 @@ Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio a
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 916 |
-| Forks | 128 |
-| Stars this month | 367 |
+| Stars | 931 |
+| Forks | 131 |
+| Stars this month | 382 |
 
 ---
 
-## 9. [git/git](https://github.com/git/git)
-
-Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 65,062 |
-| Forks | 28,804 |
-| Stars this month | 701 |
-
----
-
-## 10. [openwrt/openwrt](https://github.com/openwrt/openwrt)
-
-This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 29,998 |
-| Forks | 13,877 |
-| Stars this month | 635 |
-
----
-
-## 11. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
+## 9. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
 Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 143,368 |
-| Forks | 8,817 |
-| Stars this month | 2,172 |
+| Stars | 143,429 |
+| Forks | 8,820 |
+| Stars this month | 2,167 |
 
 ---
 
-## 12. [madler/zlib](https://github.com/madler/zlib)
+## 10. [git/git](https://github.com/git/git)
 
-A massively spiffy yet delicately unobtrusive compression library.
+Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 7,483 |
-| Forks | 2,974 |
-| Stars this month | 216 |
+| Stars | 65,078 |
+| Forks | 28,808 |
+| Stars this month | 700 |
 
 ---
 
-## 13. [tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass)
+## 11. [openwrt/openwrt](https://github.com/openwrt/openwrt)
+
+This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 30,017 |
+| Forks | 13,895 |
+| Stars this month | 645 |
+
+---
+
+## 12. [tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass)
 
 Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 2,143 |
+| Stars | 2,152 |
 | Forks | 533 |
-| Stars this month | 558 |
+| Stars this month | 550 |
 
 ---
 
-## 14. [libuv/libuv](https://github.com/libuv/libuv)
+## 13. [libuv/libuv](https://github.com/libuv/libuv)
 
 Cross-platform asynchronous I/O
 
@@ -185,59 +172,20 @@ Cross-platform asynchronous I/O
 |--------|-------|
 | Language | C |
 | Stars | 27,426 |
-| Forks | 4,072 |
-| Stars this month | 84 |
+| Forks | 4,073 |
+| Stars this month | 87 |
 
 ---
 
-## 15. [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext)
-
-Standalone implementation of Zygisk
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 11,949 |
-| Forks | 654 |
-| Stars this month | 758 |
-
----
-
-## 16. [bol-van/zapret2](https://github.com/bol-van/zapret2) 🆕
-
-anti-dpi software
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,151 |
-| Forks | 356 |
-| Stars this month | 669 |
-
----
-
-## 17. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
+## 14. [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)
 
 HandBrake's development repository
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 25,704 |
+| Stars | 25,731 |
 | Forks | 1,822 |
-| Stars this month | 562 |
-
----
-
-## 18. [henrypp/memreduct](https://github.com/henrypp/memreduct) 🆕
-
-Lightweight real-time memory management application to monitor and clean system memory on your computer.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 12,022 |
-| Forks | 672 |
-| Stars this month | 655 |
+| Stars this month | 571 |
 
 ---

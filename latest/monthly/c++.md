@@ -1,9 +1,9 @@
 # GitHub Trending - C++
 
 **Time Range:** monthly
-**Snapshot Time:** 2027-01-01T06:43:19Z
-**Total Repositories:** 20
-**New Entries:** 1
+**Snapshot Time:** 2027-01-02T05:59:27Z
+**Total Repositories:** 19
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Local inference engine optimized for NVIDIA Blackwell
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 11,488 |
-| Forks | 2,022 |
-| Stars this month | 8,937 |
+| Stars | 11,696 |
+| Forks | 2,081 |
+| Stars this month | 9,088 |
 
 ---
 
@@ -28,9 +28,9 @@ Bitcoin Core integration/staging tree
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 92,604 |
-| Forks | 39,622 |
-| Stars this month | 2,040 |
+| Stars | 92,607 |
+| Forks | 39,621 |
+| Stars this month | 2,046 |
 
 ---
 
@@ -41,9 +41,9 @@ A multi core friendly rigid body physics and collision detection library. Writte
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 14,014 |
-| Forks | 1,282 |
-| Stars this month | 1,474 |
+| Stars | 14,075 |
+| Forks | 1,294 |
+| Stars this month | 1,477 |
 
 ---
 
@@ -54,9 +54,9 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 72,545 |
-| Forks | 8,154 |
-| Stars this month | 23,439 |
+| Stars | 72,997 |
+| Forks | 8,224 |
+| Stars this month | 23,463 |
 
 ---
 
@@ -67,9 +67,9 @@ A local inference engine for Apple silicon, built around the model.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,554 |
-| Forks | 622 |
-| Stars this month | 2,447 |
+| Stars | 5,641 |
+| Forks | 628 |
+| Stars this month | 2,520 |
 
 ---
 
@@ -80,9 +80,9 @@ Google's Operations Research tools:
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 17,059 |
-| Forks | 2,823 |
-| Stars this month | 2,581 |
+| Stars | 17,095 |
+| Forks | 2,826 |
+| Stars this month | 2,640 |
 
 ---
 
@@ -93,48 +93,48 @@ ClickHouse® is a real-time analytics database management system
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 51,861 |
-| Forks | 9,573 |
+| Stars | 51,878 |
+| Forks | 9,576 |
 | Stars this month | 807 |
 
 ---
 
-## 8. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
-
-Port of OpenAI's Whisper model in C/C++
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 56,641 |
-| Forks | 6,486 |
-| Stars this month | 1,168 |
-
----
-
-## 9. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
+## 8. [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish)
 
 A free and strong UCI chess engine
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 18,125 |
-| Forks | 3,337 |
-| Stars this month | 589 |
+| Stars | 18,152 |
+| Forks | 3,339 |
+| Stars this month | 606 |
 
 ---
 
-## 10. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) 🆕
+## 9. [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)
 
-A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+Port of OpenAI's Whisper model in C/C++
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 13,118 |
-| Forks | 1,383 |
-| Stars this month | 2,622 |
+| Stars | 56,675 |
+| Forks | 6,492 |
+| Stars this month | 1,133 |
+
+---
+
+## 10. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
+
+An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 5,290 |
+| Forks | 729 |
+| Stars this month | 746 |
 
 ---
 
@@ -145,48 +145,48 @@ LLM inference in C/C++
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 141,468 |
-| Forks | 28,246 |
-| Stars this month | 5,327 |
+| Stars | 141,606 |
+| Forks | 28,294 |
+| Stars this month | 5,285 |
 
 ---
 
-## 12. [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp)
-
-An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 5,262 |
-| Forks | 724 |
-| Stars this month | 746 |
-
----
-
-## 13. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
+## 12. [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine)
 
 Self-hosted game stream host for Moonlight.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 45,758 |
-| Forks | 2,663 |
-| Stars this month | 1,758 |
+| Stars | 45,793 |
+| Forks | 2,667 |
+| Stars this month | 1,750 |
 
 ---
 
-## 14. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+## 13. [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
 
 Mesh optimization library that makes meshes smaller and faster to render
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 9,820 |
-| Forks | 850 |
-| Stars this month | 836 |
+| Stars | 9,841 |
+| Forks | 854 |
+| Stars this month | 839 |
+
+---
+
+## 14. [godotengine/godot](https://github.com/godotengine/godot)
+
+Godot Engine – Multi-platform 2D and 3D game engine
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 123,436 |
+| Forks | 28,270 |
+| Stars this month | 2,573 |
 
 ---
 
@@ -197,48 +197,48 @@ Telegram Desktop messaging app
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 34,101 |
-| Forks | 8,053 |
-| Stars this month | 471 |
+| Stars | 34,112 |
+| Forks | 8,064 |
+| Stars this month | 467 |
 
 ---
 
-## 16. [godotengine/godot](https://github.com/godotengine/godot)
+## 16. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 🆕
 
-Godot Engine – Multi-platform 2D and 3D game engine
+Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 123,364 |
-| Forks | 28,241 |
-| Stars this month | 2,536 |
+| Stars | 17,095 |
+| Forks | 2,128 |
+| Stars this month | 755 |
 
 ---
 
-## 17. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
-
-A lightweight, cross-platform remote desktop software with support for Web Client access
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 15,178 |
-| Forks | 1,654 |
-| Stars this month | 5,679 |
-
----
-
-## 18. [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp)
+## 17. [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp)
 
 A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.
 
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 15,444 |
-| Forks | 2,925 |
-| Stars this month | 454 |
+| Stars | 15,458 |
+| Forks | 2,927 |
+| Stars this month | 460 |
+
+---
+
+## 18. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) 🆕
+
+qBittorrent BitTorrent client
+
+| Metric | Value |
+|--------|-------|
+| Language | C++ |
+| Stars | 43,394 |
+| Forks | 5,161 |
+| Stars this month | 1,347 |
 
 ---
 
@@ -249,21 +249,8 @@ A high performance, editable terrain system for Godot 4.
 | Metric | Value |
 |--------|-------|
 | Language | C++ |
-| Stars | 5,861 |
-| Forks | 573 |
-| Stars this month | 933 |
-
----
-
-## 20. [throneproj/Throne](https://github.com/throneproj/Throne)
-
-Cross-platform GUI proxy utility (Empowered by sing-box)
-
-| Metric | Value |
-|--------|-------|
-| Language | C++ |
-| Stars | 9,495 |
-| Forks | 711 |
-| Stars this month | 1,308 |
+| Stars | 5,894 |
+| Forks | 581 |
+| Stars this month | 922 |
 
 ---

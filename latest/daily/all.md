@@ -1,23 +1,23 @@
 # GitHub Trending - All
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:37Z
-**Total Repositories:** 11
-**New Entries:** 6
+**Snapshot Time:** 2027-01-02T05:58:36Z
+**Total Repositories:** 15
+**New Entries:** 8
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+## 1. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
 
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 
 | Metric | Value |
 |--------|-------|
-| Language | Python |
-| Stars | 16,170 |
-| Forks | 1,311 |
-| Stars today | 1,260 |
+| Language | Rust |
+| Stars | 9,957 |
+| Forks | 661 |
+| Stars today | 1,564 |
 
 ---
 
@@ -28,125 +28,177 @@ Skills for Real Engineers. Straight from my .agents directory.
 | Metric | Value |
 |--------|-------|
 | Language | Shell |
-| Stars | 363,825 |
-| Forks | 30,764 |
-| Stars today | 1,489 |
+| Stars | 365,141 |
+| Forks | 30,864 |
+| Stars today | 1,051 |
 
 ---
 
-## 3. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) 🆕
-
-Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 56,101 |
-| Forks | 6,623 |
-| Stars today | 207 |
-
----
-
-## 4. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
-
-Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 90,753 |
-| Forks | 7,283 |
-| Stars today | 968 |
-
----
-
-## 5. [soxoj/maigret](https://github.com/soxoj/maigret) 🆕
-
-🕵️‍♂️ Collect a dossier on a person by username from 30K websites
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 43,111 |
-| Forks | 3,586 |
-| Stars today | 152 |
-
----
-
-## 6. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+## 3. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 227,574 |
-| Forks | 11,870 |
-| Stars today | 1,189 |
+| Stars | 228,576 |
+| Forks | 11,930 |
+| Stars today | 909 |
 
 ---
 
-## 7. [shinyobjectz/raea](https://github.com/shinyobjectz/raea) 🆕
+## 4. [t8y2/motty](https://github.com/t8y2/motty) 🆕
 
-Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 9,828 |
-| Forks | 702 |
-| Stars today | 318 |
-
----
-
-## 8. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) 🆕
-
-🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
 
 | Metric | Value |
 |--------|-------|
 | Language | Go |
-| Stars | 8,840 |
-| Forks | 603 |
-| Stars today | 35 |
+| Stars | 7,064 |
+| Forks | 640 |
+| Stars today | 124 |
 
 ---
 
-## 9. [bytedance/deer-flow](https://github.com/bytedance/deer-flow) 🆕
+## 5. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) 🆕
 
-An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 88,409 |
-| Forks | 12,665 |
-| Stars today | 376 |
-
----
-
-## 10. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
-
-UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+Hundreds of models & providers. One command to find what runs on your hardware.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 8,078 |
-| Forks | 567 |
-| Stars today | 1,774 |
+| Stars | 42,556 |
+| Forks | 2,816 |
+| Stars today | 45 |
 
 ---
 
-## 11. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) 🆕
+## 6. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)
 
 See, listen, and speak while thinking and acting.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 28,132 |
-| Forks | 2,214 |
-| Stars today | 213 |
+| Stars | 28,435 |
+| Forks | 2,234 |
+| Stars today | 362 |
+
+---
+
+## 7. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+
+Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 56,552 |
+| Forks | 6,660 |
+| Stars today | 444 |
+
+---
+
+## 8. [soxoj/maigret](https://github.com/soxoj/maigret)
+
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 43,923 |
+| Forks | 3,639 |
+| Stars today | 684 |
+
+---
+
+## 9. [google/osv-scanner](https://github.com/google/osv-scanner) 🆕
+
+Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 12,721 |
+| Forks | 983 |
+| Stars today | 144 |
+
+---
+
+## 10. [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) 🆕
+
+Truly independent web browser
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 73,691 |
+| Forks | 3,565 |
+| Stars today | 161 |
+
+---
+
+## 11. [unslothai/unsloth](https://github.com/unslothai/unsloth) 🆕
+
+Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 86,676 |
+| Forks | 8,137 |
+| Stars today | 200 |
+
+---
+
+## 12. [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) 🆕
+
+Build voice agents with open-source models
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 14,859 |
+| Forks | 1,819 |
+| Stars today | 195 |
+
+---
+
+## 13. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
+
+🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+
+| Metric | Value |
+|--------|-------|
+| Language | Go |
+| Stars | 9,212 |
+| Forks | 625 |
+| Stars today | 309 |
+
+---
+
+## 14. [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) 🆕
+
+Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 6,024 |
+| Forks | 528 |
+| Stars today | 177 |
+
+---
+
+## 15. [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) 🆕
+
+The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
+
+| Metric | Value |
+|--------|-------|
+| Language | JavaScript |
+| Stars | 56,887 |
+| Forks | 2,968 |
+| Stars today | 397 |
 
 ---

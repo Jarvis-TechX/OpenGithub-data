@@ -1,9 +1,9 @@
 # GitHub Trending - Java
 
 **Time Range:** monthly
-**Snapshot Time:** 2027-01-01T06:43:21Z
+**Snapshot Time:** 2027-01-02T05:59:29Z
 **Total Repositories:** 19
-**New Entries:** 3
+**New Entries:** 2
 **Quality Score:** 100.00/100
 
 ---
@@ -15,9 +15,9 @@ Apache Kafka - A distributed event streaming platform
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 34,611 |
-| Forks | 15,834 |
-| Stars this month | 466 |
+| Stars | 34,610 |
+| Forks | 15,839 |
+| Stars this month | 496 |
 
 ---
 
@@ -28,9 +28,9 @@ Open Source Identity and Access Management For Modern Applications and Services
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 38,835 |
-| Forks | 9,471 |
-| Stars this month | 776 |
+| Stars | 38,840 |
+| Forks | 9,477 |
+| Stars this month | 761 |
 
 ---
 
@@ -41,9 +41,9 @@ Telegram for Android source
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 30,906 |
-| Forks | 11,339 |
-| Stars this month | 499 |
+| Stars | 30,926 |
+| Forks | 11,361 |
+| Stars this month | 497 |
 
 ---
 
@@ -54,9 +54,9 @@ Termux - a terminal emulator application for Android OS extendible by variety of
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 68,357 |
-| Forks | 8,956 |
-| Stars this month | 2,475 |
+| Stars | 68,439 |
+| Forks | 8,975 |
+| Stars this month | 2,476 |
 
 ---
 
@@ -68,8 +68,8 @@ Open source transactional distributed database. Linear scalability and proven fa
 |--------|-------|
 | Language | Java |
 | Stars | 10,211 |
-| Forks | 4,015 |
-| Stars this month | 87 |
+| Forks | 4,014 |
+| Stars this month | 90 |
 
 ---
 
@@ -80,22 +80,22 @@ Open source GPS tracking platform - self-hosted or managed, 200+ device protocol
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 8,511 |
-| Forks | 3,599 |
-| Stars this month | 312 |
+| Stars | 8,520 |
+| Forks | 3,600 |
+| Stars this month | 310 |
 
 ---
 
-## 7. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) 🆕
+## 7. [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
 
 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 1,003 |
-| Forks | 68 |
-| Stars this month | 530 |
+| Stars | 1,018 |
+| Forks | 69 |
+| Stars this month | 536 |
 
 ---
 
@@ -106,61 +106,61 @@ Magic tool for pentest from your android device!
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 2,622 |
-| Forks | 391 |
-| Stars this month | 437 |
+| Stars | 2,629 |
+| Forks | 390 |
+| Stars this month | 443 |
 
 ---
 
-## 9. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+## 9. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
 
-Morphe Patches
+Dual pane Android file manager with focus on APKs
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 6,013 |
-| Forks | 577 |
-| Stars this month | 768 |
+| Stars | 1,294 |
+| Forks | 174 |
+| Stars this month | 555 |
 
 ---
 
-## 10. [halo-dev/halo](https://github.com/halo-dev/halo) 🆕
-
-Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 40,926 |
-| Forks | 10,296 |
-| Stars this month | 559 |
-
----
-
-## 11. [microg/GmsCore](https://github.com/microg/GmsCore)
+## 10. [microg/GmsCore](https://github.com/microg/GmsCore)
 
 Free implementation of Play Services
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 16,080 |
-| Forks | 3,529 |
-| Stars this month | 575 |
+| Stars | 16,099 |
+| Forks | 3,537 |
+| Stars this month | 577 |
 
 ---
 
-## 12. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
+## 11. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
 
-Open, Multi-modal Catalog for Data & AI
+The API and the developer guide for Shizuku and Sui.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 4,510 |
-| Forks | 822 |
-| Stars this month | 927 |
+| Stars | 3,050 |
+| Forks | 1,477 |
+| Stars this month | 199 |
+
+---
+
+## 12. [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+
+Morphe Patches
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,029 |
+| Forks | 581 |
+| Stars this month | 769 |
 
 ---
 
@@ -171,86 +171,86 @@ A libre lightweight streaming front-end for Android.
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 41,748 |
-| Forks | 4,187 |
-| Stars this month | 828 |
+| Stars | 41,759 |
+| Forks | 4,186 |
+| Stars this month | 822 |
 
 ---
 
-## 14. [libgdx/libgdx](https://github.com/libgdx/libgdx)
+## 14. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)
+
+Open, Multi-modal Catalog for Data & AI
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 4,517 |
+| Forks | 823 |
+| Stars this month | 933 |
+
+---
+
+## 15. [libgdx/libgdx](https://github.com/libgdx/libgdx)
 
 Desktop/Android/HTML5/iOS Java game development framework
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 25,708 |
+| Stars | 25,713 |
 | Forks | 6,551 |
-| Stars this month | 183 |
+| Stars this month | 188 |
 
 ---
 
-## 15. [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager)
-
-Dual pane Android file manager with focus on APKs
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 1,282 |
-| Forks | 174 |
-| Stars this month | 550 |
-
----
-
-## 16. [yashoncode/meetube](https://github.com/yashoncode/meetube)
-
-MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 954 |
-| Forks | 98 |
-| Stars this month | 513 |
-
----
-
-## 17. [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API)
-
-The API and the developer guide for Shizuku and Sui.
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 3,049 |
-| Forks | 1,474 |
-| Stars this month | 199 |
-
----
-
-## 18. [bazelbuild/bazel](https://github.com/bazelbuild/bazel) 🆕
-
-a fast, scalable, multi-language and extensible build system
-
-| Metric | Value |
-|--------|-------|
-| Language | Java |
-| Stars | 26,275 |
-| Forks | 4,757 |
-| Stars this month | 163 |
-
----
-
-## 19. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
+## 16. [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android)
 
 Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.
 
 | Metric | Value |
 |--------|-------|
 | Language | Java |
-| Stars | 865 |
-| Forks | 151 |
-| Stars this month | 472 |
+| Stars | 927 |
+| Forks | 156 |
+| Stars this month | 554 |
+
+---
+
+## 17. [PaperMC/Paper](https://github.com/PaperMC/Paper) 🆕
+
+The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 12,929 |
+| Forks | 3,590 |
+| Stars this month | 106 |
+
+---
+
+## 18. [yashoncode/meetube](https://github.com/yashoncode/meetube)
+
+MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 968 |
+| Forks | 98 |
+| Stars this month | 507 |
+
+---
+
+## 19. [crimera/piko](https://github.com/crimera/piko) 🆕
+
+morphe patches for twitter and instagram
+
+| Metric | Value |
+|--------|-------|
+| Language | Java |
+| Stars | 6,544 |
+| Forks | 343 |
+| Stars this month | 414 |
 
 ---

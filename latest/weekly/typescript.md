@@ -1,7 +1,7 @@
 # GitHub Trending - Typescript
 
 **Time Range:** weekly
-**Snapshot Time:** 2027-01-01T06:42:55Z
+**Snapshot Time:** 2027-01-02T05:58:57Z
 **Total Repositories:** 14
 **New Entries:** 3
 **Quality Score:** 97.14/100
@@ -15,9 +15,9 @@ Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 13,802 |
-| Forks | 3,455 |
-| Stars this week | 2,643 |
+| Stars | 14,054 |
+| Forks | 3,508 |
+| Stars this week | 2,851 |
 
 ---
 
@@ -28,33 +28,33 @@ Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 9,829 |
-| Forks | 702 |
-| Stars this week | 2,488 |
+| Stars | 10,392 |
+| Forks | 737 |
+| Stars this week | 3,557 |
 
 ---
 
-## 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 3. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 11,350 |
+| Forks | 2,458 |
+| Stars this week | 641 |
+
+---
+
+## 4. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Cinematic launch films and motion design from code, directed by your coding agent.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 17,049 |
-| Forks | 1,103 |
-| Stars this week | 4,689 |
-
----
-
-## 4. [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 11,332 |
-| Forks | 2,455 |
-| Stars this week | 922 |
+| Stars | 17,424 |
+| Forks | 1,129 |
+| Stars this week | 4,557 |
 
 ---
 
@@ -65,61 +65,61 @@ Cinematic launch films and motion design from code, directed by your coding agen
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 98,498 |
-| Forks | 15,817 |
-| Stars this week | 2,401 |
+| Stars | 98,932 |
+| Forks | 15,891 |
+| Stars this week | 2,527 |
 
 ---
 
-## 6. [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
+## 6. [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) 🆕
 
-DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
+Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 10,007 |
-| Forks | 496 |
-| Stars this week | 608 |
+| Stars | 3,424 |
+| Forks | 217 |
+| Stars this week | 442 |
 
 ---
 
-## 7. [nab138/iloader](https://github.com/nab138/iloader)
-
-User friendly sideloader
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 6,576 |
-| Forks | 517 |
-| Stars this week | 346 |
-
----
-
-## 8. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS)
+## 7. [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS)
 
 An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 3,314 |
-| Forks | 747 |
-| Stars this week | 982 |
+| Stars | 3,564 |
+| Forks | 797 |
+| Stars this week | 1,145 |
 
 ---
 
-## 9. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) 🆕
+## 8. [nab138/iloader](https://github.com/nab138/iloader)
 
-The best way to control Claude Code, Codex and more from any computer or phone
+User friendly sideloader
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 119,731 |
-| Forks | 19,442 |
-| Stars this week | 8,905 |
+| Stars | 6,632 |
+| Forks | 520 |
+| Stars this week | 379 |
+
+---
+
+## 9. [cursor/plugins](https://github.com/cursor/plugins)
+
+Cursor plugin specification and official plugins
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 34,540 |
+| Forks | 3,680 |
+| Stars this week | 6,667 |
 
 ---
 
@@ -130,60 +130,60 @@ Open-source AI video editor: edit your footage, create and remake any video with
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 117,739 |
-| Forks | 11,532 |
-| Stars this week | 4,361 |
+| Stars | 118,368 |
+| Forks | 11,658 |
+| Stars this week | 4,474 |
 
 ---
 
-## 11. [stablyai/orca](https://github.com/stablyai/orca)
+## 11. [agegr/pi-web](https://github.com/agegr/pi-web) 🆕
+
+Web UI for the pi coding agent
+
+| Metric | Value |
+|--------|-------|
+| Language | TypeScript |
+| Stars | 9,985 |
+| Forks | 1,502 |
+| Stars this week | 857 |
+
+---
+
+## 12. [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 228,662 |
-| Forks | 14,970 |
-| Stars this week | 18,267 |
+| Stars | 230,292 |
+| Forks | 15,091 |
+| Stars this week | 17,005 |
 
 ---
 
-## 12. [cursor/plugins](https://github.com/cursor/plugins) 🆕
+## 13. [Ikaleio/dubias](https://github.com/Ikaleio/dubias) 🆕
 
-Cursor plugin specification and official plugins
+Model fingerprint detection with a shared Web and Bun CLI reference bank
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 34,037 |
-| Forks | 3,629 |
-| Stars this week | 6,279 |
+| Stars | 9,342 |
+| Forks | 253 |
+| Stars this week | 1,715 |
 
 ---
 
-## 13. [thesysdev/openui](https://github.com/thesysdev/openui) 🆕
+## 14. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
-The Open Standard for Generative UI
+The best way to control Claude Code, Codex and more from any computer or phone
 
 | Metric | Value |
 |--------|-------|
 | Language | TypeScript |
-| Stars | 29,246 |
-| Forks | 1,884 |
-| Stars this week | 3,910 |
-
----
-
-## 14. [earendil-works/pi](https://github.com/earendil-works/pi)
-
-AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-
-| Metric | Value |
-|--------|-------|
-| Language | TypeScript |
-| Stars | 130,953 |
-| Forks | 17,082 |
-| Stars this week | 1,795 |
+| Stars | 120,730 |
+| Forks | 19,559 |
+| Stars this week | 8,571 |
 
 ---

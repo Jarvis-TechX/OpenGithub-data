@@ -1,139 +1,176 @@
 # GitHub Trending - C
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:46Z
-**Total Repositories:** 10
-**New Entries:** 9
-**Quality Score:** 100.00/100
+**Snapshot Time:** 2027-01-02T05:58:46Z
+**Total Repositories:** 13
+**New Entries:** 12
+**Quality Score:** 96.92/100
 
 ---
 
-## 1. [FreeRTOS/FreeRTOS-Kernel](https://github.com/FreeRTOS/FreeRTOS-Kernel) 🆕
-
-FreeRTOS kernel files only, submoduled intohttps://github.com/FreeRTOS/FreeRTOSand various other repos.
+## 1. [06066060606060/t2can-universal-unlock](https://github.com/06066060606060/t2can-universal-unlock) 🆕
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 4,768 |
-| Forks | 1,688 |
-| Stars today | 1 |
+| Stars | 860 |
+| Forks | 292 |
+| Stars today | 13 |
 
 ---
 
-## 2. [valkey-io/valkey](https://github.com/valkey-io/valkey) 🆕
+## 2. [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) 🆕
 
-A flexible distributed key-value database that is optimized for caching and other realtime workloads.
+Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 28,212 |
-| Forks | 1,656 |
-| Stars today | 15 |
+| Stars | 931 |
+| Forks | 131 |
+| Stars today | 24 |
 
 ---
 
-## 3. [armory3d/armory](https://github.com/armory3d/armory) 🆕
+## 3. [raysan5/raylib](https://github.com/raysan5/raylib) 🆕
 
-3D Graphics Creation Tools
+A simple and easy-to-use library to enjoy videogames programming
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 5,674 |
-| Forks | 700 |
-| Stars today | 12 |
+| Stars | 36,231 |
+| Forks | 3,471 |
+| Stars today | 21 |
 
 ---
 
-## 4. [obsproject/obs-studio](https://github.com/obsproject/obs-studio) 🆕
+## 4. [curl/curl](https://github.com/curl/curl) 🆕
 
-OBS Studio - Free and open source software for live streaming and screen recording
+A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 82,085 |
-| Forks | 11,790 |
-| Stars today | 82 |
+| Stars | 43,956 |
+| Forks | 7,639 |
+| Stars today | 10 |
 
 ---
 
-## 5. [opa334/Dopamine](https://github.com/opa334/Dopamine) 🆕
-
-Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,854 |
-| Forks | 6,667 |
-| Stars today | 33 |
-
----
-
-## 6. [FRRouting/frr](https://github.com/FRRouting/frr)
-
-The FRRouting Protocol Suite
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 4,447 |
-| Forks | 1,755 |
-| Stars today | 2 |
-
----
-
-## 7. [tmux/tmux](https://github.com/tmux/tmux) 🆕
-
-tmux source code
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 51,162 |
-| Forks | 3,142 |
-| Stars today | 28 |
-
----
-
-## 8. [redis/redis](https://github.com/redis/redis) 🆕
-
-For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 78,247 |
-| Forks | 25,013 |
-| Stars today | 31 |
-
----
-
-## 9. [madler/zlib](https://github.com/madler/zlib) 🆕
-
-A massively spiffy yet delicately unobtrusive compression library.
-
-| Metric | Value |
-|--------|-------|
-| Language | C |
-| Stars | 7,483 |
-| Forks | 2,974 |
-| Stars today | 5 |
-
----
-
-## 10. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) 🆕
+## 5. [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
 
 Display and control your Android device
 
 | Metric | Value |
 |--------|-------|
 | Language | C |
-| Stars | 159,853 |
-| Forks | 14,621 |
-| Stars today | 142 |
+| Stars | 159,967 |
+| Forks | 14,634 |
+| Stars today | 108 |
+
+---
+
+## 6. [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) 🆕
+
+Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 9,633 |
+| Forks | 760 |
+| Stars today | 38 |
+
+---
+
+## 7. [nothings/stb](https://github.com/nothings/stb) 🆕
+
+stb single-file public domain libraries for C/C++
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 35,333 |
+| Forks | 8,136 |
+| Stars today | 3 |
+
+---
+
+## 8. [morerokk/MHGURecomp](https://github.com/morerokk/MHGURecomp) 🆕
+
+A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 1,049 |
+| Forks | 132 |
+| Stars today | 9 |
+
+---
+
+## 9. [meta/zstd](https://github.com/meta/zstd) 🆕
+
+Zstandard - Fast real-time compression algorithm
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 28,613 |
+| Forks | 2,806 |
+| Stars today | 6 |
+
+---
+
+## 10. [kamgurgul/mib2q-carplay](https://github.com/kamgurgul/mib2q-carplay) 🆕
+
+CarPlay and Android Auto on the Audi Virtual Cockpit for MHI2Q
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 241 |
+| Forks | 38 |
+| Stars today | 1 |
+
+---
+
+## 11. [microsoft/mimalloc](https://github.com/microsoft/mimalloc) 🆕
+
+mimalloc is a compact general purpose allocator with excellent performance.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 13,686 |
+| Forks | 1,253 |
+| Stars today | 7 |
+
+---
+
+## 12. [espressif/esp-idf](https://github.com/espressif/esp-idf) 🆕
+
+Espressif IoT Development Framework. Official development framework for Espressif SoCs.
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 19,911 |
+| Forks | 8,729 |
+| Stars today | 8 |
+
+---
+
+## 13. [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) 🆕
+
+An advanced Kernel based root solution for Android
+
+| Metric | Value |
+|--------|-------|
+| Language | C |
+| Stars | 5,457 |
+| Forks | 1,428 |
+| Stars today | 33 |
 
 ---

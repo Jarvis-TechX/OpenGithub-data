@@ -1,140 +1,140 @@
 # GitHub Trending - Python
 
 **Time Range:** daily
-**Snapshot Time:** 2027-01-01T06:42:38Z
-**Total Repositories:** 16
-**New Entries:** 8
+**Snapshot Time:** 2027-01-02T05:58:38Z
+**Total Repositories:** 15
+**New Entries:** 5
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 16,170 |
-| Forks | 1,311 |
-| Stars today | 1,260 |
-
----
-
-## 2. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
-
-Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 90,753 |
-| Forks | 7,283 |
-| Stars today | 968 |
-
----
-
-## 3. [soxoj/maigret](https://github.com/soxoj/maigret) 🆕
-
-🕵️‍♂️ Collect a dossier on a person by username from 30K websites
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 43,111 |
-| Forks | 3,586 |
-| Stars today | 152 |
-
----
-
-## 4. [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
-
-An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 88,409 |
-| Forks | 12,665 |
-| Stars today | 376 |
-
----
-
-## 5. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) 🆕
+## 1. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)
 
 See, listen, and speak while thinking and acting.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 28,132 |
-| Forks | 2,214 |
-| Stars today | 213 |
+| Stars | 28,437 |
+| Forks | 2,234 |
+| Stars today | 362 |
 
 ---
 
-## 6. [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) 🆕
+## 2. [soxoj/maigret](https://github.com/soxoj/maigret)
 
-Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 11,503 |
-| Forks | 1,899 |
-| Stars today | 27 |
+| Stars | 43,926 |
+| Forks | 3,639 |
+| Stars today | 684 |
 
 ---
 
-## 7. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+## 3. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
-Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 3,255 |
-| Forks | 493 |
-| Stars today | 503 |
+| Stars | 86,678 |
+| Forks | 8,137 |
+| Stars today | 200 |
 
 ---
 
-## 8. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🆕
-
-LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 79,255 |
-| Forks | 60,584 |
-| Stars today | 196 |
-
----
-
-## 9. [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) 🆕
+## 4. [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)
 
 Build voice agents with open-source models
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 14,404 |
-| Forks | 1,789 |
-| Stars today | 258 |
+| Stars | 14,860 |
+| Forks | 1,819 |
+| Stars today | 195 |
 
 ---
 
-## 10. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+## 5. [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) 🆕
 
-The agent that grows with you
+Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 278,623 |
-| Forks | 64,063 |
-| Stars today | 619 |
+| Stars | 6,026 |
+| Forks | 528 |
+| Stars today | 177 |
+
+---
+
+## 6. [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) 🆕
+
+Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 48,682 |
+| Forks | 10,562 |
+| Stars today | 33 |
+
+---
+
+## 7. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
+
+LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 79,305 |
+| Forks | 60,618 |
+| Stars today | 85 |
+
+---
+
+## 8. [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) 🆕
+
+DSPy: The framework for programming—not prompting—language models
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 40,162 |
+| Forks | 3,724 |
+| Stars today | 50 |
+
+---
+
+## 9. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
+
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 91,071 |
+| Forks | 7,313 |
+| Stars today | 614 |
+
+---
+
+## 10. [awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) 🆕
+
+AI-powered bug bounty hunting toolkit that works with or without subscription.
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 6,473 |
+| Forks | 1,177 |
+| Stars today | 19 |
 
 ---
 
@@ -145,73 +145,60 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 47,158 |
-| Forks | 5,325 |
-| Stars today | 683 |
+| Stars | 47,313 |
+| Forks | 5,339 |
+| Stars today | 115 |
 
 ---
 
-## 12. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## 12. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
-Autonomous Hacking Agent for Red Team
+Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 33,361 |
-| Forks | 5,898 |
-| Stars today | 1,413 |
+| Stars | 16,821 |
+| Forks | 1,358 |
+| Stars today | 884 |
 
 ---
 
-## 13. [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) 🆕
+## 13. [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+
+Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+
+| Metric | Value |
+|--------|-------|
+| Language | Python |
+| Stars | 3,366 |
+| Forks | 516 |
+| Stars today | 217 |
+
+---
+
+## 14. [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
 
 Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 82,873 |
-| Forks | 6,605 |
-| Stars today | 54 |
+| Stars | 82,940 |
+| Forks | 6,611 |
+| Stars today | 57 |
 
 ---
 
-## 14. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## 15. [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) 🆕
 
-Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.
 
 | Metric | Value |
 |--------|-------|
 | Language | Python |
-| Stars | 86,292 |
-| Forks | 8,107 |
-| Stars today | 336 |
-
----
-
-## 15. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) 🆕
-
-The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 89,216 |
-| Forks | 7,963 |
-| Stars today | 178 |
-
----
-
-## 16. [Akkudoktor-EOS/EOS](https://github.com/Akkudoktor-EOS/EOS) 🆕
-
-This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps& household devices. It includes predictive models for electricity prices (planned), load forecasting& dynamic optimization to maximize energy efficiency & minimize costs. Founder Dr. Andreas Schmitz (YouTube @akkudoktor)
-
-| Metric | Value |
-|--------|-------|
-| Language | Python |
-| Stars | 2,068 |
-| Forks | 204 |
-| Stars today | 15 |
+| Stars | 4,938 |
+| Forks | 571 |
+| Stars today | 45 |
 
 ---

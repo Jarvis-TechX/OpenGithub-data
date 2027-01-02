@@ -1,49 +1,49 @@
 # GitHub Trending - Rust
 
 **Time Range:** weekly
-**Snapshot Time:** 2027-01-01T06:43:00Z
+**Snapshot Time:** 2027-01-02T05:59:03Z
 **Total Repositories:** 8
-**New Entries:** 1
+**New Entries:** 4
 **Quality Score:** 100.00/100
 
 ---
 
-## 1. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
-
-Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 15,510 |
-| Forks | 1,126 |
-| Stars this week | 1,564 |
-
----
-
-## 2. [pydantic/monty](https://github.com/pydantic/monty)
-
-A secure Python sandbox, written in Rust, for code written by AI.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 10,550 |
-| Forks | 638 |
-| Stars this week | 796 |
-
----
-
-## 3. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 1. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 46,799 |
-| Forks | 1,491 |
-| Stars this week | 10,673 |
+| Stars | 47,759 |
+| Forks | 1,522 |
+| Stars this week | 10,417 |
+
+---
+
+## 2. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
+
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 9,961 |
+| Forks | 661 |
+| Stars this week | 5,297 |
+
+---
+
+## 3. [servo/servo](https://github.com/servo/servo) 🆕
+
+Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 39,346 |
+| Forks | 4,035 |
+| Stars this week | 186 |
 
 ---
 
@@ -54,60 +54,60 @@ Multi functional app to find duplicates, empty folders, similar images etc.
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 36,956 |
-| Forks | 1,350 |
-| Stars this week | 419 |
+| Stars | 37,003 |
+| Forks | 1,351 |
+| Stars this week | 423 |
 
 ---
 
-## 5. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
+## 5. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 🆕
 
-UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 8,080 |
-| Forks | 567 |
-| Stars this week | 3,749 |
+| Stars | 135,195 |
+| Forks | 8,304 |
+| Stars this week | 4,281 |
 
 ---
 
-## 6. [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) 🆕
-
-Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.
-
-| Metric | Value |
-|--------|-------|
-| Language | Rust |
-| Stars | 1,355 |
-| Forks | 170 |
-| Stars this week | 172 |
-
----
-
-## 7. [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch)
+## 6. [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch)
 
 Turn your coding agents into research agents
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 9,888 |
+| Stars | 9,954 |
 | Forks | 730 |
-| Stars this week | 807 |
+| Stars this week | 798 |
 
 ---
 
-## 8. [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
+## 7. [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) 🆕
 
-Production-grade Rust-native trading engine with deterministic event-driven architecture
+The Fully Customizable Desktop Environment for Windows 10/11.
 
 | Metric | Value |
 |--------|-------|
 | Language | Rust |
-| Stars | 33,037 |
-| Forks | 4,614 |
-| Stars this week | 297 |
+| Stars | 19,442 |
+| Forks | 752 |
+| Stars this week | 259 |
+
+---
+
+## 8. [dimforge/rapier](https://github.com/dimforge/rapier) 🆕
+
+2D and 3D physics engines focused on performance.
+
+| Metric | Value |
+|--------|-------|
+| Language | Rust |
+| Stars | 6,740 |
+| Forks | 537 |
+| Stars this week | 206 |
 
 ---
